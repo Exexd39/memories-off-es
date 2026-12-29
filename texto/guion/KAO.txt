@@ -1,0 +1,239 @@
+1|Antes de llegar siquiera a esa conclusión, mis pies ya habían empezado a subir las escaleras.
+2|A esta hora tiene que haber gente que, como yo, almuerce en la azotea.
+5|Al subir a la azotea, bajo el cielo azul del otoño, soplaba un viento agradable.
+7|Saco el pan sin perder tiempo y le doy un mordisco.
+8|En esta época, en que ya va cediendo el calor, almorzar en la azotea no se siente como el almuerzo de todos los días.
+9|Cuando el viento seco me rozaba la piel, no podía evitar sentir el cambio de estación.
+12|Las tiendas, una junto a otra, y la avenida que se extiende en línea recta.
+16|No sé por qué, pero hacer esto de vez en cuando me despeja.
+17|O más bien al revés: si no me distrajera así, aunque fuera de esta manera, me invadiría una tristeza imposible de explicar.
+19|Para que no me pase, dejo la mente en blanco y no pienso en nada.
+20|Sabía que esa era la única forma de no acordarme del pasado.
+21|Bien, hoy también voy a almorzar en la azotea.
+22|Con el buen tiempo que hace, si encima hay tan poca gente como ayer, mejor que mejor.
+23|Y así, voy derecho a la azotea.
+24|Bien, hoy voy a almorzar en la azotea.
+25|Con el buen tiempo que hace, si encima hay tan poca gente como la otra vez, mejor que mejor.
+27|Nubes blancas dispersas por el cielo.
+28|Entre los huecos se cuela, apenas, la tibia luz del sol.
+29|Está un poco más fresco que ayer, pero es una temperatura ideal.
+30|Voy a la misma banca de la otra vez.
+31|Y cerca de ella había una alumna de pie.
+32|Con las manos en la reja, no deja de contemplar la ciudad.
+33|Mira hacia donde estuve mirando yo el otro día.
+34|Me daba un poco de reparo acercarme, pero las demás bancas estaban ocupadas, así que no me queda otra.
+35|A medida que me acercaba a la banca, me di cuenta de que aquella alumna me sonaba.
+36|¿Otowa-san...?
+37|La alumna que se volvió al oírme era, sin duda alguna, Otowa-san en persona.
+38|Pero, por un instante, dudo de que de verdad sea ella.
+39|¿Eh? ¿Mikami-kun?
+40|Aunque, como para demostrarme que eran imaginaciones mías, me habló con su tono de siempre.
+41|Ah, ¿vas a almorzar ahora?
+42|Bueno...%T30 sí. ¿Y tú, Otowa-san?
+43|Yo ya terminé.
+44|No, no me refería al almuerzo...
+45|Es broma. Solo... contemplo el paisaje.
+46|¿El paisaje? ¿La ciudad?
+47|Mmm... La ciudad también, pero sobre todo el mar que se ve desde aquí.
+48|El mar que se ve a lo lejos lanza débiles destellos en la rendija entre el cielo y el horizonte.
+49|¿Qué será lo que se ve en ese mar?
+50|¿Hay algo en ese mar?
+51|Más que haber algo, es que me trae recuerdos.
+52|¿A qué te refieres?
+53|¿Quieres saberlo?
+54|Claro, ahora me dejaste intrigado.
+55|Entonces, hagamos un trato.
+56|¿Queeé?
+57|Yo todavía no conozco bien esta escuela.
+58|Así que ¿por qué no me la muestras tú, Mikami-kun?
+59|...¿Y por qué yo?
+60|Porque eres mi vecino de pupitre.
+61|Creo que una cosa no tiene nada que ver con la otra.
+62|¿Tú crees que no tiene nada que ver?
+63|Lo agrega con cierto misterio. ¿Será que hay algo?
+64|...¿Qué quieres decir?
+65|En mi escuela anterior, los que se sentaban al lado se ayudaban siempre el uno al otro.
+66|Ni que fuera la primaria. ¿Qué escuela es esa...?
+67|Me gustaría verla, aunque fuera una vez.
+68|...Es mentira, ¿no?
+69|Ah, ¿se me nota?
+71|¿Lo dirá en serio o lo hará a propósito?
+72|Es una de esas bromas que no hay manera de distinguir.
+73|...Bueno, eso da igual.
+74|Bueno, bromas aparte, de verdad me gustaría que me mostraras la escuela.
+75|Mostrarle la escuela...%T30 No es que me moleste, pero...
+76|Por mí, bien, pero no tengo por qué ser yo, ¿no?
+77|Vamos, por ser mi vecino de pupitre...
+78|Te digo que eso no tiene nada que ver...
+79|¿De verdad crees que no tiene nada que ver?
+80|¡No te repitas!
+81|¡Siiií! ♪
+83|Hay que ver, siempre me deja agotado.
+84|Ah, ya me empieza a doler un poco la cabeza...
+85|...Bueno, acepto mostrarte la escuela.
+86|Decido, digamos que por no quedar mal, hacerle el favor a Otowa-san.
+87|Total, no es ningún problema: se la muestro por encima, y se acabó.
+88|¡Ese es Mikami-kun! Sabía que dirías que sí.
+89|...Eso suena a que pensaba pedírmelo a mí desde el principio...
+90|...Bueno, da igual.
+91|Yo ya cumplí mi parte del trato, así que ahora le toca hablar a ella.
+92|Es que dejó la frase a medias y me quedé intrigado.
+93|Vuelvo a encarrilar la conversación.
+94|Bueno, ¿y cómo seguía lo de antes?
+95|¿Cómo seguía qué?
+97|Me lo suelta con una sonrisa.
+98|Oye, oye, que me lo estabas contando hace un momento...
+99|¿Cómo que qué?%T30 ...¿Vas a romper el trato así, de buenas a primeras?
+100|¡Claro que no! Lo prometido es deuda, así que te lo cuento.
+101|Otowa-san me contesta, negando con la cabeza.
+102|Ya creía que se iba a salir por la tangente.
+103|Entonces, Otowa-san vuelve a poner las manos en la reja.
+104|Cuando miro ese mar...
+105|Al ver su expresión, me pongo un poco tenso.
+106|¿Cuando lo miras...?
+107|Y, con una puntería admirable, suena la campana.
+108|Los dos reaccionamos al oírla.
+109|Uy, ya se acabó el almuerzo. Bueno, el resto, cuando el destino nos vuelva a juntar.
+110|Dicho eso, Otowa-san cruza la puerta de la azotea, igual que los demás alumnos.
+111|Se va tan campante que no hago más que mirar cómo se aleja.
+112|...Al final sí que se salió por la tangente...
+113|Me quedé solo en la azotea, plantado, sin saber qué decir.
+115|Hoy también hace un tiempo espléndido.
+116|La azotea, a la hora del almuerzo, está como siempre.
+117|Ya el otro día pasé así el descanso, en la azotea.
+118|¿Por qué vendré hasta aquí?
+119|¿Será por voluntad propia?
+120|Ni yo mismo lo sé muy bien.
+121|Lo único que sé es que, si estoy en la azotea, es muy probable que la vea a ella.
+122|Ah, ¿hoy también estás aquí?
+123|Bueno... sí.
+124|No sé si será costumbre, pero parece que Otowa-san sube a la azotea al menos una vez en cada almuerzo.
+125|Bueno, es lo que he visto en estos pocos días, así que no puedo asegurarlo ni garantizar nada...
+126|Te estaba esperando para que me contaras el resto de lo del otro día. Es que en el salón no es lo mismo.
+127|Ay, ay... Mira que eres insistente, Mikami-kun.
+128|Insistente y a mucha honra. Con este carácter he llegado hasta aquí.
+129|Mm... Bueno, ¿te cuento el resto...?
+130|Y volvió la mirada hacia el mar que se veía a lo lejos.
+131|...La verdad es que lo del otro día no me preocupaba.
+132|Solo quería hablar con Otowa-san, sin ninguna otra intención.
+133|Pero ¿por qué me habrán entrado esas ganas?
+134|Es que ese mar me recuerda lo de allá.
+135|Cuando salía a divertirme con mis amigos de allá.
+136|¿Tu casa de antes quedaba cerca del mar?
+137|No tan cerca.
+138|Pero desde mi cuarto se veía el mar...
+139|Vaya...
+140|En verano iba a nadar con mis amigas...
+141|...De verdad, pasaron muchas cosas.
+143|¿No la estaré obligando a hablar de algo que no debería preguntarle?
+144|Lo que el otro día iba a decir porque venía al caso, quizá ahora ya no quiera contarlo.
+145|Si es así, a lo mejor tendría que haberme detenido en ese momento...
+148|Mikami-kun, tú dijiste que te "intrigaba" que yo mirara el mar, ¿no?
+149|Sí.
+150|¿Por qué te intrigó?
+151|¿Por qué te intrigó algo tan insignificante?
+152|¿Que por qué...?
+153|¿Será su manera de interrogarme a mí?
+154|Es verdad: si yo no hubiera dicho eso, ella no tendría por qué estar contándome nada.
+155|Pero no fue porque quisiera hablar con ella... No se trata de ese tipo de motivos.
+156|Es algo más de fondo: por qué me entraron esas ganas en aquel momento.
+157|Creo que esa es la cuestión.
+158|Pues... es que todavía no te conozco bien, Otowa-san, y quería saber algo de ti, lo que fuera... y entonces...
+159|...Ya veo...
+160|No parece muy convencida, pero, en todo caso, no me pregunta nada más.
+161|Aunque sea algo que me inventé sobre la marcha, seguramente ella no puede preguntarme más que eso.
+162|Me siento cada vez más culpable...
+163|Bueno, si es por eso, qué se le va a hacer.
+164|¿Eh...?
+165|Entonces, para que me conozcas cuanto antes, ¿qué tal si me acompañas hoy mismo, a la salida?
+166|¿Eh...?
+167|Dijiste que me ibas a mostrar la escuela, ¿no? ¿Qué me contestas?
+168|A-ah, sí...
+169|Entonces, quedamos en eso.
+170|Y, sin más, se marcha de la azotea.
+171|...¿Pero qué cambio fue ese...?
+172|Incapaz de seguirle el ritmo, me quedé ahí, abandonado a mi suerte.
+173|Entonces, para que me conozcas cuanto antes, ¿qué tal si me acompañas ahora mismo?
+174|¿Eh...?
+176|Ah... ¿No me digas que ahora?
+177|Sí. Todavía quedan unos veinte minutos de descanso.
+178|¿Pero qué cambio es este...?
+179|Incapaz de seguirle el ritmo, me quedé ahí, clavado en el sitio.
+180|Vamooos, rápido, ¡que se acaba el descanso!
+181|S-sí.
+182|Hmm... Había bastantes sitios que todavía no conocía.
+183|Bueno, si se puede recorrer en un descanso, tampoco es para tanto.
+184|Ah, ya tenemos que volver al salón.
+185|Sí, vamos a llegar tarde a las clases de la tarde.
+186|Pero, Mikami-kun, total te vas a volver a dormir, ¿no?
+187|Eso no es verdad...%T30 Qué triste no poder decírselo...
+188|Pero, bien mirado, trato cada vez más con Otowa-san.
+189|Mmm... No es que yo lo haya querido así...
+190|Quizá, sin darme cuenta, tuve ganas de conocerla lo suficiente como para presumir de ser su amigo.
+191|Pero algo así...
+192|De vez en cuando hay que dejar que le dé a uno el sol.
+193|Ni que fuera una planta; de pronto se me ocurrió algo que parecía cosa de la fotosíntesis.
+194|Bueno, con este tiempo, tampoco está mal comer afuera. Y en la azotea no habrá mucha gente.
+195|Bien, decidido. Hoy almuerzo en la azotea.
+196|Encamino mis pasos derecho a la azotea.
+197|Subo las escaleras hasta con pasitos de baile.
+198|Llegué ante la puerta de la azotea y, cuando estiraba la mano para abrir aquella pesada puerta de hierro, se apartó sola, tirada desde el otro lado.
+199|Y quien estaba al otro lado era...
+200|...Otowa-san%T30... Eso me pareció.
+201|No, sin duda alguna era ella.
+202|Pero, por un instante, dudé de que de verdad lo fuera.
+204|Sin embargo, como para demostrarme que eran imaginaciones mías, me habló con su tono de siempre.
+205|Ah...%T30 ¿Tú también comías en la azotea, Otowa-san?
+206|Sí, aunque ya terminé. ¿No me digas que tú vas a comer ahora, Mikami-kun?
+207|Es que me costó lo mío conseguirlo.
+208|Con una sonrisa de circunstancias, le muestro mi pan.
+209|Hmm... Tú vives solo, ¿no, Mikami-kun?
+210|¿Eh?
+211|Que me salga con eso de repente... No, mejor dicho, ¿cómo lo sabe?
+213|Porque tu almuerzo es una miseria.
+214|¿Una miser...?%T30 B-bueno, es verdad que mis padres casi nunca están en casa, así que es casi como si viviera solo...
+215|Vaya, ¿trabajan los dos?
+216|No, a mi papá lo trasladaron, y mi mamá se pasa la vida yendo para allá.
+217|Como mi papá es como es, ella se preocupa...
+218|Hmm... Ya veo.
+219|Pero... qué envidia, tener tanta libertad.
+220|Lo decía con cierta emoción y, a la vez, casi con anhelo.
+221|Bueno, libertad hay, pero también es bastante pesado.
+222|Yo, en cambio, me tengo que mudar cada vez que trasladan a mis padres.
+223|Aunque sea un poco pesado, a mí me gustaría tener esa libertad.
+224|Claro, también te toca separarte de tus amigos de allá.
+225|S-sí, eso es lo que más duele.
+226|Otowa-san asiente.
+227|Su expresión es serena, pero hay algo forzado en ella.
+228|Me parece que ya había visto antes esa cara en alguna parte...
+230|...%T30Es verdad.
+231|Yo ya le había visto antes esa expresión a Otowa-san.
+232|Sí, el día que llegó a la escuela.
+233|Aquella cara que le entreví a ratos, de pie en la tarima.
+234|Ahora estaba exactamente igual que entonces.
+235|...Una sonrisa fingida...
+236|Eso, justamente, es lo que hay ahora en su cara.
+237|Ah, bueno, yo me voy, ¿eh?
+239|Baja las escaleras a pasitos cortos y rápidos.
+240|Al cruzarse conmigo, había vuelto a ser la Otowa-san de siempre.
+242|Me doy la vuelta una vez, pero ella ya no está.
+243|Con una sensación indescriptible, abrí la puerta de la azotea y salí al aire libre.
+244|El sol del atardecer tiñe de rojo el patio.
+245|Mientras los de los clubes derraman el sudor de su juventud, nosotros caminábamos de vuelta a casa.
+246|Gracias por lo de hoy.
+247|No, si lo prometí, tenía que cumplir.
+248|Hmm...
+249|¿Sí?
+250|Digas lo que digas, eres responsable, ¿eh?
+251|Más que responsable, me da la impresión de que me llevaste bastante a la fuerza.
+252|Jajá, puede ser.
+253|Pero creo que, de vez en cuando, no está mal algo así.
+254|Tengo la sensación de que, haciendo cosas como esta, trato cada vez más con Otowa-san.
+255|¿Será eso... lo que yo quiero?
+256|¿Querré conocerla lo suficiente como para poder presumir de "vecinos de pupitre", de ser su amigo?
+257|Eso...
+258|(...no puede... ser...)
+259|Ah, yo tengo que pasar por un sitio.
+260|Ah, bueno, nos despedimos aquí.
+262|Otowa-san se aleja corriendo hacia la calle comercial.
+263|Yo me quedé mirando cómo se iba.

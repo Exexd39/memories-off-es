@@ -1,0 +1,376 @@
+0|Un día, dos semanas después de la Golden Week...
+1|...Así que el "Cuestionario de orientación vocacional" que les acabo de repartir me lo tienen que entregar, sin falta, antes del lunes que viene.
+2|De todas formas, todavía están en segundo, así que no le den demasiadas vueltas y contesten con tranquilidad.
+3|Bien. Encargado de hoy, por favor.
+4|¡En pie!
+5|Saluden...
+7|Y, terminadas las clases...
+8|Sin levantarme del asiento, me quedé mirando fijamente el cuestionario que nos acababan de dar.
+9|¿Eh? ¿Qué te pasa, Tomoya? Con esa cara tan seria...
+10|Ah, ¿no me digas que te preocupa tu futuro?
+12|Vaaaya, qué raro. Así que hasta tú te preocupas por esas cosas, Tomoya...
+13|Oye, Ayaka...
+14|¿Mm?
+15|¿Te puedo preguntar una cosa?
+16|¿Qué?
+17|Señalando el papel que tenía delante...
+18|"Vocacional"... ¿se escribía así, con uve?
+19|...¿Eh?
+20|Es que me suena que era con be, como "boca"...
+21|Ah... O sea, que te preocupaba eso... Ya me parecía raro...
+22|¡Esto es una errata, seguro! ¡Una errata! ¡Una errata!
+23|Sí, sí, ya entendí, ¡no te alteres tanto!
+24|Oye, Tomoya, ¿tú no piensas nunca en tu futuro?
+25|¿En mi... futuro?
+26|Sí... En qué quieres ser de mayor, por ejemplo.
+27|De mayor, ¿eh...?
+28|Quiero ser terrateniente
+29|Quiero ser dueño de caballos
+30|Si pudiera, me gustaría ser terrateniente...
+31|¿Terrateniente?
+32|Sería un gran terrateniente en la ciudad, construiría un edificio y viviría de los alquileres, tranquilo y con elegancia.
+33|Así no tendría que trabajar en toda la vida, ¿no?
+34|¿Por qué dirás siempre cosas con tan poca ilusión...?
+35|Si pudiera, me gustaría ser dueño de caballos...
+36|¿Dueño de caballos?
+37|Sería el dueño de un purasangre buenísimo y viviría de los premios, tranquilo y con elegancia.
+38|Así no tendría que trabajar en toda la vida, ¿no?
+39|Pero antes tendrás que comprar el caballo. ¿Con qué dinero?
+40|¡Pues con el de las carreras, claro!
+42|¿Y tú, que tanto hablas, qué quieres ser?
+43|Je, je... ¿Quieres saberlo?
+44|Quiero saberlo
+45|No, la verdad...
+46|Sí, quiero saberlo.
+47|Entonces, a lo mejor te lo digo...
+48|Pues yo... de mayor...
+49|No, la verdad... no me interesa.
+50|Hmm. ¡Pues entonces no te lo digo!
+51|Y en ese momento...
+52|¡Tomo-chaaan! ¡Aya-chaaan!
+53|...llegó Yue a toda carrera.
+54|Oigan, ¿volvemos juntos?
+58|Bajo un cielo teñido de rojo por el atardecer.
+59|Los tres íbamos caminando juntos por el camino de siempre.
+60|Oye, Aya-chan, ¿de qué estabas hablando antes con Tomo-chan?
+61|Ah, a ver... del futuro.
+62|¿Del futuro? ¿Con Tomo-chan?
+64|Vaaaya, Tomo-chan hablando de cosas tan serias...
+65|...Sí que pasan cosas raras.
+66|A ti qué te importa.
+67|Que me lo diga precisamente Yue...
+68|¿Y qué quiere ser de mayor Tomo-chan?
+69|Terrateniente... dice.
+70|¿Eh?
+71|Que quiere ser terrateniente y vivir tranquilo, sin trabajar en toda la vida.
+72|Ah... Qué típico de Tomo-chan...
+73|Ante eso, Ayaka asintió también, con cara de no tener remedio.
+74|Dueño de caballos... dice.
+75|¿Eh?
+76|Por lo visto, quiere ser dueño de caballos y vivir tranquilo, sin trabajar en toda la vida.
+79|¿Y tú, Aya-chan? ¿Qué quieres ser de mayor?
+80|Yo...
+81|Yo... de Tomoya...
+82|La... la... la...
+84|La... la...
+86|...la vecina de al lado, Hizuki Ayaka...
+88|¿Eh?
+89|¿Mm?
+90|Eso ya lo sé, no hace falta que me lo digas a estas alturas.
+91|¿Qué te pasa, Aya-chan?
+92|Jajá, jajá, jajajajajá...
+93|Yue y yo nos miramos.
+94|Bueno... ¿y de qué hablábamos?
+95|De qué quieres ser de mayor...
+96|A-aaah, es verdad.
+97|A ver... Mi sueño para el futuro... es ser enfermera.
+98|Hmm, enfermera...
+99|Es perfecto para ti, Aya-chan.
+100|¿Sí?
+101|Sí. Eres buena, cuidas muy bien de la gente, eres responsable...
+102|Y, además, no paras de regañar, ¿no?
+103|Lo solté entre dientes.
+104|¿Eh? ¿Dijiste algo?
+105|No, nada...
+106|¿......?
+107|¿Y tú, Yue? ¿Qué quieres ser?
+108|Ayaka me miró de reojo y le susurró algo a Yue al oído: "Psss, psss, psss...".
+109|Vaaaya, ¿síii?
+110|Oye, oye, ¿por qué a mí no me lo dices?
+111|Porque hace un rato dijiste que no te interesaba, Tomoya.
+112|Bueno, sí, lo dije, pero...
+113|Y, de repente, Yue salió con esto:
+114|¿Sabes? Aya-chan...
+115|...¡dice que quiere ser tu esposa, Tomo-chan! ♪
+116|..................
+117|¡Jajá! ♪ ¡Mentira, mentira, era broma, era broma!
+118|Ah, esa cara... ¿No me digas que te lo creíste?
+119|..................
+120|¿Cómo va a ser eso?
+121|Si Aya-chan y tú no pegan para nada, Tomo-chan.
+122|¿Verdad, Aya-chan?
+123|..................
+124|¿Eh?
+126|¿...Aya... chan?
+127|¿Eh? A-ah... Sí, claro, claro...
+128|En realidad, ¡dice que quiere ser enfermera!
+129|¿Enfermera?
+130|¡Aaah! ¡Jooo, ¿por qué se lo dices?!
+131|Ah...
+132|Yue se tapó la boca a toda prisa.
+133|Hmm, así que Ayaka quiere ser enfermera...
+134|Al murmurarlo yo, Ayaka apartó la vista, avergonzada.
+135|¿Y tú, Yue?
+136|A veeer... Yo... ¡quiero ser maestra de jardín de niños! ♪
+137|Maestra de jardín, ¿eh...?
+138|Es verdad que a Yue le encantan los niños y los animales.
+139|Ya veo... Así que las dos piensan de verdad en su futuro...
+140|Entonces, Aya-chan, cuando te gradúes, ¿irás a una escuela de enfermería?
+141|No. Voy a ir a una preparatoria normal. Lo de la enfermería, cuando la termine.
+142|Ah, ya veo...
+143|Oye, oye, ¿y a qué preparatoria quieres ir, Aya-chan? Como eres tan lista, ¿será al Rinjo, o al Omine?
+144|¿Rinjo? ¿Omine?
+145|El Instituto Femenino Rinsho y el instituto adjunto a la Universidad Omine, ¿no?
+146|Los dos son escuelas de señoritas, y de las buenas.
+147|Ah, esos institutos femeninos.
+148|No. Es que yo no soy ninguna señorita...
+149|Entonces, ¿a cuál te vas a presentar?
+150|¿Conocen el instituto Sumisora?
+151|Sí, lo conozco. Está subiendo la cuesta que hay delante de la estación Sumisora, ¿no?
+152|Sí, ese.
+153|El uniforme de ahí es bastante lindo, ¿nooo?
+154|Sí, sí.
+155|O sea, Aya-chan, ¿que quieres ir al Sumisora?
+156|¡Sí! ¡Ah, ya sé! Yue-chan, Tomoya, preséntense ustedes también conmigo. Al Sumisora.
+157|...¿Eh?
+158|Ojalá podamos ir juntos a la misma escuela, ¿no?
+159|Ayaka lo dijo así de fácil.
+160|El instituto Sumisora... Por nivel, es una escuela de las de media para arriba.
+161|Con lo bien que se le da estudiar a Ayaka, aprobar el examen será pan comido.
+162|Pero...
+163|yo no puedo
+164|Yue no puede
+165|...Con mis notas de ahora es, sin duda, imposible.
+166|Oye, Yue...
+167|Le hice señas para que se acercara y le susurré al oído:
+168|¿Tú te ves capaz de entrar en el Sumisora?
+169|¡¿Cómo me voy a ver capaz?!
+170|Ya, ¿verdad...? Yo igual...
+171|¿Eh? ¿Qué están cuchicheando ustedes dos?
+172|N-no... nada...
+173|¿¿¿Mm???
+174|Ayaka ladeó la cabeza.
+175|(El instituto Sumisora, ¿eh...?)
+176|A lo mejor ya va siendo hora de que yo también piense en serio en mi futuro...
+177|...Con las notas que tiene ahora Yue es, sin duda, imposible.
+178|Oye, Yue, ¿tú te ves capaz de entrar en el Sumisora?
+179|P-pues... Si te digo la verdad, no mucho...
+180|Ya, ¿verdad...? Qué pena, Yue...
+181|¿Eh?
+182|Cuídate mucho en la preparatoria a la que vayas, ¿eh?
+183|¡¿O-oye, qué quieres decir con eso?! ¡¿Es que tú sí te ves capaz, Tomo-chan?!
+184|¡Por supuesto! ¡Yo tengo un talento innato, un don del cielo!
+185|¿Un talento... innato?
+186|¿No me digas... que piensas copiar en el examen de ingreso?
+187|¡Pues claro que pienso copiar! ¡Jajajajá!
+188|Ah...
+189|Ayaka soltó un suspiro hondo, de decepción desde el fondo del alma.
+193|——Al día siguiente.
+195|Por el altavoz sonó la campana.
+196|M-mm... Mmm...
+197|Hoy también, como siempre, estaba durmiendo con la cara hundida en el pupitre.
+198|Bueno...
+199|Ya va siendo hora de despertar
+200|Todavía tengo sueño
+201|...Ya va siendo hora de despertar.
+202|Abrí los ojos en silencio.
+203|¿Mm? ¿Eh? ¿Qué hora toca ahora?
+204|Se lo pregunté a Ayaka, sentada a mi lado...
+205|Es el recreo... Entre la tercera hora y la cuarta.
+206|...me contestó ella, muy seca. Ni siquiera me mira.
+207|Está absorta, leyendo no sé qué libro.
+208|¿Qué lees?
+209|Ah, sí, este libro.
+210|Me enseñó la portada.
+211|Por lo visto, es un manga para chicas.
+213|Sí, es muy bueno, ¿sabes? ¿Quieres verlo, Tomoya?
+214|¿Yooo? ¿Por qué voy a leer yo un manga de ni...?
+215|Antes de terminar la frase,
+216|retiré a toda prisa lo que estaba diciendo.
+217|...¡Quiero verlo! ¡El manga que estás leyendo me muero de ganas de leerlooo!
+218|¿De verdad? ¡Entonces te lo enseñooo! ♪
+219|La cara de Ayaka se iluminó de golpe con una sonrisa radiante.
+220|¡Seguro que a ti también te gusta, Tomoya!
+221|¿T-tú crees? J-jajá...
+222|Con una sonrisa forzada, tomé el libro que me tendía.
+223|Pasé unas páginas al azar...
+224|S-sí... La verdad es que parece buenooo...
+225|...y se lo devolví.
+226|¿Verdad? Es el último tomo de "Ayase Misaki", salió ayer mismo.
+227|Un día de estos te los presto todos, Tomoya, desde el primero, ¿eh?
+228|A Ayaka le brillaban los ojos.
+229|Igualito que en los mangas para chicas de antes...
+231|La cuarta hora era Inglés.
+232|Llegó la profesora, subió a la tarima y empezó la clase.
+233|(...Mmm... Todavía tengo sueño...)
+234|Obedeciendo a la naturaleza, decidí seguir durmiendo.
+239|Con la siguiente campana, por fin me desperté.
+240|La profesora ya está de pie en la tarima.
+241|Por lo visto, ahora toca Inglés.
+242|Pero...
+243|¿Eh? Qué raro...
+244|¿Mm? ¿Qué te pasa, Tomoya?
+245|Es que no encuentro el libro...
+246|¿Se te olvidó en casa?
+247|Sí, eso parece.
+248|Entonces...
+249|Toma, el libro. Lo vemos juntos, ¿eh?
+250|...Ayaka juntó su pupitre al mío y apoyó el libro justo en medio.
+252|¿Eh? ¿Qué te pasa?
+253|¿Cómo que qué me pasa...?
+254|Me puse nervioso, no sé por qué.
+255|Ayaka se había acercado a mí más de lo necesario.
+256|Entiendo que tenga que acercarse un poco, pero esto es demasiado.
+257|Si hasta se nos tocan los hombros...
+258|Pedirle que se corra un poco
+259|Apartarme yo
+260|¿No te puedes correr un poco para allá?
+261|Dicho eso, le empujé el hombro con suavidad.
+262|¿Qué dices...? Si no nos ponemos así, no podemos ver el libro los dos, ¿no?
+263|Y se me acerca todavía más.
+264|Sentía las miradas de toda la clase en la espalda, y me puse colorado.
+265|Pero a Ayaka no parecía importarle lo más mínimo: tan tranquila, se concentró en la clase.
+266|Qué remedio. Decidí concentrarme yo también.
+270|Sin decir nada, me aparté.
+271|Oye, Tomoya, si te pones tan lejos, no vas a ver el libro.
+272|Ayaka me agarró del brazo y tiró de mí hacia ella.
+273|El aroma de su pelo... ese aroma a cítricos, lo siento muy cerca.
+274|El corazón me latía cada vez más fuerte.
+275|Me preocupaba que ella pudiera oírlo.
+276|Pero Ayaka estaba concentrada en la clase, como si no le importara nada.
+277|Yo, en cambio, no fui capaz de atender a nada.
+281|Al rato, cuando la clase ya llegaba a su fin, la profesora salió de repente con algo tremendo.
+282|Bien... Pues mañana vamos a hacer una pequeña prueba.
+283|¡¡¿Queeeeeé?!!
+284|Entra todo lo que hemos visto hasta hoy... Hasta la lección tres.
+285|¡Cuando lleguen a casa, repasen todos! ¿Entendido?
+290|——Ese día, después de clases.
+291|Como siempre, Ayaka, Yue y yo volvíamos juntos a casa.
+292|Oigan, Tomoya, Yue-chan, ¿por qué no pasamos hoy por los videojuegos antes de volver?
+294|¿Eh?
+295|Descubrí un truco increíble. Se lo voy a enseñar a los dos. ♪
+296|¡Ayaka, ¿qué dices?! ¡Mañana hay prueba de Inglés!
+297|Sí, ya lo sé.
+298|Ah, así que en la B también la hacen...
+299|¿Mm?
+300|En mi clase también hay mañana... prueba de Inglés.
+301|Por eso, hoy no puedo iiir. Tengo que volver a casa a estudiar.
+302|Pues eso. Esta vez no me puedo permitir reprobar.
+303|(Si no me pongo a estudiar en serio, no voy a entrar en el Sumisora ni en broma...)
+304|Ah, bueno... Entonces, yo también me voy tranquilita a casa.
+305|Ayaka torció un poco la boca, con cara de pena.
+306|Me despedí de las dos y volví a mi cuarto.
+307|El libro de Inglés estaba aplastado entre las revistas que se amontonan en el estante.
+308|Lo saqué y lo abrí sobre el escritorio.
+309|Me senté en la silla...
+310|¡Muy bieeen, manos a la obraaa!
+312|Tres minutos después, ya estaba atascado.
+313|"She gave me a book."
+314|¿Gave? ¿Qué es "gave"?
+315|¿No será "give", y está mal escrito?
+316|¡Esto es una errata, seguro! ¡Una errata!
+317|Me entraron ganas de compartir con alguien la alegría de haber encontrado una errata.
+318|Contárselo a Ayaka
+319|Contárselo a Yue
+320|(¡Bien, se lo voy a contar a Ayaka!)
+321|Descorrí la cortina, abrí la ventana y grité hacia su cuarto.
+322|¡Eeeh, Ayakaaa!
+324|Se abrió la ventana y se asomó Ayaka.
+325|¿Mm? ¿Qué te pasa, Tomoya?
+326|Es que encontré una errata y te lo quería contar.
+327|¿Eh?
+328|¡Mira, aquí, aquí! ¡Página doce, tercera línea empezando por arriba!
+329|Mientras lo digo, abro el libro y se lo enseño.
+330|Aquí pone "gave", ¿no?
+331|Pues seguro que es un error y tendría que decir "G, I, V, E": "give".
+333|¿Eh? ¿Eh? Es una errata, ¿no?
+334|Tomoya...
+336|Eso... se lee "gueiv".
+337|Es el pasado de "give"...
+338|¿Qué? ¿El pasado?
+339|Sí.
+340|¡Oye, oye, Ayaka! ¡¿Pero qué dices?! ¡Para el pasado se le pone "ed" al final del verbo!
+341|Así que el pasado de "give" es "gived"... ¿Tú estás estudiando de verdad?
+342|Hay que ver...
+343|...¡Voy para allá, espérame!
+344|Al poco rato, Ayaka llegó a mi cuarto por los tejados, como siempre.
+345|En una mano traía el libro de Inglés y un cuaderno.
+346|Qué remedio. Estudiaré contigo.
+347|¿Eh? ¿Conmigo?
+348|Ayaka asintió en silencio, puso delante del escritorio el taburete que estaba en un rincón y se sentó.
+349|Y dio unas palmaditas en la silla de al lado.
+350|Aaah, ya veo... O sea, ¿que quieres que te enseñe yo a estudiar?
+351|Al revés.
+353|¡Yo, te voy a enseñar, a ti, Tomoya!
+354|...¿Por qué?
+355|Porque, si ni siquiera sabes lo de los verbos irregulares...
+356|...está clarísimo cómo te va a ir mañana en la prueba, ¿no? ¡Por eso!
+357|¿¿¿Verbos irregulares???
+361|Y así empezaron las clases particulares de la profesora Ayaka.
+362|Bien. A ver, traduce esta frase.
+363|Baaah, pero si esto es facilísimo...
+364|A ver, "She read the book"...
+365|"Ella lee el libro", ¿no?
+366|¡Meeec! ¡Qué pena! ♪
+368|Aquí no se lee "riid", se lee "red".
+369|O sea, no es presente, ¡es pasado!
+370|Mira, se escribe igual, pero no lleva la "s" de tercera, ¿ves?
+371|¿La "S" de ternera?
+372|¡Eso, eso, eso! Hamburguesa de ternera, papas y una cola tamaño S. ♪
+373|¡¡Que nooo!!
+374|Pues me sigue la corriente bastante bien...
+375|¡La "s" de tercera persona!
+376|Cuando el protagonista es una tercera persona del singular y se habla del presente, el verbo lleva una "s" al final, ¿no? ...¡Pues eso!
+377|¿El protagonista? ...¿No será el sujeto?
+378|............
+380|¡Jooo, eso da igual!
+381|Pues muy igual no da...
+382|¡Hay que ver! ¡Ponte las pilas!
+383|Tú también...
+386|Ah... Ya déjalo...
+387|¿De verdad te irá bien mañana, así como estás...?
+388|Me va a ir bien
+389|Me va a ir fatal
+390|¡Tranquila, tranquila! ¡No te preocupes! Yo tengo el arma secreta de la familia.
+391|¿El arma secreta de la familia?
+392|Del estuche saqué un lápiz.
+393|¡Tacháááán! ¡Contempla!
+394|¡¡El objeto mágico que ha pasado de generación en generación en la familia Mikami: el "Lápiz-dado +3"!!
+395|¿Y qué?
+396|Pues queee, cuando hay una pregunta que no sé, agarro este lápiz y lo hago rodar así...
+397|¿Y?
+398|Y, cuando se para, el número que quede arriba, ¡tacháááán!, es la respuesta...
+399|Hmm... Pero no creo que te sirva de nada...
+401|En la prueba de mañana no hay preguntas de opción múltiple.
+402|...¿Eh?
+403|Lo dijo hoy en clase: "Solo va a haber traducción del inglés y al inglés", ¿no?
+404|¡N-no puede seeer!
+405|Bueno, o sea que no queda otra que estudiar poquito a poco.
+407|Seguro que me va fatal.
+408|O-oye... Con lo que me estoy esforzando en enseñarte, no digas eso...
+409|Pero lo que no se puede no se puede, ¿no? A estas alturas, ya no hay nada que hacer.
+410|Así que doy por terminado el estudio...
+411|Ya estás otra vez dándote por vencido a la primera.
+413|¿Y qué me dices de aquello?
+414|Dicho eso, Ayaka señaló el centro de mi estantería.
+415|Ese libro... todavía no lo has leído, ¿verdad?
+416|¿Ese libro?
+417|"El misterioso reino de Force".
+418|El año pasado, nada más empezar las vacaciones de verano, me dijiste que no sabías qué libro elegir para el trabajo de lectura, y te lo presté...
+419|Y, a mitad de las vacaciones, te pregunté: "¿Qué vas a hacer?", y me saliste con que "ya no me da tiempo a terminarlo"...
+420|Es que era tan gordo...
+421|Esa vez también te diste por vencido, como ahora, y al final no leíste ni una sola página, ¿no?
+423|Y, encima, copiaste mi trabajo de arriba abajo...
+425|Nos llamaron a los dos a la sala de profesores y nos echaron un sermón tremendo, ¿no?
+426|D-de acuerdo... Estudio y ya está, ¿no?
+427|¡Eso! ¡Si eres un hombre, no te rindas y esfuérzate hasta el final!

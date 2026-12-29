@@ -1,0 +1,350 @@
+0|Tomo-chan, ya es pasado mañana, ¿eh? Los parciales.
+1|Sí. La verdad, me deprime. Y encima, como aposté con Shin, el esfuerzo es el doble.
+2|Aquello que solté por el calor del momento ahora me pesa sobre los hombros.
+3|Y a estas alturas, de repente, se había vuelto una carga.
+4|¿Crees que ganarás?
+5|Pues no sé yo.
+6|Me hago el tonto y levanto la vista al cielo.
+7|Hoy y mañana, dos días... Ganará el que haya estudiado más que el otro, supongo.%K Vamos, que este fin de semana nos lo jugamos todo.
+8|Hmm. Ya veo...
+9|Pues sí.
+10|Me da la razón con un tono de que la apuesta no le importa gran cosa.
+11|Bueno, es que con ella no tiene nada que ver.
+12|Es normal que lo vea como algo ajeno.
+13|Oye, Tomo-chan, ¿y si hoy vamos al cine después de clases?
+14|...¿Tú escuchas cuando te hablan?
+15|Lo dice tan fuera de contexto que me enojo sin querer.
+16|Hay que ver con ella...
+17|Claro que escuchooo. Vas sobrado, ¿no, Tomo-chan? Entonces no pasa nada por ir al cine.
+18|¿Eh?
+19|Dijiste que "este fin de semana lo pasamos jugando", ¿no?
+20|"Nos lo jugamos todo"...%T30 "Lo pasamos jugando"...%T30 "Nos lo jugamos todo"...%T30 "Lo pasamos jugando"...%T30 Mmm, ya veo, claro que uno se conf...
+21|¡¡Qué se va a confundir!!
+22|Sí que se confunde
+23|¡¡...Pero qué se va a confundir nadie con eso!!
+24|¡Jeje! ♪
+25|Ante mi estruendosa réplica, Yue disimula sin pizca de arrepentimiento.
+26|Lo hizo adrede...
+27|Sí que se confunde...
+29|Esperaría una réplica estruendosa, pero no le voy a dar el gusto.
+30|Tomo-chan, es a partir de pasado mañana, ¿no? Los parciales.
+31|Sí. La verdad, me deprime...
+32|Normal. Si es que nunca estudias.
+33|Tú tampoco estudias como para presumir, Yue.
+34|Quizá porque estamos en la misma situación, nos sabemos las cartas el uno al otro.
+35|Al fin y al cabo, no damos para más.
+36|Bueno, todo depende de cuánto me pueda aprender en estos dos días...%T30 Más o menos.
+38|Así están las cosas.
+40|¿...Y eso a qué viene...?%T30 Oye, ¿tú escuchas cuando te hablan?
+41|Pero no pasa nada, ¿nooo? Vamos al cineee. Además, tú mismo dijiste que "de vez en cuando también es importante hacer el vago".
+42|Dije "de vez en cuando", y ahora no es para nada ese "cuando".
+43|Y además, el cine es para que maten el tiempo las parejitas que ya se cansaron de hablar con aires de importancia.
+44|Que nosotros vayamos al cine ya es un error de por sí.
+45|¡No te hagas ideas raras! Yo tampoco te lo decía con esa intención.
+46|Es que la película que quería ver tiene una oferta: si va una pareja, la entrada de la chica sale gratis. Te lo dije solo por eso.
+47|Hmm.
+48|De momento la escucho, pero mi mirada sigue siendo gélida.
+49|La entrada cuesta 1500 yenes, así que, si la pagamos a medias, nos sale a 750. ¿A que es un ofertón?
+50|O sea, que la chica entra gratis.%T30 Me imagino que será un empalagoso romance, o si no, una película de terror de serie B, ¿no?
+51|Por desgracia, esas no me interesan mucho. Mejor dicho, no me gustan.
+52|Le hago un gesto de "no, gracias" con la mano, como espantándola.
+53|Pero Yue no le hace ni caso a mi actitud...
+54|¡Nooo, no es eso, no es eso!
+55|...y agita la mano abierta delante de la boca.
+56|O sea que no se trata de lo que yo digo.
+57|¿Y el título?
+58|¿Y de qué tipo es?
+59|¿Eh? Entonces, ¿de qué tipo es?
+60|Mmm... ¿De qué tipo se dirá que es algo así? Yo no sé mucho de cine...
+61|Ladea la cabeza y se queda pensando un poco.
+62|Por lo visto, no se decide sobre en qué género clasificarla.
+63|Entonces, ¿cuál es el título?
+64|¿Eh? ¿El título?
+65|Sí, el título.
+66|"La clase Girasol lava los platos".
+67|¿Qué es eso?
+68|Solo con el título ya se le quitan a uno las fuerzas.
+69|Pero con ese título ya me lo imagino. Será un cuento tierno y fantasioso, para niños pequeños... Algo así, ¿no?
+70|Un cuento... no creo que sea. Es que el subtítulo es "Cien días de una madre de armas tomar".
+71|...¿Y qué clase de subtítulo es ese?
+72|No sé muy bien cómo relacionarlo con el título.
+73|¿Y cuál es el título?
+83|Pero con eso ya lo tengo todo claro. Es una especie de documental de una familia numerosa... O sea, una de esas historias familiares que llegan al corazón, ¿no?
+84|Una historia familiar... Bueno, en cierto modo puede que sí...
+85|¿Ni con eso me da una respuesta clara? Sigue pensativa.
+86|...Hay que ver, tú siempre tan imprecisa. A ver, explícame de qué trata. Al menos eso lo sabrás, ¿no?
+87|Asintió despacio, no sé si convencida o no.
+88|Pueees... Hay dos organizaciones enfrentadas y se pelean disparándose con pistolas, bang, bang, bang, bang. Y salpica sangre y todo.
+89|...¿Eso es de verdad "La clase Girasol lava los platos ~Cien días de una madre de armas tomar~"?
+90|Claro.
+91|Lo que Yue contaba era claramente distinto de lo que yo imaginaba.
+92|En mi mente se dibujaba una señora entrada en carnes, con permanente y un bebé a la espalda, disparando a lo grande con una pistola en cada mano.
+93|Y, al mismo tiempo, se me ocurrió una conclusión...
+94|Esteee... Doña Yue. A lo mejor eso es, según creo...
+95|¿No estarás hablando de "El clan Girasol lava la sangre con sangre ~Cien días de tomar las armas~"...?
+98|Ah, puede que en Japón se llamara así.
+99|¡¡Es una película japonesa!!
+102|¿Ves? ¡Pues entonces vamooos!
+103|...No tengo ni idea de a qué viene ese "pues entonces", pero no es no. Aunque quisiera ir, hoy no puedo.
+104|Pues mañana.
+105|¡¡Mañana puedo todavía menos!!
+106|Lo normal sería decir "después de los exámenes".
+107|¡Eeeh, vamooos! Si a ti te gustan bastante las películas de yakuzas, ¿nooo?
+108|Bueno, no me disgustan...
+109|Entonces no hay problema.
+110|...Oye...
+111|Eso no es razón para ir...
+112|¿Vamos, vamos, vamos, vamos, vamos, vamos, vamooos?
+113|De verdad que me quito el sombrero ante su insistencia, o más bien ante su obstinación.
+114|Una vez que decide algo, es tan terca que no hay quien la mueva.
+115|En cierto modo, quizá yo debería aprender de ella...
+116|Al menos... eso, que sea después de los parciales.
+117|¿Eh? ¿En serio? ¿De verdad vas a venir?
+118|Bueno, no está mal ver una película japonesa de vez en cuando. Dicen que últimamente han mejorado muchísimo.
+119|¡Yupi! ♪ Entonces, después de los parciales, ¿eh? Sin falta, ¿eh? No se te vaya a olvidar, ¿eh? ¡Me lo prometiste!
+120|Ya, ya.
+121|Si rompes la promesa...
+122|Y, nada más decirlo, Yue me pellizcó los dos labios con las puntas de los dedos.
+123|...te coso esta boca, ¿eh?
+124|Mmm, mm, mmm...
+125|Sin poder abrir la boca, le contesto entre dientes.
+126|Yue lo comprobó, asintió con un "muy bien, muy bien" y me soltó.
+127|Al apartarse, la yema de su meñique me rozó los labios y un ligero cosquilleo me recorrió el cuello.
+128|Ojalá terminen pronto los exámenes.
+129|El sol se refleja en sus finas pestañas y las hace centellear.
+130|Pero quién iba a decir que esta chica llegaría a esperar con tanta pasión una película de yakuzas...
+131|Creo que hasta hace muy poco no soportaba esas películas de hombres rudos y no quería ni verlas.
+132|¿Será la prueba de que Yue está madurando poco a poco?
+133|Aunque no me parece en absoluto que vaya en la buena dirección...
+134|En el salón, como el profesor todavía no ha llegado, hay bastante animación.
+135|La escena de siempre, la de todos los días.
+136|Yo también voy a mi asiento.
+137|Ah, buenos días.
+138|Otowa-san me habla desde el asiento de al lado, como si me hubiera estado esperando.
+139|Buenos días.
+140|Yo también le devolví el saludo con sencillez.
+141|Perdona por lo de ayer. En esta escuela van más adelantados de lo que creía, y las explicaciones se alargaron.
+142|Ah, no te preocupes.
+143|Pues hoy sí que quiero que me enseñes como es debido... ¿Te viene mal?
+144|No. Yo siempre estoy libre, por mí no hay problema.
+145|¡Entonces, hoy sí que sí, a estudiar!
+146|Sí, hoy te enseño sin falta.
+147|Quedamos en eso, entonces... Ah, ya llegó el profesor. Luego hablamos.
+148|Es verdad, el profesor está en la puerta de adelante.
+149|Ay, ay, ay, empieza otro día más.
+150|Pero hoy es sábado, así que las clases terminan a mediodía.
+151|Al pensar que después voy a estudiar con Otowa-san, sin querer deseaba que se acabaran pronto las clases.
+155|Con esto terminamos todo lo que entra en el parcial.
+156|Ya lo dije antes: en el examen permito usar los apuntes escritos a mano.
+157|Bueno, o sea que quien haya tomado bien los apuntes puede sacar la nota máxima.
+158|Por supuesto, no vale pegar fotocopias en el cuaderno.
+159|Al salir el profesor, el salón se alborota de golpe.
+160|Malo...
+161|Tomé, temblando de pies a cabeza, el cuaderno de Historia Universal que tenía sobre el pupitre.
+162|Paso las páginas rápidamente.
+163|Fras, fras, fras, fras, fras, fras, fras...
+164|⑳⑳○%N⑳⑳▽⑳⑳← Por aquí andaba uno así...%N⑳⑳△
+165|Uuuh...
+166|Hasta la fecha no se ha confirmado ninguna otra anotación.
+167|En resumen, que está casi completamente en blanco.
+168|Malo... Muy, muy malo...
+169|Es verdad que los dibujos animados de los márgenes me quedaron de maravilla, pero no creo que me ayuden a resolver el examen de Historia Universal.
+170|...¡¡Tengo que tomar alguna medida eficaz!!
+171|Bueno, medida... En este caso solo hay una posible...
+172|El procedimiento es el siguiente.
+173|1: Pedirle los apuntes a alguien.
+174|2: Copiarlos.
+175|El 2, si hay tiempo, es fácil de llevar a cabo.
+176|El gran problema es el 1.
+177|¿A quién le pido los apuntes?
+178|Lo pienso y miro alrededor.
+179|Vaya, vaya, vaya...
+180|A primera vista, parece que hay cuatro candidatos.
+181|Otowa-san,%T10 Futami-san,%T10 Shin%T10... y%T10 Yue...
+182|Bueno, dejaré a Yue como último baluarte. Para empezar...
+183|Pedírselos a Otowa-san
+184|Pedírselos a Futami-san
+185|Bueno, voy a probar primero con Otowa-san, que es la que tengo más cerca.
+186|Quería pedirte un favor... ¿Puedo?
+187|¿Mm? ¿Qué?
+188|La verdad es que quería que me prestaras un momentito los apuntes de Historia Universal...
+189|Claro.
+190|¡Bien! ¡Por dentro levanto el puño en señal de victoria!
+191|Pero me faltan los de septiembre, ¿eh?
+192|¿Eh?
+193|Pues claro. Si hace poco que llegué.
+194|Ahora que lo pienso, es verdad. ¿Entonces es un fracaso?
+195|O sea que te los puedo prestar, pero lo que falta lo consigues tú.
+196|¿Y tú qué vas a hacer, Otowa-san?
+197|Pensaba pedirte que me enseñaras lo que consigas tú, Mikami-kun.
+198|O sea que yo se los tengo que pedir a otra persona...
+199|Sí, si haces eso, me salvas.
+200|...Ah... Entendido.
+201|Bueno, si me los prestan, se los paso a Otowa-san y ya...
+202|Y así apunté a otro blanco.
+203|Mmm, voy a probar con Futami-san...
+204|Con esa idea, me acerqué al asiento donde ella estaba enfrascada en la lectura.
+205|Eeeh... Futami-san. La verdad es que quería pedirte un favor...
+206|¿De qué se trata?
+207|Cierra el libro que leía y me mira.
+208|Este, ¿me prestarías los apuntes de Historia Universal?
+209|¿Los apuntes...?
+210|Nada más decirlo, sacó del pupitre un grueso cuaderno universitario.
+211|¿Desea verlo?
+212|Sí. ¿Puedo echarle un vistazo?
+213|Adelante, no faltaba más.
+214|Tomé el cuaderno, que pesaba lo suyo, y lo abrí por una página cualquiera.
+216|...Se me quedaron los ojos como dos puntitos.
+217|Abrí la boca y no podía volver a cerrarla.
+218|En la página siguiente, y en la otra...%T30 en todas las páginas, aquel mundo se desplegaba sin fin.
+219|Incapaz de soportar más la situación, cerré el cuaderno a toda prisa.
+220|¿D-de qué clase es esto?
+221|G-gracias...
+222|...Es%T30 que... ¿De qué clase son estos apuntes?
+223|Se lo pregunto de paso, mientras se lo devuelvo con cuidado a su dueña.
+224|No son de clase.
+225|...Claro, ya me parecía.
+226|Por mucho que me duerma, si hay cosas que ni salen en el libro, hasta yo me doy cuenta.
+227|Es lo que he ido escribiendo a lo largo del tiempo.
+228|Recibe el cuaderno y lo vuelve a guardar en el pupitre.
+229|Entonces, ¿los de clase no los tienes...?
+230|No, porque no los necesito.
+231|Ya, aunque me digas que no los necesitas...
+234|...Ah...
+235|G-gracias%T20...
+236|Le devuelvo con cuidado el cuaderno a su dueña.
+237|¿Ya es suficiente?
+238|S-sí... Perdona por molestarte...
+239|Como si nada hubiera pasado, retoma la lectura.
+240|...Qué remedio, probaré con otro...
+241|No me quedaba otra elección.
+242|...A estas alturas no puedo andarme con remilgos.
+243|Mi conclusión dirigía mi mirada hacia cierto hombre.
+244|...Se los pido a Shin...
+245|O sea, a alguien que está a mi mismo nivel.
+246|Hablando claro, es una temeridad...
+247|Eso pensé... y miré a Shin.
+248|Como era de esperar, Shin dormía plácidamente, con una respiración de lo más tranquila...%T60 ¡¿No duerme?!
+249|¡¿Y encima está enfrascado en el estudio, pegado al pupitre?!
+250|¿P-por qué...?
+251|Con esa duda, me acerco a él...
+252|Shin... ¿te diste un golpe en la cabeza?
+253|No. Estorbas. Vete para allá.
+254|¿Eh? ¿De verdad estás bien?
+255|Dices eso, pero lo que tramas es sabotear mi estudio, ¿no? ¿O viniste a espiar?
+256|¿De qué hablas?
+257|¿Mm? Tomoya... ¡No me digas que se te olvidó!
+258|Pues creo que sí se me olvidó.
+259|Los tres tazones de ramen en el Fukufukutei, el de la estación.
+260|¿El ramen del Fukufukutei...?
+261|¡Aaah! ¡¿Lo de la apuesta?!
+262|Eso.
+263|Ya veo. O sea que te apuraste, pensaste "así pierdo seguro" y por eso estás estudiando, ¿no?
+264|¿Eres tonto? Yo soy tan prudente que, antes de cruzar un puente de piedra, lo golpeo, lo golpeo, lo rompo a golpes y lo cruzo a rastras. Es solo eso.
+265|Vaya, vaya... Hmm...%T30 Bueno, eso me da igual.%T30 A lo que iba...
+266|¡...Préstame los apuntes de Historia Universal!
+267|¡¡¡Ni hablaaar!!! ¡Eso sería como entregarle un arma al enemigo!
+268|Vamos, vamos, no seas tan estricto. Mira, ya sabes lo que dicen: el enemigo de ayer es...
+269|¡Hoy también es enemigo! ¡Mañana y pasado también! ¡Hasta que terminen los exámenes, siempre enemigo!
+270|Ya sabía que Shin era un cabeza dura, pero no imaginaba que tanto...
+271|Rayos... A este paso, mi Historia Universal...
+272|Por una pequeñez así, mi Historia Universal...
+273|¡...Eso es juego sucio!
+274|De pronto me di cuenta de que le había soltado esas palabras a Shin.
+275|¡¿Q-qué cosa?!
+276|¡Te enfrentas a un enemigo desarmado, y tú solo quieres usar armas!
+277|Ahora que lo pienso, era una acusación a la desesperada.
+278|Uuuh...
+279|Pero Shin se desconcertó hasta con eso, y se lo agradezco un poco.
+280|Nunca se pierde nada por probar...
+281|Las palabras me vinieron solas a la mente.
+282|Tsk... Si me lo dices así, qué remedio. Está bien. Te los presto.
+283|¡Oh! ¡Cuánta nobleza!
+284|Por si acaso, decidí elogiarlo, para que no cambiara de idea.
+285|Como es tan simple, los apuntes ya eran míos, sin lugar a dudas.
+286|Pero con esto estamos en igualdad de condiciones, ¿eh? Cuando pierdas, no me salgas con excusas raras.
+287|Entendido. Los dos queremos jugar limpio.
+288|Con esa palabrería, le arrebaté los apuntes de Historia Universal que tenía a mano.
+289|Como era de esperar, Shin dormía plácidamente, con una respiración de lo más tranquila.
+290|¡Eh, Shin! ¿Tienes un momento?
+291|¿Mñé? ¿Qué quieres? Si vienes a interrumpirme el sueño, no te va a salir gratis.
+292|¿Eh? ¿Qué dices?
+293|¿Y qué quieres?
+294|Ah, préstame los apuntes de Historia Universal.
+295|Bueno... pero luego no te arrepientas, ¿eh?
+296|Tú, de momento, préstamelos.
+297|Dicho esto, le arrebaté enseguida los apuntes de Historia Universal que tenía a mano.
+298|Paso rápidamente las páginas para comprobar el contenido.
+299|Pero...
+301|Se me quedaron los ojos como dos puntitos; abrí la boca y no podía volver a cerrarla.
+302|Ahí existía un mundo lleno de misterio, como jamás había visto hasta entonces.
+303|En todas las páginas, aquel mundo se desplegaba sin fin.
+304|Al final me dio miedo y cerré el cuaderno a toda prisa.
+305|Mejor no.
+306|Como se lo devolví tan alterado, Shin, claro está, me miró con recelo.
+307|¿Eh? ¿Me lo pides y ahora me sales con eso? Hay que ver, de verdad que vas siempre a lo tuyo.
+308|Aunque me digas eso... Para mí es demasiado enigmático.
+309|¿...?
+310|Me refiero a las lombrices que cubren todo ese cuaderno.
+311|¿Eh? O sea, ¿que mi letra es tan fea que no la puedes leer?
+312|Eso es una maldición
+313|Hasta un niño escribe mejor
+314|Sí. Eso debe de ser una maldición.%T30 Un espíritu maligno te posee y te obliga a escribir garabatos... No se me ocurre otra cosa. Deberías ir a que te viera un médium.
+315|¡Y a ti qué te importa! Los apuntes, con que los pueda leer yo, basta y sobra.
+316|Pero todo tiene un límite, ¿no? Esta letra tuya es una ofensa a la lengua japonesa.
+317|Sí. Hoy en día hasta un niño escribe mil veces mejor.
+319|Pero todo tiene un límite, ¿no? Esto es una ofensa a la lengua japonesa... no, a la escritura misma.
+320|Tonto. ¡Para gente como yo existen los procesadores de texto!
+321|¿Eh...? ¿Tú sabes usar un procesador de texto?
+322|Uh...
+323|Ante mi pregunta, pone cara de haberse quedado sin palabras.
+324|E-eso es... con un dedo.
+325|¿Con un dedo...?
+326|O sea que todavía escribes solo con un dedo, ¿no?
+327|De repente se mete por un lado alguien a quien nadie había llamado. Yue, por supuesto.
+328|S-sí.
+329|Shin asintió con cierto fastidio, quizá porque es orgulloso para las cosas más raras.
+330|Ya veo.
+331|Pues yo también escribo todavía con un dedo, ¿eh?
+332|Vaya, ¿tú también, Yue-chan?
+333|Al encontrar una aliada, Shin recupera al instante la confianza. Qué interesado es, como siempre...
+334|Sí. Es que yo también tengo la letra muy fea. Así que practico en la computadora de papá. Aunque acabo de empezar.
+335|¡¿Q-qué?!
+336|Lo que me sorprendió no fue enterarme de que Yue practica con la computadora.
+337|Yo también tengo la letra muy fea.
+338|...Fueron esas palabras las que me alteraron.
+339|Descartados los apuntes de Shin, Yue era mi último clavo ardiendo.
+340|Y si... Y si, por un casual, la letra de Yue fuera tan surrealista como la de Shin... no, más todavía...
+341|¡Oye, Yue! ¡Enséñame tus apuntes!
+342|¿Eeeh?
+343|Como el asunto le cayó encima de repente, parece no entender nada.
+344|¡Tú calla y enséñame los apuntes!
+345|N-no quierooo.
+346|¿Qué más da? No se te van a gastar. Solo un poquito. ¡Con un instante me basta!
+347|¡No! ¡Es que tú seguro que te burlas!
+348|Mira, Yue-chan. Lo que Tomoya quiere son los apuntes de Historia Universal. Pero, si tu letra no se entiende, no podrá copiarlos.
+349|Así que quiere comprobarlo como sea.
+350|Eso, eso, eso. En pocas palabras, es eso.
+351|...Entonces, ¿de verdad no te vas a burlar?
+352|No. Te lo prometo.
+353|...Está bien. Pero solo un poquito, ¿eh?
+354|Yue sacó el cuaderno del pupitre y me lo puso en la mano.
+355|Enseguida, temblando de miedo, levanto la tapa.
+358|¡¡¡Pero tú eres tooontaaa!!!
+359|¡¡Aaah!! ¡Rompiste la promesaaa!
+360|¡Esto no está para tomárselo a la ligera, con promesas ni nada!
+361|¡¿Por qué hay un círculo aquí?! ¡¿Por qué sobresale esto?!
+362|¿Esto es una "a", una "g", una "q", una "e",%K una "s", una "z", una "B" o una "y"?%K ¡¡¡¿Cómo demonios se leeee?!!!
+363|Tres.
+364|¿...?
+365|Es el número tres.
+367|Hay que ver...
+368|Pero, pensándolo bien, quizá el ingenuo fui yo por contar con estos dos...
+369|La verdad es que... si me dices que es un tres, algo de tres tiene...
+370|¡Pues lo tuyo, Shin-kun, ni siquiera se puede llamar letra!
+371|Ahora, delante de mí, que estoy pasmado, Yue y Shin se enseñan los cuadernos el uno al otro.
+372|Ah...
+373|Solté un hondo suspiro y volví a mi asiento con los hombros caídos.
+374|...Al final, conseguí que me prestara los apuntes otra persona.
+375|Con que me invites a algo otro día, basta.
+376|Gracias, Nishino... Gracias a ti, al menos Historia Universal parece que tiene arreglo.

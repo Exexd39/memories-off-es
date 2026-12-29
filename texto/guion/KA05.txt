@@ -1,0 +1,89 @@
+0|Ese día, por alguna razón, estaba plantado delante de la estación.
+1|Hora actual...%T30 las siete y media.%T60 Temperatura actual...%T30 un frío que pela...
+2|Mi aliento blanco sube por el cielo lluvioso.
+3|Despacio...%T30 y en silencio...
+4|...Era el primer día de lluvia de noviembre.
+5|No hay más estudiantes que yo.
+6|La oleada de gente que va a trabajar sale empujada por los torniquetes y va cubriendo la acera.
+7|Un paisaje que normalmente no veo.
+8|Por más tiempo que tenga, yo no suelo venir a la estación a estas horas.
+9|Y menos si llueve.
+10|Aun así, aquí estoy, por una pequeña duda que me surgió.
+11|Esa pequeña duda es...
+12|"Tanto Yue como Kaoru, ¿desde qué hora me esperan?"
+13|La hora a la que voy a la escuela no sigue ninguna regla ni nada parecido.
+14|Me fijo un margen de tiempo, y, si tomo un tren dentro de ese margen, no llego tarde.
+15|Pero ese margen también se me va al traste de repente bastante a menudo, como hoy.
+16|En el caso de Yue, ¿será que con los años desarrolló una especie de instinto?
+17|Por lo visto, de verdad sabe cuándo voy a aparecer.
+18|En todo caso, que lo adivine así, por las buenas, es para quitarse el sombrero.
+19|Pero ¿y Kaoru? ¿Cómo hace?
+20|Si hoy vine tan temprano, es porque quiero averiguarlo.
+21|.....................%K......
+22|La lluvia que no para y su golpeteo entrecortado, tan molesto.
+23|Habían pasado diez minutos, y seguía sin ver a ninguna de las dos.
+24|Son solo diez minutos, pero con tanto trajín de gente ya empiezo a hartarme.
+25|¿Ellas pasan por esto todos los días?
+26|De verdad, no sé cómo les quedan ganas de esperarme.
+27|En eso llegó una chica que parecía de mi escuela.
+28|...Es Kaoru...
+29|Kaoru se quedó de pie, sin hacer nada, donde yo la podía ver perfectamente.
+30|Verla sola bajo el alero de la estación, esperando a alguien, transmite, no sé por qué, una sensación de soledad.
+31|...No, soledad no.
+32|Es tristeza...
+33|...Es verdad.
+34|Yo lo sé.
+37|Son...%T30 más o menos las siete y cuarenta y cinco.
+38|La hora que me fijo siempre es más o menos entre las ocho y diez y las ocho y cuarto.
+39|Desde casi media hora antes, Kaoru me espera así.
+40|No es suerte ni instinto.
+41|Lo que Yue tiene de por sí, Kaoru lo suple como puede, a base de esfuerzo.
+43|......Las ocho y veintitrés.
+44|Kaoru todavía no hacía ademán de moverse de ahí.
+46|¿Será hora de ir?
+47|Cuando lo pensé, ya estaba caminando hacia ella.
+48|Kaoru no deja de mirar en dirección a mi casa.
+49|Así que siempre se fija de esa manera, a ver si llego...
+50|Se da la vuelta y suelta un suspiro pesado, justo cuando me detengo delante de ella.
+51|¿Eh...? ¿Qué pasa? ¿Por qué vienes de ahí?
+52|No puede disimular la sorpresa: no llegué por donde esperaba, sino que le aparecí delante de repente.
+53|...No sabía qué contestarle.
+54|Me levanté temprano, cosa rara en mí. Estaba leyendo revistas en esa tienda de ahí.
+55|Vaya, así que era eso.
+56|Con toda la naturalidad posible.
+57|Yo acabo de llegar hace un momentito, así que ni me enteré.
+58|El "hace un momentito" de Kaoru es de hace más de media hora.
+59|Hay que ver, qué "momentito" más largo.
+60|Yue todavía no llegó. ¿Qué hacemos?
+61|Mmm... Vamos a esperarla hasta el último minuto. Que normalmente el que se hace esperar eres tú, Tomoya.
+62|Ah, bueno, si tú lo dices...
+63|Me puse a su lado, y esperamos a Yue.
+64|Mientras tanto, la lluvia sigue cayendo sin descanso.
+65|Esperar así a alguien en un día de lluvia como este.
+66|Esperar a alguien, sin más...
+67|Era esperar a un amigo...
+68|Era esperar a un amigo de la infancia...
+69|Pero, en realidad...
+70|...La culpa... es mía...
+71|¿Tomoya...?
+72|Como me había quedado callado, pensativo, Kaoru se preocupó, y parece que me había llamado varias veces.
+73|¿Qué te pasa? De repente te quedaste callado.
+74|Ah, es que me acordé de una cosa de hace tiempo... Jaja...
+75|Bueno...%T30 Vamos mal de tiempo. ¿Qué hacemos?
+76|Mmm... Qué remedio...
+77|Kaoru también mira la hora y piensa que, si no nos vamos ya, llegaremos tarde.
+78|Pero, justo entonces...
+79|¡Otowa-saaan, buenos días!
+80|Ni con esta lluvia cambia esa voz lo más mínimo.
+81|Me vuelvo, sabiendo muy bien de quién es...
+83|Una ilusión óptica...%T30 No se me ocurre otra explicación.
+84|Pero la que está ahí es, sin duda alguna, Yue.
+85|¿Eeeh? ¿Qué haces aquí, Tomo-chan?
+86|Lo dices como si yo no pudiera estar aquí...
+87|¿Hay algo de malo en que esté?
+88|De malo no, pero ¿qué pasó?
+89|Yo también madrugo de vez en cuando, ¿sabes?
+90|Vaya, si quieres, puedes...
+92|¡Eh, ustedes dos! ¡Si no nos damos prisa, vamos a llegar tarde!
+93|¡Uy, es verdaaad!
+98|Y salimos los tres corriendo hacia los torniquetes.

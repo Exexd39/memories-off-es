@@ -1,0 +1,545 @@
+0|Por fin se terminaron los parciales...
+1|Desde hoy volvemos a las clases normales, ¿no?
+2|¡Ahora, por una temporada, a relajarse otra vez y a divertirse a gusto!
+3|Pues yo no voy a poder...
+4|¿Mm? ¿Por qué?
+5|Es que me tocó ser del comité del festivaaal.
+6|¿Eh? ¿"Del comité del apestival"?
+7|¡¡No lo mezcles!! ¡Dije festival!
+8|¡El festival cultural! ¡La fiesta de la escuela! Los puestos de fideos fritos o de bolitas de pulpo, los adivinos, la casa del terror...
+9|Ah, eso.
+10|"Ah, eso", dice, haciéndose el despistado, pero en realidad lo estás esperando con muchas ganas, ¿a que sííí?
+12|Si el año pasado también le pusiste muchísimo entusiasmo, ¿nooo? Shin-kun y tú montaron un puesto por su cuenta, sin permiso de la escuela... Eeeh... Era una tienda de golosinas, ¿no?
+13|S-sí. Vendíamos chicles y pastillas de ramune. Es el local legendario que Jogasaki hizo pedazos una hora después de abrir.
+14|¡Pues claro! ¡Si los chicles eran gomas de borrar que se habían encontrado tiradas y las pastillas las habían hecho con las tizas del salón!
+15|Qué remedio. Es que no teníamos nada de capital...
+16|...Ese no es el problema, ¿eh?
+17|Este año estoy pensando en moler los grillos que viven en el patio y poner un puesto, no de hielo raspado, sino de "grillo raspado"...
+18|¡Eso yo no lo permitiría jamás!
+19|Lo permitas o no, lo montaremos en plan guerrilla, así que no lo podrás impedir. ¡Sí, nadie puede detener esta ardiente pasión nuestra!
+20|¿Cómo se le puede poner tanta pasión al "grillo raspado"...?
+21|¡Además, tú no tienes autoridad para vetar nuestro puesto, Yue!
+22|¡Es que este año sí la tengo! ¿No te lo acabo de decir? Me eligieron para el comité organizador del festivaaal.
+23|¿?
+24|Eligen a uno de cada clase para el comité, ¿sabes? A ver... Fue el sábado de hace dos semanas, ¿no? El profesor Ito me mandó llamar, ¿te acuerdas?
+25|¡Aaaah!
+26|...¿Pasó algo así?
+27|Pues entonces me lo pidió: "¿No querrías estar en el comité del festival?"...
+28|Y, como faltaba poco para los exámenes, pensé que, si aceptaba, a lo mejor me regalaba algún puntito... Tenía segundas intenciones y al final le dije que sí.
+30|Así que también tengo derecho a vetar tu puesto, Tomo-chan. ¿Entendido?
+31|Malo...
+32|De todas las personas posibles, tenía que contarle el plan a una del comité...
+33|Antes del festival me van a tener muy vigilado...
+34|Conque el comité... Suena a que da mucho trabajo, ¿no?
+35|Sí. Dicen que desde mañana voy a tener reuniones y cosas todos los días después de clases. ¡Y eso que por fin se terminaron los parcialeees!
+36|¿Y por eso traías esa cara tan larga?
+37|Por eso tampoco voy a poder volver contigo por un tiempo, Tomo-chan.
+39|¿"Hmm"... y nada más?
+40|Entonces tampoco vas a poder ver a la gata por una temporada, ¿no? Como nunca aparece hasta después de clases...
+41|Es verdad...
+42|¡Bueno, no te desanimes! Yo también, desde el mes que viene, no voy a poder irme a casa en cuanto terminen las clases, ¿eh?
+43|¿Eh...? ¿Por qué...?
+44|¡Pues, por supuesto, porque tengo que atrapar grillos en el patio!
+45|Ah... Bueno, que te vaya muy bien.
+46|¡Ah, es verdad! ¡Tengo un mensaje de Minamo-chan!
+47|¿Qué?
+48|A que quieres que te lo diga, ¿eeeh?
+49|¿Y por qué lo tienes tú?
+50|Yue agita un papel de carta azul.
+51|Ayer me llegó una carta suya, y venía también uno para ti, Tomo-chan.
+52|¿Dónde está ahora Minamo-chan?
+53|Dice que hoy ya viene a la escuela.
+54|Dame eso.
+55|Uy, qué miedo. Jejejejeje.
+56|Se está envalentonando.
+57|Si sigo así, te vas a enojar de verdad, ¿no? Toma, el mensaje.
+59|Te lo doy porque es de mi mejor amiga, ¿eh?
+60|Lo dice con un tono extrañamente significativo.
+61|Al abrir el sobre, había una tarjeta con un mensaje.%T30 Decía que hoy volvía a la escuela,%T30 que quería comerse un parfait de matcha especial...
+62|Y...%T30 que a la salida me esperaba junto a los casilleros.%T30 Eso ponía.
+63|¿Qué dice Minamo-chan?
+64|Es como una postal. Dice que hoy viene a la escuela.
+65|Eso ya lo sé. Hmm.
+66|Le mentí a Yue porque, no sé por qué, me resultó algo incómodo.
+67|Es que Yue es de las que enseguida se sienten solas.
+68|Al oír el timbre, los dos salimos corriendo de golpe hacia el salón.
+69|Y así empieza también el día de hoy...
+70|¿...M...m...?
+71|Abro despacio los pesados párpados.
+72|Cuando me di cuenta, ya era la hora del almuerzo.
+73|Últimamente me parece que el tiempo pasa muy rápido...
+74|...¿Serán imaginaciones mías?
+75|Bueno, da igual.%T30 Voy a la cooperativa...
+76|Koyomi-san, deme lo de siempre.
+78|Vamos, rápido.
+80|¡¡...Aaaaah!! ¡Lo que sea, pero deme un pan yaaa!
+83|Que no esté Koyomi-san, vale, pero ¿la señora tampoco se ha recuperado todavía?
+84|Qué remedio. Todavía tengo tiempo de sobra, así que iré a la tienda...
+85|Dejé atrás la cooperativa desierta y decidí salir.
+86|Me comí el pan que había comprado en la tienda y salí a la azotea.
+87|Cielo despejado, una brisa suave.
+88|Un día perfecto para echarse una siesta.
+89|Me tumbo boca arriba en la banca y miro el cielo azul sin fin.
+90|Los gritos de alegría del patio también se oyen lejos... muy lejos.
+91|Qué bien se está...
+92|¿Mm...?
+93|Hay alguien.
+94|Unos pasitos ligeros se acercan.
+95|¿Quién será?
+96|¿Está dormidooo? ¿Está dormidooo?
+97|Oigo un susurro.
+98|¿Me lo dice a mí?
+99|Tomoya-san.
+100|¡Es a mí!%T30 Me incorporé de golpe y miré hacia la voz.
+101|¡Pero si es Minamo-chan!%T30 Ah, buenos días.
+102|Tomoya-san, estaba dormido de verdad, ¿no?
+103|Dormido, dormido, no... Más bien, dando cabezadas.
+104|Es que tenía los ojos abiertos y me dio miedo. Tenía las pupilas dilatadas, ¿eh?
+105|Estoy vivo.
+106|Qué susto. Es la primera vez que veo a alguien dormir con los ojos abiertos.
+107|Que no dormía. Miraba el cielo.%T30 Qué grande es, ¿eh?
+108|Sí, eso es. Es muy grande.
+109|Minamo-chan dice cosas que no sé si acaban de tener sentido.
+110|¿Tú también viniste a dormir la siesta, Minamo-chan?
+111|Nooo, que yo no soy como usted. Estaba dibujando, desde aquí. Y entonces me di cuenta de que era usted.
+112|¿Estabas en la azotea desde antes?%T30 No me di cuenta.
+113|Sí. Todo el rato, al fondo, calladita.
+114|Ah, ya veo.%T30 No me había dado cuenta para nada.
+115|Es que pensé que era algún chico problemático y no me acerqué.
+116|¿Yo,%T30 un chico problemático?
+117|Es que estaba durmiendo la siesta aquí solo...
+118|Aun así, qué cruel.
+119|Jejejejeje.
+120|El sol se transparentaba en el pelo de Minamo-chan.
+121|La luz todavía es fuerte, y todas las sombras son oscuras.
+122|Por eso sentí con más claridad que nunca la presencia de Minamo-chan.
+123|¿Ya se despertó?
+124|Te digo que no dormía.
+125|Este, Tomoya-san, mire mis pinturas, por favor.
+129|Ay, ¿se le olvidó? ¿No le prometí que un día se las enseñaría?
+130|Ah, es verdad, es verdad. Creo que sí.
+131|¡Claro que sí! ¡Jo!
+132|Minamo-chan rebusca en su gran bolso para lienzos.
+133|¿Qué será?
+134|Ahora las saco, ¿eh? Espere un momentito, por favor.
+135|¿De verdad? Es que yo no creo que entienda mucho de esto...
+136|Quiero que las vea.
+137|¿Seguro...?
+139|Minamo-chan sacó un montón de obras.
+140|Había bocetos y también otras ya con sus colores.
+141|Esta la terminé hace poco. Es la primera vez que se la enseño a alguien.
+142|Es el andén de una estación de por aquí. Está pintado hasta donde se pierden las vías.
+143|Se ve un túnel, y todo a su alrededor está cubierto de flores.
+144|Primero la copié bien del natural y luego le superpuse lo que yo imaginaba.
+145|Es verdad: desde la estación que yo conozco no se ve ningún túnel, ni hay flores.
+146|Es increíble que pintes así tú sola.
+147|Mmm... ¿Y qué más?
+148|Creo que es bonita.
+149|¿Qué parte?
+150|Pues esta de las flores, y los colores, y eso...
+151|Qué bien. Ahí me lo pensé muchísimo. Es que las flores son difíciles.
+152|Me imagino. Aunque nunca he pintado ninguna.
+153|Jo, qué poco en serio se lo toma, Tomoya-san. A ver, a ver, ¿y esta?
+154|Es un cuadro del mar.
+155|Lo habrá pintado desde algún lugar un poco elevado.
+156|El mar y el cielo están muy altos, ¿no?
+157|Sí. ¡Eso es! El mar y el cielo son altos. Pero expresarlo dentro del lienzo es difícil.
+158|Me salvé: le alegró hasta un comentario tan vago como ese.%T30 Menos mal.
+159|Entonces, ¿y esta?
+160|Estará pintada desde el mismo sitio. El cielo es rojo; el mar, de un morado apagado, y, aun así, brilla.
+161|Sí, es verdad que el cielo del atardecer tiene ese color.
+162|Yo también lo he visto muchas veces.
+163|Más de cerca, ante mis propios ojos.
+164|Sí. No sé cuándo fue, pero hubo una época en que miraba mucho el mar.
+165|Un mar como este.
+166|Pero puede que lo inmenso que es el cielo no se entienda si no se mira desde tan lejos como en esta pintura.
+167|¿Qué le parece?
+168|Como no digo nada, me lo pregunta preocupada.
+169|A ver... Me parece un paisaje que ya he visto.%K Creo que es un buen cuadro.%K Seguro que tienes talento, Minamo-chan.
+170|Es la primera vez que alguien me elogia.
+171|¡Ah!
+172|El viento se lleva uno de los bocetos de Minamo-chan.
+173|¡Aaah, qué desastre!
+174|Arrastrado hacia arriba, el boceto revolotea sobre nuestras cabezas.
+175|Como si nos dijera: "A ver si me atrapan".
+176|Parece un dibujo del cielo, a medio hacer.
+177|El dibujo del cielo vuela.
+178|Minamo-chan estira el brazo.
+179|Yo también me levanto y lo estiro.%K No llego, así que salto.
+180|Y ni así llego.
+181|Malo... A este paso, va a pasar por encima de la reja.
+182|¡Espera! ¡Aaaah!
+183|Peligro... Si se cae, se acabó.
+184|¡Paf!
+185|El dibujo se estrelló contra la reja y se quedó ahí pegado.
+186|El viento sigue siendo fuerte.
+187|Minamo-chan corre a recogerlo. Qué poco faltó.
+188|Junté las pinturas que habíamos estado mirando para que no se volaran.
+189|Abro el bolso para lienzos y las guardo.
+190|¿Mm?%T30 ¿Y esto?
+191|Parece que todavía hay más.
+192|Con razón se ve tan pesado.
+193|¿Las miro?
+194|¿Estará bien que las mire?%T30 La mano se me fue sola.
+195|Voy a mirarlas
+196|Mejor no
+197|Eran dos bocetos hechos en papel de dibujo grueso.
+198|Dibujos de una persona.
+199|Quizá no debería...
+200|Miro a Minamo-chan.%T30 Sigue junto a la reja, comprobando con el dibujo en la mano.%K Estará mirando si tiene manchas o algo.
+201|Bueno, da igual.%T30 Vuelvo a mirar los dibujos.
+202|De perfil y de frente...%T30 Una sonrisa.%K Sí,%T30 esta es la cara que pongo cuando sonrío,%T10 seguro,%T10 yo.
+203|...¿Eh?%T30 ¿Yo?
+204|Era un dibujo mío. Lo vi.
+205|¡Buaaa! ¡¿Qué está mirando, Tomoya-saaan?!
+206|Grita Minamo-chan mientras viene corriendo.
+207|Es que estaba guardándolo todo y parecía que había más...
+208|¡Mis Tomoya número uno y número dos! ¡Los vio, ¿verdad?!
+209|Sí. Los vi.
+210|¡No, no! ¿Por qué los mira? ¡¡Este no es usted, Tomoya-san!!
+211|Pero ahora mismo dijiste "mis Tomoya número uno y número dos"...
+212|¿Eso dije?
+213|Sí. Eso dijiste.
+214|¡Buaaa!
+215|Se había puesto colorada. Más que apurada, parecía alterada.
+216|Sí. En el dibujo salgo mucho más guapo de lo que soy. Es bueno, un buen dibujo, dibujas bien.
+217|Qué zalamero soy.
+218|¿De verdad?
+219|Menos mal. Parece que funcionó.
+220|Lo usé de modelo sin decirle nada. Perdóneme.
+221|No pasa nada, tranquila. Me alegra.
+222|Entonces, me quedo tranquila. Cuando haga uno como es debido, se lo regalo, Tomoya-san.
+223|Sí. Lo espero con ganas.
+224|Ya que me los vio, va a ser una obra maestra.
+226|Pero qué susto me llevé.
+227|Yo me desperté del todo.
+228|Me puse a chillar como un gato.
+229|El timbre.
+230|Bueno, volvamos. Van a empezar las clases.
+231|Sí. Ah, muchas gracias por mirar mis pinturas.
+232|Gracias a ti. Ánimo con ellas, ¿eh?
+233|Le entregué el bolso a Minamo-chan.
+234|Yo a usted lo dibujo, Tomoya-san, haciendo memoria.
+235|Ya veo, así que aquel era el yo de sus recuerdos. Por eso soy tan guapo.
+236|¿De qué se sonríe?
+237|No, de nada.
+238|Ay, qué vergüenza.
+239|Bajamos los dos las escaleras y nos fuimos a clase.%K Ah, es verdad. Al final no pude dormir la siesta.
+240|No, no. Curiosear así sería una falta de respeto. Después de que me ha enseñado sus pinturas...
+241|Las pinturas de Minamo-chan tienen algo de nostálgico.
+242|No es que quisiera ser pintor, pero admiré un poco a Minamo-chan por poder pintar algo así.
+243|¿Le gustaron?
+244|Minamo-chan ya había vuelto. Yo me había quedado mirando las pinturas, y se me olvidó hasta ayudarla.
+245|¿El dibujo está bien?
+246|Está perfecto. Menos mal.
+247|Ah, qué bien. Qué susto, ¿eh?
+248|¿Verdad?
+249|Esta pintura del atardecer%T20 es preciosa de verdad.
+250|De las últimas, es de la que estoy más orgullosa. A mí también me gusta. Es que, al verla, se me acelera el corazón.
+251|No sé por qué, me había puesto un poco nostálgico.
+252|Minamo-chan me mira fijamente.
+254|Es que nunca me había elogiado nadie una pintura. Quiero acordarme bien de este momento.
+255|Qué exagerada.
+256|No es ninguna exageración.
+257|Me sentí como si hubiera hecho algo bueno.
+258|Está sonando el timbre.
+259|Bueno, ¿vamos?
+260|Ahora me toca Economía Doméstica. Ah, muchas gracias. Me voy corriendo.
+261|Con el pesado bolso en la mano, Minamo-chan baja las escaleras.
+262|Cuánta energía, qué bien.
+263|Cuando Minamo-chan se fue, la azotea seguía cubierta por el cielo azul, y aquella pintura del atardecer me pareció una ilusión.
+264|¿Oh,%T10 oh,%T10 oh?
+265|Cuando me di cuenta, a mi alrededor había bullicio: unos se despedían de sus compañeros, otros se quedaban todavía, y otros corrían por ahí sin saber por qué.
+266|Por lo visto, las clases de hoy ya se habían terminado sin que me enterara.
+267|Bueno, las clases de después de los exámenes son así.
+268|Yo tampoco gano nada quedándome aquí. Mejor me voy pronto a casa.
+269|¿Eh...?%T30 ¿Ese pelo...?
+270|Hola. ¿Hoy no vas a la biblioteca?
+272|Ahí estaba Futami, que se disponía a irse a toda prisa.
+273|Tratándose de alguien que se pasa la vida encerrada en la biblioteca, se puede decir que es raro.
+274|Los exámenes ya se acabaron. ¿No podrías quedarte leyendo tranquila?
+275|...Hoy debo volver pronto a casa.
+276|Si quieres, ¿volvemos juntos?
+277|...No tengo inconveniente, pero... ¿podría darse un poco de prisa?
+278|Ah, perdona. Espera dos segundos.
+279|En un segundo me cambié los zapatos y en otro ya estaba listo...%T30 Para ser exactos, tardé alrededor de un minuto.
+280|¡Bien, vamos!
+281|Espere un momento...
+282|...Futami todavía se estaba cambiando los zapatos.
+285|Oye, ¿y por qué tienes tanta prisa?
+286|Se lo pregunté a Futami, que recorría el corto camino hasta la estación como si fuera una carrera de marcha.
+287|Hoy... vuelve mi padre.
+288|¿Eh?%T30 ¿No vivías siempre con tu papá?
+289|Mi padre está muy ocupado con su trabajo... Desde que vinimos esta vez a Japón, solo lo he visto dos veces.
+290|Qué duro.%T30 Bueno, en mi casa es más o menos igual.
+291|Entonces, es cierto...
+292|Futami pone una cara de estar más o menos convencida.%K ¿Mm?%T30 ¿Yo le había hablado a Futami de mi familia?
+293|Sí, es... Espera, ¿qué es cierto?
+294|...Dicen que los oficinistas japoneses lo pasan mal: que están casados con la empresa y no pueden volver con su verdadera esposa.
+295|Creo que se llamaba... ¿"residencia alterna de los señores feudales"...?
+296|Uah, tiene unos conocimientos más disparatados de lo que imaginaba.%K ¿Señores feudales...?
+297|No, es que...%T30 mis padres están destinados en el extranjero por trabajo.
+298|¿Por edicto del presidente de la empresa?
+299|Edicto...%K P-pero ¿por qué conoce palabras tan raras?
+300|A ver, no es algo tan forzado...%T30 Bueno, forzado sí que es...
+301|Después necesité diez minutos largos para explicarle a Futami la situación de los oficinistas japoneses.
+302|Satisfecho de que la explicación la hubiera convencido un poco, cuando quise darme cuenta ya estábamos por llegar a la estación donde se baja.
+303|Y así son las cosas.%T30 ¿Lo entendiste?
+304|...Sí. Japón es un país difícil de comprender.
+305|...Me alegro de que más o menos lo hayas entendido.
+306|Ah, parece que ya vamos a llegar. Bien, que tenga un buen día.
+308|No sé yo... Será muy inteligente, pero... sus conocimientos son de lo más disparejos.
+309|Además, dijo que no le gustaba Japón, así que tampoco tendrá ganas de aprender.
+310|Espero que no se meta en ningún lío...%K Ah, por cierto, ¿cómo será el padre de Futami?
+313|Ese día, incluso ya en casa, seguí pensando en esas cosas.
+314|Mientras me bañaba, su cara me vino de pronto a la cabeza y se desvaneció.
+315|¿Qué será esto?%K ¿Por qué será...?
+316|Ah...%T30 Ahora que me acuerdo, Minamo-chan me iba a esperar junto a los casilleros...
+317|Voy a ir...
+318|Bah, no hace falta que vaya
+319|Parece que Minamo-chan todavía no ha llegado...
+320|Toc, toc...
+321|De pronto, me dan unos golpecitos en el hombro.
+322|Al darme la vuelta...
+323|Perdone la espera. Leyó mi mensaje, ¿verdad?
+324|Sí. Como que hacía mucho que no nos veíamos, ¿no?
+325|Sí. Me aburrí muchísimo, creí que me moría.
+326|¿Ya estás bien?
+327|¿Eh? ¿De salud? Estoy perfectamente.
+328|El parfait es grande, ¿eh?%T20 ¿Te lo podrás comer?
+329|Minamo-chan asiente con una sonrisa y un "¡sí!".
+330|Es que para lo dulce hay un estómago aparte. ¿No lo sabía?
+331|No me esperaba que dijera algo así y me reí a carcajadas.
+332|Aaay, ¿de qué se ríe? A todas nos pasa.
+333|Puede ser, pero dicho por ti tiene gracia, Minamo-chan.
+334|¿Usted cree...?
+335|Minamo-chan pone cara de no estar convencida.
+336|Bueno, vamos, que si no se llena de gente.
+338|Hasta llegar a la cafetería de enfrente de la estación, hablamos de muchas cosas.
+339|Que si se había atrasado en los estudios,%T20 que si yo le explicaba,%T20 que si aquí todavía no hacía frío y qué bien,%T20 que si allá hacía tanto...%T30 Cosas sin importancia.
+340|De esas que se olvidan enseguida.%K Pero no podíamos dejar de contárnoslas.
+341|¡Bienvenidooos!
+342|Minamo-chan ya no se está quieta.
+343|¿Será por el dichoso parfait?
+344|¿Es la primera vez que vienes?
+345|Había oído hablar de este sitio. Que está todo riquísimo. ¿Usted viene mucho, Tomoya-san?
+346|Mmm... De vez en cuando. Café sí que tomo bastante.
+347|Yo soy una niña y no puedo tomar café. Es que luego no puedo dormir.
+348|Lo murmuró Minamo-chan mientras miraba el menú.
+349|Por lo visto, solo tiene cabeza para el parfait de matcha especial.
+350|Díganme, por favor, si ya eligieron.
+351|Un parfait de matcha especial, por favor.
+352|Para mí, un café.
+353|Enseguida.
+354|Tomoya-san, ya que estamos, cómase usted también un parfait.
+355|¿Yo también?%T30 Es que me da un poco de vergüenza.
+356|Qué va. Yo se lo elijo.
+357|Mira el menú divertida.
+358|El parfait de castañas está bien. Tiene sabor de adulto. Seguro. ¡Un parfait de castañaaas, por favor!
+359|Se lo dice al mostrador, saludando hasta con la mano.
+360|En fin, se la ve muy contenta, así que me alegro.
+361|A cualquiera le gusta ver a alguien contento o divirtiéndose.
+362|¿Yue-chan no dijo nada?
+363|Nada en especial.%T30 Estaba como siempre.
+364|No estaba seguro de que hubiera sido así, pero lo de esta mañana ya se me había desdibujado en la cabeza.
+365|La realidad que tenía delante me lo hacía olvidar.
+366|Minamo-chan estaba aquí.
+367|Menos mal. Pensé que se habría puesto celosa.
+369|Yue-chan es una amiga muy importante para mí.
+370|Y, al decirlo, sonrió.
+371|Aquí tienen.
+372|Los dos parfaits llegaron a la vez.
+373|Se ve muy dulce.%T30 A mí estas cosas no me van mucho, la verdad.
+374|Este es el famoso parfait de matcha especial, ¿verdad? ¡Qué increíble! Es tan grande como mi cabeza.
+375|Y encima especial, Minamo-chan.
+376|Ezpeziaaal.
+377|Minamo-chan ya tiene la boca llena de parfait.
+378|A ver, yo también voy a probar este parfait de castañas.
+379|Mmm. La verdad es que es un sabor más bien amargo. Puede que este me lo termine.
+380|Por un rato, los dos comimos en silencio. No es que no tuviéramos conversación: es que había mucho que comer.
+381|Minamo-chan tiene toda la boca rodeada de crema.
+382|Puede que en realidad todavía sea una niña.
+383|Uzté pienza que zoy una niña, ¿veddá?
+384|Más o menos te entiendo, pero qué gracia.
+385|Es que está tan rico...
+386|Tenemos tiempo, así que puedes comértelo despacio.
+387|Pero hay que ver qué bien come Minamo-chan.%K Tiene ritmo: come de una manera musical.
+388|Es divertido verla.
+389|Si quieres, ¿pruebas también el mío?
+390|¿De verdad puedo?
+391|Claro. No hay mayor honor para un parfait.
+392|¡Buen provechooo!
+393|Se lleva a la boca una cucharada bien colmada.%T30 Con castaña incluida, claro.
+394|Se le pone cara de ardilla y está lindísima.
+395|A mí también se me escapa la sonrisa.
+396|Hoy seguramente tengo una sonrisa de bobo.
+397|No debería ser nada tan especial.%K Si acaso, es un día de lo más normal.
+398|Y aun así, me puse a pensar que quizá la felicidad fuera esto.
+399|Tenía tiempo para contemplar con calma solo el presente.
+400|Está amargo. Es demasiado amargo.
+401|¿No está rico?
+402|Está rico. Es un sabor de adulto, ya lo decía yo.
+403|Animada por mí, Minamo-chan se puso a comerse también mi parfait de castañas a la par que el suyo.
+404|Parece que es verdad que para lo dulce hay un estómago aparte.
+405|Aaah. Qué rico estaba.
+406|Se la ve la mar de satisfecha.
+407|Quería contarle muchísimas cosas, pero, con solo verle la cara, se me pasaron hasta las ganas. Así que hoy fue un buen día.
+408|De verdad que no sé por qué, pero, al oírle decir eso a Minamo-chan, me emocioné muchísimo.
+409|Una emoción como instintiva.
+410|Me sentí feliz.
+411|Bueno, Tomoya-san, muchas gracias por lo de hoy. Tráigame otra vez, ¿eh?
+412|Claro, cuando me lo pidas, las veces que quieras. Bueno, ¡vuelve con cuidado!
+413|Pagamos la cuenta, dimos solo una pequeña vuelta por la ciudad al atardecer y nos despedimos.
+414|Pero, viendo a Minamo-chan, nadie diría que hasta hace poco estaba ingresada en el hospital...
+415|Bueno, no pasa nada si no voy... La próxima vez que vea a Minamo-chan, le pido perdón.
+416|Con esa idea, me disponía a irme a casa cuando vino Shin.
+418|Hola, Tomoya. ¿Tienes tiempo ahora?
+419|Bueno, en principio, sí... ¿Vamos a algún sitio?
+420|¡Bien! Entonces, acompáñame a la cafetería.
+422|Shin y yo decidimos ir a una cafetería.
+424|A ver, para mí, un café helado,%T10 sin jarabe.
+425|Para mí... a ver... ¡un "helado gigante de aleta de tiburón", poco hecho!
+427|Dicho esto, quien nos atendía desapareció a toda prisa hacia el fondo del local.
+429|¿Mm? ¿Preguntarme algo? Muy bien, de acuerdo. Pregúntame lo que quieras.
+439|Ya, ya... Hay que ver, qué lata.%T30 ¿Y bien? ¿Cuál es la primera pregunta?
+456|¡No salgo con ella!%T30 ¿No te lo he dicho ya hasta el cansancio?
+462|¡¿Q-qué%T10 quiere decir ese "jojooo"%T30 tan lleno de intención?!
+482|Esa mirada, como perdida en la lejanía...
+521|Por eso, cuando quieres avanzar, siempre...
+522|...metes el pie en esa oscuridad...
+524|No sé por qué, se me empezó a hacer insoportable.
+530|Con esa idea, me disponía a irme a casa cuando vino Yue.
+531|Oye, oye, Tomo-chan.
+533|Pensaba ir ahora a despedirme de Ninnin Nekopyon, porque no nos vamos a ver por un tiempo. ¿Vienes conmigo?
+534|Bueno, hoy no tengo nada especial que hacer, así que no me importa acompañarte.
+536|Pero esa gata es muy caprichosa. No se sabe si estará hoy, ¿eh?
+537|Seguro que sí, seguro que sí. Si nos hicimos tan amigas... Aunque no esté, si esperamos, seguro que viene ella sola.
+538|¿T-tú crees?
+539|Tan amigas,%T30 ¿eh...?
+540|Me acordé de lo que pasó tras aquella persecución encarnizada de la gata.
+541|Asomando la carita por encima del hombro de la anciana...
+543|Eso maulló la gata, dos veces, con tristeza...
+544|Bueno, por de pronto, ¿vamos a ver?
+545|Con los maletines en la mano, salimos del salón.
+546|En el patio, terminado el descanso por los exámenes, el equipo de fútbol había vuelto a entrenar.
+547|Corren de un lado a otro lanzándose gritos incomprensibles, como "¡daaa!"%T10 y "¡shaaa!".%T10
+548|En un rincón del patio hay un pequeño macizo de flores, y ahí se habían reunido los del club de jardinería. (※ Miembros en total: 2 chicos, 0 chicas)
+549|Si uno se fija, los ve deshechos en lágrimas de emoción ante los cosmos, que florecen por todas partes.
+550|Miré alrededor, pero, aparte de ellos, no vi ningún otro animal.
+551|O sea que, como me temía, la gata no había venido.
+552|¿Ves? No está...
+553|Es verdad...
+554|Lo murmura Yue, un poco triste.
+555|Pero vamos a esperar un poquito más, anda. Es que seguro que viene.
+556|...Pasó una hora.
+557|Uno que parecía el delantero estrella del equipo de fútbol soltó un disparo potentísimo.
+558|El balón rebotó en el poste y salió volando derecho hacia el macizo de flores.
+559|Uno de los del club de jardinería, dispuesto a defender los cosmos hasta la muerte, lo despejó con los puños.
+560|Entonces el otro, con la cara roja, se pone a gritar algo.
+561|Por la expresión, seguramente...
+562|¡Pero buenooo, qué peligro! ¡Para nosotros, estos cosmos son las flores más importantes después de nuestra propia vida! ¡Tienen que tener más cuidado!
+563|...Se estaría quejando de algo así.
+564|Contemplando distraídos esa escena, seguimos esperando a la gata.
+565|Esta ya no viene, ¿no?
+566|Que sí viene... Seguro que viene...
+567|No, yo creo que no. Es que, por lo que vi, ya estaba a punto de parir, ¿no?
+568|Ahora estará por dar a luz, o ya habrá dado a luz, y puede que no esté en condiciones de andar por ahí.
+569|¿Será eso...?
+570|Tampoco hace falta poner esa voz tan triste por una simple gata...
+571|Pero vamos a esperar un poquito más, andaaa.
+572|Ante ese tono, que parecía decir%T20 "por favor...", se me escapa un suspiro.
+573|Está bien, pero de verdad que solo un poquito más, ¿eh?
+574|...Pasaron dos horas.
+575|Uno que parecía el portero del equipo de fútbol hizo un saque de meta espectacular.
+576|Pero, por lo visto, le falló el pie: el balón subió altísimo y, arrastrado por el viento, empezó a caer justo en medio del macizo de flores.
+577|Uno de los jardineros, que se dio cuenta enseguida, blandió con todas sus fuerzas la pala que tenía en la mano y devolvió el balón.
+578|Por supuesto, el otro estalló.
+579|¡¿Se puede saber qué pretenden, una y otra vez?! ¡En el lenguaje de las flores, el cosmos significa%T10 "armonía"! ¡Vivamos en armonía y cuidemos juntos de las flores!
+580|Pese a su tono tan cortés, lo decía tan alto que hasta aquí se le entendía perfectamente.
+581|A diferencia de mí, que miraba la escena entre bostezos, Yue seguía concentradísima, mirando a todas partes.
+582|Oye, ya llevamos dos horas esperando, ¿eh?
+584|¿Hasta cuándo piensas esperar?
+585|Un poquito más. De verdad que solo un poquito más. ¿Sí?
+586|Bueno, dos horas o tres, tampoco cambia mucho, así que...
+587|...Pasaron tres horas.
+588|El entrenamiento del equipo de fútbol había terminado hacía rato.
+589|Los dos jardineros, que lograron defender los cosmos hasta el final, se fueron a casa alborotando, con una cara mezcla de alivio y satisfacción.
+590|Ahora, el patio está en completo silencio.
+591|De la gata, por supuesto, ni rastro.
+592|¿Ves? ¿No te lo dije?
+593|¿Será que en el fondo le caigo mal...?
+594|Te digo que a ella no le cae bien ni mal nadie. No sé si ya tuvo las crías o si está por tenerlas, pero simplemente está ocupada con eso.
+595|Si es así... me quedo tranquila, pero...
+596|Yue está desanimada,%T10 con una expresión impropia de ella.
+597|¿Será esto eso que llaman duelo por la mascota?
+598|Bueno... ¿Nos vamos a casa?
+599|¿Ya te diste por vencida?
+600|Sí. Aunque me da muchísima pena. Qué se le va a hacer...
+601|Aaah. Ahora, por una temporada, no le voy a poder hacer "blandito, blandito" ni "pui, pui"...
+602|O-oye, oye...
+603|¿O sea que me tuvo tres horas esperando para despedirse de eso...?
+604|De verdad, ten piedad de mí...
+605|...Y entonces nos levantamos.
+606|Nos sacudimos la ropa y vamos hacia la puerta de la escuela.
+607|En ese momento pasó por ahí un grupo de chicas que no conocíamos.
+608|¡Ah! ¡Ahí hay flores!
+609|¡Ah, es verdad! ¡Qué superlindaaas!
+610|Y se van trotando hacia el macizo de flores.
+611|¿No están lindísimas, en serio?
+612|¿Cómo se llamaban? ¿Crisantemos? ¿Eran crisantemos?
+613|¡Yo quiero! ¿No se les antojan?
+614|¿Cortamos unaaas?
+615|Hay que llevárselas sí o sí, ¿no?
+616|¡Entonces, yo esta! ¡La blanca, la blanca! ¡Un crisantemo blanco, blanco!
+619|Tuve la sensación de que en esas tres horas se resumía la vida entera...
+620|Al irnos, me detuve de pronto y me volví hacia el patio.
+621|Ni yo mismo sé por qué lo hice.
+622|¿Estaría buscando a aquella gata?
+623|¿Será que yo también esperaba algo que no iba a venir?
+624|En las ventanas de la escuela se refleja una luna delgada que parece a punto de desaparecer.
+625|Me quedó la sensación de que algo húmedo, como una niebla, se deshacía suavemente dentro de mi cuerpo.
+626|De camino a casa, Yue no paró de despotricar contra las chicas de antes.
+627|¡Mira que cortar unas flores que acababan de abrirse! ¡Hay que tener poca sensibilidad, ¿no?!
+628|Le doy la razón sin mucho interés, con algún "ajá"%T10 o algún "sí".%T10
+629|Puede que esté mal, claro, pero, de las decenas que hay, ellas solo cortaron unas cuantas.
+630|Además, se puede decir que es muy natural que una chica quiera algo tan delicado como una flor.
+631|Hasta me parece mucho mejor que una chica que no sienta nada al ver una "flor".
+632|Así que no me nacía criticarlas con tanta dureza como Yue.
+633|Más que eso...
+634|Más que eso, había algo que me inquietaba.
+635|Era como descubrir que una puerta que uno creía haber cerrado se había abierto sin que se diera cuenta.
+636|Esa extraña sensación de que algo no encaja cuando una puerta se abre suavemente, sin ofrecer resistencia.
+637|Que algo no encaja, y además...
+638|...una inquietud como un golpe en el pecho.
+639|...Un desamparo que se extiende reptando por la piel.
+640|¿La habrá abierto alguien a escondidas...?
+641|¿O solo se me olvidó cerrarla...?
+642|O si no...
+643|¿O si no...?
+644|¡Hasta mañana!
+645|Yue me dijo adiós cariñosamente con la mano.
+646|¡Sí, hasta mañana!
+647|Yo también puse una sonrisa.
+648|Ni la gata ni aquellas chicas me importan ya.
+649|Cuando nos decimos adiós aquí con la mano, siempre lo hemos olvidado todo.
+650|Desde siempre... No ha cambiado nada.
+651|Yue... no ha cambiado nada.
+652|Llego a mi cuarto.
+653|Me tumbé boca arriba en la cama y miré el techo.
+654|Hace rato que no dejo de pensar en lo mismo.
+655|La gata no vino...
+656|...Lo que esperábamos no llegó.
+657|La esperamos tanto...
+658|...y lo que esperábamos no vino.
+659|La puerta que creía cerrada se abre.
+660|No quería abrirla, pero...
+661|despacio, la puerta se abre.
+662|No...
+663|Seguro que en realidad no la había cerrado nunca.
+664|Solo creía haberla cerrado, ¿no?
+665|Así es como me engañaba, ¿no?
+666|He esperado tanto...
+667|Si todavía sigo esperando...
+668|Suena un leve ruido.
+669|Como si me susurraran suavemente al oído...
+128|¿Eeeh?

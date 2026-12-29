@@ -1,0 +1,479 @@
+0|Bueno, los exámenes son la semana que viene. Que a nadie le toque presentarse a la recuperación.
+1|Dejando caer esa advertencia, el profesor da por terminada la tutoría sin más.
+2|Es una manera indirecta de decir "estudien".
+3|Pero nadie, al menos en esta clase, se doblega ante esa presión silenciosa.
+4|Y así... empieza el bullicio de después de clases, como siempre.
+5|Se acabaron las últimas clases, y desde la semana que viene empiezan los primeros exámenes del segundo trimestre.
+6|A estas alturas ya no sirve de nada desesperarse.
+7|Mejor pienso en cómo usar el tiempo limitado que me queda hoy.
+8|Bueno, ¿qué hago...?
+9|...Un momento, si había quedado con Otowa-san.
+10|Quizá sí debería estudiar aunque sea un poco...
+11|¡Eh!
+12|Matemáticas e Inglés, mis puntos débiles, siguen siendo adversarios temibles, así que esas dos no pueden faltar.
+14|¿...Mm?
+15|¿Qué es esta desagradable sensación, como un escalofrío por todo el cuerpo...?
+16|Sin poder soportarlo, miro a un lado y ahí está Shin, desde no sé cuándo.
+17|¿Y tú? Si estabas ahí, haberme avisado.
+18|Los tres tazones de ramen en el Fukufukutei, el de la estación.
+19|¡¿Lo de la apuesta?!
+21|No creo en absoluto que vaya a perder contra Shin en mi estado actual, pero nunca se sabe.
+22|Si lo considero con prudencia...
+23|...Dejémoslo.
+24|...me salen solas esas palabras.
+25|¡¿Q-qué...?! ¡¿Cómo te atreves...?!
+26|Shin, a ver... ¿Qué ganamos compitiendo por algo tan insignificante?
+27|Mira bien el mundo.%T30 En un mundo tan pacífico, ¿qué necesidad hay de competir por tonterías?
+29|Hasta luego.
+30|¡O-oye! ¡Shin...!
+31|Shin sale del salón con cara de no dar crédito.
+32|Hay que ver... Lo dejó bien claro: ni caso a mi propuesta.
+33|Aunque, por lo que veo, tiene bastante confianza.
+34|...Puede que esto se ponga feo...
+35|En ese caso, tengo que estudiar todavía más.
+37|Bueno, ¿qué hago...?
+38|Estudiar en el salón
+39|Estudiar en la biblioteca
+40|No está mal probar a estudiar en el salón.
+41|En casa seguro que no estudiaría y, por otra parte, la biblioteca me parece demasiado típica.
+42|Bien, manos a la obra.
+46|Cuando me di cuenta, todo estaba teñido del rojo del atardecer.
+47|Me concentré bastante...
+48|Grrrrr.
+49|Q-qué hambre... ¿Me paso por la cooperativa?
+50|Koyomi-saaan... Ah, ¿ya está cerrado?
+51|...En la cooperativa ya no quedaba nadie.
+52|Mmm... ¿Koyomi-san ya se habrá ido a casa?
+53|Miré alrededor, pero no había nadie, y la cooperativa estaba cerrada con llave.
+54|Sin más remedio, emprendí el camino a casa...
+55|En el patio casi no hay nadie...
+56|...¿Qué estará haciendo ahora Koyomi-san?
+57|¡Aaah!
+58|¿...?
+59|De pronto oí una voz a mis espaldas.
+60|Me di la vuelta y ahí estaba Koyomi-san.
+61|Venía corriendo hacia mí desde el centro del patio.
+62|Tomoya-kun, ¿ya te vas? Yo también me iba ahora.
+63|Ah... Sí, bueno, más o menos.
+64|No sé por qué, le di una respuesta cualquiera y ya no me salieron más palabras.
+65|¿Qué pasa? ¿Y esa cara tan larga?
+66|¿...?
+67|A que lo adivino.
+68|Ya sé, no te va bien con tu novia, ¿a que no?
+70|Bueno, bueno, déjaselo a Koyomi. Te voy a acompañar un ratito.
+71|¿Por qué tienen que acabar así las cosas?
+72|Parece que di en el clavo. Es que el otro día te quedaste callado de repente. Se te notaba todo.
+73|Este...
+74|Jejejé.
+75|No, no es eso...
+76|No hace falta que lo escondas. A mí también me pasa.
+78|Te pasas las veinticuatro horas pensando solo en esa persona, ¿verdad?
+79|...Puede que sí.
+80|¿Ves, ves? Y hasta se te aparece en sueños.
+82|Pues para ti, Tomoya-kun, tu hermana mayor tiene un regalo especial.
+83|Es como si no escuchara nada de lo que le dicen.
+84|¿...?
+85|Koyomi-san sacó del bolsillo una especie de entrada.
+86|¡Tachán!
+87|¡Lo que arrasa ahora entre los jóvenes de la zona! ¡Una entrada para el Marine Land! ¿Qué tal si la invitas a una cita? A tu novia le va a encantar.
+88|¿Eh...?
+89|Me quedé pasmado.
+90|¿Por qué acaban así las cosas?
+91|Para empezar, ¿quién se supone que es mi novia?
+92|A-ah, sí, gracias.
+93|Medio a la fuerza, acabé aceptando la entrada.
+94|A la vuelta quiero un informe completo, ¿eh?
+95|...Sí.
+96|Ah, es verdad, si desde la semana que viene ya vuelve mi mamá a la tienda. Bueno, vivimos cerca, así que nos veremos por ahí, ¿no?
+97|...Sí.
+98|Si hace falta te llamo, así que cuéntamelo todo, ¿eh?
+99|...Bueno, hasta luego.
+100|¡...Ah! ¡Es verdad, si tengo que prepararte la comida!
+101|Ahora que lo dice, quedamos en eso.
+102|Mmm... Oye, ¿mañana estás libre?
+103|La comida, por supuesto, es lo que me prometió el día 10 en la calle comercial.
+104|Creía que lo había dicho por cortesía, pero es un ofrecimiento tan inesperado como bienvenido.
+105|¿Eh...? A-ah, sí, no hay problema.
+106|Finjo tranquilidad para que no note mi nerviosismo.
+107|Ah, ¿o no estará bien hacerle eso a tu novia?
+108|N-no, no, para nada.
+109|Mm, ¡pues decidido! La cena de mañana la preparo yo. ♪
+110|S-se lo encargo, entonces...
+111|Bueno, mañana te llamo para decirte la hora y eso. Dame tu número.
+112|Le di a Koyomi-san el número de mi casa.
+113|Después de guardarlo en el celular, volvió a mirarme.
+114|¡Adiós, adiós!
+115|Sí, hasta mañana.
+116|¡Chao, adiós, adiós!
+117|Nada más llegar a casa, me tumbo en la cama.
+118|Me quedé contemplando la entrada que me dio Koyomi-san.
+119|Koyomi-san, ¿eh...?
+121|...¿Qué tengo que hacer...?
+122|Ayaka... ¿Qué debería hacer?
+123|Por más que lo piense, no voy a dar con la respuesta, claro...
+124|Sin darme cuenta, me había quedado dormido.
+125|Para empezar, no está nada claro que en casa vaya a estudiar en serio.
+126|El salón tampoco es lugar para estar tranquilo. Seguro que me dormiría.
+127|Entonces... ¿lo mejor es ir a la biblioteca?
+128|Sí... Quizá sea eso.
+129|Ya no se trata de conformarse con lo que haya.
+130|Un espacio que me haga tomar conciencia de que tengo que estudiar.
+131|Eso es lo que necesito ahora.
+132|Me quedo cavilando yo solo.
+160|Estudiar en casa
+161|Estudiar en la biblioteca
+162|No está mal confiar por una vez en mí mismo.
+163|O sea, ¡volver a casa y aprendérmelo todo, sin dormir en toda la noche! No hay otra.
+164|⑳
+165|Con los dos días que quedan, puedo cubrir al menos la mitad de las materias.
+166|Las demás se pueden arreglar con suerte y con intuición.
+168|Justo cuando tomaba el maletín para salir a toda prisa hacia casa...
+169|Ah, Tomo-chan, ¿te vas a casa?
+170|Qué mala suerte: me topo con Yue en la puerta.
+171|Mala suerte en muchos sentidos, pensé.
+172|Porque, si Yue me habla aquí y ahora, ya sé al menos qué es lo siguiente que va a decir.
+173|Entonces volvamos juntos.
+174|...Lo sabía...
+175|Me da un poco de rabia adivinar con tanta naturalidad lo que va a decir.
+176|No, perdona, pero tengo prisa. Déjame irme antes.
+177|¿Por qué?
+178|¿Cómo que por qué...?
+179|¿Qué razón puede haber para irse temprano en estas fechas, aparte de estudiar?
+180|Eso, por supuesto, Yue también debería saberlo...
+181|Para estudiar para los exámenes, por supuesto.
+182|Ah, claro, es verdad.
+183|Sí, por eso tengo prisa.
+184|Sí, yo también tengo que volver rápido.
+185|Ah, ¿sí? Bueno, hasta luego.
+186|Me di la vuelta y fui a salir por la puerta, pero...
+187|Ah, espera. Volvamos juntos.
+188|...enseguida me agarra del brazo y me detiene.
+189|¿Y ahora qué quiere...?
+190|Que tengo prisa...
+191|Sí, vas a estudiar, ¿no?
+192|Si ya lo sabes, déjame irme.
+193|Por eso, volvamos juntos y estudiemos.
+194|Eso es, estudiemos juntos...%T30 ¿Mm?
+195|¿No hay algo que no cuadra...?
+196|Un momento. ¿Cómo llegaste a esa conclusión?
+197|Es la conclusión normal, ¿no?
+198|¡Qué va a ser normal!
+199|Pero vas a volver a casa a estudiar, ¿no, Tomo-chan?
+200|Llevo un rato diciéndotelo.
+201|Y como yo también voy a estudiar...
+202|¡Pues eso no es una razón!
+203|Bueno, bueno... Vamos, que hay que volver a preparar las cosas.
+204|Yue sale del salón muy contenta, toda sonrisas.
+205|Oye, que esperes, te digo...
+206|Salgo corriendo tras ella.
+207|Ya ha desaparecido por completo de mi vista.
+208|Hay que ver, qué lío de chica...
+209|Y así, al final, me vi metido en su caprichosa sesión de estudio.
+211|Si vuelvo a casa, seguro que se me quitan de golpe las ganas de estudiar.
+212|Entonces...%T30 Sí, ¿lo mejor será ir a la biblioteca o algo así?
+216|Eso es lo que necesito ahora.
+217|Con hoy, ya son tres días yendo a la biblioteca...
+218|Ir a diario a un sitio que antes casi ni pisaba me da una sensación rara.
+219|Aun así, recorro el camino ya un poco acostumbrado.
+220|Entonces...
+222|La biblioteca de siempre, sin ningún cambio.
+223|Pero algo era distinto.
+224|En las mesas del fondo hay caras que hasta ayer no había visto.
+225|En total, hay casi el doble de gente que ayer.
+226|Pero lo que más me extrañó fue esta tensión en el ambiente.
+227|Quizá porque por fin cayeron en la cuenta de que llegan los exámenes, todos miran la mesa con ojos desesperados.
+228|Será que, cuando se acerca el día, uno siente la presión, claro.
+229|Bueno, este es el ambiente que debería haber siempre antes de los exámenes.
+230|A mí también se me contagia, y hasta me entran ganas de estudiar...
+231|Buenas tardes.
+232|¡Uah...!
+233|Estaba yo empapándome del ambiente cuando Futami-san me habló de repente.
+234|No me había dado cuenta de que se había acercado.
+235|En la biblioteca, guarde silencio, por favor.
+236|Es que me hablaste tan de repente...
+237|...¿La culpa es mía?
+238|No, no es eso, pero...%K Bueno, da igual. Buenas tardes.
+239|Buenas tardes.
+240|No sé por qué, me descoloca.
+241|Solo con saludarnos ya me cuesta lo mío.
+242|¿Eh? Ayer también estabas... ¿no?
+244|¿Estos días te toca turno en la biblioteca?
+246|Qué duro. Y en época de exámenes...
+247|No, no es para tanto.
+248|...¿Qué es esa holgura, como de "no me supone ningún esfuerzo"?%T20
+249|Por lo que contó ayer, casi no ha estudiado, ¿no?
+250|Y hoy, si la dejo, seguro que se va a casa...
+251|Bueno, después de lo de ayer, voy a invitarla.
+252|Ah, ¿estudiamos juntos otra vez?
+253|¿Estudiar... para los exámenes?
+254|Es que no hacer nada hoy ya sería grave, creo yo.
+255|¿Hay alguna razón por la que sea necesario estudiar?
+256|Una razón...%T30 Una razón, dice...
+257|La recuperación es una lata
+258|Razón, ninguna, pero...
+259|Si te toca la recuperación, es una lata.
+260|¿La recuperación?
+261|Sí, por poner un ejemplo.
+262|Razón, ninguna, pero... por ejemplo...
+263|La recuperación...
+264|Eso. Es que es bastante pesada.
+265|...Preferiría evitarla.
+266|Entonces, ¿no será mejor que estudies lo justo para no reprobar?
+268|Y a lo mejor puedo explicarte un poco lo que no entiendas.
+269|...De acuerdo. Entonces, permítame terminar antes el trabajo de la biblioteca. Espere un momento, por favor.
+270|Entendido. Pues voy guardando los asientos de ayer.
+272|Contesta con una palabra y va hacia el mostrador.
+273|Mientras la veía alejarse, yo también fui a ocupar los asientos de ayer.
+274|Unos minutos después, en una situación idéntica a la de ayer, abría el libro de Matemáticas con Futami-san enfrente.
+275|A ver... ¿Integral...?
+276|¿Y esto qué es?
+277|¿Usan de símbolo una cosa que parece una nota musical?
+278|Por eso las matemáticas confunden: por usar símbolos tan raros.
+279|Para empezar, ¿voy a usar alguna vez una fórmula así en la vida real?
+280|Yo, por lo menos, no.
+281|Pero, si no las hago, me toca la recuperación...
+282|Ah... Qué mundo tan contradictorio...
+283|Aunque harto, copio en el cuaderno una de las fórmulas.
+284|Yo estudio así, y en cambio Futami-san lleva un rato trabajando en silencio.
+285|¿No habrá nada que no entienda?
+286|La observo con disimulo.
+287|Lo que tiene abierto es... Literatura Clásica...
+288|A ratos deja de escribir y se queda pensando. ¿Será un poco duro para quien vivió en el extranjero?
+289|Si hasta yo, que nunca he salido de Japón, hay partes que no entiendo...
+290|Además, ¿de qué sirve poder leer una escritura tan antigua?
+291|Diarios, relatos... Creo que esas cosas se entienden mejor leyéndolas en manga.
+292|...¿No estudia?
+293|Quizá porque mi mirada la incomoda, Futami-san levanta la cara y me habla.
+294|Seguro que, de estar solo, lo habría dejado en un momento como este.
+295|Hice bien en invitarla... supongo.
+296|No es eso, pero... ¿La Literatura Clásica te cuesta?
+297|...Sí. Es que nunca había tenido contacto con ella.
+298|Claro, si vivía en el extranjero, no habrá podido aprender mucho de Japón.
+299|Y menos de Literatura Clásica, que es como conocer las raíces de la cultura japonesa.
+300|Meterse de golpe en algo que no se entiende tiene que costar.
+301|Ya veo... Bueno, si hay algo que no entiendas, pregúntame todo lo que quieras.
+303|......Ris, ris......
+305|...Ris... Ris, ris...
+306|Dos lápices que se mueven sin descanso van llenando los espacios en blanco de los cuadernos.
+307|Durante un buen rato no hablamos, y solo pasa el tiempo.
+308|...¿Descansamos un poco?
+309|Pasadas dos horas, se me cortó de pronto la concentración y le hablé.
+311|Ah, perdona. ¿Estabas en medio de un problema?
+312|No, no importa. Pero...
+313|¿Pero...? ¿Qué?
+314|Cosa rara, esta vez era ella quien quería preguntarme algo a mí.
+315|No es sobre los estudios...
+316|Ah, ¿no? Bueno, da igual. ¿Y qué es?
+317|¿Por esta zona... hay samuráis?
+320|Un profundo silencio cae sobre nosotros.
+321|Aquella frase bastaba y sobraba para congelar hasta el aire que nos rodeaba.
+322|¿E-eso%T20 de ahora... será el sentido del humor de Futami-san?
+323|Eran palabras que jamás habría esperado de alguien como ella, y yo mismo estaba un poco desconcertado.
+324|Pero me mira con la cara de siempre, sin inmutarse.
+325|No parece en absoluto que lo haya dicho en broma...
+326|Eeeh... Creo que por aquí no hay.
+327|Sin querer, le contesto como si la pregunta fuera normal.
+328|...Ya veo...
+329|Oye, oye, ¿por qué pones esa cara de pena?
+330|¿No me digas que de verdad creías que había?
+331|...Antes había muchos...
+332|¿Eh...? ¿No es la primera vez que vienes a Japón?
+333|No. Vine una vez, cuando estaba en segundo de primaria...
+334|O sea que tiene recuerdos de una visita anterior.
+335|Entonces, esta es la segunda vez.
+336|Ya veo... Oye, pero cuando íbamos a la primaria tampoco había gente así.
+337|No sé qué clase de recuerdo es, pero parece que arrastra una memoria bastante equivocada.
+338|¿De verdad tiene mi misma edad?
+339|Cuando estuve en Japón, un día de descanso fui a un sitio con mi padre. Allí había muchos.
+341|...¿Y dónde hay un sitio así...?
+342|Pero si estamos en el Japón de hoy en día...
+343|...También había ninjas... y geishas... y hasta señores feudales.
+344|Ninjas...%T30 Geishas...%T30 Señores feudales...%T30 Suena todo muy de otra época.
+345|Y, para empezar, los samuráis...
+346|¡¡Ah!!
+347|Lo que se me ocurrió encajaba sin duda alguna.
+348|Si hasta salen en la tele.
+349|Y como algo tan familiar, en esos programas que les encantan a los mayores...
+350|E-este... ¿Te puedo preguntar una cosa?
+352|Cuando fuiste a ese lugar, ¿no había edificios que nunca habías visto?
+353|...Estaba rodeado de un muro alto, y los otros edificios tenían todos el tejado negro.
+354|¿Y había más gente como tú?
+355|Sí. Aparte de mí, había toda clase de personas.
+356|¿Recuerdas qué tipo de gente era la que más había?
+357|...¿Por qué me pregunta eso?
+358|Al oírlo, pone una cara un poco recelosa.
+359|A lo mejor le sonó a interrogatorio y le cayó mal.
+360|Es que es importante para poder darte una respuesta.
+361|...Diría que había más personas mayores. Quien estaba a mi lado aquella vez era una persona de edad.
+362|Ya veo...
+363|Para conocer la respuesta, Futami-san me habló de entonces, como siguiendo el rastro del pasado.
+364|Y sus palabras confirmaron lo que yo pensaba.
+365|Futami-san, déjame decirte una cosa antes de nada.
+366|¿De qué se trata?
+367|Lo primero es que tienes una imagen bastante equivocada.
+369|Por un instante, su expresión de siempre estuvo a punto de quebrarse, pero finge calma como si nada.
+370|...¿Qué quiere decir?
+371|Lo que tú viste debía de ser...%T30 Mejor dicho, era sin duda un lugar turístico.
+372|Y los samuráis que viste se visten así para divertir a los turistas.
+373|¿Eh...? No lo sabía...
+374|Tenía justo la cara de quien descubre por primera vez que es al revés de lo que siempre había creído.
+375|...Por eso no vi a nadie en kimono en el aeropuerto...
+376|Está desilusionada y, no sé por qué, me lanza una mirada de rencor.
+377|Parece que se dio cuenta de su error.
+378|Aunque... me da la sensación de que el malo acabo siendo yo...
+379|O sea que es eso. ¿Te convencí?
+380|Sí. Ahora Japón me gusta todavía menos.
+381|¿Cómo se llega a esa conclusión?
+382|Me parece que ya habíamos hablado de algo así...
+383|Ahora que lo dices... el otro día también dijiste eso, ¿no?
+385|Ah... Perdona. ¿Me metí donde no me llaman?
+386|...No.
+387|Lo dice, pero por su expresión se nota que mis palabras le afectaron.
+388|Entiendo que algo le habrá pasado, pero no tengo forma de saber qué.
+389|Por más que busqué, no encontré ninguna palabra que decirle.
+390|Quizá sea mejor no tocar el tema...
+391|Eso me vino a la mente.
+392|Supe que lo mejor, por ahora, era dejarla tranquila.
+393|...Y así seguimos estudiando.
+397|...Ya es la hora.
+398|...Ah, es verdad...
+399|La voz de Futami-san me devuelve la conciencia, que estaba a punto de írseme volando.
+400|Cuidado, cuidado... Lo sabía, solo me habría dormido.
+401|¿Por qué no puedo estudiar si no hay alguien conmigo?
+402|Uf...
+403|Me levanto con un suspiro.
+404|Por la ventana se ve el sol, que se está poniendo en el oeste.
+405|Por hoy, lo dejo aquí...
+406|Algo que se puede llamar estudiar, sí que hice; ahora solo falta ver con cuánta suerte relleno las respuestas a la hora de la verdad.
+407|Aún me queda el recurso de pasar la noche en vela, pero, visto lo visto, mejor lo descarto y no me hago ilusiones.
+408|Son cosas mías, y ni yo mismo puedo llevarlas a cabo.
+409|Qué carácter tan misterioso tengo.
+410|Ya está oscuro. ¿Te acompaño a casa?
+411|No, no hace falta.
+412|Contesta al instante, como siempre.
+413|De vez en cuando, podría fingir al menos que se lo piensa.
+414|Cuando lo dice así, ya no hay nada que hacer, así que me rindo sin más.
+415|Ah, bueno. Pues ve con cuidado. La semana que viene, a esforzarnos los dos, ¿eh?
+416|Sí. Bien, que tenga un buen día.
+417|Sí, que tengas un buen día.
+418|Ella va hacia el mostrador y yo salgo de la biblioteca.
+419|Al salir, volteo a mirarla, pero ya está trabajando en algo en el mostrador.
+420|Como siempre, ¿eh...?
+421|Si así es ella normalmente, pensé, con ese carácter lo tiene que pasar mal.
+422|Como era de esperar, en cuanto llegué a casa me olvidé de los exámenes y me puse a ver la tele tan tranquilo.
+423|Cuando terminó la serie que veo todas las semanas, me fui a mi cuarto sin intención de hacer nada.
+424|Le echo un vistazo al maletín, que está sobre el escritorio, pero ni siquiera saco los libros.
+425|Me tumbo en la cama y contemplo el techo.
+426|Y, no sé por qué, me vienen a la mente las palabras de Futami-san: que no le gusta Japón.
+427|Había decidido no darle más vueltas, pero, curiosamente, cada vez me intriga más.
+428|Aunque, por más que lo piense, a mí no se me va a ocurrir la respuesta.
+429|Cuando me di cuenta, me había abandonado al agradable tacto de las sábanas.
+430|Terminó la limpieza del salón, y ya solo quedábamos Otowa-san y yo.
+431|Hoy también le daban unas hojas en la sala de profesores, pero como tenía tiempo de sobra, la esperé tranquilamente.
+432|Quizá porque es sábado y los profesores querían irse pronto a casa, Otowa-san volvió al salón antes de lo que pensaba.
+433|Yo ya lo tenía todo listo y esperaba a que ella guardara las hojas en el maletín...
+434|Por cierto, Mikami-kun, ¿qué se te da bien a ti?
+435|Otowa-san, que ya había cerrado el maletín, me lo pregunta de repente.
+436|Si tengo que elegir... ¿Japonés, quizá?
+437|Ah, ¿sí? Qué casualidad. A mí también.
+438|Pero que a los dos se nos dé bien la misma materia tampoco nos sirve de mucho.
+439|Es verdad. Pero así podemos dedicarles un poco más de tiempo a las que se nos dan mal, ¿no?
+440|Eso también es cierto.
+441|Que a los dos se nos dé bien la misma materia no sirve de nada para estudiar juntos.
+442|Pero, como dice Otowa-san, basta con dedicar ese tiempo a las que se nos dan mal.
+443|¿Y a ti qué se te da mal, Otowa-san?
+444|Matemáticas.
+446|¿Qué pasa?
+447|¿Eso no es lo de siempre?
+448|Es que... hacer cálculos con números es un trabajo muy minucioso, ¿no?
+449|Y a mí ese tipo de trabajo no se me da nada bien.
+450|Ya veo. Creo que la entiendo.
+451|A mí tampoco me gusta mucho eso de calcular para llegar a un resultado.
+452|¿Y a ti qué se te da mal, Mikami-kun?
+453|Pues resulta que lo que peor se me da a mí también son las matemáticas...
+454|¿Eh...?
+455|Jajaja...
+457|Jaja......
+458|Ah...
+459|¿Cómo es que a dos así se nos ocurrió estudiar juntos?
+460|Tal para cual, vaya dos.
+461|B-bueno, dejando eso aparte, ¿dónde estudiamos?
+462|Ah, es verdad. ¿Dónde será mejor...?
+463|¿Qué tal en tu casa?
+464|Lo normal en estos casos es ofrecer la propia, ¿no?
+465|Entonces, ¿vienes a mi casa?
+466|No.
+467|Así de claro lo dice.
+468|Sabía que me diría eso, por eso di el rodeo.
+469|Al final, la respuesta iba a ser la misma.
+470|De momento, vamos a la biblioteca.
+471|Qué remedio. Vamos.
+472|Pues vamos.
+473|Otowa-san se levanta, y yo también tomo el maletín y la sigo.
+474|Un espacio silencioso, que emana como siempre una atmósfera de misterio.
+475|Así es este lugar.
+476|Me gustaría comprobar si de verdad hay alguien que venga asiduamente a un sitio así, pero ahora mejor lo dejo.
+477|Qué silencio hay aquí, como siempre.
+478|Sí, así podremos estudiar a nuestras anchas.
+479|En la biblioteca, guarden silencio, por favor.
+480|Al oír esa voz, nos volvemos hacia el mostrador de préstamos.
+481|Ah...
+482|Ahí estaba Futami-san, que nos miraba con el libro a medio leer delante.
+483|Ah, Futami-san, ¿tú eres encargada de la biblioteca?
+485|No, perdona. Estaremos callados, así que por esta vez discúlpanos, ¿sí?
+486|...De acuerdo.
+487|No sé si lo entendió o no, pero vuelve a su lectura.
+488|Se le ve un poco la cabeza, así que debe de estar leyendo.
+489|Pero... ¿por qué se le balancea la cabeza...?
+490|Al fondo hay mesas, vamos ahí.
+491|S-sí...
+492|Esta vez lo acordamos en voz baja y nos fuimos hacia el fondo sin hacer ruido.
+493|Uuuf... Qué cansancio...
+494|Buen trabajo. Gracias por lo de hoy, ¿eh?
+495|No, no, gracias a ti por enseñarme.
+496|Sí.
+497|Caminábamos juntos por el pasillo, teñido del rojo del atardecer.
+498|Por supuesto, no había nadie por ahí. Estábamos completamente solos.
+499|En el frío pasillo resonaban débilmente solo los pasos de los dos.
+500|Pero qué trabajo tiene también Futami-san, ¿no?
+501|Es verdad.
+502|A ella también le propusimos volver juntos, pero nos dijo que no, que aún le quedaba trabajo.
+503|Para ella será un trabajo que vale la pena.
+504|Y nosotros no podíamos llevárnosla a la fuerza.
+505|En fin, hay que esforzarse en los exámenes a partir de pasado mañana, ¿eh?
+506|Sí, a esforzarnos los dos.
+507|Cuando sacábamos los zapatos de los casilleros y nos hacíamos ese propósito...
+508|¿Mm? ¿Esos de ahí son Mikami y Otowa?
+509|...se oyó una voz que me sonaba de algo.
+510|Esa voz es...
+511|Ah, profesor.
+512|Miré hacia la voz y ahí estaba el profesor, asomado a la puerta de la sala de profesores.
+513|Perdonen, pero ¿alguno de los dos podría echarme una mano?
+514|¿Y ahora con qué sale?
+515|Si de verdad le supiera mal, no nos llamaría.
+516|Uy, uy... Qué mal momento...
+517|Mikami-kun, ¿voy yo?
+518|Otowa-san se ofrece ella misma a ayudar al profesor.
+519|Pero, si una chica se ofrece así, yo no puedo quedarme callado.
+520|No, está bien. Tú vete a casa, Otowa-san. De esto me encargo yo.
+521|Pero...
+522|Como para clavarle la frase antes de que la termine, el profesor añade:
+523|Es más bien un trabajo de fuerza. Preferiría que fuera Mikami...
+524|¿Ves? Él también me prefiere a mí.
+526|¿Se sentirá mal por mí?
+527|Me mira con una expresión poco propia de ella.
+528|Bueno, parece que va a ir para largo. De verdad, puedes irte a casa.
+529|Sí...
+530|Quizá no se queda conforme.
+531|Otowa-san se marcha con aire de haber aceptado a regañadientes.
+532|Tras verla salir, me aguanto las ganas de decir que es una verdadera lata y voy hacia la sala de profesores.
+533|Perdona, Mikami.
+534|Se lo dejo en un ramen.
+535|Tonto, no me negocies con comida.
+536|Está bieeen...
+537|Después, acabé cargando con un trabajo de esos por los que uno de verdad quiere que lo inviten a algo.
+538|...Por si interesa, lo que me dio fue un ramen instantáneo...
+539|¿Habrá surtido efecto estudiar con Otowa-san?
+540|Al llegar a casa y sentarme al escritorio, el estudio avanzaba sobre ruedas.
+541|El único inconveniente era que, después de tanto cargar, no me quedaban fuerzas para nada.
+542|Gracias a eso, cuando me di cuenta, me había quedado dormido sobre el escritorio.

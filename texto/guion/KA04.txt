@@ -1,0 +1,724 @@
+0|En plena clase, desde el asiento de al lado me llegó volando un papelito.
+1|Leo lo que dice y me vuelvo hacia ahí de inmediato.
+2|"¿Y tu respuesta?"
+3|Eso parece querer decirme Kaoru con la mirada...%T30 Muy propio de ella.
+4|En el papelito decía: "¿Y si nos vamos los dos por ahí a pasarla bien?".
+5|O sea, que me estaba invitando a una cita.
+7|Como no sabía qué decir, esta vez me habló Kaoru misma en voz baja.
+8|¿Qué tal hoy mismo, a la salida...?
+9|¿Hoy, a la salida? Vaya, qué repentino.
+10|A ver, ¿qué hago...?
+11|Ir a la cita
+12|No ir a la cita
+13|De acuerdo...
+14|Le hice una seña con los dedos y acepté la invitación.
+15|¡Sí! Entonces, hoy después de clases. Quedamos en eso, ¿eh?
+16|Kaoru me contesta con una sonrisa y vuelve a poner atención en la clase.
+17|¿No será la primera vez que tengo una cita así con Kaoru?
+18|Aunque, la verdad...
+19|Aquella invitación tan repentina me dejó algo intranquilo.
+20|Mmm... Justo hoy había un sitio al que quería ir sí o sí...
+21|Pensando en eso, y aunque me sabía mal, con lo amable que fue al invitarme...
+22|Perdona...
+23|Y junto las manos delante de la cara.
+24|Ya...
+25|Su cara, un poco desilusionada, me dolió; se me clavó en el pecho.
+26|¿Me invitas otro día? Esa vez me aseguro de no tener ningún plan...
+27|Sí...
+28|Kaoru acepta mis palabras, qué remedio, y, suspirando, vuelve a poner atención en la clase.
+29|Definitivamente, me porté mal con Kaoru...
+30|No me esperaba que se fuera a desanimar tanto.
+31|La próxima vez que me invite, tengo que darle una respuesta más animada...
+32|Qué rápido pasa el tiempo: ya estamos otra vez en el descanso del almuerzo.
+33|Últimamente hasta me hago la ilusión de que las horas pasan volando.
+34|A las clases asisto, eso sí.
+35|...Aunque no son pocas las que me duermo.
+36|Pero, a este paso, no voy a aprender nada de nada, que es lo que se supone que debe hacer un estudiante...
+37|¿Qué haces ahí, preocupado y con el puño apretado?
+39|Por cierto, ya almorzas... Claro que no, ¿verdad?
+40|Mira que llevar una vida tan triste todos los días...
+41|Ni que viviera así por gusto.
+42|Para empezar, el origen de todos los males es que trasladaran a mi papá, así que la culpa de todo es suya.
+43|Bueno, ¿y qué se te ofrece de este pobre sin almuerzo?
+44|Ya, ya, no refunfuñes. Que hoy lo preparé todo pensando en ti, Tomoya.
+45|¿Preparaste algo?
+46|Sí, lo compré para eso.
+47|¿Mm?%T30 ¡Oooh!
+48|Kaoru traía dos panes dulces como Dios manda y un cartón de leche.
+49|¡Increíble! Conseguir víveres tan buenos en semejante campo de batalla...
+50|Hasta yo pienso que tuve suerte.
+51|¿Y?%T30 ¿Me los vas a vender?
+52|No.
+53|...¿Eh?
+54|Se me detiene en seco la mano con la que contaba las monedas de la billetera.
+55|Estaba convencido de que los había comprado para mí, pero por lo visto no.
+56|Entonces, ¿para quién...?
+57|Para mí.
+58|A-ah, vaya... Así que era eso...
+59|Sin más remedio, me levanto del asiento.
+60|¿Adónde vas?
+61|¿Cómo que adónde? A la cooperativa, claro.
+62|Entonces... toma.
+63|Rebusca en su maletín y saca algo.
+64|Y lo que saca es...
+65|...¿Un almuerzo casero?
+66|Sí, a ti te doy mi almuerzo, Tomoya.
+67|¿Queeé?
+68|No entiendo absolutamente nada.
+69|No hago más que quedarme ahí, desconcertado.
+70|Que te doy mi almuerzo, Tomoya, para que comamos juntos.
+72|¿Pero qué pretende?
+73|O sea... ¿que puedo comerme tu almuerzo, Kaoru?
+74|Sí.
+75|...¿De verdad?
+76|De verdad.
+77|¡¡Oooooooooh!!
+78|¡¿Eh?!
+79|¡Pero qué amiga más buena tengo! ¡Nunca nadie me había hecho una caridad que me alegrara tanto!
+80|¿A-ah, no...?
+81|Kaoru se aturde, pendiente de si alguien nos mira.
+82|Pero a mí eso me tiene sin cuidado.
+83|¡Aaah, definitivamente, eres la mejor, Kaoru!
+84|G-gracias...
+85|Estoy todavía más exagerado que de costumbre, y Kaoru no sabe muy bien cómo tratarme.
+86|Me siento frente a ella y abro el almuerzo sin perder un segundo.
+87|Del mantelito celeste que la envuelve sale una pequeña fiambrera de dos pisos.
+88|Quito la goma, abro en silencio la tapita y...
+90|¿Qué te pasa?
+91|Nada, es que hacía mucho que no veía una comida así, y se me saltan las lágrimas...
+92|Ya estás otra vez. Qué exagerado...
+93|No, de verdad estoy emocionado.
+94|Últimamente ni probaba almuerzos así, y la alegría se me escapa sola.
+95|Entonces, muchas gracias. ¡A comer!
+97|El primer bocado...
+98|tiene que ser el arroz blanco con carne molida por encima.
+99|Ñam.
+101|......Sí, sí...
+102|La combinación de arroz blanco y carne molida...
+103|Eso es. Este es el sabor que le faltaba a mi almuerzo.
+104|Te lo comiste... ¿verdad?
+105|Yo estoy emocionado desde el primer bocado, y Kaoru me habla como estudiando mi reacción.
+106|¿No será que este almuerzo lo hizo ella?
+107|Sí, un almuerzo casero tiene que ser así.
+108|Pero Kaoru...
+109|Ya. Te lo comiste.
+110|Kaoru me mira comer con una gran sonrisa.
+111|¿Hace falta comprobar una cosa así?
+112|¿Pasa algo si me lo como?
+113|No, naaada...
+114|Solo que, con eso, mañana me tienes que acompañar en el día libre sí o sí.
+115|......¿Qué?
+116|Es que para eso te di el almuerzo. Así que agradécemelo un poco.
+117|¿Agradecérselo...?
+118|¿El almuerzo que me endosó...?
+119|...No me digas%T30... ¿que me compró...?
+120|¿No me digas... que todavía me guardas rencor por lo de ayer?
+121|¡Por supuestooo!
+122|¿Por supuestooo...?
+123|Pero si lo de ayer fue ayer, y hoy...
+124|Ayer es ayer. Hoy es otro día, así que no veo el problema.
+126|Bueno, ¿y mañana qué?
+127|No, no es que tenga ningún plan...
+128|Entonces, decidido. ¿De acuerdo?
+129|Sí.
+130|...Me lleva como quiere...
+131|Yo solo hacía lo que decía Kaoru.
+132|Bueno, ayer le dije que no, así que no pasa nada...
+133|¿Y adónde piensas ir?
+134|A ver... A un sitio oscuro, silencioso y con ambiente romántico.
+135|¿Oscuro... silencioso... y con ambiente romántico...?
+136|¿Pero qué sitio es ese?%T30 Me quedo cavilando.
+141|...Tomoya, estás pensando cosas serias, ¿verdad?
+142|¡¡Glup!!
+143|Kaoru se inclina a mirarme con cara de sospecha.
+144|Sus ojos parecen capaces de ver exactamente lo que pienso.
+145|¡P-por supuesto!
+146|...Al cine, ¿eh?
+147|Kaoru saca dos entradas y me las agita delante de la cara.
+148|...C-claro, me lo imaginaba. Tal como pensaba. Jajajá...
+149|Ah...
+150|Y así, en deuda por el favor de un "almuerzo", me tocó obedecer a Kaoru.
+151|Ese día, después de clases, cruzamos juntos la entrada de la escuela.
+152|Bueno, si me invitaste a salir, será que hay algún sitio al que quieres ir, ¿no?
+153|Lo captas todo, ¿eh? ¡Ese es mi Tomoya!
+154|Por más que me halagues, no vas a sacar nada.
+155|¿Ah, no? Con la ilusión que tenía...
+156|No lo dice nada desilusionada, y sigue sonriendo...
+157|¿Y adónde piensas llevarme?
+158|Pues...
+159|¡Yujuuu! ¿Ustedes dos también se van a casa?
+160|Era doña Despreocupada, siempre derrochando energías para nada.
+161|¡Yo no soy doña Despreocupada!
+162|¡Eh, eh! No me leas los pensamientos sin permiso.
+163|¡Retíralooo!
+164|¡Jooo, Tomo-chan, qué malo eres!
+165|Ya, ya, tranquilos los dos...
+166|Kaoru pone paz entre nosotros.
+167|Parece la hermana mayor del vecindario.
+168|¡Otowa-san no es ninguna hermana mayor!
+169|¡¡Que no me leas los pensamientos a cada rato sin permiso!!
+170|Uuuh...
+171|Hay que ver... Qué tipa.
+172|¿No será que hasta ahora ha sabido siempre lo que pienso?
+173|De ser así, tendré que andar con cuidado...
+174|¿Ya te vas a casa, Imasaka-san?
+175|¡Sí! ¿Tú también, Otowa-san?
+176|Eh... Yo...
+177|Me mira de reojo y se le traban las palabras.
+178|Parece que le cuesta decírselo a Yue y me pide ayuda.
+179|¿Y a mí no me preguntas?
+180|Tú total te vas derechito a casa, ¿no, Tomo-chan? Para qué voy a preguntar.
+181|Mmm, eso no es verdad.
+182|Entonces, ¿vas a alguna parte?
+183|Ir los tres a alguna parte
+184|Volver a casa
+185|Salir con Kaoru
+186|...Si se lo digo a Yue, echaría a perder lo que quería Kaoru.
+187|Para que no pase, mejor invento algo...
+188|Con lo amables que fuimos al esperarte aquí los dos, para invitarte a salir, ¿y me vienes con esa actitud?
+189|¡¿Eeeh?! ¿Era eso?
+190|¿Verdad?
+191|Le paso la palabra a Kaoru para que me siga la corriente.
+192|S... sí...
+193|¡Ah, bueeeno! En ese caso, ¡yo estoy lista!
+194|Pero qué fácil eres...
+195|Jejeee...
+196|Mientras Yue se alegra, le hablo a Kaoru al oído.
+197|...Tranquila. La dejamos jugar un rato y después la mandamos a casa...
+198|...Sí, en ese caso...
+199|Kaoru también se conforma con mi idea.
+200|Lo siento por Yue, pero mejor tomarse su aparición como una catástrofe natural, simple mala suerte.
+201|¡Tomo-chan, Otowa-san, vamos ya!
+202|Con Yue corriendo a pasitos por delante, nos fuimos de ahí.
+203|¡Uaaah! ¡Definitivamente, qué bueno es que por aquí haya tanta animación!
+204|Yue es la única que va dando brincos.
+205|Y detrás de ella vamos yo y...
+206|Uf... De verdad, cuánta energía tiene...
+207|...Kaoru, a la que ya le empieza a costar seguirle el ritmo a Yue.
+208|Oigan, ¿adónde van ahora?
+209|Mmm... A ver, ¿qué hacemos...?
+210|Miro a Kaoru, y ella me devuelve una mirada como diciendo que lo deja en mis manos.
+211|Karaoke... videojuegos... Bueno, algo así, supongo.
+212|¡Entonces, vamos a los videojuegos!
+213|¿Kaoru?
+214|Sin objeciones.
+215|Bueno, pues decidido...
+216|No solo aquí, pero en estos sitios se junta gente de todo tipo.
+217|Ya que llegamos hasta aquí... Pero, a esta hora, adentro debe de estar llenísimo.
+218|Con solo pensarlo, se me van bastante las ganas de entrar.
+219|¡Pues ahora van a ver de qué soy capaz!
+220|Sí, sí, muéstranos, muéstranos.
+221|¡Ooooye! ¿Qué actitud es esa?
+222|Ninguna.%T30 Tú diviértete a tu aire, como quieras.
+223|¡Qué maaalo! ¿Así me hablas?
+224|Lo siento, pero yo soy así.
+225|Ya, ya, de momento vamos a entrar.
+226|¡Sí, vamos!
+227|Vamos...
+228|Mmm... Kaoru se está convirtiendo del todo en la "hermana mayor" que pone paz entre Yue y yo.
+229|Como hablando con Yue siempre hay cosas en las que no quiero ceder, a lo mejor me apoyo en ella sin darme cuenta.
+230|...Tendré que cuidarme un poco.
+231|Ah...
+232|Al final, meternos en los videojuegos fue nuestra perdición: estuvimos jugando los tres hasta que oscureció.
+233|Volví a casa y, cuando por fin pude respirar, me llamó Kaoru, tal como esperaba.
+234|Perdona por lo de hoy.
+235|No, yo también me olvidé de la hora y me quedé jugando. No pasa nada.
+236|Para que no se repita algo así, la próxima vez, en cuanto huela un problema, salimos corriendo.
+237|¡Jajajá! Eso me gusta.
+238|Qué bien, parece que se animó un poco.
+239|La voz que me llega por el auricular suena a la Kaoru de siempre.
+240|Bueno, al final, ¿adónde querías ir conmigo?
+241|...Sí, en realidad...
+242|Justo cuando Kaoru empezaba a hablar, entró de repente una llamada en espera.
+243|Ah... Perdona, me entra una llamada. ¿Me esperas un momento?
+244|Ah, sí...
+245|Hay que ver, ¿quién llamará en un momento así?
+246|Un poco molesto por lo inoportuno que era, aprieto el botón y paso a la otra llamada.
+247|¿Diga? Casa de los Mikami.
+248|Ah, ¿Tomoya? Soy yo.
+249|¿Qué quieres? Estoy hablando por teléfono.
+250|Ah, perdona. Pero lo mío también es urgente.
+251|¿Urgente?
+252|Sí, es algo importantísimo para mí.
+253|Seguro que es una tontería, pero...
+254|...Bueno, al menos te escucho. Dime.
+255|Grábame el programa especial de esta noche.
+257|Sin darme cuenta, me aparto el auricular del oído.
+258|Cuando ya iba a apretar el botón, Shin soltó un alarido.
+259|¡Espera! ¡No cortes!
+260|¿Cómo lo supo, si no me ve...?
+261|...A ver, ¿qué tienes que alegar?
+262|En mi casa, mi papá tiene tomada la tele, así que no hay nada que hacer.
+263|Y claro que no te lo pido gratis. Ya tengo pensado cómo agradecértelo.
+264|Mmm...%T30 O sea, el "hoy por ti, mañana por mí" que está de moda...
+265|¿Oh? ¿Ahora está de moda eso?
+266|No, nada, cosas mías. ¿Y entonces?
+267|Mira, tengo aquí dos entradas para una película recién estrenada. Te hago entrega de ellas.
+268|¿Entradas para el cine?
+269|Sí, la chica con la que iba a ir no puede. Para mí ya no son más que un estorbo.
+270|¿La chica...? ¿La señorita del Rinjo de la otra vez?
+271|No, esta es una chica del Omine.
+272|Por lo visto, ahora anda detrás de una chica del Omine (el instituto adjunto a la Universidad Omine).
+273|El Omine es, junto con el Rinjo, una escuela femenina de nivel bastante alto.
+274|Quién diría que en una escuela así hay una chica con la excéntrica idea de salir con Shin...
+275|Está bien. Yo te lo grabo.
+276|¡¿De verdad?! ¡Aaah, para eso están los amigos!
+277|...Tú me lo pides siempre todo a mí.
+278|Jajajá, es que confío muchísimo en ti.
+279|Sí, claro.
+280|Adiós, socio. Hasta mañana.
+282|Volví a apretar el botón y regresé con Kaoru.
+283|Ah, perdona la espera.
+284|Sí. ¿Quién era?
+285|Shin, para pedirme que le grabe un programa especial.
+286|Vaya, tú tampoco lo tienes fácil, Tomoya.
+287|Y que lo digas.%T30 Ah...%T30 Bueno, siguiendo con lo de antes...
+288|Ah, sí...
+289|La verdad es que quería ir al cine contigo, Tomoya. Te invité con esa intención, pero...
+290|¿Al cine?
+291|Sí. Es una película que están dando ahora y me gustaría verla...
+292|El cine... El cine...
+293|Me parece que en la charla con Shin también salió algo de eso...
+294|¿Así que te gusta ver películas, Kaoru?
+295|Pues sí. Veo tantas que, cuando me preguntan por mis aficiones, puedo decir bien orgullosa: "el cine".
+296|Vaya...
+297|¿Por qué lo dices tan admirado?
+298|Nada, me parece que acabo de ver una faceta tuya que no me esperaba...
+299|Ah, ¿con esas me sales?
+300|No, perdona. Al revés, me parece que eso también está bien.
+301|¿Eh...? ¿Tú crees...?
+302|Sí. Me sorprendió que tuvieras esa afición, pero creo que también te va.
+303|...G-gracias...
+304|Su voz, como avergonzada, me llega al oído y me hace cosquillas.
+305|Así que una película... ¡¿Eh, espera?!
+306|¡Claro! Si lo acabo de hablar con Shin por teléfono.
+307|Que si unas entradas para una película recién estrenada...
+308|A lo mejor podemos ir a verla dentro de poco.
+309|¿Eh?
+310|Esa película.
+311|¿Sí?
+312|Sí, si todo sale según lo previsto...
+313|¿Según lo previsto?
+314|Repaso lo que acordé con Shin y pongo cara de satisfacción.
+315|Si todo sale según lo previsto, seguro que podremos ir a verla.
+316|A esas alturas, no veía cómo podría fallar yo.
+317|Falta que Shin cumpla su palabra...
+318|Eso era lo único que me dejaba intranquilo.
+319|Al volver al salón, en pleno bullicio del almuerzo, encontré a alguien esperándome en mi pupitre.
+320|Eh, por fin vuelves.
+321|¿Qué? Si vienes a gorronearme el almuerzo, ni lo sueñes.
+322|¿Quién iba a querer quitarte esa miseria de almuerzo?
+323|Perdona por la miseria.
+324|Bueno, ¿qué quieres?
+325|¿Cómo que qué quiero? ¿Y el programa que te pedí ayer?
+326|¿Mm?%T30 Ah, eso...
+327|Rebusco en el maletín.
+328|Saco una cinta de video y se la lanzo a Shin.
+329|Una hora y media, en calidad estándar. ¿Alguna queja?
+330|Ese es mi amigo del alma. ¡Ninguna!
+331|Pero mira que pedirme una película de acción... Eso no es muy tuyo.
+332|Lo que me pidió que le grabara era una película extranjera de acción, de hace tres años.
+333|¿No lo sabías? A mí me gustan bastante estas películas.
+334|¿Oh? Es la primera noticia que tengo.
+335|Shin cambia de gustos a cada rato, así que esto también suena de lo más sospechoso.
+336|Bueno, qué bien que pudiste contemplar una faceta mía inesperada, ¿no?
+337|Qué va, qué va...
+338|En todo caso, ya que cumpliste con la grabación, te tengo que dar esto sin rechistar.
+339|Dicho eso, me entregó las dos entradas de cine de las que me habló anoche por teléfono.
+340|Una película de moda, que están dando ahora mismo.
+341|Es esta...
+342|¿Mm? ¿Tienes alguna queja?
+343|No, qué queja voy a tener.
+344|Bueno, invita a alguien y vayan.
+345|Sí, ya tengo reservado con quién. Iré con esa chica.
+346|¡Oooh! ¿Por fin tú también tienes una chica así?
+347|¿Qué? ¿Tanto te sorprende?
+348|No, no. Si tú también tienes una chica así, Tomoya, se acerca el día en que yo pueda ser de utilidad.
+349|¿De qué utilidad serás tú...?
+350|¿De verdad va a llegar ese día?
+351|¡Claro que va a llegar! Yo tengo fe.
+352|Bueno, da igual. En fin, acepto estas entradas con mucho gusto.
+353|Sí, aprovéchalas bien.
+354|Como si hubiera encontrado una nueva meta en la vida, Shin sale del salón lleno de bríos.
+355|Si esa meta soy yo, preferiría que me la perdonara.
+356|Y Kaoru, que seguramente nos estuvo oyendo todo el rato...
+357|...ya estaba a mi lado, sonriendo.
+358|Así que era eso.
+359|Era eso.%T30 Bueno, ¿vamos mañana, que no hay clases?
+360|¡Sí!
+361|Por esta vez, habrá que darle las gracias a Shin.
+362|...Qué lío.
+363|Como amigo de la infancia, sé muy bien que Yue no es de las que se conforman con cualquier cuento.
+364|Entonces, ¿qué hago...? Pues no queda otra que despistarla para que se retire de la escena.
+365|No, al final no voy a ninguna parte.
+366|¿Veees? Al final sí que te vas derechito a casa, Tomo-chan.
+367|Ugh... Aquí hay que aguantar.
+368|Si no aguanto ahora, la invitación de Kaoru no habrá servido de nada...
+369|Sí, tienes razón, me voy derechito a casa. Para qué ibas a preguntar.
+370|Es que como lo dijiste con tanto misterio, Tomo-chan, pensé que ibas a alguna parte.
+371|Ya me lo temía.
+372|Bueno, yo me voy a casa con Kaoru...
+373|¿Por qué? ¡Vámonos todos juntos!
+375|Me quedo petrificado, con la sonrisa puesta.
+376|...No, eso no puede ser.
+377|¿Por qué? Se van a casa, ¿no?
+378|No, si a casa sí que nos vamos, pero...
+379|¡Pues entonces, vámonos!
+380|Mmm... ¿Qué hago?
+381|Al verme en apuros, esta vez es Kaoru la que me tiende la mano.
+382|¿Por qué no? Vámonos los tres, con Imasaka-san.
+383|...¿Eh...?
+384|¡Así se habla, Otowa-san! ¿Verdad que sí? ¡Vámonos todos juntitos!
+385|...¿Qué te pasó, así de repente...?
+386|...Es que así no vamos a ninguna parte, ¿no...?
+387|Es verdad...
+388|Pero, si fue ella quien me invitó, tampoco hacía falta suspenderlo, ¿no?
+389|Entonces, ¿te parece bien que hoy nos vayamos a casa sin más?
+390|...No queda más remedio...
+391|No queda más remedio...%T30 ¿eh?
+392|...Entonces, lo dejamos para otra ocasión...
+393|...Sí...
+394|¡Otowa-san, Tomo-chan, vámonos yaaa!
+395|Yue, que ya se nos adelantó por su cuenta, nos llama al vernos parados.
+396|Qué remedio.%T30 ¿Vamos?
+398|Echamos a andar sin prisa por el camino, todavía a plena luz de la tarde.
+399|Aquella noche...
+400|llamé a Kaoru por teléfono.
+401|¿Por qué te invité hoy?
+402|Sí. Es verdad que fue mala suerte que Yue estuviera ahí, pero ¿tenía que ser hoy sí o sí?
+403|¿Y para qué quieres saberlo?
+404|Es que me pareció que te daba pena, y, claro, yo también me quedé pensando.
+405|Mmm...
+406|Bueno, ¿adónde querías ir?
+407|No, nada... Solo pensaba ir al cine, eso es todo.
+408|¿Al cine?
+409|Sí. Hoy era la última función, y pensé que a lo mejor querías venir.
+410|Así que era eso...
+411|A estas horas ya terminó...
+412|Por eso no quedaba más remedio...
+413|Sí...
+414|Entiendo. Solo quería saber eso.
+415|Perdona que no pudiéramos ir.
+416|Sí. Bueno, buenas noches.
+417|Buenas noches.
+418|Colgué el teléfono y me eché en la cama.
+419|Aaah...
+420|Después de un hondo suspiro, me arrepentí muchísimo.
+421|Definitivamente, la decisión que tomé en aquel momento era un error.
+422|Por mi culpa, Kaoru se quedó sin ver la película que quería.
+423|Por eso, en aquel momento... Kaoru tenía aquella cara tan triste...
+424|Se me enreda un arrepentimiento que no tiene arreglo, y me cubre una rabia que no tiene adónde ir.
+425|Empezaba a hartarme de mí mismo.
+426|(Al final, yo...)
+428|......Ayaka...
+429|De pronto, me había acordado de cierta amiga de la infancia.
+430|...Sí. Porque todavía no me he desprendido de lo que viví con Ayaka...
+431|Porque todavía no había sabido mirar a Kaoru como es debido...
+432|Creía haber olvidado todos los recuerdos de Ayaka.
+433|Sí...%T30 "creía", porque no los había olvidado.
+434|No era más que eso...
+435|...O sea%T30... que era eso...
+439|Aquí mejor le digo la verdad.
+440|Ahora voy a salir con Kaoru.
+441|¿Tú y Otowa-san solos, Tomo-chan?
+442|Sí.
+443|Entonces, yo también...
+444|Te aviso que...
+445|Sé lo que quiere decir Yue.
+446|Pero, si no hablo claro, le haría un feo a Kaoru.
+447|Ya quedamos en ir los dos solos, así que esta vez te pido que no vengas.
+448|¿Eh...?
+449|Al oírlo, Yue se queda inmóvil, con la sonrisa puesta.
+450|Lo siento, pero así están las cosas.
+451|Nooo...
+452|Perdona, Imasaka-san. Es que hoy quedé con Tomoya.
+453|Mañana te lo devuelvo, así que ¿me lo prestas por hoy?
+454|¡Eh, eh, que no soy ninguna cosa!
+455|Sí... Está bien...
+456|Bueno, hoy me voy sola.
+457|Perdona, ¿eh?
+458|Que te vaya bien.
+459|Adiós, Otowa-san.
+461|Nos despedimos, y Yue echa a correr hacia la estación, dejándonos atrás.
+462|Iba bastante enfurruñada, y para que yo la viera.
+463|Creo que conozco un poco a Yue...
+464|Si no la corto un poco, así, tampoco es de las que entienden.
+465|En fin, esta vez, gracias a Kaoru, la cosa terminó en paz, así que bueno.
+466|Tomoya, vamos.
+468|Después de despedirnos de Yue, tomamos un par de trenes hasta una zona animada.
+469|Aquí es adonde quería venir hoy contigo, Tomoya.
+470|Pero esto...%T30 es el cine, ¿no?
+471|Lo que tenemos delante es el único cine del centro.
+472|¿Quieres ver una película?
+473|¡Bingo! La verdad es que esa era la idea.
+474|Pero ¿a qué vendrá lo de la película, así de repente...?
+475|¿Serán cosas mías, o no hacía falta que fuera justo hoy?
+476|Es que, al ser un día de semana, no viene mucha gente, ¿no?
+477|Es muchísimo mejor que venir un día libre, con todo lleno, ¿no crees?
+478|Es verdad, pero...
+479|Esta película, los días libres, se llena una barbaridad.
+480|Si no aprovecho una ocasión como esta, no hay manera de verla con calma.
+481|(...¿Tantas ganas tiene de ver esa película...?)
+483|¿Qué?
+484|Ya entendí por qué vinimos hoy, pero ¿por qué conmigo?
+485|Somos amigos, ¿no?
+486|¿Eh?
+487|Tú eres mi amigo, ¿no, Tomoya? Y el mejor de todos.
+488|Es verdad, pero...
+489|Entonces, problema resuelto. ¡Vamos ya!
+490|...Amigos, ¿eh...?
+491|¡Tomoyaaa, ven ya!
+492|Ya, ya...
+493|...¿Mm?
+494|De pronto me pareció que alguien me observaba...%T30 Sentí una mirada encima.
+495|Me doy la vuelta y miro alrededor, pero no veo a nadie sospechoso.
+496|...¿Serían imaginaciones mías...?
+498|Mm... Perdona, ya voy.
+499|Está bastante vacío.
+500|Es verdad. Definitivamente, acertamos viniendo hoy.
+501|Bueno, ¿y cómo se llama la película que vamos a ver?
+502|Toma, el folleto.
+503|Me lo da con tanta soltura que parece que me tuviera estudiado.
+504|Qué buena eres.
+505|¿En qué?
+506|No, en nada.
+507|Bueno, vamos a informarnos un poco sobre la película.
+508|Abro el folleto...%T30 y paso una página.
+509|Y entonces...
+510|...se apagan de golpe todas las luces de la sala.
+511|Esto es demasiada casualidad.
+513|Bueno, renuncio al folleto. Mejor no me muevo hasta que los ojos se me acostumbren a la oscuridad.
+514|Me quedo quieto un momento, y poco a poco empiezo a ver algo.
+515|Parece que ya va a empezar. Sentémonos por aquí, donde sea.
+516|Kaoru, que está cerca de mí, me habla en voz baja.
+517|Más que cerca, la tengo pegada al lado.
+518|Por mí, bien, pero no veo casi nada...
+519|Mira, por aquí.
+520|Unos dedos finos me agarran del brazo y tiran de él.
+521|Me sujeta la muñeca con suavidad, y avanzo por donde me lleva.
+522|Por aquí está bien, ¿no?
+523|Se detiene a los pocos pasos.
+524|Mientras podamos sentarnos, por mí, donde sea.
+526|Por cierto...
+528|¿Hasta dónde piensas llevarme?
+529|¿Eh...?
+530|Recién entonces se da cuenta de que no me había soltado la muñeca, y aparta la mano de golpe.
+531|Jajajá... Hasta cuándo te iba a tener agarrado, ¿no?
+532|No pasa nada...
+533|(...Por mí, podíamos seguir así...)
+534|Eso era lo que pensaba de verdad.
+535|Pero algo dentro de mí, terco, me impedía decirlo...
+537|¿Empieza ya?
+538|A-ah, sí.
+539|Kaoru se mete hacia el fondo de la fila.
+540|Yo la sigo y me siento a su lado.
+541|No es que sobre el sitio, pero tampoco es estrecho.
+542|Al rato se abrió el telón y detrás apareció la gran pantalla blanca.
+543|Bien hundidos en las butacas, vimos cómo empezaba la película.
+544|.........................
+545|Era una cinta de acción psicológica que, mostrando lo extraordinario en medio de lo cotidiano, retrataba con maestría la mente del protagonista.
+546|La realidad se le va transformando de una manera borrosa.
+547|Él siente con toda certeza que algo ha cambiado, pero los que lo rodean no lo reconocen.
+548|Poco a poco se va alejando de los demás.
+549|Y eso, para él, es una soledad que no le deja esperar nada.
+550|La realidad y el pasado.
+551|Una vida de angustia, atrapada entre ambos.
+552|Comprende que en la realidad no existe el mundo que desea, y piensa que quizá esté en el pasado...
+553|Pero, al final, tampoco en el pasado existe ese mundo, y el protagonista, sin un lugar propio, se ve acorralado.
+554|Y resulta que las fantasías que imagina, a su pesar, eran justamente la realidad que todos reconocían...
+555|...Es una trama complicadísima, que ni siquiera te deja pensar qué es lo correcto.
+556|Sin querer, me había puesto en el lugar del protagonista y pensaba igual que él.
+557|Igual que él...%T30 Sí, igual...
+558|El mundo que buscó en el pasado...
+559|El mundo que imagina a su pesar...
+560|...La realidad y el pasado...%T30 Una vida de angustia, atrapada entre ambos...
+562|...Me invade una sensación extraña.
+563|Como si se pareciera a algo que siento muy cerca de mí.
+564|No sabría decir qué.
+565|No sabría, pero...%T30 hay algo que me llama la atención.
+566|Es una especie de ilusión, que me hace pensar que a mí también podría pasarme algo así.
+567|¿Y por qué será...?
+569|Mientras le daba vueltas a eso, la película llegaba a su fin...
+570|...Se acabó...
+571|Los créditos finales van pasando en silencio.
+572|Actores... Iluminación... Maquillaje... Cámara...
+573|Una tras otra, desfilan las toscas letras blancas.
+574|Durante un rato, seguí con la vista aquellas letras mecánicas, sin dejar de pensar.
+575|...En eso que me había llamado la atención de la película.
+576|¿Qué sería...?
+577|Ni ahora, que ya la vi entera, sé qué era.
+578|Pero es cierto que, dentro de mí, algo distinto a lo de siempre empieza a subirme por el pecho.
+582|...Exteriores... Patrocinio... Dirección artística...
+583|Como empezaba a cansarme de aquel oleaje de letras, me dispuse a levantarme del asiento.
+584|Kaoru, ¿vam...?
+585|Me vuelvo hacia ella con toda naturalidad.
+586|Pero parecía que mis palabras no llegaban a sus oídos.
+587|Guion... Realización... Ayudante de dirección... Dirección...
+588|Cuando ya terminaban los créditos, Kaoru miraba la pantalla con una expresión de puro asombro.
+589|Turbada por algo...%T30 Sin poder creer algo...
+590|Como si estuviera viendo algo increíble...
+591|Esa era exactamente su expresión.
+592|Ante aquella cara no pude decir nada; no me quedó más que observarla.
+593|...Los créditos terminan.
+594|Y aun así, Kaoru sigue sumida en el asombro.
+595|...No puede ser...
+596|Se le escapa, apenas en un hilo de voz.
+597|Entre la gente que hizo la película y que salía en la pantalla...%T30 había alguien...
+598|Estaba claro que Kaoru había reaccionado al nombre de alguien.
+599|¿Habrá salido el nombre de algún conocido?
+600|Pero, por la forma en que se asombró, parecía que ni siquiera supiera de su existencia.
+601|Como si acabara de enterarse de algo que no sabía...
+602|Así se la veía.
+604|El timbre que anuncia el final resuena en la sala.
+605|Pero todo ese rato, sin duda, no fue un tiempo de los dos.
+606|Como si la película, un tercero, se hubiera metido entre nosotros y se hubiera llevado todo el interés de Kaoru...
+607|Esa sensación me daba vueltas y vueltas por dentro.
+608|Nunca la había visto así, y yo no era capaz de decirle nada.
+609|Volvíamos del cine.
+610|Para que no se nos hiciera tarde, íbamos camino a casa sin entretenernos.
+611|Pero, desde que salimos del cine, Kaoru está rara.
+612|El motivo lo sé.
+613|Lo sé, pero no me sentía capaz de preguntárselo.
+614|Después de verle esa cara...
+615|Ah...
+616|¿Estás cansado?
+617|No, no es eso.
+618|No es eso, pero...
+619|Cómo voy a preguntarle%T30 "¿qué te pasó...?".
+620|Gracias por lo de hoy.
+621|¿Eh?
+622|Mientras yo cavilaba, Kaoru me dio las gracias en voz baja.
+623|Te llevé ahí tan de repente, que pensé que a lo mejor te molestaba...
+624|No, hacía mucho que no veía una película, así que no me aburrí para nada.
+625|Ah, qué bien.
+626|Al decirlo, a Kaoru se le ilumina apenas la cara.
+627|Como la idea fue suya, quizá se sentía un poco responsable.
+628|Hasta me pareció ver en su expresión cierto alivio.
+629|Como te llevé tan de repente, me quedé pensando qué te habría parecido, Tomoya.
+630|(Y yo pensando en lo que te pasa a ti...)
+631|¿Así que te gusta ver películas, Kaoru?
+632|Sí, bastante.
+633|Ahora que lo pienso, ¿cómo sabías dónde estaba el cine?
+634|Bueno, es que fue lo primero que busqué cuando llegué a esta ciudad.
+635|Vaya...
+636|O sea, que para Kaoru el "cine" es algo así de especial.
+637|Oye, si te vuelvo a invitar así, ¿me acompañarás?
+638|Al oírla, vuelvo a recordar la escena de antes.
+639|Kaoru, mirando los créditos, muda de asombro.
+640|No me gusta verla así.
+641|A lo mejor solo fue por esa película.
+642|Precisamente por ser esa película, Kaoru reaccionó de aquella manera...
+643|De momento, eso quería creer.
+644|Pero ahora...
+645|Sí, con mucho gusto.
+646|Por más vueltas que le diera, al final no podía decir otra cosa.
+647|Gracias.
+648|Quizá aquella sonrisa que me dedicó, en realidad, me engañó.
+649|Porque a lo mejor el cambio de Kaoru no se debía solo a aquella película...
+650|En los días libres, cómo se nota: no hay comparación con la gente de los días de semana.
+651|Por fin salí a un sitio más despejado, pero parece que desde la estación viene otra oleada.
+652|Ojalá Kaoru llegue pronto...
+653|Perdona la espera.
+654|Por fin llegas.
+655|¿No me digas que te hice esperar?
+656|No, llegué hace un momento.
+657|Entonces, no estabas esperando.
+658|Yo no dije que estuviera esperando.
+659|Ah...
+661|Vamos ya al cine...
+662|¿Mm? Ah, sí...
+663|Animado por Kaoru, nos fuimos los dos derecho al cine.
+664|Ahora que lo pienso, es la primera vez que salgo así contigo, ¿no, Kaoru?
+665|¿Tú crees?
+666|Bien pensado, hace apenas un mes que Kaoru llegó a la escuela.
+667|Normalmente, que ya salgamos juntos así sería bastante raro.
+668|Pero, hablando con ella, me hago la ilusión de que es una compañera de clase de toda la vida.
+669|¿Será por ser ella?
+670|Más que una ilusión, no podía evitar pensar que era como un sueño con visos de realidad.
+671|Entonces, hoy es nuestra primera vez. ¡Un día para recordar!
+672|¿Tanto como para recordar?
+673|¡Para recordar, dije!
+674|Kaoru echa a correr hacia el cine.
+675|...Vamos...
+676|Cruzamos el vestíbulo y empujamos una de las gruesas puertas de la sala.
+677|Oh, no hay tanta gente.
+678|¡Qué bieeen! Como todavía no es mediodía, me esperaba lo peor.
+679|Bueno, en todo caso, así la vemos con calma.
+681|Nos aseguramos dos asientos juntos y, picando unas palomitas, que son la tradición del cine (¿?), esperamos a que empezara.
+682|Uaaah...
+683|Ya van a ser cuarenta minutos desde que empezó la película.
+684|¿Cuántos bostezos llevo?
+685|Ya no logro contenerlos, así que me tapo la boca con la mano y salgo del paso como puedo.
+686|Lo que se ve en la pantalla es una historia de amor de lo más común.
+687|Dos enamorados que viven lejos el uno del otro se buscan sin parar, pero nunca se encuentran.
+688|Y, cuando la situación ya es desesperada, llega el final feliz de siempre.
+689|...Ya había llegado a un punto en que lo adivinaba todo.
+690|¿Cómo es que se me hace tan fácil adivinar lo que va a pasar?
+691|Seguramente, por los mangas para chicas que leo.
+692|Las historias de amor "imprevisibles" me interesan, pero las que "se ven venir" no me gustan nada.
+693|El manga que leo me atrapa justamente por eso: porque es "imprevisible".
+694|Lo siento por Kaoru, pero me aburro muchísimo con las películas de amor de este tipo.
+695|Aguantando un bostezo, miro de reojo a mi lado: Kaoru no aparta la vista de la pantalla.
+696|De perfil, se la veía como una chica a la que de verdad le encanta el cine.
+697|(No quiero molestarla...)
+698|Iba a levantarme para ir al baño, a ver si se me quitaba el sueño...
+699|(...¿Mm?)
+700|De pronto, algo se posa en mi mano izquierda.
+701|Miro a ver qué es, y veo que Kaoru ha puesto su mano sobre la mía.
+702|¿La habrá puesto a propósito, o para impedir que me fuera?
+703|Sea lo que sea, así no puedo levantarme y salir.
+704|Kaoru, ¿me permites un momento?
+705|La llamo en voz baja para que aparte la mano.
+706|Pero, no sé si porque me oyó o no, no aparta la vista de la pantalla.
+707|...¿Es solo que la emociona la película?
+708|O bien...
+710|No, seguro que es eso.
+711|Pero, entonces...
+712|¿por qué tiene en los ojos lo mismo que tenía yo antes...?
+714|Vuelvo a sentarme bien.
+715|Ya no pienso moverme de aquí hasta el final.
+716|Si me agarra la mano porque necesita aferrarse a algo, quiero estar ahí para ella.
+717|Al final, mi voz no le llegó a Kaoru hasta que la película acabó exactamente como yo pensaba.
+718|Ugh... Qué luz...
+719|Al salir de la penumbra del cine, una claridad como de otro mundo me nubla la vista.
+720|Aprieto los ojos y levanto la mano, como rechazando el sol.
+721|Qué linda película, ¿no?
+722|Sí. Bueno, no estuvo mal.
+723|Las películas extranjeras, ¿cómo decirlo...?, siempre te llegan aquí adentro.
+724|Es verdad que la última escena tenía mucho ambiente.
+725|Con ese final ya se me saltaban las lágrimas...
+726|Y no me soltaste la mano en todo el rato.
+727|¿Eh?
+728|¿No te acuerdas? No me la soltabas por nada.
+729|¿De verdad?
+730|¿Se hace la tonta o de verdad no se acuerda?
+731|Sea como sea, lo dice como si acabara de enterarse.
+732|Yo creía que me la agarrabas a propósito...
+733|A lo mejor.
+734|¿Eh?
+735|Esa respuesta tan tranquila no me la esperaba.
+736|A lo mejor, sin darme cuenta, tenía ganas de agarrarte la mano, Tomoya.
+738|¿Y qué harías, si fuera eso?
+739|¿Cómo que qué haría...?
+740|No harías nada, ¿verdad?
+742|A mí, que lo veo desde afuera, me pareces una "buena persona", Tomoya.
+743|Precisamente por ser tú, te lo digo así, claramente.
+744|Pero...
+745|Aunque me diga eso, así de repente, es imposible que yo lo sienta así.
+746|...Yo no soy eso.
+747|¿Tú crees?
+748|Es que Kaoru no lo sabe.
+749|No sabe lo que hice en el pasado.
+750|Que cargo con una culpa que no se borra, por más perdón que pida.
+751|Oye, ¿por qué no comemos algo?
+752|...Está bien.
+753|No nos vamos a quedar aquí de pie, hablando, para siempre.
+754|Como justo nos empezaba a dar hambre, decidimos buscar algún sitio para comer por ahí.
+755|Pero yo...
+756|...yo tengo que decirle algo a Kaoru.
+757|Lo que pasó con mi amiga de la infancia...
+758|Lo que de verdad tengo que decirle. No le he dicho nada todavía.
+759|...Todavía no me he desprendido de lo que viví con Ayaka.
+760|El pasado...%T30 Creía haberlo olvidado todo.
+761|Pero la verdad es que no he conseguido olvidarlo.
+762|Sí...%T30 no lo conseguí...

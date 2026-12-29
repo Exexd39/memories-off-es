@@ -1,0 +1,512 @@
+0|Ah... Total, ir a la escuela tampoco me sirve de nada...
+1|...Ir a la escuela es mi obligación como estudiante, así que puedo aguantarlo.
+2|...Aunque la preparatoria no es obligatoria, así que tampoco pasaría nada si no fuera.
+4|¡...chan! ¡Tomo-chan!
+5|...¿Quién me llama...?
+6|Bueno, que yo sepa, solo hay una persona que me llame en un momento así.
+7|Ignorarla a propósito
+8|Contestarle como es debido
+9|Pero decidí ignorar esa voz a propósito.
+10|Me parece que hace poco también la ignoré, pero no le demos importancia.
+11|¡Tomo-chan! ¡Tomo-chan!
+12|¡Zas, zas! ¡Me sacude de un lado a otro!
+13|N-no me agites agarrándome del cuello...
+14|Ugh... agh... B-buenos días, Yue...
+15|Mejor contesto antes de que me ataque...
+16|Hola, buenos días, Yue.
+17|¡Buenos días! Pero si llevo todo el rato a tu lado.
+18|¿A-ah, sí?
+19|¡Sí! Por cierto, ¿por qué estás tan desinflado, Tomo-chan?
+20|Para nada. Ya ves que estoy lleno de energía.
+21|Mmm... Mira que me preocupo por ti, ¿eh?
+22|Perdona. Pero ya sabes que las mañanas no son lo mío, ¿no?
+23|Eso es cierto, pero... ¿Eh?
+24|Yue desvía la mirada como si hubiera notado algo.
+25|¿Mm? ¿Qué pasa?
+26|Volteé hacia donde miraba y, entre la gente que acababa de subir, vi a una chica con nuestro uniforme.
+27|Eh... Me suena haberla visto en alguna parte...
+28|Es Shion-chan.
+29|Ah, sí, claro... ¿Y qué Shion-chan es esa?
+30|A Yue se le escurre la mano de la correa del susto.
+31|...Shion-chan, nuestra compañera de clase. Ay, Tomo-chan, qué malo eres.
+32|Ah, esa Shion-chan. Sí, tienes razón.
+33|Quién me iba a decir que vería aquí a alguien de mi clase...
+34|Bien, voy a saludarla.
+35|Ya que es algo tan raro, intenté acercarme a darle los buenos días, pero la hora pico se la tragó y la perdí de vista.
+36|¿Eh? Se fue a otro lado.
+37|Mmm... Bueno, ya la veré en el salón.
+38|También es verdad. Aunque casi nunca está en el salón.
+39|¿Ah, no?
+40|Será de mi clase, pero ¿cómo voy a saber lo que hace alguien de quien me acabo de acordar?
+41|"¿Ah, no?", dice... Pues no. En el descanso del mediodía también se va a algún lado.
+42|Cada quien es como es... Yue, ¿por qué no aprendes un poco de ella?
+43|¡Ay...! ¡Qué malo eres, Tomo-chan!
+44|Yue hace un puchero enseguida por una simple broma.
+45|Justo en eso deberías aprender de ella.
+46|Bueno, da igual. A ver... Si no recuerdo mal, se apellidaba Futami.
+47|Mmm... Futami Shion...
+48|Pero no es que hoy la haya visto por primera vez.
+49|Creo que ya he hablado con ella varias veces.
+50|...Ah...
+51|Mientras tanto, el tren entra en el andén de la estación Sumisora.
+52|Sin ir contra la corriente de gente, caminamos hacia los torniquetes.
+53|...me dijo, y se puso a llorar. Así que yo la consolé diciéndole "ay, eso ya es demasiado cruel", pero...
+55|...Oye, ¿me estás escuchando?
+56|Yue me mira con cara de sospecha.
+57|Mm... Sí, te escucho.
+58|¿De verdad?
+60|Entonces dime de qué estaba hablando.
+61|Pues... si no me equivoco...
+62|Del profesor...
+63|De Shin...
+64|De que el profesor Ito en realidad usa peluca, ¿no?
+65|De que Shin usa peluca, ¿no?
+66|Ah... Olvídalo. Ya sabía que no me escuchabas.
+67|¿Qué dices? Si llevara peluca, ¡significaría que nos ha estado engañando todo este tiempo!
+68|Te digo que ya está.
+69|Hay que ver... Si al menos fuera un implante...
+71|Hasta unas extensiones podría perdonárselas...
+73|...¿Yue?
+75|¿Eh?
+77|¿Yue-saaan?
+79|¿Hola, holaaa?
+80|Al oír eso último, me clava una mirada asesina.
+81|...Y se va sin decir ni una palabra más.
+82|¡Uf, la regué...!
+83|Me pasé un poquito.
+84|Creo que la hice enojar de verdad.
+85|Cuando se pone así, luego cuesta mucho calmarla... aunque el que la llevó a eso fui yo.
+86|Quizá debería ir ahora a pedirle perdón... No, un momento.
+87|Desde siempre, cuando se pone así no hay quien se le acerque. Lo más seguro es que sea inútil disculparme ahora.
+88|Por ahora la dejaré tranquila.
+89|Bien, ¿y ahora qué hago...?
+90|De brazos cruzados, seguí caminando a la escuela mientras lo pensaba.
+91|Sonó el timbre por enésima vez.
+92|Aunque no los fui contando, así que no recuerdo el número exacto.
+93|Lo único que sé es que cada timbre me acerca a mi único respiro: el descanso del mediodía.
+94|¿Cuántos timbres más tendré que oír para que acabe este día tan aburrido?
+95|...Pensando en eso, volví a apagar la conciencia.
+96|Zzz...
+97|Zzz......
+98|Zzz.........
+99|¡Pum!
+100|...Mm......
+101|¡¡Toc!!
+102|...Ugh......
+103|¡Paf!
+104|...¡¿Ay, eso duele?!
+105|¿Mm? ¿Qué pasa, Mikami?
+106|Ah... No, nada...
+107|¿Así piensas presentarte a los exámenes parciales? Si repruebas, llamo a tus padres.
+108|Sí... Lo siento.
+109|Me calmo, miro a mi alrededor y veo gomas de borrar y bolitas de papel tiradas por todos lados.
+110|Ahí está la causa de los golpes que he estado recibiendo.
+111|Me habrán dado varias veces y habrán caído al piso.
+112|Rayos... ¿Quién demonios...?
+113|¿No habrá sido Yue...?
+114|Seguro que fue Shin
+115|¿No habrá sido Yue...?
+116|Por lo de esta mañana, motivos no le faltan.
+117|Pero es imposible lanzarlas hasta aquí desde su asiento.
+118|Seguro que fue Shin, quién más haría algo así...
+119|Con esa idea miro hacia Shin... Está dormido... y profundamente, además...
+120|¿Entonces......?
+121|Echo un vistazo alrededor, pero no veo a nadie que parezca capaz de algo así.
+122|No encuentro al culpable... y ya me está dando igual.
+123|Me recompuse y decidí volver a dormir.
+125|¡Pof!
+126|¡¿Otra vez, así de golpe?!
+127|¡Y esa sí que me dolió!
+128|Uuuh... Esa sí tuvo que doler, ¿no...?
+129|Levanté la cabeza despacio al oír esa voz conocida.
+130|Ahí estaba la chica nueva que llegó ayer.
+131|...¿Otowa-san?
+132|¡¿Será que todo lo de antes también fue obra suya?!
+133|...No, cómo crees.
+134|Por mucho que sea, no me parece que haga algo así en su segundo día en la escuela.
+135|Ah, despertaste. Es que Inaho-kun estaba intentando despertarte... y las cosas me pasaban volando por delante, así.
+136|Con el dedo dibuja en el aire la trayectoria curva de los objetos que volaban.
+137|¡¿O sea que el culpable fue Shin?!
+138|Rayos... Así que antes se hacía el dormido...
+139|¿Cómo se atreve...?
+140|La verdad, es bastante molesto.
+141|Entonces dile que pare y ya está.
+142|Más fácil sería que tú te despertaras, Mikami-kun.
+143|Ya veo. Eso también tiene su lógica...
+144|¡¡Sin embargo!!
+145|Pase lo que pase, yo voy a dormir. Quiero dormir. Déjenme dormir, por favor.
+146|¿Aunque ya haya terminado la clase?
+147|Sí, aunque haya terminado la cla... ¡¿Quéee?! ¡Entonces no es momento de dormir!
+148|Por eso quise avisarte... Pero bueno, si quieres dormir, tú mismo.
+149|Dicho eso, sale del salón.
+150|Y, en su lugar, se plantó delante de mí "la raíz de todos los males".
+151|Vaya, por fin despertaste.
+152|...Oye, si querías despertarme, había mejores maneras. Por tu culpa, no sabes lo que...
+153|Pero Shin me pone la mano delante de la cara y me suelta como si nada:
+154|Pues no se me ocurrió otra. Además, a mí me da lo mismo que duermas, pero Imasaka-san me lo pidió...
+155|Así que fue idea de Yue... ¿Pero por qué se lo pide precisamente a Shin?
+156|Ah... ¿Tanto rencor me guarda por lo de esta mañana? Mmm... Mejor espero hasta la salida...
+157|Bueno, si vas a comprar comida, más vale que te apures.
+158|Y, dejándome ahí sentado, Shin también sale del salón igual que Otowa-san.
+159|Qué tipo tan frío...
+160|Murmurando eso, me sacudí el sueño que me quedaba y miré el reloj.
+161|¡Uf, ya pasó la mitad del descanso!
+162|Me levanté a toda prisa y corrí a la cooperativa a conseguir mi almuerzo.
+163|Al frente, a la izquierda del pasillo, aparece la escalera.
+164|Sin mirar a los lados, me lancé hacia ella casi patinando.
+165|Al terminar de bajar y pasar la última curva, vi por fin la cooperativa.
+167|¿......?
+168|Oiga, apúrese, que el descanso es corto.
+170|¿No me habrá oído?
+171|Probar a gritar
+172|Probar a ser humilde
+173|...¡Aaah! ¡Lo que sea, pero deme un pan!
+175|...Aquí pasa algo raro.
+176|Bien mirado, la cooperativa tiene la cortina echada y no parece que esté abierta.
+177|¿No me digan que ya cerró...?
+178|¿No le parece demasiado pronto?
+179|Probé a ser un poco humilde.
+180|Aunque tampoco es que eso vaya a servir de algo...
+181|Se lo ruego. Usted es mi única esperanza, señora.
+187|Aunque decir eso no va a servir de nada...
+188|Oye, Tomoya, la cooperativa está cerrada hoy.
+189|Oigo una voz conocida a mis espaldas. No necesito comprobar que es Shin.
+190|Dicen que la señora se lastimó la espalda y no puede ni levantarse. No va a abrir en unos días.
+191|¿En serio?
+192|Sí, en serio.
+193|Shin llevaba en la mano izquierda una bolsa de la tienda, y en la derecha, el almuerzo que trae de casa.
+194|¿Mm? ¿No estaba prohibido salir sin permiso?
+195|Le señalo enseguida su falta al reglamento.
+196|Aunque no gano nada con señalársela...
+197|Dadas las circunstancias, mientras esté cerrada nos dejan salir a comer. Pero qué lata tener que salir hasta por un jugo.
+198|Diciendo eso, bebe delante de mí el jugo que seguramente compró en la tienda.
+199|Vuelvo a mirar la cortina de la cooperativa... Dice: "Cerrado temporalmente por enfermedad repentina de la encargada".
+200|¿Qué enfermedad repentina?
+201|Te digo que se lastimó la espalda. Trabaja de pie y cargando cosas pesadas, ya ves.
+202|Ah... Qué le vamos a hacer. Yo también iré a comprar algo.
+203|...El descanso ya casi termina.
+204|¡¿Q-qué?!
+205|Shin tenía razón. Según el reloj, el descanso está a punto de acabar.
+206|Aunque fuera ahora a comprar, no me quedaría tiempo para comer.
+207|Pero...
+208|Salir a comprar
+209|Rendirme y volver
+210|¡Un hombre de verdad iría de todos modos!
+211|La siguiente clase es Literatura Clásica.
+212|Aun así, tengo que ir. Shin, no intentes detenerme.
+213|No, si no te detengo.
+214|Di media vuelta y salí disparado hacia la tienda que hay junto a la escuela.
+215|Bien, directo a la sección de comida.
+216|¡Un sándwich!
+217|¡No, un onigiri!
+218|Como pensaba comer durante la clase, elegí un sándwich.
+219|El onigiri hace ruido con el alga y es fácil que me descubran.
+220|Son 463 yenes.
+221|Dejé una moneda de 500, agarré el cambio y volví corriendo al salón.
+222|En la cooperativa solo hay pan, así que por una vez comeré un onigiri.
+223|Teniendo en cuenta que lo comeré en clase, elijo uno con el alga ya enrollada.
+224|Son 399 yenes.
+225|Dejé una moneda de 500, agarré el cambio y volví corriendo al salón.
+226|Oye, ya viene el profesor... O más bien, ¿cómo llegaste a tiempo?
+227|Je... jeje... ¿C-con quién crees que hablas?
+228|Me zampé el sándwich de un tirón y lo bajé con el jugo que también había comprado.
+229|Uf... Cuando uno se lo propone, todo se puede...
+230|Fue uno de esos momentos en que es imposible no pensar así.
+231|Me zampé el onigiri de un tirón y lo bajé con el té que también había comprado.
+234|Qué remedio, le pediré a alguien que me dé algo.
+235|Abro la puerta del salón poniendo mi mejor cara de desesperación.
+236|Volví a mi asiento sin decir nada y sentí que me miraban.
+237|...¿Nadie me va a dar un poco de su almuerzo...?
+238|Mientras pasaba esa hambre, quien se me acercó fue Otowa-san.
+239|¿Estaba cerrada?
+241|La cooperativa. Estaba cerrada, ¿no?
+243|¿Mikami-kun?
+244|...Tengo hambre...
+245|Pues bien, damas y caballeros, aquí tengo...
+246|Otowa-san me balancea un pan delante de los ojos.
+247|¡¿Oooh?!
+248|Ante mí, el alimento más valioso del mundo en este momento.
+249|...¿Quieres este pan?
+250|Quiero, quiero, quiero... Antes de decirlo, le hinqué el diente en silencio...
+251|...o eso creí.
+252|Mmm... ¿No se te olvida algo?
+253|El pan que debía hacerme feliz se balancea en la mano de Otowa-san.
+254|Estoy como un perro al que le dicen "quieto".
+255|Darle las gracias
+256|Rechazarlo...
+257|Será mejor darle las gracias sin más.
+258|...¿Lo rechazo?
+259|N-no. Si no me como este pan, no aguanto la tarde.
+260|Lo mejor será agachar la cabeza y aceptarlo.
+261|...racias...
+262|¿Eh? ¿Dijiste algo?
+263|Muchas gracias.
+264|Mm, así me gusta.
+265|¡Oigan, ya viene el profesor!
+266|En cuanto Otowa-san me dio el pan y un jugo, me lancé a devorarlos sin pensar en nada.
+267|Ni me importa por qué tenía un pan para darme justo en ese momento.
+268|Me lo zampé de un tirón y lo bajé con el jugo, sintiendo lo valioso que es tener una buena vecina.
+269|La verdad, me gustaría saborearlo, pero no hay tiempo.
+270|Mientras el estómago tenga algo que digerir, no tiene de qué quejarse.
+271|Por cierto, la clase ya empezó.
+272|Parece que es la de Literatura Clásica.
+273|Pues bien, a echar la siesta de después de comer...
+274|Zzz...
+275|Termina la tutoría y el salón se llena de bullicio.
+276|Lo mismo de todos los días.
+277|Bueno, me voy a casa...
+278|¿Ya te vas?
+279|¡Ah, cierto! Otowa-san, ¿no quieres volver con nosotros?
+280|Mmm... Paso. Más importante, ¿qué le pasa a Imasaka-san? Se veía de mal humor.
+281|Bueno, es que...
+282|Ajá, cosas de amigos de la infancia, ¿eh?
+283|No es nada de eso.
+284|Bueno, como digas. ¡Me adelanto!
+285|Yue, ¿eh...? Supongo que ya se le habrá pasado el enojo...
+286|Fui directo a la entrada de la escuela.
+288|Ahí estaba Yue.
+289|Sacó los zapatos, se quitó las zapatillas, las echó al casillero y cerró la puerta con una fuerza tremenda.
+290|Malo... Parece que sigue enojada.
+291|Yue camina a paso rápido hacia el portón.
+292|Un poco acobardado, eché a correr tras ella.
+293|¡Eh, Yue!
+294|La llamo aparentando toda la calma posible.
+296|Rayos, ¿qué hago...?
+297|Decirle "perdona, hice mal"
+298|Lo mío no es disculparme
+299|Qué remedio. Me disculparé sin más.
+300|Merluza, mal hice.
+302|...¡¿Pero qué estoy diciendo?!
+303|¡Quise decir "perdona", no "merluza"!
+304|Como no estoy acostumbrado a decirlo, se me trabó la lengua...
+305|Como era de esperar, Yue me mira con desprecio.
+306|Qué remedio. Me disculparé bien.
+307|...Eso es algo que ni se me pasa por la cabeza.
+308|Ja, ja, ja. No es por presumir, pero se me da fatal pedir perdón.
+309|Y a Yue, todavía más.
+310|No queda otra que cambiar de tema y salirme por la tangente.
+311|Con esa idea, me puse a hablar de cualquier cosa.
+312|¡Ah! Ahora que me acuerdo, ayer conseguí una primicia bomba.
+314|¿No te da curiosidad?
+316|Como era de esperar, me ignora por completo.
+317|Es una primicia de verdad. De esas por las que podría cobrar.
+319|Ay, qué ganas de contarlo. Lo tengo en la punta de la lengua. Me va a sangrar la nariz de tanto aguantarme.
+320|Yue me lanza una mirada fugaz.
+321|Es claro indicio de que empieza a interesarse.
+322|Ya veo. Si no quieres saberlo, qué se le va a hacer. Tampoco te voy a obligar.
+323|Si empujando no funciona, probemos a retroceder.
+324|Pero qué lástima. Una primicia tan descomunal, inaudita y orgiástica no se te volverá a presentar en la vida...
+325|...¿En serio? ¿De verdad es algo tan tremendo?
+326|Yue pica el anzuelo, un poco avergonzada.
+327|Ya había vuelto su sonrisa de siempre.
+328|Eso me dio alas, y ataqué con todo.
+329|¡Por supuesto!
+330|El susto te quitará años de vida
+331|Es algo impresionante
+332|¡Del susto se te pueden quitar como 50 años de vida!
+333|...No quiero oír algo así.
+334|Ya veo. Entonces me corrijo.
+335|¡Del susto se te puede encoger una moneda de 10 yenes hasta volverse de 50!
+336|Eso no tiene sentido.
+337|Tiene razón...
+338|El caso es que es tremendo. ¡Un cotilleo hipersensacional que deja en catástrofe a cualquier espectáculo de pánico!
+339|Es algo impresionante. ¡Un cotilleo hipersensacional que deja en catástrofe a cualquier espectáculo de pánico!
+340|...Por cierto, ¿ese rumor es verdad?
+341|Pues claro que sí. ¿Acaso te he mentido alguna vez?
+342|Sí.
+343|¿Cuándo?
+344|Ayer.
+345|¿Ayer?
+346|Lo de "Tortukichi" era puro cuento, ¿no?
+347|Ugh...
+348|Shin-kun lo confesó todito.
+349|Tampoco es para llamarlo "confesar"...
+350|¡¿N-n-no me digas que era mentiraaa?!
+351|Hasta a mí me parece una actuación descarada.
+352|¿Eh...? ¿No lo sabías?
+353|¡Uooh! ¡Ese Shin me engañó por completo!
+354|Vaya. Mira que creerte un cuento así... Tú también eres bastante ingenuo, Tomo-chan.
+355|¡Mira quién habla!
+356|Dicho esto, la primicia de hoy también es verdad.
+357|Hmm, ya veo.
+358|Parece que ya no le queda ni rastro de sospecha.
+359|Y entonces Yue dijo:
+360|Una primicia... Pues eres mi primo... ¡qué delicia!
+361|Oh, has mejorado
+362|Eso, eso. Pues verás...
+364|...¿Eh?
+365|...Pff. Jajaja. Has mejorado.
+366|...¿Eh, eh?
+367|"Primicia" y "primo, qué delicia"...
+368|¿Eh? ...N-no, no es eso. No, no. No era un chiste malo, ¿eh?
+369|No digas eso. ¡A mí me parece un juego de palabras clásico, de los buenos, con mucho encanto!
+370|¿T-tú crees?
+371|Claro que sí.
+372|¿De verdad?
+374|¡Qué bien! ♪ La verdad es que lo hice un poquitín a propósito...
+375|Yue lo dice con cierta timidez.
+376|Y... este... ¿de qué estábamos hablando?
+377|De la primicia, ¿no?
+378|Ah, sí, eso. Pues la primicia es que...
+379|Eso, eso. Pues esa deliciosa primicia es que...
+380|Sí.
+381|Agárrate...
+383|Por increíble que parezca...
+384|¿Por increíble que parezca?
+385|Resulta que...
+386|¿Resulta que?
+387|Veo cómo los ojos de Yue brillan de curiosidad.
+388|Para no defraudarla, busco desesperado qué decir a continuación.
+390|¿Qué, qué?
+391|Pero no hay nada que encontrar. Porque, en realidad, no tengo ninguna primicia.
+392|Llegados a este punto, tendré que inventarme algo rapidísimo.
+393|A ver, ¿qué trola le suelto?
+394|¿Los siete misterios de la escuela?
+395|¿Que el profesor usa peluca?
+396|Que el profesor usa peluca... ¡Ese ya lo usé esta mañana!
+397|Y además fue lo que la hizo enojar...
+398|Entonces, ¿qué más hay...?
+399|¿Que Shin usa peluca?
+400|¿Los siete misterios de siempre?
+401|Que Shin usa pelu... ¡Aaah! ¡¡Es casi lo mismo de antes!!
+402|Rayos...
+404|¿Que Shin usa peluca?
+405|Que Shin usa peluca... ¡Ese ya lo usé esta mañana!
+408|¿Que el profesor usa peluca?
+410|Que el profesor Ito usa pelu... ¡Aaah! ¡¡Es casi lo mismo de antes!!
+412|Apúrate. No te hagas rogar y cuéntame.
+413|Vayamos a lo seguro con el tema de los siete misterios de la escuela.
+414|Yue es miedosa hasta decir basta.
+415|Y dicen que, cuanto más cobarde es uno, más fácil se cree esas historias.
+416|Bien, vamos con eso.
+417|Verás, es un rumor que conseguí de cierta fuente de información...
+418|¿Te refieres a Shin-kun?
+419|¿Shin? ¿Shin? No, no, no tiene nada que ver con ese bobo.
+420|¿Bobo...? Bueno, dicen que Dios los cría y ellos se juntan.
+421|Es verdad. Por eso estoy destinado a no ser jamás amigo suyo.
+422|Desde fuera parecen los mejores amigos del mundo...
+423|Oye, ¿no te estará faltando betacaroteno? Come zanahorias, zanahorias.
+424|¿Me estás diciendo que veo mal?
+425|Exacto. ¿Cómo va a ser mi fuente un tipo que miente por vicio?
+426|Pero siempre que dices "cierta fuente", es algo que te contó Shin-kun.
+427|...Bueno, hasta ahora quizá sí, pero esta vez no. Esto es de otro nivel, nada que ver con los delirios de ese.
+428|Mirándola fijamente a los ojos, empiezo a contarlo con voz neutra.
+429|Dicen que esto pasó de verdad. Ya sabes, hay muchas historias como la de los siete misterios de la escuela, ¿no?
+430|Yue traga saliva.
+431|Con una frase tan infantil y ya está temblando.
+432|Para un narrador, es el mejor público que existe.
+433|Eso de que, si te enteras de los siete, te arrastran a otro mundo y demás. En la secundaria también había, ¿no?
+434|Sí, había.
+435|Pero nunca has oído un rumor sobre los siete misterios de esta preparatoria, ¿verdad?
+436|Ahora que lo dices, es cierto.
+437|¿Sabes por qué?
+438|Yue niega con la cabeza.
+439|Porque todos son verdad. La verdad suele acabar oculta. Es decir...
+440|Yue aguza el oído a la espera de mis próximas palabras.
+441|Ya no ve nada más a su alrededor.
+442|En un santiamén ha caído presa del Mundo de Tomo-chan.
+443|Es decir... que eso demuestra lo peligrosa que es esta historia.
+444|Peligrosa...
+445|Sí, peligrosa. Porque, si llegas a conocer los siete...
+446|¿Te arrastran a otro mundo?
+447|No. ¡Es mucho peor que eso!
+448|¿Entonces qué te pasa?
+449|Pues...
+450|¿Pues?
+451|¡Ni más ni... ni... ni menos que...!
+452|¿Ni más ni... ni... ni menos que?
+453|¡¡¡Cambias de sexo!!!
+454|......¿Qué?
+455|¡Al despertar al día siguiente, los hombres se han convertido en mujeres y las mujeres en hombres, por completooo!
+456|...¿Y eso da miedo?
+457|Ugh... Rayos.
+458|La regué.
+459|Creo que la dejé fría.
+460|Quizá me quedé a medias... Pero no es momento de arrepentirse.
+461|A estas alturas no puedo echarme atrás.
+462|Si digo "era broma", perderé toda credibilidad.
+463|Aunque sea a la fuerza, tengo que seguir hasta el final.
+464|Escúchame, Yue, piénsalo bien, con calma. ¡Te despiertas y eres un hombre, un hombre! ¡¿No te parece espantoso?!
+465|¿Eh...?
+466|M-mmm...
+467|Seguramente empezó a simularlo en su cabeza.
+468|Pasan así varios segundos...
+469|Poco a poco, su cara empieza a cambiar.
+470|Las mejillas se le van poniendo tensas.
+471|Las arrugas del entrecejo se hacen más profundas.
+472|Se le caen las cejas y se le tuerce la boca en un puchero.
+473|Se le llenan los ojos de lágrimas.
+474|Ya superaron el límite y están a punto de desbordarse.
+475|¿E-estará bien esta chica?
+476|Pensando eso, fui a tomarla del hombro, y en ese instante...
+477|¡¡¡Buaaaaaaaaaaaah!!!
+478|Yue rompió a llorar a gritos de repente.
+479|Me duelen los oídos como si me los hubieran pinchado.
+480|¡¡No quiero, no quiero, no quiero, no quiero!!
+481|De verdad, ¿cómo le funcionará la cabeza?
+482|¿Qué demonios se habrá imaginado?
+483|Tampoco es para gritar así por convertirse en hombre...
+484|Aunque, tratándose de Yue, me hago una idea de lo que imaginó...
+485|De todos modos, que se asuste tanto me viene de maravilla.
+486|Si no se asustara, la historia no tendría gracia.
+487|Lo divertido de estas historias es justamente eso de "no quiero saber la séptima por nada del mundo".
+488|Mejor no me lo cuentes...
+489|A buenas horas.
+490|Es que no quiero...
+491|Tranquila, no te preocupes. No te voy a contar los siete.
+492|...¿De verdad?
+493|Sí. Mejor dicho, no podría. Ni yo mismo los sé todos.
+494|...Ah, claro. Si los supieras, serías una chica, ¿no, Tomo-chan?
+495|Así es. A menos que... en realidad yo siempre haya sido mujer.
+496|¡¿Eeeh?! ¡¿Eras mujer?!
+497|¡Claro que no! Ya lo sabes, no hace falta ni que lo diga. Si nos conocemos desde que usábamos pañales.
+498|¿Pañales...?
+499|Sí. Aunque de lo que más me acuerdo es de los cuatro años... Eso, eso. Justo el día que los cumplí.
+500|Tú y Ayaka vinieron a mi fiesta y esa noche se quedaron a dormir en mi casa.
+501|¿Y qué... hicimos?
+502|En la tele salía un equipo de béisbol festejando el campeonato con una guerra de cerveza, y los imitamos con jugo de naranja... A escondidas de mis padres, claro.
+503|¿Eeeh? ¿Eso hicimos?
+504|Lo hicimos. Seguro. Quedamos todos pegajosos, y tú te pusiste a llorar porque te daba asco.
+505|Entonces mi papá subió corriendo y me dio en la cabeza con todas sus fuerzas con una botella de jugo vacía.
+506|Siempre has sido resistente... Tomo-chan.
+507|¡No es gracioso! Ahora que lo pienso, eso fue maltrato infantil.
+508|Pero seguro que la idea de tirarnos jugo fue tuya, ¿no? Te lo buscaste.
+509|...Sí, pero tampoco era para tumbar a su pobre hijito con una botella vacía...
+510|Yue se ríe a carcajadas.
+511|Furioso, me lancé contra mi papá y acabé en el piso. Tú berreabas a mi lado. Y Ayaka seguía echando jugo como si nada.
+512|Fue un caos absoluto.
+513|Al final mi papá nos cargó bajo los brazos, bajó la escalera, nos metió al baño a que nos quitáramos el jugo y cerró la puerta.
+514|Con el agua tibia se me pasó el enojo y tú dejaste de llorar. Solo Ayaka jugueteaba con el jabón, toda decepcionada...
+515|Hmm...
+516|¿Te acuerdas?
+517|No. Para nada. Más bien, lo raro es que tú te acuerdes con tanto detalle de cuando tenías cuatro años.
+518|Uh...
+519|¿Por qué te acuerdas de eso, Tomo-chan?
+520|P-pues...
+521|¿Qué más da eso?
+522|P-pues...
+525|...Qué raro eres.
+526|......Bueno, siguiendo con los siete misterios...
+527|¡¿Q-qué más da eso?!
+528|Bueno, siguiendo con los siete misterios...
+529|No, ya no hace falta.
+530|¿Eh? ¿Ya no?
+531|No. Es que ya se perdió el ambiente.
+532|Mmm. Sí, es verdad.
+533|Además, me contaste algo más divertido que los siete misterios.
+534|¿Algo divertido? ¿Tanta gracia te hizo?
+535|Más que gracia... me dio nostalgia.
+537|Ahora que lo pienso, creo que en esa época éramos muy felices...
+538|Tú, yo... y Aya-chan.
+539|Siempre estábamos los tres juntos, ¿verdad?
+540|Qué nostalgia... me da...
+542|Después de eso, cada uno se fue a su casa sin decir una palabra más.
+543|No es que hubiera pasado nada malo entre nosotros.
+544|Creo que cada quien iba perdido en sus propios sentimientos.
+545|Yue había dicho:
+546|"Siempre estábamos los tres juntos, ¿verdad?"
+547|Era un recuerdo realmente radiante.
+548|Un fragmento de memoria que de algún modo me tranquilizaba y me hacía sentir en paz.
+549|Y aun así, no sé por qué, me quedaba una especie de niebla en el fondo del pecho.
+550|Entré a mi cuarto, me metí en la cama sin pensar en nada y cerré los ojos.
+551|Porque me parecía que era la única manera de disipar esa niebla...

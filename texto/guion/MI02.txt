@@ -1,0 +1,161 @@
+0|Hoy también pasa el día sin ninguna novedad.
+1|El cielo del otoño está alto, y parece que mañana y pasado mañana seguirá igual de despejado.
+2|(Bueno, a casa...)
+3|Me eché el maletín al hombro y fui hacia los casilleros.
+4|Mientras me quitaba las zapatillas, abrí la puerta del casillero.
+5|Y, justo cuando iba a sacar los zapatos...
+6|...Fssst...
+7|se cayó algo.
+8|...¿Una carta?
+9|Recogí aquel papel doblado en dos y lo abrí.
+10|"Lo espero en el patio."
+11|No decía nada más que eso.
+12|¿De quién será?
+13|En la nota no venía ningún nombre.
+14|(En fin, iré hasta el patio...)
+15|El viento del norte levanta un poco de polvo.
+16|Al alzar la vista, vi el cielo del oeste teñido de rojo.
+17|A lo lejos, una bandada de cuervos cruza graznando: "¡cra, cra!".
+18|Mientras miraba aquel paisaje...
+19|Perdone que lo haya hecho venir.
+20|De improviso, alguien me habló por detrás.
+21|Me volví sobresaltado, y ahí había un gran lazo meciéndose con el viento...
+22|...Sí, es Minamo-chan.
+23|¿Qué pasa, Minamo-chan? Si siempre vienes a verme al salón...
+24|Sí...
+25|Al contrario que el día del "hojami", está decaída.
+26|Minamo-chan, ¿no será que... tienes fiebre otra vez...?
+27|No, no es eso. No tengo fiebre.
+28|Entonces, ¿qué pasa? ¿Quieres un consejo?
+29|Aaah...
+30|¿Mm? ¿No será... mal de amores?
+31|¿Eh...?
+32|Vamos, cuéntame lo que sea. Aunque no lo parezca, de amores no tengo ni la menor experiencia.
+33|Pues entonces no me sirve.
+34|Así es. De nada vale pedirme consejo a mí. No sirvo para nada.
+35|¡Pf! Entonces no le pregunto.
+36|¿Eh? Ah... E-eso no se vale, Minamo-chan. Me haces venir con tanto misterio...
+37|Perdone.
+38|¡Jajá! Es broma. La verdad es que tenía el corazón a mil. Pensaba: "¿Quién será?".
+39|¿Y le salió el premio de consolación?
+40|Qué va. Me salió el premio gordo.
+41|Ji, ji...
+42|Jajajá...
+43|Entonces, Minamo-chan me miró directo a los ojos y, de repente, me dijo:
+44|¿Sabe? La verdad es que yo lo conocía desde hace mucho, Tomoya-san.
+45|¿Eh? Ah, ¿sí...?
+46|...Y ahí se me congeló la sonrisa en la cara.
+47|¿Me conocía...?%T30 ¿A mí...?
+48|¿Le sorprende? "Mikami Tomoya"-san. La persona a la que más quería Ayaka-chan...
+49|¿Q-qué...?%T30
+50|No pude ocultar mi sorpresa al oír el nombre de "Ayaka" de donde menos lo esperaba.
+51|¿Por qué Minamo-chan sabe de Ayaka...?
+52|Ayaka-chan y yo éramos primas. Vivíamos lejos y casi no nos veíamos... pero en las vacaciones de verano me quedaba en su casa...
+53|Yo soy hija única... Para mí era como una hermana mayor en la que podía confiar...
+54|Dulce y alegre... Es verdad, es la misma Ayaka que recuerdo yo.
+55|No hay duda: Minamo-chan habla de la misma "Ayaka" que yo conozco.
+56|La primera vez que me hospitalizaron... fue porque me resfrié en pleno verano y se me complicó... Ayaka-chan me mandó muchísimas cartas de ánimo.
+57|"¡Cuando te cures, nos vamos de compras juntas!" y cosas así.
+58|O me regañaba: "¡Mira que resfriarte en verano, si serás despistada!".
+59|O "¡Con tal de que te pongas bien, Minamo, yo hago lo que sea!"... Muchas, muchas cartas.
+60|Yo estaba contentísima y le contestaba, pero no sabía escribir tan bien como ella...
+61|Así que le mandé un dibujo que hice en la azotea del hospital.
+62|Y a Ayaka-chan le encantó... ¿Sería por eso? Desde entonces pienso que se me da mejor transmitir lo que siento con dibujos que con palabras...
+63|......
+64|(...Así que era eso...)
+65|Si los dibujos de Minamo-chan me resultaban tan extrañamente familiares, no era porque pintara paisajes conocidos.
+66|Los había visto hacía tiempo... Estaban en mi memoria.
+67|"Jejeee... ¿A que es bonito este dibujo?"
+68|Ayaka, enseñándome feliz aquel dibujo... Su imagen revive dentro de mí.
+69|Los colores, el trazo... y lo que Minamo-chan había puesto en ellos... Eso era lo que me traía aquella nostalgia.
+70|Para mí, "Mikami Tomoya"-san apareció por primera vez en las cartas de Ayaka-chan.
+71|"Mientras la torpe de Minamo está en cama en el hospital, yo me voy a una cita con mi noviooo"...
+72|Yo tenía muchísima curiosidad por saber cómo era el novio de Ayaka-chan... "Si lo elegiste tú, tiene que ser una persona maravillosa, ¿verdad?"
+73|Eso le pregunté en una carta.
+74|Y me contestó: "Lo siento mucho, pero de maravilloso, nada. No tiene ninguna virtud, es un tonto sin remedio... Bueno, si hay que decir algo bueno, será que es dulce".
+75|Qué cosas decía de usted...
+76|Sí, qué cosas...%T30 Aunque a lo mejor tenía razón...
+77|Con las cartas venían fotos, así que también le conocía la cara, Tomoya-san.
+78|Ayaka-chan, aunque decía cosas feas de usted, en las cartas presumía bastante. Por eso yo me imaginaba muchas cosas de usted, Tomoya-san.
+79|Cuando supe que íbamos a la misma preparatoria, quise conocerlo y hablar con usted... Pero no se daba la ocasión... Y además... ya sabe...
+80|"Por lo de Ayaka"...%T30 Minamo-chan no llegó a decirlo.
+81|Por eso me alegré tanto cuando por fin pude hablar así con usted... Es que en las fotos no se oye la voz.
+82|...A estas alturas, por fin me acordé.
+83|De que Ayaka me había contado que tenía una prima.
+84|Y de que, como no era muy fuerte, casi no podía ir a la escuela.
+85|...Yo había oído hablar de eso.
+86|Pero que esa prima fuera "Minamo-chan"...
+88|Escuchando los recuerdos de Minamo-chan, volví a vivir todo lo de Ayaka como si hubiera sido ayer.
+89|Pero eso me hacía sentir el peso de mi culpa.
+90|Perdóname...
+91|Mis palabras, murmuradas en voz baja, quedaron flotando en el aire.
+93|Lo de Ayaka...
+94|Incapaz de mirarla a los ojos, aparté la vista.
+95|...fue por mi culpa.
+96|No. No es así... No fue culpa suya, Tomoya-san... Creo que Ayaka-chan también lo piensa.
+97|Porque Ayaka-chan lo quería de verdad, Tomoya-san. Yo lo sé. Ella no era de las que les guardan rencor a los demás.
+98|Por eso... creo que no debería culparse tanto...
+99|Lo que importa mucho más es el ahora, y creo que Ayaka-chan también se alegraría más así, seguro.
+100|Perdone, estoy hablando de más... Pero es lo que pienso. Porque yo sé muy bien lo valioso que es el ahora...
+101|......
+102|...Como si me arañara el fondo del pecho... el frío "recuerdo"... de aquel día de lluvia...
+103|Era el que menos quería recordar de todos.
+104|...El pronóstico del tiempo decía que no iba a llover.
+105|Aquel día me habían hecho ir a la escuela expresamente para ayudar.
+106|Y eso que era lo que todo el mundo llama "día libre".
+107|Cuando terminé y salí del edificio, unas gotas frías, cada vez más seguidas, me rozaron la mejilla.
+109|Pero entonces yo...
+149|...san. ¡Tomoya-san!
+150|¿Eh...?
+151|Yo no distinguía los recuerdos de la realidad, y ante mis ojos apareció un gran lazo que se mecía con el viento.
+152|Y, debajo, los ojos de Minamo-chan, a punto de llorar.
+153|Perdóneme... Le hice recordar algo muy doloroso, ¿verdad? Perdóneme...
+154|Habrían sido apenas unos segundos, pero, por lo visto, me había olvidado de que tenía delante a Minamo-chan y me había ido volando al mundo de los recuerdos...
+155|Pero, ni siquiera teniendo delante a Minamo-chan a punto de llorar, se me terminaban de pasar la agitación y el desconcierto.
+156|Perdona. Es que estoy un poco confundido... Quiero ordenar mis ideas...
+157|Sí... Perdone que no se lo dijera hasta ahora... Yo ya me voy...
+158|Te acompaño hasta la estación.
+159|Ah... Claro, si tomamos el mismo tren.
+160|Con los ojos húmedos, Minamo-chan dibuja una sonrisa en los labios.
+161|Aquella sonrisa calmó con dulzura mi desconcierto y, como el mar en calma después de la tormenta, el corazón se me fue serenando poco a poco...
+162|Caminamos juntos hasta la estación y subimos al tren.
+163|En el vagón me esforcé por hablar de cosas ligeras.
+164|Cuando llegó a su estación, Minamo-chan ya parecía mucho más animada; me dijo "hasta luego" y se bajó antes que yo...
+165|¿Diga? Casa de los Mikami.
+166|Ah, Tomoya-san.
+167|Ah, Minamo-chan.
+168|Perdóneme... por lo de hoy.
+169|¿Eh? No tienes que pedirme perdón por nada.
+170|Perdo...
+171|¿Eh? ¿Qué te pasa, Minamo-chan?
+172|Perdone, ...un momento...
+173|¿Estás bien? No te esfuerces. ¿No tendrás fiebre?
+174|Perdone...
+175|Ya, no te preocupes. Anda, descansa bien.
+176|Perdone, y eso que lo llamé yo...
+177|Nada, nada. Hasta mañana, ¿sí?
+178|...Sí. Hasta mañana.
+179|Hasta mañana.
+180|Minamo-chan... Tenía fiebre y aun así se esforzó...
+181|...Minamo...
+182|Ella nunca se había lamentado del destino que le tocó cargar.
+183|Al contrario: le sirve de impulso para estirar la mano y agarrar con fuerza mucho más de lo que ha perdido.
+184|Minamo vivía el "ahora".
+185|Sin desperdiciar jamás ni un solo segundo... Con esa entrega.
+186|Pone toda el alma en hacer brillar cada instante.
+187|Ahora mismo... está luchando con todas sus fuerzas.
+188|Y a mí, de corazón, me pareció hermosa.
+189|Minamo, que vive con toda el alma, con un corazón fuerte dentro de un cuerpo tan pequeño.
+190|Me di cuenta... de que me tenía cautivado...
+191|Minamo vive así, con toda el alma.
+192|Y yo, en cambio, ¿qué?
+193|Con un cuerpo sano, que no se enferma nunca.
+194|Con una vida en la que no me falta nada.
+195|Y, sin embargo, vivo lamentándome, atrapado en el pasado.
+196|¿Qué pensaría Ayaka si me viera así, tan patético?
+197|Seguro que... "¡Aprende de Minamo!"...%T30 me diría, y me echaría un buen regaño.
+198|Jamás podré olvidar a Ayaka.
+199|Pero ahora lo que quiero es estar al lado de Minamo.
+200|Y seguro que Ayaka velará por Minamo, que vive junto a mí,%T30 y por mí,%T30 que vivo junto a Minamo...
+201|...Esta firme decisión que ahora ha nacido en mí...
+202|No se puede explicar con la razón...%T30 Era un impulso que me brotaba desde lo más hondo del cuerpo.

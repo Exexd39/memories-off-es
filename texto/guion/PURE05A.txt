@@ -1,0 +1,416 @@
+0|Desde aquí se puede ver la historia con mis ojos o con los de Tomoya.
+1|¿Con cuáles quieres empezar?
+2|Los de Ayaka
+3|Los de Tomoya
+4|Bueno, entonces empezamos con los de Tomoya.
+5|Bueno, entonces empezamos con los míos.
+6|Oye... Aya-chan...
+7|¿Sí? ¿Qué?
+8|Pues... A ver...
+9|A ti te gusta Tomo-chan, ¿verdad, Aya-chan?
+10|...¿Y-Yue-chan, qué dices?
+11|¿P-por qué me va a gustar a mí Tomoya...?
+12|No hace falta que te dé vergüenza.
+13|Es que a mí también me gusta Tomo-chan... Entiendo muy bien lo que sientes, Aya-chan.
+14|Pero... Tomoya...
+15|Seguro que a Tomo-chan también le gustas tú, Aya-chan.
+16|Pero...
+17|Nada de peros.
+18|Dicho eso, Yue-chan me dio dos papelitos que parecían entradas.
+19|¿Entradas para qué?
+20|Toma, te los doy. Invita a Tomo-chan y vayan juntos.
+21|¿Qué es esto?
+22|Son dos pases para el parque de diversiones.
+23|¿D-de verdad?
+24|Después de una breve pausa, Yue-chan me dijo esto:
+25|Es que quiero que a Tomo-chan y a ti les vaya bien.
+26|Si eres tú, Aya-chan, a Tomo-chan se lo perdono...
+27|Yue-chan...
+28|Venga, no pongas esa cara. Invita a Tomo-chan.
+29|Si no te das prisa, me lo quedo yo, ¿eh?
+30|Sí, se lo voy a decir...
+31|Gracias... Yue.
+32|Por primera vez, la llamé sin ponerle el "chan".
+33|Quizá porque había dejado de verla como a una hermana pequeña, y ahora la veía como a una igual.
+40|Pongo una sonrisa un poquito traviesa.
+41|¿Sabes...? Me regalaron unas entradas. Para el parque de diversiones.
+42|¿Unas entradas? ¿Para el parque de diversiones?
+43|Asiento ligeramente.
+47|Le lanzo a Tomoya una mirada llena de esperanza.
+50|Al oírme, Tomoya sonrió un poco y me contestó.
+51|Claro. Por muy lento que sea Tomoya, se dará cuenta de que lo estoy invitando a una cita, ¿no?
+52|Jajá... La verdad es que casi no me quedaba mesada. Me salvaste.
+53|Ah, conque era eso...
+54|Ah...
+55|Hay que ver, si el otro día me dijiste que te acababan de dar la mesada. ¿En qué la gastas siempre?
+57|Bueno, qué se le va a hacer...
+58|Mejor no hurgo mucho más.
+60|De momento, volví al tema y le dije la hora.
+61|Sí, por mí, bien.
+62|Menos maaal...
+63|Me siento tonta por haber estado tan nerviosa.
+65|¿Eh? ¿Yue-chan...?
+66|¿Eh? Ah, pues... Yue-chan... no puede venir. Dice que tiene un compromiso.
+67|Ah, claro. Para Tomoya es lo mismo que cuando fuimos todos juntos la otra vez...
+71|Nos llega el sonido de la campana de la escuela.
+72|Como veníamos conversando, parece que se nos había hecho la hora sin darnos cuenta.
+74|Dicho eso, Tomoya me agarró de la mano sin dudarlo y echó a correr.
+75|El corazón me dio un pequeño vuelco.
+76|Y eso que es algo que hace siempre...
+77|Ah, ya voy, no me jales tantooo.
+78|Pero seguro que Tomoya me tomó de la mano sin pensarlo...
+79|Eso me dio un poquito de pena...
+84|Han pasado varios días desde que invité a Tomoya.
+86|Estos días me daba un poco de vergüenza hasta mirarlo a la cara.
+88|Pero él, por su parte, estaba igual que siempre, exactamente igual.
+89|Bueno, sí que parecía hacerle ilusión lo del parque de diversiones, pero, aparte de eso, igual que siempre.
+91|Hay que ver, nunca va a dejar de ser un niño...
+93|Aunque a lo mejor esa es una de las razones por las que me gusta.
+95|Yue-chan... no, Yue, por fuera, tampoco ha cambiado en nada.
+97|Pero, quizá por mí, ya no se pega a Tomoya tanto como antes.
+98|Puede que sea su manera de poner un límite, pero a saber cuánto le dura...
+100|%LC%FSY hoy es el día...%FE
+101|¡Listooo!
+102|Sí, me quedó muy bien, muy bien.
+103|Miro los sándwiches ya colocados en la fiambrera y asiento yo sola.
+104|Un almuerzo muy especial, que hice madrugando para la cita de hoy.
+105|Salchichas en forma de pulpo, un clásico, y tomates cherry.
+106|Los sándwiches son también los de siempre: huevo, jamón y ensalada de papa... y otro más.
+107|¿Me dirá Tomoya que están ricos...?
+108|Siempre me lo ha dicho, claro, pero los de hoy son especialísimos.
+109|¡Es que llevan lo que más le gusta a Tomoya!
+110|Con esto, es imposible que no me diga que están ricos.
+111|Bueno, ya está todo listo.
+112|Envolví la fiambrera, la metí en el bolso y miré el reloj.
+113|A ver... ¿¿Las diez??
+114|¡Kya! ¡Ay, no, llego tarde!
+115|Estaba tan concentrada en el almuerzo que no me di ni cuenta de la hora.
+116|Tengo que darme prisa...
+117|Tap, tap, tap, tap...
+118|¡Ah, todavía no me peinééé!
+119|Tap, tap, tap, tap...
+120|¡Aaay, que no lleeego!
+124|¡Clac!
+125|Me arreglé a toda prisa y salí de casa.
+126|A ver, ¿qué hora es...?
+127|¡Aaah! ¡Se me olvidó el relooooj!
+128|¡Clac!
+132|¡Pam!
+133|¡Bien! ¡Ahora sí!
+134|Comprobé que no se me olvidara nada y eché a correr hacia la estación, donde me esperaba Tomoya.
+135|Aaah... Así no puedo darle lecciones a Tomoya...
+139|Por el camino de siempre...
+140|cruzo la calle comercial hacia la estación.
+141|Es domingo, y se ven muchos padres con sus hijos.
+142|¿Adónde irán? Una niña de unos cinco años camina de la mano de sus padres...
+143|...¿Fue más o menos a esa edad...
+144|cuando empecé a fijarme en Tomoya...?
+145|No, creo que no era algo tan claro. Pero nunca pensé que no me gustara.
+146|De eso sí que estoy segura.
+147|Amigos de la infancia, inseparables desde que nacimos, ¿eh...?
+148|Es una sensación extraña...
+149|Cuando llegué a la estación, ya iban a ser las diez y veinticinco.
+150|¿Estará Tomoya...?
+151|Miro a mi alrededor...
+152|¡¡Ahí está!!
+153|Parece que se acaba de levantar del banco.
+154|¡Tomoya! ¡Perdón!
+155|Corro hasta él a toda prisa.
+156|Se me hizo tarde preparando el almuerzo... Oye, ¿me perdonas?
+157|Antes que nada, le pido perdón.
+158|Es al revés que siempre, así que me siento un poco incómoda.
+161|Al oírlo, sentí un alivio enorme.
+162|(¿Tomoya no se sentirá nunca así?)
+163|Me extrañó un poco, y me quedé mirándolo fijamente.
+164|¿Qué pasa?
+165|N-no, nada.
+166|Qué rara...
+167|¿Tú crees?
+168|Mmm, será cuestión de costumbre...
+169|Es que yo casi nunca hago esperar a nadie.
+170|Bueno, ¿vamos ya, antes de que se llene?
+171|¡Sí, vamos!
+172|Tomé a Tomoya de la mano y eché a correr hacia los torniquetes.
+175|Tomoya se deja arrastrar.
+176|Yo casi nunca le tomaba la mano primero.
+177|Pero hoy...
+178|hoy voy a ser yo quien lo lleve a él.
+179|Voy a averiguar lo que siente Tomoya de verdad.
+180|Sin falta...
+184|¡Muy bieeen! ¡Hoy vamos a divertirnos, divertirnos y divertirnos hasta caer rendidos!
+186|¡Bien! ¡Primero, a esas tazas!
+187|¡Síii!
+188|¡¡Uooooooooh!!
+189|Tomoya se pone a hacer girar la taza como un loco.
+190|¡Kya! ¡O-oye, Tomoya, no la hagas girar tan rápidooo!
+193|Uh... Todo me da vueeeltas...
+194|Al bajar de la taza, Tomoya iba dando tumbos, todo mareado.
+195|Oye, Tomoya, ¿estás bien?
+196|Se lo pregunté, preocupada, y entonces...
+197|¡Uah!
+198|¡Kya! ¿T-Tomoya?
+199|Tomoya pierde el equilibrio y queda como abrazado a mí.
+201|¿Eh? ...Ah, p-perdona.
+202|Pero fue solo un instante: colorado como un tomate, se apartó de mí.
+203|N-no hace falta que te disculpes...
+204|Yo tampoco supe qué más decir.
+205|Pero ¿qué estamos haciendo...?
+206|¡A-ah, ya sé! ¿Y si ahora vamos a esos karts?
+207|Tomoya lo propone, todavía colorado.
+208|Sí, pero no pienso perder contigo, ¿eh, Tomoya?
+209|Me di cuenta de que estaba un poco incómodo, así que procuré actuar como si no hubiera pasado nada.
+210|Pero, viendo lo nervioso que se puso...
+211|parece que un poquito sí que le importo...
+212|¡Vamooos! ¡Rá-pi-do!
+218|Después de eso, fuimos de una atracción a otra sin parar.
+219|Ya era casi mediodía, y el parque se iba llenando por todas partes de padres con sus hijos.
+220|Hasta Tomoya, que tenía tanta energía, iba bajando el ritmo poco a poco.
+223|Voy...
+224|Nos pusimos en la fila de una montaña rusa aterradora que hasta salió en la tele.
+225|Dicen que solo quien se ha subido sabe el miedo que da...
+226|¿M-mejor lo dejo...?
+227|También se me pasa por la cabeza.
+228|La verdad es que no soporto estas atracciones, pero me da un poquito de curiosidad...
+229|Y, ya que estamos aquí, sería una pena no subirse...
+230|Pensando en eso, decidí distraerme hablando con Tomoya.
+234|¿E-eh?
+235|Me da la impresión de que solo hablo yo...
+236|Tomoya me mira fijamente.
+237|Me pongo un poco nerviosa...
+238|Y entonces, él abrió la boca.
+240|¡Ay!
+241|Al oírlo, me pongo derecha como una tabla.
+243|Tartamudeo hasta para decir que no.
+244|La verdad es que sí que tengo miedo...
+245|Pero quiero probarla, y además Tomoya está conmigo...
+246|T-Tomoya, ¿qué haces? Ya casi nos toca.
+247|Y me agarro de su brazo.
+248|Si no, no aguanto el miedo.
+249|Es que, vista de cerca, parece terrorííífica...
+250|Sí, ya sé. Pero oye, Ayaka...
+254|M-mucho hablar... ¿n-no será que tú tienes más miedo que yo, Tomoya?
+255|Se me escapó sin querer.
+256|Pero Tomoya, al oírlo...
+258|...se acobarda.
+259|Parece que a él también le da miedo esta montaña rusa, la de "la caída más alta de Japón".
+263|Esto se está volviendo un concurso de cabezotas.
+264|Muy bien, entonces, el que grite aunque sea una vez paga los helados. ¿Qué dices?
+271|Nuestra apuesta por el helado terminó en empate.
+272|Es que nadie puede no gritar ahí.
+273|Yo hasta tuve ganas de abrazarme a Tomoya...
+275|Yo creo que sola no me habría subido jamás.
+276|Ya, claro.
+277|Es que estabas tú, Tomoya.
+278|Lo añadí en voz muy bajita.
+280|Tomoya se vuelve y quiere que se lo repita.
+281|Pero decirlo otra vez me da un poco de vergüenza...
+282|Por eso...
+284|Intento cambiar de tema.
+286|De momento, vamos a descansar. Tú querías descansar, ¿no, Tomoya?
+287|Ah, es verdad.
+288|Ah, por cierto, Ayaka, trajiste el almuerzo, ¿no?
+289|Ah, es verdad.
+290|El almuerzo, con el sándwich especial para Tomoya.
+292|Saco un poquito la lengua y sonrío con vergüenza.
+297|Tomoya mira a todas partes, buscando un sitio donde sentarnos.
+298|Como ya es mediodía, casi todos los sitios estaban ocupados.
+299|Compruebo que el almuerzo siga en el bolso.
+300|Ah, por cierto, lo de hoy me quedó muy, muy bien, así que puedes hacerte ilusiones.
+302|Y, al mismo tiempo, a Tomoya le ruge el estómago.
+303|¡Hay que ver, no hace falta que me contestes con el estómagooo!
+304|S-suena solo, ¿qué quieres que haga?
+305|Se justifica él, avergonzado.
+307|Encuentro un banco libre a lo lejos y lo señalo.
+309|Tomoya, que ya no podía esperar más, me tomó de la mano y corrió hacia el banco.
+310|Toma, Tomoya. Come todo lo que quieras.
+311|Le puse el almuerzo delante.
+312|¡A comeeer!
+313|...Ñam, ñam, ñam...
+315|Tomoya come a una velocidad tremenda, como siempre.
+316|Cuando alguien come así de bien, da gusto cocinar para él.
+317|¡Mm! ¡Mmmgh!
+318|Toma, té. Te atragantas por comer tan rápido.
+319|Mm, glup, glup, glup... Aaah... Me salvaste...
+320|Hay que ver, ahora come despacio, ¿eh?
+321|Sí, ya entendí.
+322|Bien. Entonces, ahora prueba esto.
+323|Le puse delante los sándwiches.
+324|Anda, sírvete.
+325|Tomoya agarra uno.
+326|Ñam...
+327|¿Qué tal? Está rico, ¿no?
+328|Espero su reacción...
+329|Oye, Ayaka...
+330|Llevaba... takuan...
+331|¿Eh...? ¿De verdad?
+332|Le quité el sándwich de la mano y probé un bocado...
+333|Tomoya... ¿Me-pue-des-de-cir dónde está el takuan?
+334|Lo que probé era un simple sándwich de huevo...
+335|Era broma...
+336|Como es amarillo, pensé que a lo mejor era takuan.
+337|Aaah... ¿Por qué será tan poco sincero...?
+338|Llevaba... curry...
+339|¿Eh...? ¿De verdad?
+341|Tomoya... ¿Me-pue-des-de-cir dónde está el curry?
+342|Lo que probé era un simple sándwich de papa...
+343|Por más que uno se equivoque, no puede saber a curry...
+344|Era broma...
+346|Llevaba... anmitsu...
+347|¿Eh...? ¿De verdad?
+349|Tomoya... ¿Me-pue-des-de-cir dónde está el anmitsu?
+350|Lo que probé era un simple sándwich de jamón...
+351|Por más que uno se equivoque, no puede saber a anmitsu...
+352|Era broma...
+354|Toma, ahora prueba este.
+355|Y le di el sándwich especial para él.
+356|¿Y este?
+357|Pruébalo y lo sabrás, ¿sí?
+358|Tomoya se lleva el sándwich a la boca.
+361|¿Qué hago... si me dice que está malo...?
+362|E-esto es...
+363|¿Qué tal...?
+365|Tomoya se queda quieto.
+366|Yo esperaba lo siguiente que dijera.
+367|Está rico...
+368|Menos maaal...
+369|No me había equivocado con lo que más le gusta.
+370|Pero oye... Por mucho que me guste, eso no se pone en un sándwich, ¿no?
+371|No.
+372|¿Cómo que no...? Ayaka, tú...
+373|Es que te gusta el pollo frito, ¿no, Tomoya?
+375|Tomoya se agarra la cabeza y la deja caer.
+376|Oye, ¿qué te pasa?
+378|Bueno, ya comimos, ¿ahora vamos a la caída libre?
+379|...A eso no se sube uno recién comido...
+380|Que sí, vamos, vamos ya.
+385|Para cerrar el día, Tomoya y yo estábamos en la rueda de la fortuna.
+387|Al final, no se lo pude decir.
+388|Quizá, como él me trataba exactamente igual que siempre, fui yo quien no se atrevió a dar el paso...
+390|No estaba oyendo lo que me decía.
+391|Solo asiento, como por reflejo...
+393|Tampoco oigo eso.
+394|Lo que oigo ahora...
+395|es mi propia voz, dentro del corazón...
+397|%LC%FSNo es eso. Estás esperando%Na que sea Tomoya quien te diga%N"me gustas, Ayaka".%FE
+399|%LC%FSPero ¿eso no es%Nser demasiado cómoda?%FE
+401|%LC%FSSeguro que te da miedo decírselo tú%Ny romper lo que tienen ahora.%FE
+402|...Sí, tienes razón.
+403|Le digo que sí a la voz de mi corazón.
+405|Tomoya me mira con cara de extrañeza, pero yo ni me daba cuenta.
+406|De pronto... miré hacia afuera y vi que la rueda ya había llegado a lo más alto.
+407|Desde aquí se ve todo el parque.
+408|.........
+410|Sin haber ordenado todavía mis ideas, le hablé.
+412|Me contesta Tomoya, desconcertado.
+414|Pensando en la voz de antes, ya no pude seguir.
+415|Al final, lo único que pude decir fue...
+417|...una excusa para escapar.
+418|Vamos, si no volvemos ya, se nos va a hacer tarde.
+420|Clonc.
+421|La rueda llega abajo.
+422|Bajamos de la cabina y nos fuimos del parque.
+426|Ya caía la tarde, y todo se teñía de rojo.
+428|Se lo dije a Tomoya nada más pasar los torniquetes.
+429|Ahora quería pensar a solas.
+430|En por qué me gusta Tomoya...
+431|En lo que hemos sido... y en lo que vamos a ser...
+434|Dicho eso, eché a correr sin esperar su respuesta.
+436|%LC%FSOye, Tomoya está preocupado por ti.%NA ti te gusta Tomoya,%N¿verdad, Ayaka?%FE
+437|Sí... Me gusta...
+439|%LC%FSEntonces, ¿por qué no le dices%Na Tomoya que te gusta?%FE
+440|Es que... me da miedo... Que se rompa lo que tenemos ahora...
+441|Tanto si le gusto como si no... me da miedo...
+442|Por eso... es mejor seguir así...
+444|%LC%FSEntonces, ¿y lo que siente Yue?%FE
+445|Lo que siente Yue...
+447|%LC%FS¿No te dijo que, si eras tú,%Nte podía dejar a Tomoya?%FE
+450|%LC%FS¡Cobarde! ¡Yue es mucho%Nmás valiente que tú!%NSi solo esperas a Tomoya,%Nun día te va a dejar atrás.%FE
+451|Cuando me di cuenta, estaba en el parque.
+452|El parque al que veníamos tanto de pequeños, con Yue y con Tomoya...
+454|%LC%FSOye, Ayaka, ¿desde cuándo%Nte gusta Tomoya?%FE
+455|No lo sé...
+456|Siempre está a mi lado, siempre me habla, siempre me está dando problemas...
+457|Como siempre lo he tenido cerca...
+459|%LC%FS¿No lo sabes?%FE
+460|No, creo que no es eso...
+461|No me daba cuenta... Hasta aquella vez...
+463|¡¿La voz de Tomoya?!
+464|Me vuelvo hacia donde sonó.
+465|Y ahí estaba él, sin ninguna duda.
+466|Tomoya me miraba, no sé por qué, con cara de alivio.
+468|¡¿Tomoya vino a buscarme?!
+469|¿Por qué...?
+471|¿Me buscaba? ¿A mí...?
+472|Es que... pensé que te ibas a ir a alguna parte...
+473|Irme a alguna parte...
+474|Tomoya... Eso es...
+476|Por un momento, no entendí lo que había pasado.
+477|T-Tomoya...
+478|Tomoya me estaba abrazando.
+479|Fue algo tan natural que me sorprendió, como si fuera lo más normal del mundo.
+480|Yo también lo abracé, despacito.
+481|Solo con sentir que estaba ahí, me quedaba tranquila.
+482|Tomoya me habla en voz baja.
+483|Ayaka... Creo que no puedo estar sin ti a mi lado.
+484|Es raro que él diga algo así, tan desanimado.
+485|Pero yo sé que el verdadero Tomoya le tiene miedo a la soledad.
+486|Quiero estar contigo... siempre... Porque eres la única persona de la que puedo decir "la quiero"...
+487|No me esperaba esas palabras.
+488|Unas palabras que hoy pensaba decir yo, y que no pude decir.
+489|Unas palabras que llevaba esperando desde siempre, siempre...
+490|El final no lo oí muy bien, pero la palabra "quiero" la oí con toda claridad.
+492|Lo abrazo yo también, un poquito más fuerte.
+494|Las palabras que había decidido decir hoy, y que no había podido, me salen solas.
+495|Yo también... te quiero desde siempre...
+496|Pero tú no me decías nada, Tomoya... Pensar que tal vez me odiabas me dolía muchísimo...
+498|Oye, ¿te acuerdas de aquella vez? Cuando perdí mi bolsita...
+499|Sí, me acuerdo.
+500|Qué bien... Te acordabas. Aquella vez la buscaste con todas tus fuerzas, ¿verdad?
+504|En ese momento me di cuenta... de que te quería muchísimo...
+507|¿Cómo no habré podido decírtelo... hasta ahora...?
+508|Se me llenan los ojos de lágrimas, y me corren por las mejillas...
+509|Qué bien... Por fin se lo pude decir...
+510|Siento el pecho ligero, como si se me hubiera quitado un peso de encima.
+511|Tomoya tiene la misma cara de alivio que yo.
+512|Seguro que a él le pasaba lo mismo que a mí...
+513|Quizá sean solo ideas mías, pero quería creerlo.
+514|Tomoya me seca con el pulgar las lágrimas de la mejilla.
+515|Y acerca su cara a la mía.
+516|Yo también cierro los ojos.
+517|Un beso torpe, apenas un roce...
+519|Me lo dijo otra vez, ahora con claridad.
+520|Así, dicho a la cara, me da muchísima vergüenza...
+523|¡Hay que ver! ¿Por qué te ríes ahora...? Arruinaste el momento.
+524|Es que pienso que no he sido capaz de decir algo tan sencillo...
+525|Me lo dice riéndose.
+526|...Algo tan sencillo, ¿eh?
+527|Sí... A lo mejor solo hemos dado un pequeño rodeo.
+528|Nosotros dos...
+530|Al pensarlo, a mí también me entra la risa.
+531|O-oye... ¿No será mejor que no le digamos nada a Yue...?
+532|Tomoya lo propone, de pronto preocupado.
+533|Pero...
+534|Ah, creo que Yue ya lo sabe.
+536|Que-no-hay-nada que ocultarle.
+537|Tomoya abre y cierra la boca, asombrado.
+538|Es que la que me regaló las entradas del parque fue Yue.
+539|Entonces, Yue...
+540|Sí, lo sabe todo.
+542|Pone una expresión un poco triste...
+543|La tristeza de que cambie lo que éramos hasta ahora...
+544|A lo mejor él también la sentía.
+545|Pero ¿sabes, Tomoya?
+547|No hace falta que cambie nada.
+548|La cara de Tomoya se ilumina un poquito.
+549|Hoy solo hemos dejado claro lo que somos tú y yo. Así que, en el fondo, no creo que tenga que cambiar nada.
+550|Sí...
+551|No tiene por qué cambiar.
+552|Lo dije también para convencerme a mí misma.
+553|Ya... Claro, tienes razón...
+554|Tomoya también parece convencido...
+555|Venga, volvamos ya. Se nos va a hacer tarde.
+556|Eché a correr hacia casa.
+557|¡O-oye, Ayaka, esperaaa!
+559|%LCIgual que siempre, ¿eh?%NTú también, Tomoya. Y yo...
+561|%LCPor-eso...
+563|%LCTe quiero... Tomoya...

@@ -1,0 +1,652 @@
+0|La mañana es realmente refrescante.
+1|Se diga lo que se diga, consigue que todo quede en nada.
+2|Creo que nosotros volvemos a nacer cada vez que recibimos la mañana.
+3|Y, volviendo a nacer una y otra vez, por fin he podido llegar hasta aquí.
+4|Puede que en cierto sentido eso sea "huir".%T30 Si nos quedáramos sin un lugar al que escapar, nos sentiríamos tan asfixiados que no lo soportaríamos.
+5|Al final, todo ese estrés acumulado solo podría liberarse atacando a los demás.
+6|Y seguro que eso no sería lo deseable.
+7|Quizá poder sentir que la mañana es refrescante sea justamente la prueba de que uno está sano. Eso pensé.
+9|Diciendo eso, Yue me tira de la manga del uniforme.
+10|Normalmente, que una chica te tire de la manga resulta bastante tierno...
+11|...pero en su caso, tira con tanta fuerza que me hace girar el torso unos 120 grados, así que más que tierno habría que decir que estorba.
+12|¿Qué pasa?
+13|Oye, Tomo-chan, hoy ibas a enseñarle Literatura Clásica a Minamo-chan, ¿no?
+14|Sí, vengo perfectamente preparado.
+15|Entonces te voy a hacer un pequeño examen... Es chino clásico, pero bueno, también cuenta como Literatura Clásica, ¿no?
+16|Diciendo eso, Yue rebuscó en el maletín y sacó un libro de texto.
+17|Pasó las páginas, señaló un punto y me preguntó:
+18|Aquí... ¿Qué querrá decir esto?
+19|¡¿Eeeh?!
+20|No daba crédito a mis ojos.
+21|子曰過而不改是謂過矣
+22|...Esa es la frase que señalaba el dedo de Yue.
+23|Si no me equivoco, esto es...
+24|Uf, no lo sé
+25|De verdad que no lo sé
+26|Uf, no lo sé. Para empezar, lo que tengo que enseñarle hoy a Minamo-chan es Literatura Clásica japonesa, no chino clásico...
+27|Pero si aquí me doy por vencido, mi orgullo de hombre queda por los suelos.
+28|Movilicé todos los conocimientos acumulados hasta hoy y me armé de valor para descifrar aquel enigmático código.
+29|Ah, eso. Pero si es facilísimo. A ver, a ver, enséñamelo.
+30|Fingiendo serenidad, le arrebato el libro de las manos a Yue.
+31|Mirándolo bien, es igualito a algo que oí una vez por casualidad en clase...%T30 Mejor dicho, es exactamente lo mismo.
+32|Esto sí que lo entiendo un poco...
+33|Dice 『子曰過而不改是謂過矣』, ¿no? Pues es así. Escucha bien.
+35|Esos ojos, como si mirara algo de lo más sospechoso...
+36|"El Maestro dijo: errar y no enmendarse, a eso se le llama errar".
+37|¡Uy, qué bien!
+38|Jejejé. Talento, puro talento.
+39|La verdad es que no he explicado qué significa, pero Yue no parece haberse dado cuenta...
+40|Bueno, si me lo preguntara ya no sabría responder, así que me conviene que no se dé cuenta.
+41|Así sí que podrás darle clases a Minamo-chan.
+42|T-tú déjamelo a mí.
+43|De verdad que no lo sé. Para empezar, lo que tengo que enseñarle hoy a Minamo-chan es Literatura Clásica japonesa, no chino clásico...
+48|Cada vez lo entiendo menos...
+51|"Pasaron los días sin lluvia y, de tanto pasarse corriendo en busca de una mejora, al niño se le pasó el estómago y le dieron náuseas"...
+52|O sea, es un conmovedor texto en chino clásico que lamenta la sequía.
+53|Eso... creo que no tiene nada que ver.
+56|Jajajajajajaja... Era broma, mujer. En realidad dice...
+57|"En Japón pasa que faltan niños. Si no nos enmendamos ya, el asunto se pasará de grave y a todos nos dolerá el estómago"...
+58|O sea, es una especie de manifiesto que se lamenta por la baja natalidad.
+59|¿Eso lo dijo... Confucio?
+60|¿Confucio...?
+61|¿...sobre la baja natalidad en Japón?
+63|Tomo-chan, ¿no será que en realidad no tienes ni idea?
+65|Así, más que enseñarle a Minamo-chan, va a ser ella la que te enseñe a ti. Seguro.
+66|Uh...
+67|P-pero%T20 hoy lo que voy a enseñar es Literatura Clásica japonesa, no chino clásico, así que no hay problema.
+68|Pero ¿y tu examen, Tomo-chan?
+69|Ay, es verdad... ¿No me digas que eso entra en el examen?
+70|Yue asiente en silencio.
+71|De verdad que estás mal, Tomo-chan. Si no puedes con algo tan básico, ya tienes asegurado el examen de recuperación.
+72|...Pues ya que hablas así, ¿tú qué tal vas?
+73|"El Maestro dijo: errar y no enmendarse, a eso se le llama errar".
+74|O sea: "El Maestro dijo: cometer un error y no corregirlo, ese es el verdadero error".
+75|¡¿Eh?!
+76|La situación se me pone en contra...
+77|Oye, Tomo-chan, a ti se te daba bien la literatura, ¿no?
+78|Mmm. Bueno, sí. En su día me llamaban "el Natsume Soseki andante".
+79|...Es que Soseki también andaba.
+80|Ya estás otra vez buscándome las cosquillas...%T30 Bueno, da igual. ¿Y? ¿Querías preguntarme algo?
+81|Sí. Mira, hay algo que no entiendo...
+82|Yue rebuscó en el maletín y sacó un libro de texto.
+90|Uf, no lo sé
+91|De verdad que no lo sé
+92|Uf, no lo sé. Pero si aquí me doy por vencido, mi orgullo de hombre queda por los suelos.
+95|Mirándolo bien, es igualito a algo que oí una vez por casualidad en clase...%T30 Mejor dicho, es exactamente lo mismo.
+105|De verdad que no lo sé...
+128|...¡Pues si vamos a eso, tú estás igual que yo!
+133|Mmm, el examen de recuperación...
+134|...Pues mira, a mí los exámenes de recuperación me dan lo mismo. No les tengo ningún miedo.
+135|¿Por qué?
+136|Porque no me presento.
+137|¿Te los saltas?
+139|Uy, ¿cómo puedes decirlo tan tranquilo? Mira que si no vas a la recuperación te va a pasar algo terrible, ¿eh?
+140|Hmm. Ah, ¿sí?
+141|Sin pizca de vergüenza, lo solté así de seco, fingiendo indiferencia, como si no fuera conmigo.
+142|Aaah. Pobre Tomo-chan. El profesor Jogasaki te va a rapar...
+143|...¡¿Qué?! ¡¿Jogasakiii?!
+144|Esa palabra me dio escalofríos.
+145|Jogasaki...%T30 ¿eh?
+146|Jogasaki es el jefe de disciplina de la preparatoria Sumisora, profesor de Educación Física, treintañero y Yeti.
+147|Bueno, lo de Yeti es un apodo.
+148|Estatura: 190 cm
+149|Peso: 105 kg
+150|Peinado: permanente de rizo apretado
+151|Accesorios: gafas de sol de mafioso
+152|Objetos: rapadora eléctrica portátil
+153|Con ese aspecto, puede presumir de ser el hombre más imponente del siglo.
+154|Y no solo por su aspecto: también es famoso por tener la mano larga.
+155|Quien intente rebelarse contra él debe ir preparado para perder dos o tres muelas.
+156|¡En resumen, Jogasaki es un auténtico demonio de profesor!
+157|¿J-j-jogasaki... qué?
+158|Pregunté, muerto de nervios.
+159|Al que se salte la recuperación, lo rapa. Eso dijo.
+160|¿Rapado? ¿Rapado en estos tiempos? ¡Ese desgraciado...! ¡Hasta el abuso de autoridad tiene un límite!
+161|Mmm. Sí que es un poco pasarse.
+162|¡Pues claro! Si se le ocurre hacerme eso...
+163|¿Si se le ocurre...?
+164|...a ese Yeti lo...
+165|¿Al Yeti lo...?
+167|...¿?
+168|Oye, Yue... ¿Cómo era la traducción del texto de antes?
+169|Pregunté con un hilo de voz.
+170|Qué bueno. Por fin te dieron ganas de estudiar.
+171|Clac, clac... Psss.
+172|Sumisora, Sumisora. Por favor, desciendan con calma, siguiendo a la persona de adelante.
+173|Ah, Tomo-chan, rápido, hay que bajar.
+175|Fuimos hacia la escuela presumiendo de nuestros escasos conocimientos de Literatura Clásica y de chino clásico.
+176|Qué aburrimiento... Como era de esperar, al llegar la cuarta hora empieza a bajarme la concentración.
+177|El pizarrón está lleno de frases que el profesor de Inglés escribió en una cursiva que no se sabe si es buena o mala.
+178|Como estamos antes de los exámenes, casi todos en el salón toman apuntes desesperadamente.
+179|Yo también, por lo de esta mañana, al principio copiaba el pizarrón, pero...
+180|Tomar apuntes mientras descifraba esa letra era dificilísimo, y como cada vez me quedaba más atrás, lo dejé.
+181|Bueno, luego le pediré a Yue que me los deje copiar.
+182|Puede que ella tampoco los haya copiado, pero en ese caso recurro a otra persona y ya.
+183|En cuanto pensé eso, me entró el aburrimiento.
+184|Y en esas estamos.
+185|Bueno... ¿Qué hago?
+186|Dormir
+187|Jugar
+188|Lo que hay que hacer cuando uno se muere de aburrimiento...
+189|...es echar una siesta. Eso es así desde siempre.
+190|Decidido esto, empiezo a acomodarme para dormir.
+191|Primero pongo el libro de pie sobre el pupitre; luego coloco el diccionario de inglés a modo de almohada y apoyo la cabeza.
+192|Mmm, se está bastante bien.
+194|El timbre que anuncia el fin de la clase me despierta.
+195|Aaah, qué bien dormí.
+196|Vi al profesor de Inglés terminar la clase y retirarse del salón.
+197|Bueno, ¿voy a la cooperativa...?
+199|...es jugar. Eso es así desde siempre.
+200|Despacio, saco del estuche la goma de borrar y un bolígrafo.
+201|Y pruebo a darle un golpecito a la goma con el bolígrafo...
+202|La goma se desliza de maravilla.
+203|Luego coloco cuadernos y libros sobre el pupitre y armo un circuito especial.
+204|Las reglas son facilísimas.
+205|Hay que llevar la goma hasta la meta a golpecitos de bolígrafo. Nada más.
+206|En realidad se juega entre varios, pero ahora estoy solo, así que toca modo contrarreloj.
+207|Bien, empecemos...
+208|Coloco la goma en el circuito y le doy con el bolígrafo.
+209|La goma choca contra el libro que hace de pared, rebota un poco y se detiene.
+210|Ahora le doy con este ángulo para atacar esa curva...
+211|¡Clac!
+212|¡Bien...!
+214|Ay, me pasé...
+216|Uoh... cuidado.
+218|¡Y con esto, a la metaaa!
+220|Mmm... Seis golpes.
+221|Seguro que puedo bajarlo un poco más...
+222|Miro el reloj...
+223|Todavía queda clase de sobra.
+224|Decidí hacer un segundo intento.
+225|¡Ahora le doy más fuerte que antes y llego de una vez a la curva!
+226|¡¡Claaac!!
+227|La goma que golpeé traza la trayectoria que yo quería... ¡pero va más rápido de lo que esperaba!
+228|¡Toc!
+229|Fiuuuuuu...
+230|La goma choca con fuerza contra el cuaderno, sale rebotada del circuito y cae del pupitre...
+231|Pof...
+232|Se cayó...
+233|Me agacho para recoger la goma...
+234|Y en ese instante...
+235|¡Pooom!
+236|Un dolor sordo me recorre la cabeza y veo las estrellas.
+237|¡Aaay!
+238|Alzo la vista y tengo la cara de Otowa-san delante de mis ojos...
+239|¿Delante de mis ojos?
+240|...¡¿Uaaah?!
+241|¡Cataplum!
+242|Al ver a Otowa-san tan cerca de mí, solté un grito de sorpresa que no era ni una palabra y me caí redondo de la silla.
+243|Ante mi repentina y extraña conducta, el profesor de Inglés me clava la mirada y me suelta con frialdad:
+244|...¿Se puede saber qué haces tú?
+245|Ah... No, nada... J-jaja, ja...
+246|Al verme así, a Otowa-san se le escapa una risita.
+247|Ay, cómo duelen las miradas de alrededor...
+248|Oye, me parece que esto mismo ya me había pasado antes...
+249|Mikami-kun, toma, la goma.
+250|Otowa-san me entrega la goma que se me había caído.
+251|Ah, gracias.
+252|Oye, que lo de antes me dolió, ¿eh?
+253|Por lo visto, se golpeó la cabeza al intentar recoger mi goma...
+254|Oye, y más importante, ¿puedes estar ahí jugando? Todos copian el pizarrón como locos.
+255|Tranquila. Luego se lo copio a Yue.
+256|¿...A Imasaka-san?
+257|Sí... ¿Por qué?
+258|Es que Imasaka-san... está dormida.
+259|¡¡¿Quéeeee?!!
+260|Miré hacia el asiento de Yue, en diagonal delante de mí...
+261|Ahí estaba, durmiendo con cara de felicidad.
+262|Casi parece que se oyera desde aquí su respiración tranquila.
+263|Eso es un sueño profundo en toda regla...
+264|Estoy acabado...
+265|Seguro que Yue, por lo de esta mañana, creyó que yo estaría copiando como es debido y se durmió tranquila.
+266|Oye, Mikami-kun. ¿Te enseño mis apuntes?
+268|Que te dejo copiar mis apuntes... ¿No los quieres?
+269|¿Esto es lo que llaman "caído del cielo"?
+270|Los quiero. Los necesito. ¡¡Préstamelos, por favor!!
+271|Entonces, por ahora te paso estos.
+272|Diciendo eso, saca de la carpeta las hojas que ya terminó y me las presta.
+273|Las demás te las voy pasando cuando termine de copiarlas.
+274|Mil gracias.
+275|Le di las gracias sin más ceremonia y empecé a copiar.
+277|Uf, por fin terminé de copiar...
+279|No hace falta ni mirar qué panes hay.
+280|Puedo recitarlos con los ojos cerrados.
+281|...Plátano con natto, melón, curry, dona de fideos fritos, sándwich de aleta de tiburón a medio hervir y... pan dulce, erizo, durián... La lista no se acaba nunca...
+282|Con paso cansino, me detengo delante de la cooperativa.
+283|Ah, a ti te devuelvo 100 yenes, ¿no?
+284|Delante de la cooperativa... mejor dicho, delante de Koyomi-san, se amontonan los estudiantes como siempre.
+285|¡Que no! ¡Son 800 yenes! ¡Me dan muy poco dinero, así que no se equivoque!
+286|Y, también como siempre, Koyomi-san se equivoca con el cambio.
+287|Es más, me parece que las cantidades en que se equivoca son mucho mayores que antes.
+288|Por lo visto, ha acumulado experiencia, ha subido de nivel y ha perfeccionado aún más sus habilidades.
+289|Las habilidades actuales de Koyomi-san serán, más o menos, "Cambio Erróneo", "Pedido Erróneo" y "Despiste".%T30
+290|Como nadie quiere entrenar esas habilidades, seguro que también suben de nivel más rápido.
+291|En una semana no sería un sueño que llegara a "Gran Maestra del Cambio Erróneo" o a "Despiste Final".
+292|Cuando se interrumpió la marea de estudiantes, me acerqué a la cooperativa.
+293|Mmm... Me da igual lo que sea, deme algo de comer.
+294|Claro, claro. Son tres millones y medio de yenes.
+295|Uah, ¿qué es usted? ¿La viejita de una tienda de golosinas?
+296|¿Viejita? Qué maleducado. Con la dama que tienes delante.
+297|Lo dejé pasar. Una dama no se equivoca con el cambio.
+298|Koyomi-san sacó de un rincón un paquete de pan y me lo entregó.
+299|¿Mm? Qué bien preparada está.
+300|Supongo que, después de una semana, ya se acuerda al menos de la cara de los habituales.
+301|Toma, el cambio. Eran 50 yenes, ¿verdad? ¡Muchas gracias!
+302|Me alejé de la cooperativa y miré dentro de la bolsa.
+303|¡¿Mm?! Esto no será...
+304|¿...un pan de curry y un pan dulce?
+305|Koyomi-san... Se acordó de guardarme mi parte.
+306|Le agradecí el detalle a Koyomi-san.
+307|...Bueno, ¿y dónde me lo como?
+308|Hace calorcito: la azotea
+309|Hace buen día: el patio
+311|Hace calorcito: la azotea
+312|Hace buen día: el patio
+313|Con el paquete en la mano, me dirigí a la azotea.
+314|Seguro que comer bajo el cielo azul lo hace el doble de rico.
+315|Como es el descanso, en el patio hay estudiantes con el uniforme puesto jugando a la pelota y a algo parecido al fútbol.
+316|Contemplar una escena así desde las alturas también tiene su encanto.
+317|Con el pecho lleno de ilusión, le di un buen mordisco al pan de curry.
+318|Ñam.
+319|Mmmh...
+320|Está tan rico que se me escapa un gemido.
+321|Koyomi-san... ¡De verdad, gracias!
+322|Cuando terminé, de camino al salón me asomé un momento por la cooperativa.
+323|Koyomi-san me mira muy sonriente.
+324|¿Qué tal? Estaba rico, ¿a que sí?
+325|......Gracias.
+326|Que me lo diga así me da un poco de vergüenza. No sé por qué, le di las gracias en voz baja.
+327|No te oooigo.
+328|Es que me están mirando los demás y no me apetece decirlo muy alto.
+329|...Muchas gracias.
+330|¿Cómooo? No se te oye nada.
+331|Lo hace a propósito. Seguro que lo hace a propósito.
+332|...Ya me da igual todo.
+333|Muchas gracias. Estaba riquísimo.
+334|Al final me hizo dar las gracias con una voz que oyeron todos los demás.
+335|Muy bien. Sé agradecido, muchacho.
+336|Ah, va a empezar la clase. Me voy.
+337|...Mañana también... se lo encargo.
+338|Para disimular la vergüenza, quise irme de ahí cuanto antes.
+339|Después de una pausa, Koyomi-san me dijo:
+340|¿Qué haré, qué haré...? Todo depende de ti, Tomoya-kun.
+341|...¿Qué quiere decir con que depende de mí?
+342|Para averiguar sus intenciones, estudio la cara de Koyomi-san, pero sigue sonriendo como siempre.
+343|La sonrisa de una mujer es bastante difícil de interpretar.
+344|Detrás de la mejor sonrisa pueden esconder otra todavía más exquisita.
+345|Seguro que por eso cierta cadena de hamburguesas retiró las sonrisas del menú.
+346|Aunque el manual decía "hay que atender al cliente con la mejor sonrisa", en realidad no era la mejor.
+347|Los dueños de cada local se enteraron y el asunto acabaría en la junta de gerentes.
+348|...Bueno, qué más da.
+349|Aunque sus palabras me dejaron con la duda, le hice una reverencia en señal de gratitud y volví al salón.
+350|Apretando la bolsa con mi valioso pan, me encaminé afuera.
+351|Oh, sí que hace buen tiempo.
+352|Quedarse encerrado adentro en un día así es un desperdicio.
+353|¿Por qué los demás no miran un poco hacia afuera?
+354|Bueno, da igual, disfrutaré de este rato solo para mí.
+355|...Eso pensaba, pero...
+356|Parece que alguien había llegado antes a la banca del patio.
+357|Hola.
+358|...Buenas tardes.
+359|Futami-san estaba sentada en la banca, picoteando su almuerzo mientras pasaba las páginas de un grueso libro de bolsillo.
+360|A su lado está el pequeño termo que ya había visto otra vez.
+361|A su lado había un pequeño termo.
+362|Y, absorta en la lectura, me contesta sin mirarme siquiera.
+363|Este... ¿Puedo comer aquí otra vez?
+364|Este... ¿Puedo comer aquí yo también?
+366|Uh, no me digas que se va a ir otra vez a la mitad...
+367|Ah, por mí no te preocupes.
+369|Bueno, que lo diga tan tajante también me deja un poco descolocado.
+370|Sin embargo, aunque me senté en la misma banca, no hizo ademán de irse.
+371|Picotea su pequeño almuerzo, enfrascada en el libro.
+372|De vez en cuando picotea un hueco vacío de la caja, y resulta bastante linda.
+373|...A mí ni me ve... Bien.
+374|Cantar una canción de juventud
+375|Oler el aroma de su pelo
+376|Me terminé el pan a toda velocidad y, mirando al cielo, me puse a cantar.
+377|¡Oooh, días de nuestra juventud!%T10 ¡Días maravillosos!%T10 ¡Días ardientes,%T10 tiernos%T10 y hermosos...!
+378|Por cierto, esta es la canción oficial de nuestra escuela. Lo bueno es que no es el himno.
+380|Pero mi desesperado ataque a cuerpo descubierto fue en vano: Futami-san siguió leyendo en silencio.
+381|Ah...
+382|Después de cantar hasta la cuarta estrofa, empecé a flaquear.
+383|Cantar hasta la octava, que es la última, ya sería...
+384|...jij... es...
+385|Oh, ¿por fin una reacción?
+386|Ya es hora de que empiece la clase...
+387|Vaya, me pareció que se había reído un poco...
+388|Pero ¿ya es tan tarde? Futami-san ya lo había recogido todo y estaba por irse.
+389|¡E-espera,%T20 espera un poco!
+391|Al final, Futami-san se fue sin que tuviéramos nada parecido a una conversación.
+392|Mi maravilloso descanso... Bueno, al menos canté.
+393|Bien, a ver.%T10 Snif, snif.%T10 Snif, snif.
+394|Ya veo, qué aroma tan indescriptiblemente agradable. La marca de este champú es...%T30 Ni idea.
+395|¿Cómo voy a saber yo algo así?
+396|Hay que ver, este Shin... Mira que pedirme un imposible.
+397|...¿Le ocurre algo?
+398|¡U-uah!
+399|Sin querer, me había acercado demasiado a ella. A cinco centímetros de distancia.
+400|En general, se aceptaría que esa es la distancia de una pareja de novios.
+401|P-perdona. Es que sin querer...
+402|...¿Sin querer?
+403|Futami-san deja de pasar páginas y voltea hacia mí.
+404|...Su perfil... era tan hermoso que me dejó sin aliento.
+405|Pero... no tiene expresión. Una cara como una máscara de teatro noh, que ha renunciado a toda emoción.
+406|Este, es que me pareció que olía muy bien, y sin querer... ¿Qué champú usas?
+407|...Quizá sonó un poco forzado...
+408|¡Shin, imbécil!
+409|...Lloré por dentro.
+410|Este... es el que me dejó mi madre.
+411|¿Eh? ¿Tu mamá?
+412|Me alivia un poco que me conteste con más naturalidad de la que esperaba.
+413|Sí. Es una de las cosas que me dejó mi difunta madre. Ah, y este termo también.
+414|Diciendo eso, señaló el termo que yo le había devuelto la otra vez.
+415|Ah... Perdona. Creo que pregunté algo que no debía.
+416|No... A mí también... me gusta este aroma.
+417|Diciendo eso, Futami-san se acarició el pelo con suavidad y se levantó de la banca.
+418|Pregunta usted cosas muy raras, Mikami-san... Ah, va a empezar la clase.
+419|La campana que anuncia el fin del descanso. En cinco minutos empiezan las clases de la tarde.
+420|¡Ay! ¡¡Apúrate tú también, Futami-san!!
+421|Tiene razón.
+422|Pero en sus movimientos no hay ni el menor asomo de prisa.
+423|Con el libro y sus cosas bajo el brazo, echó a andar hacia el salón.
+424|¡E-espérame!
+425|Yo salgo corriendo tras ella.
+426|Era una tarde despejada, y transcurría un rato de paz como el de cualquier otro lugar.
+428|Termina mi larguísimo día.
+429|Aunque el plato fuerte de hoy viene ahora.
+430|Al sonar el timbre, respiro hondo y cambio de chip.
+431|Así que, cuando se habla de clásicos, tenía que ser Genji, ¿eh?
+432|Diciendo eso, Shin aparece de repente.
+433|¿Q-qué pasa?
+434|Se llamaba Minamo-chan, ¿no? Dicen que es amiga de Yue-chan.
+435|...¿Y este cómo lo sabe? No se le escapa nada.
+436|¿Y qué, es el "Proyecto Hikaru Genji"?
+437|¿Qué es eso?
+438|Criar a una chica más joven a tu gusto. Es de primero de clásicos.
+439|...¿Hay clásicos así?
+440|Lo hago por ayudar. Y además, ¿cómo que más joven? Minamo-chan solo va un curso por debajo...
+441|Vamos, no te enojes.
+442|Diciendo eso, Shin se ríe.
+443|Que te vaya bien. Y saluda a Minamo-chan de mi parte.
+444|Y ya que estamos, también a Yue.
+445|Los dos soltamos un "jejeje". Daba un poco de miedo.
+446|Shin, que había salido antes al pasillo, se da la vuelta.
+447|Desvía despacio la mirada hacia el fondo del pasillo y me vuelve a mirar. Un guiño malísimo.
+448|Qué odioso es.
+449|Hasta mañana.
+450|Bueno, supongo que a su manera se preocupó por mí. Creo que hasta me relajé un poco.
+451|Al salir al pasillo, Minamo-chan estaba de pie, algo apartada del salón.
+452|En medio del ajetreo de después de clases, miraba fijamente hacia aquí.
+453|El lazo se le ve más grande que de costumbre.
+454|Va solo un curso por debajo, pero Minamo-chan es mucho más bajita.
+455|A ratos desaparece entre la gente.
+456|Fui hasta donde estaba Minamo-chan. A recogerla.
+457|Perdona. ¿Te hice esperar?
+458|No, para nada. Acabo de llegar.
+459|Minamo-chan lo dijo un poco apurada.
+460|Ayer lo estuve pensando y hoy me gustaría que me enseñara a interpretar textos largos...
+461|La gramática la entiendo, pero es que, cuando el texto es largo, se me hace difícil...
+462|Era adorable verla hablar tan aplicada, yendo al grano nada más vernos.
+463|Mientras yo decía "ajá" y "claro, claro", me iba invadiendo una especie de euforia, de alegría.
+464|Quizá a esto se le llame conectar con alguien.
+465|Pero eso era fruto del esfuerzo de Minamo-chan; es decir, yo me estaba dejando llevar por su ritmo.
+466|Así que fotocopié los ejercicios de textos largos del libro, mire.
+467|Había tantos que me quedé pasmado.
+468|Estaban llenos de anotaciones y, para colmo, con los puntos gramaticales ya ordenados.
+469|Desde luego, viene bien preparada.
+470|¿Serán muchos?
+471|Tranquila. Son todos muy conocidos. Hasta yo los entiendo.
+472|Qué bueno. Hice tantos que no sabía qué hacer si se enojaba y me llamaba descarada.
+473|¿Enojarme contigo, Minamo-chan? Ni hablar. Yo también tenía ganas.
+474|¡Aaah! ¿De verdad, Tomoya-san? Hoy me voy a esforzar mucho.
+475|Este, ¿te parece bien en mi salón?
+477|Los días en que uno está en racha, de verdad que todo sale bien.
+478|Cosa rara, hoy ya se habían ido todos. Se los agradecí a todos ellos.
+479|El sol de la tarde entraba en el salón y lo llenaba de una luz dorada, intensa y amable.
+480|...Es como el color de las rosas amarillas.
+481|Está en armonía. En perfecta armonía.
+482|Así que este es su salón, Tomoya-san. Qué bonito.
+483|¡Sí! ¡Es bonito! Hasta me da por pensar que le da tanto el sol de la tarde solo para que llegara este día.
+484|Estaba tan eufórico que hoy no parecía yo.
+485|Lo dejo en sus manos, Tomoya-san.
+486|Empezó el rato que habíamos acordado...
+488|"Shiratama ka nani zo to hito no toishi toki, tsuyu to kotaete kienamashi mono wo"... Mmm.
+489|Interpretar poemas es difícil, ¿eh?
+490|Es que sí. Pero entra seguro, ¿no?
+491|Sí. Pues este poema...
+492|Es la oportunidad de lucir lo que preparé.
+493|Este episodio de los Cuentos de Ise caía de lleno en mi terreno.
+494|Espere, espere, Tomoya-san. Sin pistas. Lo voy a traducir yo.
+495|¿Sí? Si te sale bien, te felicito.
+496|Me hago un poco el importante.
+497|¡Voy a esforzarme!
+498|Entre "ajás" y "hmms", me quedé mirando cómo traducía Minamo-chan.
+499|Cada vez que abro la boca, Minamo-chan...
+500|Ya me falta poco.
+501|...me dice.
+502|¡No me dé pistas!
+503|...me advierte.
+504|Mirar en silencio, como me pidió
+505|Mejor le doy un consejo
+506|Decidí mirarla en silencio, como me había pedido.
+507|¡Ay, ay!
+508|Minamo-chan... parece bastante desesperada.
+509|¡Ay, Tomoya-san! ¡Ya me falta poco!
+511|Conteniendo a duras penas las ganas de intervenir, me quedé mirando los ojos tan serios de Minamo-chan.
+512|Minamo-chan, ahí...
+513|¡E-espere, que estoy traduciendo!
+514|Pero...
+516|Ah, ahí...
+518|...Ahora Minamo-chan y yo estamos sentados frente a frente, con un pupitre de por medio.
+519|El lazo y el pelo no me dejan verla bien, pero Minamo-chan estudia muy en serio.
+520|Como si, de no hacerlo, yo me fuera a poner triste.
+521|La Literatura Clásica me importaba ya bien poco.
+522|Yo solo miraba, distraído, los ojos de Minamo-chan.
+523|¡Terminé, Tomoya-san!
+524|¿Eh? ¿Ya terminaste? Qué rápido.
+525|No era un cumplido. A lo mejor Minamo-chan también lo preparó ayer.
+526|Entonces, a ver, enséñamelo.
+527|Ah, no, no. Lo leo yo misma. ¿Le parece, Tomoya-san?
+529|Minamo-chan se ve contenta. Y me lo contagia.
+530|Pues ahí va.
+531|"¿Qué son esas perlas blancas que brillan?", preguntó ella, y yo le contesté que era el rocío de la noche. Ojalá en ese momento hubiera desaparecido junto a ella, como el rocío...
+532|"Así no habría tenido que pasar por esta tristeza". Ese es el sentido del poema.
+533|Qué poema tan triste.
+535|¿Y ya? ¿Nada más? ¿Y qué le pareció?
+536|Que qué me pareció... No sé qué decir.
+537|¿Quizá es demasiado tierna?
+538|Preguntar: "¿Cómo que qué me pareció?"
+539|¿Quizá la traducción es demasiado tierna?
+540|Eso no es verdad, para nada. Si no se dice así, no se transmite la tristeza de haber perdido a esa mujer. Seguro que es así.
+541|Minamo-chan infla un poco los cachetes.
+542|Bueno... es verdad, puede ser. Y el sentido es correcto...
+543|¡Sí, aprobada, aprobada!
+544|¿Cómo que qué me pareció?
+545|Tomoya-san, ¿no me va a felicitar?
+546|Ah, claro, era eso. Es verdad, antes le dije "si te sale bien, te felicito".%T30
+547|¡Sí, de verdad que me parece increíble, Minamo-chan!
+548|Lo tradujiste bien hasta en los detalles. Es casi igual a la traducción que me aprendí ayer de memoria.
+549|¿Eh? ¿De memoria?
+550|¡Rayos! Se me escapó con la emoción...
+551|...Preparó un montón de cosas por mí. Estoy conmovida.
+553|También se puede interpretar así. Claro, claro. Qué bueno que Minamo-chan sea una chica tan inocente.
+554|Con esto, ¿me irá bien si sale en el examen?
+555|Sí. Tranquila. Muy bien hecho.
+556|¿También con mi propio estilo?
+557|Por supuesto.
+558|¡Yupi!
+559|Murmuró Minamo-chan en voz muy bajita. Sus ojos miran su propia traducción.
+560|Las cortinas ondearon.
+561|El sol de la tarde va cayendo despacio, y de aquella luz intensa y amable que lo envolvía todo apenas queda un resto.
+562|El dorado va camino de volverse violeta claro.
+563|El viento entra en el salón.
+564|Cierro la ventana, ¿eh? ¿No tienes frío?
+565|Mientras cierro la ventana, Minamo-chan me habla desde atrás.
+566|Pero qué suerte la de esa mujer, ¿verdad? Me da envidia. Narihira la rapta y huye con ella a cuestas.
+567|...¿Eh?
+568|Ah, no me está escuchando, Tomoya-san.
+569|No, sí que te escucho...
+570|¿Minamo-chan querrá que la rapten?
+571|Seguimos estudiando. Textos largos, gramática, vocabulario, de todo. Yo también me vi varias veces en apuros.
+572|El caso es que Minamo-chan se lo tomaba tan en serio y con tanta concentración que mis tímidas esperanzas se fueron al traste.
+573|En realidad, yo quería hablar de ella y de mí, de la escuela, de Yue y de cosas así.
+574|O sea que, con la excusa de estudiar, lo que quería era que nos hiciéramos más cercanos.
+575|Me preocupó la hora.
+576|Pronto oscurecerá. ¿Hasta cuándo podremos estar así los dos?
+577|Haciendo como que miraba las hojas, me cambié al asiento de al lado de Minamo-chan.
+578|Con los labios un poco apretados y expresión decidida, Minamo-chan resuelve los ejercicios.
+579|Seguro que también es fuerte por dentro.
+580|"Arigatashi" quiere decir que algo casi nunca ocurre, ¿verdad? De ahí viene "arigatou"... "gracias".
+581|Si lo piensa uno así, dar las gracias es triste. Hay algo que uno quiere agradecer, pero casi nunca ocurre...
+582|Qué cosas tan difíciles dices. Será el valor de lo escaso. Lo de dar las gracias.
+583|Qué triste.
+585|Yo quiero estar siempre agradecida.
+586|Tenía una expresión algo severa.
+587|Aun así, a través de sus palabras, de sus gestos, de todo, Minamo-chan me iba atrapando.
+588|Fue solo un instante, pero me olvidé de muchas cosas.
+589|Se había puesto el sol.
+590|Oye, Minamo-chan, si quieres, volvamos a estudiar otro día. Eres lista y da gusto enseñarte. Me dejaste sorprendido.
+591|¿De verdad puedo? ¿No se aburre?
+592|Para nada. A mí también me sirve para estudiar.
+593|Se lo agradezco mucho.
+594|No, no, no hace falta que te pongas tan formal. Gracias a ti.
+595|Al despedirnos, Minamo-chan me dijo:
+596|Muchas gracias por todo. Este... ¡Tomoya-san, yo siempre le estoy agradecida, ¿eh?!
+597|Minamo-chan echa a correr.
+598|Yo me quedé viéndola alejarse.
+599|Respiro hondo.
+600|¿Será que...%T20 siempre me están agradeciendo?
+601|¿No es algo maravilloso...?
+602|Hay alguien que piensa así de mí.
+603|...Gracias a ti, Minamo-chan.
+604|Termina una tutoría tan vacía como de costumbre.
+605|Bueno... ¿me voy a casa?
+606|Me despedí de Shin y de Otowa-san y salí sin más al pasillo.
+607|Al dejar atrás la entrada y los casilleros, rebusqué en el bolsillo del pantalón.
+608|¿Qué estás haciendooo?
+609|Yue me mira extrañada, de arriba abajo.
+611|Contesté sin más, y saqué del bolsillo un chicle de globo.
+612|En el envoltorio arrugado compruebo que quedan dos.
+613|Me echo uno a la boca.
+614|¡Aaah! ¡En la escuela no se puede comer eso...!
+615|No pasa nada, no pasa nada... Ñam, ñam... Si ando un poquito más... Ñam, ñam... ya estoy afuera, ¿no?
+616|¡¿Eeeh?!
+617|Ñam, ñam.
+618|...¡Era broma! Yo tampoco soy una niña tan buena. Así que dame uno, ¿sí?
+619|Yue extiende la palma de la mano.
+620|Hay que ver, qué remedio...
+621|Dicho esto, estiré con los dedos el chicle masticado que tenía en la boca y lo partí por la mitad.
+622|No lo quiero.
+623|¡¿Y ahora qué?! ¡Si dijiste que querías!
+624|¡Dije uno!
+625|Ah, uno.
+626|¡Y nada de hacer el chiste de juntarlo con el que tienes en la boca!
+627|Tsk.
+628|A regañadientes, fui a darle el último chicle.
+629|Pero, justo cuando iba a ponérselo en la palma, no sé por qué, mi mano dio en el vacío.
+630|Al mirar, Yue ya corría varios metros más allá.
+631|Por la espalda que se alejaba, estaba claro que había descubierto algo y corría hacia ello.
+632|Esto es... exactamente la misma escena de ayer. O sea que...
+633|...es eso.
+634|¡Aaaaah! ¡Ninnin Nekopyooon!
+635|Efectivamente, el mismo frenesí de ayer.
+636|Ya está entregada al juego de estrujarle la cara (nombre que acabo de inventar).
+637|Oye... ¿Y el chicle? ¿No lo quieres?
+638|Abrí el puño que tenía cerrado.
+639|En él está el último chicle de globo, un poco sudado.
+640|Blandito, blandito...
+641|Otra vez me ignora...
+642|Ya veo, no lo quieres, ¿no?
+643|Blandito, blandito...
+644|Qué remedio... ¿Entonces te lo comes tú?
+645|Se lo pregunté a Ninnin Nekopyon, que se dejaba hacer con cara de gusto.
+646|Miau.
+647|Ya veo, ya veo. Tú sí que sabes de modales. Lo que te ofrecen se acepta sin rechistar. Es la mínima educación de un gato japonés.
+648|Diciendo eso, abrí el envoltorio y saqué el contenido.
+649|Toma, toma...
+650|Se lo acerco a la boca a Ninnin Nekopyon.
+651|Entonces Ninnin Nekopyon planta las patas delanteras y sacude la cabeza a lo loco.
+652|Parece que está contenta.
+654|Toma, toma... Anda, come sin pena.
+655|...¡¿Pero qué le estás dando?!
+656|Chicle.
+657|¡No le puedes dar eso!
+658|¡La culpa es tuya por no comértelo!
+659|Que no es por eso... No lo digo porque lo quiera yo. Los gatos no comen chicle. Y menos esta, que está embarazada. No quiero que le des esas cosas.
+660|¿Entendidooo?
+661|¡Pero si calamar sí comen!
+662|El calamar y el chicle son comidas de dimensiones completamente distiiintas, ¿no?
+663|¿Sí? Pues mi abuelo del pueblo se pasa una horita masticando el calamar seco, ñam, ñam, ñam, ñam. Como un chicle...
+664|Eso es solo porque no tiene dientes...
+665|Seguir discutiendo
+666|Dejar de discutir
+667|¿Y ahora qué? Pobrecita... Con lo contenta que está...
+668|¡No le gusta!
+669|¿Eh? ¡¿No?!
+670|No me había dado cuenta de que eso era su forma de decir que no.
+671|Es que yo nunca he tenido gato.
+672|Dejé de discutir y cerré la boca.
+673|Pero, en secreto, por dentro...
+674|Rayos... Pues cuando Yue no esté, le daré chicle a escondidas.
+675|...tramaba una tontería así.
+676|¿A que sí? ¿Mm? ¿El niño malo te molestó? Ay, pobrechita mía...
+677|Yue, que de pronto hablaba como a un bebé, abrazó a la gata contra su pecho.
+678|Y no para de acariciarle la cabeza, de frotar la mejilla contra ella y de hacerle cosquillas en el cuello.
+679|Ya, ya...
+680|"Ya, ya"...
+681|La mima como si fuera su propia hija.
+682|La gata también cierra los ojos, feliz.
+683|Abandonado a mi suerte, me eché el último chicle a la boca para disimular...
+684|...Y entonces sopla una ráfaga de viento del norte.
+685|El pelo de la gata ondeó como un oleaje, y ella se encogió de frío.
+686|Como si lo hubiera presentido, Yue gira el cuerpo y le da la espalda al viento.
+687|Fue una reacción tan fluida y natural que parecía inconsciente.
+688|Ya, ya... Ya, ya... Ya no paja nada, ¿eh?
+690|No paja nada... Ya, ya...
+691|Ya no pasa nada...
+692|...De repente, no sé por qué, el corazón se me aceleró.
+693|Me late como si se hubiera desbocado.
+694|El fondo de los ojos me palpita con la sangre, y desde dentro del cuerpo me va subiendo un calor a borbotones.
+695|¿Qué es esta sensación...?
+696|Todo el cuerpo me arde, pero el corazón está completamente en calma.
+697|Hasta respirar me cuesta y, sin embargo, siento una gran plenitud.
+698|¿Por qué...?
+700|Eso dijo Yue.
+702|...con la gata contra su pecho...
+704|...me abrazó y me lo dijo...
+705|"Ya no pasa nada...
+706|Ya no pasa nada, no llores..."
+707|Ninnin Nekopyon, que llevaba un rato abandonada en brazos de Yue, saltó de pronto de sus rodillas, como si se le hubiera ocurrido algo.
+708|Y se marchó con pereza, balanceando su barriga hinchada.
+709|Al irse, se dio la vuelta una sola vez...
+710|Miau, miaaau.
+711|...y dejó esas palabras.
+712|¿Iban dirigidas a mí, o quizá a Yue?
+713|Aunque lo supiera, claro, no tendría forma de saber qué significan...
+714|Seguro que dijo "gracias por protegerme de ese chico tan raro".
+715|Yue saca pecho, muy orgullosa.
+716|¿Sí? ¿No se estaría quejando? "Con lo que yo quería el chicle"...
+717|Le contesto así, por no dar el brazo a torcer.
+718|Ah, es verdad. ¿Me das el chicle de antes?
+719|Yue estira el brazo todo lo que puede y me tiende la palma.
+720|Sin contestar, me limité a inflar con el chicle un globo gigantesco para enseñárselo.
+721|¡Aaah! ¡¿No me digas que te lo comiste?!
+722|En ese instante...
+723|¡Pop!
+724|...el globo reventó con un ruido ahogado.
+725|Una sustancia pegajosa se me adhiere a toda la cara.
+726|¡¿Quién es?! ¡¿Quién está mascando chicle en la escuela?!
+727|¡Ay!
+728|Como empujados por esa voz, salimos corriendo hacia el portón.
+729|Yo, por supuesto, todavía con mi mascarilla facial puesta...
+730|En cuanto termina la tutoría, Yue viene hacia mí.
+746|¡Mira, eso!
+747|A Yue le brillaban los ojos.
+755|¿Ves? ¿Ves...? Ah, sí. Es verdad, puede que eso sea un gato. Ajá, ajá.
+757|...Ah, sí. Es verdad, puede que eso sea Ninnin Nekopyon. Ajá, ajá.
+758|Un momento, ¡¿qué es eso de Ninnin Nekopyon?!
+765|A lo mejor existe un gato ninja así como personaje de algún anime.
+770|...claro que no. El gato solo bosteza con cara de despistado.
+774|Yue lo rebate, furiosa como el fuego.
+829|Pero "Nin-neko-san" no suena lindo, ¿no?
+842|Entonces, a pesar de su estado, saltó la cerca con toda ligereza y desapareció.

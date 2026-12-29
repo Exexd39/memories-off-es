@@ -1,0 +1,345 @@
+0|Desde siempre, nada había cambiado.
+1|Dejar atrás los apacibles días de primavera y ver pasar juntos las estaciones.
+2|Una vida corriente, sin dudar jamás de ella...
+3|Yo mismo me daba cuenta de lo tranquila que era.
+4|Y de pronto... el verano ya se había ido...
+5|Había llegado la época en que el otoño se siente en la piel.
+6|Una vida igual a la de siempre.
+7|Me despierta mi amiga de la infancia, que vive al lado, y salgo de casa medio dormido.
+8|...Perdón por la espera.
+9|Ella me responde con una sonrisa.
+10|Y así vuelve a empezar un día llamado "hoy".
+11|A esta hora no hace falta salir corriendo.
+12|Camino por la ruta de siempre, sintiendo en los dedos el aire frío de la mañana.
+13|Oye, Tomoya. ¿Este domingo estás... libre?
+14|Sí, estoy libre... ¿Por qué?
+15|Jeje... Es que...
+16|Niega con la cabeza y pone una sonrisa algo traviesa.
+17|La verdad es que... me dieron unas entradas. Para el parque de diversiones.
+18|¿Entradas? ¿Para el parque de diversiones?
+19|Ayaka asiente.
+20|Así que... ¿vamos juntos?
+21|...O sea que es gratis, ¿no?
+22|Sí, claro. Entonces... ¿no quieres?
+23|Me mira a la cara con ojos llenos de ilusión.
+24|Aunque sea tan repentino, es raro que sea Ayaka quien me invite a salir.
+25|No pasa muy seguido, y tampoco tengo ningún motivo para negarme.
+26|Por mí, bien.
+27|Al oírme, a Ayaka se le ilumina la cara.
+28|¡Qué bien! Como es gratis, podremos divertirnos a lo grande.
+29|Le respondo a su alegría con una risa ligera.
+30|Jaja... La verdad, me queda poca mesada. Me salvaste.
+31|Con eso, su alegría se corta en seco.
+32|...Rayos. Ya sé lo que viene...
+33|¡Ay, Tomoya! Si hace nada dijiste que te acababan de dar la mesada.
+34|¿En qué te la gastas siempre?
+35|...Eso... mejor no preguntes.
+36|Bajo la cabeza, sin fuerzas, con cara de arrepentido.
+37|Ni yo mismo sé bien en qué se me va la mesada.
+38|Siempre me arrepiento después de gastarla, así que procuro no pensarlo demasiado.
+39|Será que ya se rindió conmigo, porque no insistió más.
+40|Bueno, para vernos... ¿El domingo a las 10 frente a la estación?
+41|Vuelve al tema y me propone una hora razonable.
+42|No tengo nada que hacer ese día, así que asiento sin pensarlo, pero...
+43|¿Y...? Yue también viene, ¿no?
+44|Yue... Mi otra amiga de la infancia.
+45|Una chica que juega con nosotros desde hace años.
+46|Ayaka, Yue y yo. Casi siempre andamos los tres juntos, así que me sale solo pensar en ella.
+47|Eh, ah, s-sí... Yue-chan... dice que no puede. Que tiene algo que hacer.
+48|Vaya, qué desperdicio. Con lo que cuesta divertirse gratis...
+49|Qué se le va a hacer... Yue-chan también tiene sus cosas.
+50|Bueno, entonces ni modo...
+51|Justo ahora le viene a surgir algo. Hay que ver la mala suerte que tiene.
+52|De pronto nos llega el sonido de la campana de la escuela.
+53|Tal vez por venir conversando, se nos había hecho tarde.
+54|Vamos, Ayaka. Si no nos apuramos, llegaremos tarde.
+55|Y-ya voy, pero no me jales así...
+56|La tomo de la mano y corremos hacia la escuela.
+57|Días ajetreados a ratos, pero días plenos...
+58|Hoy también...%T30 empieza un día como cualquier otro...
+59|Baja la barrera y pasa el tren...
+60|Ahora mismo... son las 10 y 5 pasadas...
+61|Cuánto tarda Ayaka...
+62|Ya había pasado la hora acordada y en la estación no había rastro de ella.
+63|Se suponía que tomaríamos el tren que acaba de salir...
+64|Bueno, Ayaka también es humana. Puede llegar tarde.
+65|Puede llegar tarde, sí...
+66|...pero al menos podría avisar...
+67|Será que no estoy acostumbrado a esto, porque no lograba calmarme.
+68|Tal vez porque el que llega tarde siempre soy yo.
+69|Era algo tan raro que no pude evitar que se me notara el desconcierto.
+73|Las 10... y 15... pasadas...
+74|Ayaka sigue sin aparecer por ningún lado.
+75|¿Pero qué le habrá pasado...?
+76|Cansado de esperar de pie, me senté en un banco de piedra cercano.
+77|Como era domingo por la mañana, en la estación se veían muchas familias.
+78|¿Adónde irán? Una niña de unos cinco años camina de la mano de sus padres.
+79|...Una sonrisa que sale del corazón...
+80|Eso es lo que me transmite aquella niña pequeña.
+82|...Creo que teníamos más o menos esa edad...
+83|cuando conocí a Ayaka y a Yue...
+84|Casi 10 años... juntos así. Parece común, pero creo que es algo muy raro.
+85|¿Tendrá esa niña también algún "amigo de la infancia"?
+86|Sin querer me puse a imaginar cosas así.
+87|Una sonrisa, casi una mueca, me aflojó los labios.
+88|Ya van a ser las 10 y 25... y sigue sin aparecer...
+89|Ah... Qué remedio...
+90|Me levanté para ir a buscarla... y justo entonces...
+91|¡Tomoya! ¡Perdón!
+92|Miré y vi a Ayaka corriendo hacia mí.
+93|Se me hizo tarde preparando el almuerzo... ¿Me perdonas?
+94|Que esa sea su razón para hacer esperar a alguien es muy de Ayaka, y resulta adorable.
+95|No me molestó, tranquila.
+96|Le respondí con media sonrisa.
+97|¡Qué alivio!
+98|Se le nota la tranquilidad en la cara.
+99|Verla así me enternecía.
+100|Tal vez no está acostumbrada a "hacer esperar", y cuando le toca a ella, se pone nerviosa.
+101|Por eso siempre se esfuerza por ser la que espera.
+102|A mí no me disgustaba esa forma de ser de Ayaka.
+103|Bueno, ¿vamos antes de que se llene?
+104|Sí, vamos.
+105|Ayaka me rozó la mano derecha.
+106|Unos dedos blancos y tibios...
+107|Esos dedos envuelven mi mano con suavidad.
+108|Un gesto de apenas un instante, de lo más natural.
+109|¡Vamos, vamos, rápido!
+110|Ah, Ayaka...
+111|Avancé a tropezones, arrastrado por ella.
+112|Oye, oye, ahora vamos a esa montaña rusa.
+113|Sí, sí...
+114|Ayaka, llena de energía, me llevaba de un lado a otro, y el cansancio me pesaba en las piernas.
+115|¿Cuántas van ya...?
+116|El cansancio me quita hasta las fuerzas para pensarlo.
+117|Desde que llegamos al parque, Ayaka fue despachando una atracción tras otra.
+118|Y yo con ella, por supuesto.
+119|Como era domingo, el parque estaba repleto de familias por todas partes.
+120|Tanta gente me iba desgastando las fuerzas.
+121|Ayaka... ¿Y si vamos un poco más despacio? Ya no doy más...
+122|A este ritmo, mi cuerpo no va a aguantar.
+123|Bueno, pero después de subirnos a esta. Luego descansamos un ratito.
+124|S-sí...
+125|Pensando en que por fin descansaría, junté mis últimas fuerzas y di un paso.
+126|Lo que Ayaka señalaba era una montaña rusa aterradora que hasta salió en la tele.
+127|Dicen que solo quien se ha subido conoce ese terror.
+128|Nos pusimos en la fila de aquella misteriosa montaña rusa sin dudarlo.
+129|Oye, oye, Tomoya. Qué emoción, ¿no?
+130|...Hace rato que Ayaka habla más de la cuenta.
+131|Mientras avanzaba la fila, no paró de hablarme ni un momento.
+132|Mira. Se caen desde allá arriba.
+133|Parece entusiasmada, pero... ¿a Ayaka le gustaban estas atracciones de terror?
+134|De pronto me asaltó esa duda.
+135|¡Escucha! Se oyen unos gritos tremendos...
+136|Ayaka habla más que nunca... Y, después de tantos años, sé que estas cosas la asustan.
+137|...Lo que quiere decir que...
+138|...Oye, Ayaka. ¿No será que tienes miedo...?
+139|Como respuesta a mis palabras, Ayaka se puso derecha como una tabla.
+140|¿Eh? N-no, para nada...
+141|......Di en el clavo.
+142|Sabe que le da miedo, pero la curiosidad le gana, y exagera su entusiasmo para disimularlo...
+143|Tomoya, ¿qué haces? Ya casi nos toca.
+144|Y con todo disimulo se agarra de mi brazo.
+145|Se mire como se mire, su actitud grita "tengo miedo".
+146|Ella cree que me está guiando, pero lo que hace no convence a nadie.
+147|Sí, ya sé. Pero oye, Ayaka...
+148|¿Qué?
+149|¿De verdad no te da miedo?
+150|Lo confirmo una vez más.
+151|¡Q-que no me da miedo!
+152|M-mucho hablar, pero... ¿no será que tú tienes más miedo que yo, Tomoya?
+153|Uh...
+154|Al oírla, el corazón me dio un vuelco.
+155|...Es verdad, sus palabras me habían puesto nervioso.
+156|De lejos no parecía gran cosa, pero así, vista de cerca, acobarda un poco.
+157|Mejor dicho, estoy en serios problemas.
+158|Eso de "la mayor caída de Japón" que decían en la tele no era puro cuento.
+159|¡Ah! Tú también tienes miedo, ¿ves?
+160|Ayaka nota mi nerviosismo y aprovecha para contraatacar.
+161|¡¡Pero ese contraataque es muy flojo!!
+162|¿"También"? O sea que tú sí tienes miedo, ¿no?
+163|¿Eh...? ¡Que no tengo miedo!
+164|Me lo devuelve al instante y me hace retroceder.
+165|Esto ya es pura terquedad...
+166|Muy bien, entonces el que grite aunque sea una vez paga los helados. ¿Qué dices?
+167|Trato hecho... No me da nada de miedo.
+171|Tomoya... Qué miedo, ¿no...?
+172|Sí...
+173|Nuestra apuesta por el helado terminó en empate.
+174|Lo digo claro: esa caída es trampa.
+175|No me creo que alguien no grite ahí.
+176|Si existe alguien que no grita, es que tiene el miedo... no, los sentidos dormidos.
+177|Pero qué valiente eres, Ayaka... Mira que querer subirte a eso...
+178|Sola no me habría subido jamás. Fue porque estabas tú, Tomoya.
+179|¿Eh?
+180|Se me escapó lo que dijo, y al voltear vi que tenía las mejillas algo rosadas.
+181|Ah... B-bueno, ¿y ahora qué hacemos?
+182|Ayaka me pregunta a toda prisa para cambiar de tema.
+183|A ver...
+184|Ahora que lo pienso, de tanto dar vueltas ya me dio hambre.
+185|No estaría mal comer por aquí... Un momento...
+186|Ahora que me acuerdo, Ayaka, trajiste el almuerzo, ¿no?
+187|Sí, y justo por eso se me hizo tarde.
+188|Saca un poquito la lengua y sonríe con vergüenza.
+189|Entonces, ¿por qué no lo comemos?
+190|¿El almuerzo? Sí, yo también tengo hambre.
+191|Bien, hagamos eso.
+192|Es buena hora. Busquemos algún sitio donde sentarnos...
+193|Mientras miraba alrededor, Ayaka juntó las manos como si recordara algo.
+194|¡Ah! Lo de hoy me quedó muy bien, así que puedes hacerte ilusiones.
+195|Vaya, qué ganas.
+196|Con esas palabras, el estómago se me puso a gruñir.
+197|Con lo ricos que están los almuerzos que me da cada mañana, es difícil no ilusionarse.
+198|Oye, ¿comemos allá?
+199|Ayaka señala un banco que se ve a lo lejos.
+200|Sí, vamos.
+201|Sin poder esperar más, la tomé de la mano y corrí hacia el banco.
+202|Ayaka guarda en el bolso la caja vacía del almuerzo que devoramos en un momento y se voltea.
+203|En su cara se veía que esperaba algo.
+204|Dime, ¿qué tal? ¿Estaba rico?
+205|Como imaginaba, Ayaka me lo pregunta con timidez.
+206|Si hasta llegó tarde por prepararlo. Es imposible que no estuviera bueno.
+207|Claro que sí, estaba riquísimo.
+208|Le respondo lo que cualquiera diría.
+209|¡Qué bien! ¿Sabes? Hoy puse algo que te gusta mucho... ¿Te diste cuenta?
+210|¿Algo que me gusta mucho?
+211|A ver...
+212|Takuan
+213|Anmitsu
+214|Curry
+215|¿Había takuan ahí?
+216|No creo que nadie le ponga rábano encurtido a un sándwich...
+217|¿Le pusiste anmitsu?
+218|No creo que nadie le ponga postre de gelatina a un sándwich...
+219|Pues no vi rastro de curry.
+220|No creo que nadie le ponga curry a un sándwich...
+221|Y-ya veo...
+222|...¿De verdad no te diste cuenta?
+223|No, era broma. No puedo hacerte eso.
+224|Me justifico a toda prisa.
+225|Entonces dilo.
+226|Me lo pregunta con sospecha, pero le doy la respuesta sin inmutarme.
+227|Pollo frito.
+228|¡Correcto!
+229|Era la respuesta que quería, y Ayaka sonríe satisfecha.
+230|Quizá debí contestarle bien desde el principio.
+231|Eso me pasó por la cabeza.
+232|Pero oye... Por mucho que me guste, eso no se pone en un sándwich, ¿no?
+233|No.
+234|¿Cómo que no...?%T30 Ayaka, tú...
+235|Es que te gusta el pollo frito, ¿no?
+236|¿Eh...?
+237|Vaya forma de pensar tan directa.
+238|Me quedé pasmado un momento, sin saber qué decir.
+239|Me gusta, lo reconozco... Y además estaba rico...
+240|Pero de ahí a...
+241|¿Mm? ¿Qué pasa?
+242|Al verme con la cabeza entre las manos y cara de preocupación, Ayaka me pregunta extrañada.
+243|Pude haberle dicho algo, pero ya no me quedaban ganas ni para eso.
+244|No... Nada.
+245|No podía decir más que eso.
+246|Bueno, ya comimos, ¿ahora vamos a la caída libre?
+247|...A eso no se sube uno recién comido...
+248|Quejarme no servía de nada con la Ayaka de hoy.
+249|Después recorrimos el parque entero y nos divertimos hasta que se acabó el tiempo.
+250|Cuando me di cuenta, todo se había teñido ya de rojo.
+251|El sol bajaba por el oeste, y el atardecer pronto lo bañaría todo de rojo.
+252|Para cerrar el día, estábamos en la rueda de la fortuna.
+253|Hoy sí que nos divertimos a lo grande.
+254|Sí.
+255|Sobre todo la caída libre, qué bestialidad. Si subiéramos a Yue ahí, seguro que lloraría a mares.
+256|...Sí, tienes razón.
+257|Una respuesta desganada...
+258|¿Mm? ¿Te pasa algo?
+259|Ese cambio tan repentino me preocupó un poco.
+260|De pronto... Ayaka se volteó.
+261|Vista de espaldas, parecía de lo más triste.
+263|Oye, Tomoya...
+264|La expresión que tenía al voltearse...
+265|Nunca la había visto tan seria.
+266|¿Q-qué pasa...?
+267|Su actitud me aceleró el pulso un instante y me dejó algo confundido.
+268|...No. No es nada...
+269|...¿?
+270|Me dejó con la intriga y sonrió como si nada hubiera pasado.
+271|¿Tanto misterio para nada?
+272|Perdona. ¿Te vas tú primero? Me acordé de que tengo algo que hacer.
+273|Me lo suelta de repente, como si acabara de recordarlo.
+274|En ese momento yo no entendía nada.
+275|Bueno, está bien, pero... ¿te pasa algo? Hoy estás un poco rara.
+276|Que no es nada, en serio... Perdón por preocuparte... Bueno, nos vemos mañana.
+277|Dice lo que quería decir y sale corriendo sin esperar mi respuesta.
+278|Al verla irse así, yo...
+279|...Sentí que me subía una inquietud y empecé a andar tras ella.
+280|¿Querría Ayaka decirme algo?
+281|Quizá estaba pasando algo que yo ni imaginaba.
+282|Será que sentí algo así.
+283|...Si no la sigo ahora, me arrepentiré toda la vida...
+284|No sé por qué, pero tuve ese presentimiento.
+286|Sin darme cuenta, mis pasos se habían vuelto carrera.
+287|Tengo que encontrarla... Y tengo que decírselo...
+288|No tenía ni idea de qué quería decirle. Seguro que eran palabras que solo salen cuando llega el momento.
+289|Pero no quería que fuera demasiado tarde.
+290|Corría sin parar con una sola idea en el pecho: encontrar a Ayaka.
+292|No está... Ya solo queda... el parque...
+293|Entré en el parque, donde ya casi no quedaba gente.
+294|¿Y si tampoco está aquí...?
+295|Mientras la buscaba, esa inquietud me rondaba la cabeza.
+296|Pero...
+298|¡Ahí está!
+299|Tras unos 10 minutos de buscar, la encontré cerca de la fuente, con la mirada perdida.
+300|Al verla sentí un alivio extraño que no sabría explicar.
+301|Ayaka...
+302|Al notar que la llamaba, volvió la cara hacia mí muy despacio.
+303|¿Tomoya...?
+304|Jaja... Te estaba buscando...
+305|Sentí que se me aflojaban los hombros, y por fin me salieron las palabras.
+306|Su expresión parecía decir "¿por qué?".
+307|Es que... pensé que te ibas a ir a alguna parte...
+308|No fue por eso... pero me dejé caer sobre ella con naturalidad.
+309|¿T-Tomoya...?
+310|Ayaka no se movió de ahí y me sostuvo entre sus brazos.
+311|Ayaka... Creo que no puedo estar sin ti a mi lado.
+312|Eso era. Lo que quería decirle eran justamente esas palabras.
+313|Un sentimiento sincero que pude decir porque lo tenía enfrente...
+314|...La verdad es que todo me daba miedo.
+315|Sentía una angustia insoportable de solo pensar que Ayaka, que siempre estuvo a mi lado, pudiera desaparecer.
+316|...Quiero estar más cerca de ella que nadie...
+317|Esto que siento por Ayaka no se lo cedería a nadie.
+318|Quiero estar contigo... siempre...
+319|Porque eres la única persona de la que puedo decir "la quiero"...
+320|Sí... añadí después.
+322|Siento que Ayaka también me abraza.
+323|Y de su pelo suelto me llega un aroma a cítricos.
+324|Que con algo así me sienta tan tranquilo...
+325|Lo estaba comprobando con mis propias manos.
+326|Yo también... quiero estar contigo...
+327|Ayaka lo murmura con voz frágil, y yo miro su cara con cuidado.
+328|...Tenía lágrimas en los ojos.
+329|Yo también... te quiero desde siempre... Pero tú no me decías nada... Pensar que tal vez me odiabas me dolía muchísimo...
+330|Al principio no me daba cuenta... de que te quería.
+331|¿Te acuerdas de aquella vez? Cuando perdí mi bolsita...
+332|Sí, me acuerdo.
+333|La buscaste con todas tus fuerzas.
+335|Se hizo de noche, y aunque nuestras mamás nos decían "vuelvan a casa", tú no dejabas de buscar...
+336|¿Sabes? En esa bolsita llevaba una foto tuya. Mi secreto, solo mío.
+337|En ese momento me di cuenta... de que te quería muchísimo...
+339|¿Cómo no me habré dado cuenta antes...?
+340|Una lágrima brota de sus grandes ojos y le corre por la mejilla...
+341|A ella le pasó lo mismo que a mí.
+342|Tardé en darme cuenta... No, quizá no quise darme cuenta.
+343|Ser amigos de la infancia se había vuelto un muro sin que lo supiéramos.
+344|Con el pulgar le sequé la lágrima que le bajaba por la suave mejilla.
+345|Y acerqué mi cara a la suya...
+346|Un beso torpe, apenas un roce...
+347|Ayaka... Te quiero.
+348|Se lo dije otra vez, ahora con claridad.
+349|Ya casi me cansaba de esperar...
+350|Muerta de vergüenza, se pone toda roja.
+351|¡Jajajajaja!
+352|No sé por qué, pero me entró la risa sola.
+353|Como si se hubiera cortado un hilo tenso en el corazón.
+354|¡Jijijiji!
+355|Ayaka se contagia y también se ríe.
+356|¿No pareceremos una pareja rarísima vistos desde fuera?
+357|Pero eso no importa.
+358|Porque nosotros... por fin teníamos en las manos el mejor momento de todos...

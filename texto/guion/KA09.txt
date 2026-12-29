@@ -1,0 +1,218 @@
+0|......¿Mfff?
+1|El teléfono de mi cuarto me arrancó de golpe del mundo de los sueños.
+2|Oigan... ¿Qué hora se creen que es...?
+3|Me froto los ojos de sueño y miro el reloj que tengo a mano.
+4|Son...%T30 la una de la madrugada pasadas.
+5|Hay que ver... Esto no tiene ninguna gracia...
+6|¡Mira que llamar justo cuando uno se está quedando dormido...!
+7|¡¿Yue?!%T30 ¡¿O eres tú, Shin?!
+8|Ah...
+9|Hay que ver...%T30 Por muy baratas que sean las llamadas de madrugada...
+10|Perdona, soy yo...
+12|¿No me digas que estabas durmiendo?
+13|Estaba durmiendo,%T30 pero ya se me quitó del todo el sueño.
+14|De verdad, perdona...
+15|No pasa nada.%T30 ...Bueno, ¿qué querías?
+16|Ah, sí. ¿Estás libre mañana, Tomoya?
+17|Mmm... ¿Por qué?
+18|Pensaba que, si quieres, podíamos tener una cita...
+19|...Oye, ¿te digo una cosa?
+20|¿Mm?
+21|Normalmente, esto lo propone el chico, ¿no?
+22|Supongo que... normalmente es así.
+23|¿Verdad? Me alegra que siempre me invites tú, Kaoru, pero...%T30 no sé...
+24|Entonces, ¿me invitas tú?
+25|¿Eh...?
+26|Ya que lo dijiste, invítame.
+27|Es verdad, tiene razón.
+28|Pues entonces...
+29|Oye, si quieres, ¿qué tal si mañana tenemos una cita?
+30|Sí, bueno.
+33|...Pues tampoco es que haya cambiado gran cosa.
+34|Jajajá, es verdad.
+35|Pero ¿sabes? Es la primera vez.
+36|¿De qué?
+37|Que me invitas tú, Tomoya.
+38|Ah, ¿sí?
+39|Sí, yo no me acuerdo de ninguna otra.
+40|Vaya, la primera...
+42|La primera...%T30 ¿eh?
+43|Entonces, ¿mañana te viene bien?
+44|Sí, por mí no hay problema.
+45|Entonces, mañana a eso de las once, delante de la estación Sumisora.
+47|Sin darme cuenta, ya me había acostumbrado del todo a tener citas así con Kaoru.
+48|Nos vemos todos los días en la escuela y, en los días libres, salimos juntos, como para llenar los ratos que tenemos desocupados.
+49|Aunque los dos todavía cargábamos con el pasado, nos llevábamos así de bien.
+50|Más que amigos... menos que novios...%T30 Supongo que se diría así.
+51|Pero esta vez sí que hay que dejar las cosas claras...
+53|Con el viento del norte, algo fresco, dándome en la cara, corría hacia la estación.
+54|Hora actual:%T30 un poco antes de las doce...
+55|A estas alturas, no hay excusa que valga.
+56|¡Kaoru!
+57|¡Ah, por fin llegas!
+58|En su tono se nota alguna que otra espina.
+59|Sí, está enojada...
+60|¡De verdad, perdona!
+61|Hay que ver... Quedamos y, como siempre llegas tarde, me toca esperar plantada.
+62|Por eso te pido perdón. ¡Mira, por favor!
+63|Hay que ver... No se te nota nada arrepentido...
+64|Bueno, ¿adónde vamos?
+65|Bien mirado, la idea de hoy fue tuya, así que elige tú lo que quieras.
+66|Entonces...
+67|...Me lo imaginaba...
+68|¿Mm? ¿Dijiste algo?
+69|Nooo, nada...
+70|Bueno, ¡pues vamos allá!
+71|Corre feliz hacia la taquilla del cine.
+72|¿Y qué película será esta vez?
+74|Sí, ya voy.
+75|Dicho eso, iba a correr hacia ella, cuando...
+76|¿Eh...?
+77|Kaoru se detiene.
+78|No sé si aquello fue pura casualidad.
+79|No, no había nada en que apoyarse para llamar casualidad a "aquello".
+80|Porque...%T30 yo también había visto antes a esa persona...
+81|A... Aah...
+82|La voz quebrada de Kaoru me hace ver que aquello es real.
+83|Yo tampoco podía más que asombrarme ante esa realidad.
+84|Pero... ¿por qué apareces así, de repente...?
+85|Kaoru...
+86|Tengo... muchísimas cosas que decirte...
+87|Así que... ¿me dejas decírtelas ahora, aquí...?
+88|...Sí, yo también... tengo muchísimas cosas que decirte, Kaoru.
+90|Me marché de ahí en silencio.
+91|Porque sentí que era algo que tenían que resolver entre los dos.
+92|Me alejé de ellos y eché a andar por la ciudad, sin rumbo.
+94|¿Con esto... se acabará todo?
+95|Al menos para Kaoru, seguro que quedará resuelto.
+96|Pero yo...
+97|¿Tomo-chan?
+98|A-Ah...%T30 ¿Aya...?
+99|...No.
+100|La que estaba ahí era, sin duda alguna, Yue.
+101|¿Qué me habrá hecho confundirme?
+102|La ropa,%T30 el largo del pelo...%T30 ¡Si no se parecen en nada!
+103|¿Por qué confundí a Yue con Ayaka?
+104|¡Lo sabía! ¡Qué suerte encontrarte por aquííí!
+105|Vine de compras, pero es que yo sola me aburría...
+106|Esta sensación...
+107|En ese momento, volví a pensarlo.
+108|...¿Que confundí a Yue con Ayaka...?
+109|...¿Que Yue se parece a Ayaka...?
+110|No, eso no puede ser.
+111|Hasta ahora, ni una sola vez me había pasado algo así.
+113|Cierro los ojos despacio.
+114|Me vienen a la mente escenas con Ayaka...
+115|Por ejemplo, el instante en que me declaré a Ayaka...
+116|Por ejemplo, nuestra primera cita...
+117|Por ejemplo...
+118|lo que pasó aquel día de lluvia, que no olvidaré en toda mi vida...
+119|Todo pasa como a la carrera.
+120|Eran todos recuerdos preciados, que ahora solo existen dentro de mí.
+121|¿Eeeh? ¿Qué te pasa, Tomo-chan?
+122|Oye...
+123|¿Mm?
+124|¿Qué...%T30 tengo que decirle yo a Ayaka?
+126|¿Está bien que yo quiera a otra chica que ya no sea Ayaka?
+127|.........
+128|Yue no dice nada; se queda callada.
+129|Dímelo...
+130|Como quien se aferra a algo, como quien lo desea con todas sus fuerzas...%T30 me arranqué esas palabras.
+131|...Creo que sí...
+132|Una voz tan serena que casi se me olvidaba que era Yue.
+133|Yo no me voy a oponer a que estés con Otowa-san, Tomo-chan.
+134|Yue...
+135|Eso me contestó, serenamente.
+136|Si ya lo sé... Con verlos hablar a ti y a Otowa-san...
+137|Eso... se nota enseguida...
+138|......Perdóname,%T30 Yue...
+139|Al verle la cara, me salió del alma pedirle perdón.
+140|Si me sentí así, quizá fue porque los dos nos teníamos un poco presentes.
+141|Mirar a Yue no como la "amiga de la infancia" que había sido hasta ahora, sino como "una chica", de igual a igual.
+142|Quizá eso era lo que ella había necesitado desde que se fue Ayaka...%T30 No,%T30 desde mucho antes.
+143|...Qué bueno eres, Tomo-chan...
+144|...No, a mí me parece que soy el peor tipo del mundo.
+145|Pero, para mí, eres el más bueno del mundo.
+147|Oye, cuéntame cosas de Otowa-san.
+148|Sí, claro.
+149|Echamos a andar hacia la estación.
+150|Por el camino, le fui contando a Yue un montón de cosas de Kaoru.
+151|Todo, también lo que ella no sabía, desde que Kaoru llegó a la escuela.
+152|Te ves contento, Tomo-chan.
+154|Cuando hablas de Otowa-san, es como cuando estabas con Aya-chan.
+158|Ah, es Otowa-san.
+159|Yue ve a Kaoru, que está muy atrás, a lo lejos.
+160|Yo también me volví y la vi.
+161|Bueno, yo me voy.
+162|¿Lo hará por consideración, a su manera?
+163|¿O será que prefiere no encontrarse con Kaoru?
+164|...Perdóname...
+165|¡Sí!
+166|Yue cruza sola los torniquetes de la estación.
+167|Su espalda me decía, muy apenas, lo que sentía.
+168|...Adiós...
+169|...Quizá ese sentimiento significaba para ella un punto y aparte con el que hasta ahora había sido su "amigo de la infancia".
+170|Aunque seguro que mañana volverá a tratarme como a su "amigo de la infancia".
+171|Quizá no sea igual que hasta ahora...
+172|Me quedé mirando su espalda mientras se iba.
+173|¿Eh? ¿No estaba aquí Imasaka-san?
+174|Sí, pero ya se fue.
+175|Y tú, ¿ya terminaste?
+176|Sí, le dije todo lo que me había quedado por decirle.
+178|Ya veo.
+179|En esa cara,%T30 en esas palabras,%T30 supe con certeza que todo estaba resuelto.
+180|Entre los dos ya no quedaría nada pendiente.
+181|Y mi decisión también estaba tomada.
+182|Pero mira que dejarme ahí e irte por ahí, Tomoya. Te estuve buscando, ¿sabes?
+183|Pero qué dices. Me retiré de la escena, como correspondía...
+184|No hacía falta tanta delicadeza. Hay que ver... Por un momento creí que me habías dejado, y me preocupé.
+185|Otra vez diciendo cosas que no son propias de ti.
+186|Aaah, lo que has dicho.
+187|Oye, Tomoya.
+188|¿Quieres salir conmigo?
+189|La declaración de Kaoru, que ya me había hecho una vez.
+190|Aquella vez, tanto ella como yo...
+191|Pero...
+192|ahora...
+193|Sí,%T30 claro que sí.
+194|Esta vez sí, asentí con una sonrisa.
+195|Aunque, de nuevo, es ella la que da el paso...
+196|Al día siguiente, llegué a la estación como siempre.
+197|¿Será todavía un poco temprano?
+198|Hay pocos estudiantes, señal de que todavía queda tiempo.
+199|Paso los torniquetes, repletos a esta hora de la mañana, y espero delante de la estación a que haya menos gente.
+200|Ah......
+201|El otoño está muy avanzado y, cuando uno se da cuenta, ya se siente el aliento del invierno.
+202|Este uniforme también se me ha amoldado al cuerpo, mucho más que cuando hicimos el cambio de temporada.
+203|Como es un poco más temprano que de costumbre, todavía no veo a nadie.
+204|Y eso tampoco me disgustaba.
+205|No está mal, de vez en cuando, empezar la mañana solo.
+206|Bueno...%T30 Creo que ya es hora...
+207|Cuando el río de gente se calmó un poco, eché a andar hacia la escuela.
+208|En cuanto me paro delante del paso a nivel, junto a la estación, cruza un tren.
+209|Mientras espero a que termine de pasar, pienso de pronto:
+210|...Un tren que pasa ante mis ojos.
+211|Y yo, hoy también, a punto de empezar el "día a día" de siempre. No sé por qué, me resulta agradable.
+212|Al fin termina de pasar el tren, y toda la gente cruza a la vez el paso a nivel.
+213|Entonces, por fin, me di cuenta de que estaba ahí.
+214|La chica a la que tan bien conozco, a la que más quiero.
+215|¡Buenos días!
+216|Sí, buenos días.
+217|...Ahí está ella,%T30 hoy también, igual que siempre.
+218|¿No te sientes solo ahí, sin nadie?
+219|Prefiero que me llames el hombre al que le sienta bien la soledad.
+220|Entonces, señor hombre al que le sienta bien la soledad...
+221|¿Me acompaña hasta la escuela?
+222|...No veo motivo para negarme.%T30 Bueno, está bien.
+223|Entonces, vamos juntos.
+224|Ella se pone a mi lado.
+225|Y yo, sin más, echo a andar por la cuesta que lleva a la escuela.
+226|Ah, para hoy había tarea de Japonés, ¿no?
+227|¿Había algo así?
+228|Sí. ¿No me digas que se te olvidó?
+229|Se me olvidó por completo.
+230|Eso no es algo que tengas que ocultar, ¿no?
+231|Jajajá...
+232|...Y entonces me doy cuenta.
+233|Poder estar así con Kaoru es, justamente, mi nuevo día a día...
+234|......Sí,%T60 un nuevo día a día...

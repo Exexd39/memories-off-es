@@ -1,0 +1,570 @@
+0|"¿Me lo promete, Tomoya-san?"... decía Minamo, mirándome directo a los ojos.
+1|(Sí, te lo prometo, Minamo. Iremos seguro, mañana mismo si quieres, al mar de noche...)
+2|...Me acordé de lo que había dicho Minamo aquel día, en el hojami.
+6|Pero, pero hace un momento, cuando brilló dorada justo antes de hundirse en el mar, yo, no sé... pensé que las hojas caídas no están muertas.
+9|¡El mar brillaría dorado! ...Un mar de oro, Tomoya-san. ¡Dorado!
+11|Algo así no puede existir en la realidad, pero seguro que Minamo lo ve detrás de los párpados tan claro como si fuera real.
+12|...Píntame ese dibujo, Minamo.
+13|Quiero ver ese mar que brilla dorado...
+14|Termina la tutoría.
+15|Bueno, vamos a ver a Minamo.
+16|Eché a andar hacia los salones de primero.
+17|Tomo-chan...
+18|Ah, Yue... ¿Qué haces por aquí...?
+19|Tomo-chan, estás buscando a Minamo-chan, ¿no?
+20|Me interrumpió Yue.
+21|No tenía nada que ocultar, así que le contesté.
+22|Sí. ¿Y qué?
+23|A Minamo-chan la volvieron a hospitalizar.
+24|¡¿...?!
+25|Dicen que esta vez es grave...
+26|¡¿A Minamo la hospitalizaron?!
+27|¿No será por tenerla ayer de un lado para otro hasta tarde...?%K ¿Habrá empeorado por eso?
+28|...Rayos. Si ella no es nada fuerte.
+29|Y hace muy poco que tuvo fiebre.
+30|Pero qué estúpido soy.
+31|¡Distraído con lo bien que lo pasaba en la cita, no me preocupé ni un poco por su salud...!
+32|¿Qué fue lo que dijo Yue?
+33|"...Dicen que esta vez es grave..."
+34|¡Sí, eso fue lo que dijo!
+35|Apartando a manotazos la inquietud que se me venía encima como un nubarrón, corrí al hospital donde la habían ingresado.
+36|Minamo estaba en su habitación.
+37|Tenía los ojos cerrados y respiraba despacio.
+38|No se sabía si estaba despierta o dormida.
+39|Sin poder hablarle, me quedé un rato de pie a su lado.
+40|Entró el doctor.
+41|Se acerca a la cama y le toma el pulso.
+42|El brazo que asomaba entre las mantas estaba pálido.
+43|En la parte interior del codo tenía marcas de agujas.
+44|Su respiración, ni fuerte ni débil, se mantenía siempre igual de tenue.
+45|De pronto, algo rompe esa calma.
+46|Se le mezcla una respiración irregular.
+47|...No pude soportarlo.
+48|Porque está clarísimo que, si Minamo está así, es por mi culpa.
+49|Por andar llevándola de un lado para otro, Minamo...
+50|En su cara, con los ojos cerrados, no se puede leer nada.
+51|Solo que, en la rendija de los párpados, tenía un poquito de humedad.
+52|También parecía que llorara.
+53|Era lo único que le daba algo de color a la cara inexpresiva de Minamo...
+54|...La culpa es mía, por llevarla de un lado para otro.
+55|No pude aguantar más, y se lo dije al doctor.
+56|Fue por mi culpa. Fui yo quien la tuvo ayer hasta muy tarde de un lado para otro. Por eso está así...
+57|No, tranquilo. No es culpa tuya.
+59|No sé qué te habrá dicho ella, pero... no estaba curada.
+60|¿No estaba curada?
+61|No. Así que no es culpa tuya.
+62|...¿Qué quiere decir?
+63|Está grave. Es una enfermedad muy seria.
+64|No dijo más, y salió de la habitación al mismo paso con el que había entrado.
+65|Yo no me podía mover.
+66|La mirada se me iba del lugar donde había estado el doctor a Minamo.
+67|(¿Qué quiere decir?)
+68|¿Minamo está grave?
+69|¿Qué quiere decir?
+70|¿Minamo está grave?
+71|Las mismas palabras me daban vueltas y vueltas en la cabeza.
+72|¿Minamo?
+73|¡¿Minamo?!
+74|¿Es así?
+75|De golpe vi la cara de ella.
+76|Bajo los párpados inexpresivos de Minamo, más allá de aquella cara húmeda, vi la cara de ella.
+77|Ayaka...
+78|La cara de ella, que se había ido tan lejos, la vi a través de Minamo.
+79|Intenté borrarla con desesperación.
+80|Minamo... Tú también...
+81|¡¿Tú también te vas a ir... de mi lado...?!
+82|¡Es mentira!
+83|¡Mentira, mentira, mentira!
+84|No puede ser...
+85|...¿Era por eso?
+86|¿Por eso Minamo intentaba agarrar el "ahora"?
+87|¿Por eso ponía siempre toda el alma en todo?
+88|Por eso, Minamo...
+89|...¡Pero yo... yo no puedo hacer nada por ella!
+90|No puede ser...
+91|Esto no puede ser...
+92|Desde entonces, decidí ir todos los días al hospital a ver a Minamo.
+93|Quería pasar con ella todo el tiempo posible, aunque fuera un minuto más, un segundo más.
+94|Me preocupaba que, al estar hospitalizada, perdiera los ánimos.
+95|Yo no soy médico: lo único que puedo hacer es quedarme a su lado y cuidar de que no se deprima.
+96|Minamo no me contaba nada de su enfermedad.
+97|Y yo tampoco se la mencionaba...
+98|Tomoya-san, me voy a volver a atrasar en los estudios...
+99|Sí...
+100|Pero, ¿sabe, Tomoya-san? Yo me voy a esforzar. Voy a estudiar mucho para no quedarme atrás esta vez.
+101|¡Sí, muy bien! ¡Qué aplicada eres, Minamo!
+102|Je, ¿soy aplicada?
+103|Bien, Minamo. Yo vendré todos los días a enseñarte, ¡así que a estudiar en serio!
+104|¿Eeeh? ¿De verdaaad?
+106|¡Síii! ¡Entonces, estoy en sus manos, profesor Tomoya!
+107|Y yo en las tuyas. Eso sí, de Matemáticas, Física e Inglés, mejor ni hablemos.
+108|¡Sí, profesor Tomoya!
+109|A veces, a Minamo se la veía muy mal.
+110|Tomoya... -san...
+111|¿Estás bien, Minamo?
+112|Sí. Estoy... bien.
+113|Si te sientes mal, llamo enseguida al doctor.
+114|Este... Seno, coseno, tangente...
+115|¿Eh?
+116|Aun en esos momentos, Minamo intentaba con desesperación seguir estudiando.
+117|El teorema de los triángulos, profesor Tomoya...
+118|¿De verdad estás bien, Minamo?
+119|Los triángulos...
+120|(Minamo, no, Matemáticas no...)
+121|Seno, coseno...
+122|(Minamo, que no, que Matemáticas no.)
+123|Seno... coseno...
+124|Seno, coseno... ¿y corazón sereno...?
+125|Este...
+126|Ah, perdona...
+128|No fue... gracioso, ¿verdad?
+129|¿Me toma de la mano?
+130|¿Eh?
+131|Minamo tenía los ojos afiebrados.
+132|Parece que no estaba enojada por mi broma tan mala.
+133|Se la veía sufrir bastante.
+134|Tomoya-san, la mano...
+136|Le tomé la mano con cuidado.
+137|Muchas... gracias...
+138|Al rato, Minamo empezó a respirar tranquila, dormida.
+139|Los días en que Minamo se sentía bien, explorábamos juntos el hospital.
+140|Atención, señores visitantes, miren a su izquierda.
+141|Síii.
+142|Lo que ven aquí es la entrada de nuestro hospital: la recepción.
+144|Presenten el carné del seguro a principios de cada mes.
+146|A la derecha pueden ver la salida del hospital.
+148|Se ruega a los pacientes que no salgan a la calle en pijama.
+150|Para salir...
+151|Minamo se interrumpió.
+152|En la entrada, justo en ese momento, un paciente al que le habían dado el alta se despedía, con su familia, de los médicos y las enfermeras.
+153|Para salir, hay que pedir permiso... a las enfermeras...
+154|...¿Volvemos a la habitación?
+155|Sí...
+156|Pasaron varios días desde que la hospitalizaron.
+157|Yo no sabía bien si Minamo estaba mejorando o no.
+158|Lo único que me quedaba claro era que ella empezaba a sentirse bastante inquieta e impaciente por estar internada.
+161|¿Se acuerda?
+163|De lo que prometimos aquel día.
+164|¿Aquel día? ¿El de la cita?
+165|¡Sí! ¿Se acordaba?
+166|Claro.
+167|De verdad quiero ir al mar.
+169|¡Quiero ir a ver el mar de noche!
+170|Sí, vamos.
+171|Quiero ir ahora mismo.
+172|Eso no puede ser, Minamo.
+173|Quiero ir pronto. Quiero ir pronto y pintar el mar de noche.
+174|...Cuando salgas del hospital, lo primero que haremos será ir al mar.
+175|......
+176|Te lo prometo. Iremos al mar, pase lo que pase.
+177|Sí...
+178|Así que ponte bien pronto, ¿eh?
+179|...Sí. Me lo prometió, ¿eh?
+181|Sin ganas de volver directo a casa, me quedé en la sala de espera del hospital, pensando en Minamo.
+182|...Quizá sea cosa mía, pero me parece que Minamo está cada día más débil.
+183|¿Cuál será la verdad?
+184|El doctor dijo que estaba grave.
+185|¿Cuándo se va a curar?
+186|¿Se cura con una operación?
+187|¿No hay nada que yo pueda hacer?
+188|Hola, tú eres...
+189|De repente, desde arriba, me llegó una voz.
+190|Levanté la vista: era el médico que lleva a Minamo.
+191|Vienes todos los días a verla... a Ibuki-san, ¿verdad?
+193|¿Eres su novio?
+194|Bueno... Sí. Lo soy.
+195|Me pareció que el doctor soltaba un suspiro.
+196|...Ya veo.
+197|El doctor se asoma despacio a mirarme a los ojos.
+198|Entonces creo que a ti debo contarte la verdad.
+200|¿Cómo te llamas?
+201|Mikami... Tomoya.
+202|Sin decir nada, el doctor asintió varias veces y se sentó despacio a mi lado.
+203|..................
+204|Lo que me contó el médico de Minamo era una "verdad" demasiado pesada para saberla.
+205|Su enfermedad tenía muy pocas posibilidades de curarse.
+206|Para curarla había que encontrar un donante compatible y hacerle un trasplante.
+207|...Un donante compatible.
+208|Pero, por ahora, Minamo no lo tenía.
+209|..................
+210|¡Déjeme ser el donante!
+211|Lo dije sin pensarlo.
+212|El doctor volvió a mirarme despacio a los ojos, y me dijo:
+213|En ese caso, primero hay que hacerte unas pruebas.
+214|¡Ahora mismo, por favor!
+215|Pero te advierto una cosa: la probabilidad de que un donante sea compatible con el paciente es muy baja.
+216|Entre hermanos es de uno de cada cuatro; fuera de eso, de uno entre varios cientos o varias decenas de miles.
+217|Ya veo...
+218|Sí.
+219|......
+220|¿Qué dices?
+221|¡Aun así, se lo pido! ¡Por muy baja que sea, si hay alguna posibilidad, quiero intentarlo!
+222|No tenía ninguna duda.
+223|Bueno, aunque no seas compatible con Ibuki-san, puede que ayudes a otro paciente. Has tomado una buena decisión.
+224|El doctor me apretó el hombro con fuerza, me dio una palmadita y se puso de pie.
+225|Y otra cosa. Creo que esto también deberías saberlo.
+226|Con la mano todavía en el respaldo del sofá, el doctor dijo:
+227|...Ibuki-san también está al tanto de su enfermedad.
+229|Minamo sabía lo de su enfermedad...
+230|Que tenía muy pocas posibilidades de curarse.
+231|Que necesitaba un trasplante.
+232|Y también que no estaba para andar diciendo "vamos al mar".
+233|...Solo entonces comprendí la verdadera fuerza del corazón de Minamo.
+234|Al día siguiente, solicité que me hicieran las pruebas.
+235|Dicen que, hasta entre hermanos, solo uno de cada cuatro es compatible.
+236|Yo, que no llevo su sangre, casi seguro que no lo seré.
+237|Pero, tratándose de Minamo y de mí, a lo mejor...
+238|Tenía esa débil esperanza, sin ningún fundamento.
+239|Una y otra vez deseaba que fuera así.
+240|Una y otra vez recé.
+241|Todavía faltaban varios días para las pruebas...
+242|Minamo empezó a pintar un cuadro en el que salíamos ella y yo.
+243|Era un paisaje: los dos contemplábamos el mar de noche.
+244|En nuestros ojos, que miraban a lo lejos, se reflejaba el mar.
+245|¿Por qué será, Tomoya-san? Su cara me sale bien, pero la mía no hay manera de que me salga.
+246|¿Eh? Ah, ¿no?
+248|Para pintar su cara, Minamo usaba un espejo.
+249|Se miraba en él y se iba dibujando en el papel.
+250|Ya verás que al final te sale.
+251|¿Usted cree?
+252|Sí. Será que no estás acostumbrada a dibujar tu propia cara.
+253|Sí...
+254|Mi cara te la sabes de memoria, y por eso la dibujas sin tener que verme... Me lo dijiste una vez, ¿no?
+256|Pues es eso. Tu cara todavía no te la sabes de memoria, y por eso te cuesta.
+257|¿Será eso...?
+258|¡Claro que sí!
+259|¡Es verdad! ¡Bieeen, voy a esforzarme!
+260|Sí. Pronto te saldrá.
+261|Ah, Tomoya-san. La próxima vez, traiga una cámara, por favor.
+262|¿Una cámara?
+263|Sí. Quiero que me saque una foto. Es que, con el espejo, para dibujarme tengo que estar mirándome a cada rato. Pero una foto la puedo poner aquí al lado.
+264|Ya veo, qué buena idea. Bien, la próxima vez traigo la cámara.
+265|Gracias.
+266|Hasta para mí, que no entiendo de eso, era evidente que el tratamiento de Minamo se había vuelto bastante más duro.
+267|Parece que las medicinas son más fuertes.
+268|El suero se lo ponen más a menudo y por más tiempo.
+269|Muchas veces voy a verla y no está en la cama. Se la han llevado a hacerle pruebas o algo así.
+270|Otras veces ni se entera de que llegué y sigue durmiendo.
+271|Y otras parece que no hacía más que contar los minutos hasta que yo llegara.
+272|Hoy, como le había prometido, traje la cámara.
+273|Pero, ya que le iba a sacar una foto, quería que saliera con una sonrisa bien alegre.
+274|Así que le propuse una cosa.
+275|Minamo, ¿jugamos a las palabras encadenadas?
+276|¿Eh? ¿A las palabras encadenadas?
+277|Minamo puso cara de sorpresa.
+278|De vez en cuando hay que dejar los libros y tomarse un respiro.
+280|Shin y yo jugamos mucho: es nuestro gran duelo. El que pierde le paga al otro el almuerzo del sábado.
+281|Hmm.
+282|¡Vamos, Minamo, juguemos!
+283|¿Eh? Entonces, ¿el que pierda tiene que invitar al que gane?
+284|¿Mm? Ah, claro. ...Sí. Hagámoslo así. Así le ponemos más ganas.
+285|Es verdad. ¡Le pondremos más ganas!
+286|¡Bien, entonces, como favor especial, esta vez empiezas tú!
+287|Sí. A ver... Ca-de-na.
+288|Vaya, vaya. Empiezas la cadena con "cadena". No está nada mal, digna rival...
+289|Ji, ji.
+290|¡Allá voy! ¡Naturaleza!
+291|Zanja.
+292|¡Jarabe!
+293|Bermeja.
+294|¡¡Jabalina!!
+295|Naranja.
+296|Ja... Ja... ¡¿Por qué me toca siempre "ja"?!
+297|Quién sabe... Ji, ji.
+298|Mmm... A ver... ¡Jaula!
+299|Lagartija.
+300|¡¿Ja?! ¡¿Ja...?!
+301|(Malo... ¡No se me ocurre nada...!)
+302|¡O-oye, Minamo! Después de "jaula" no va "la": va la última letra. ¡O sea, la "a", la "a"!
+303|¿Eeeh? Ah, ¿es así? Entonces... ¡Abeja!
+304|¡Ugh! ¡Otra vez "ja"...! ¡¿P-pero cómo puede seeer?!
+305|¿Qué le pasa, Tomoya-san? ¿No me diga que se rinde?
+306|Grrr...
+307|¿Tomoya-san?
+308|..................
+310|Me quito el sombrero. Usted gana.
+311|¡¡Síii!!
+312|Y en ese instante preparé la cámara.
+313|...¡Clic!
+315|Seguro que salió muy bien.
+316|Ah, era para eso...
+317|En cuanto la revelen, te la traigo.
+318|Muchas gracias.
+319|Je, je.
+320|Ji, ji.
+321|Nos reímos juntos un buen rato.
+322|Quizá de tanto reírse, a Minamo se la vio un poco cansada.
+323|Quiero acostarme un ratito. Perdone, Tomoya-san.
+324|Tranquila. A lo mejor me entusiasmé demasiado. Perdona, Minamo. Mañana vuelvo.
+325|Gracias, Tomoya-san. Mañana toca Literatura Moderna.
+326|Claro. Bueno, que descanses, Minamo.
+327|Sí. Vaya con cuidado, Tomoya-san.
+328|...Eso le dije, pero estaba tan preocupado que no pude irme enseguida.
+329|Salí de la habitación y me quedé un rato observando a Minamo. No estaba tranquilo.
+330|Tal como me temía, Minamo se dobló de dolor y se fue encogiendo sobre la cama, chiquita, chiquita...
+331|Sin poder hacer nada, me quedé mirándola, inmóvil.
+332|Los puños, de tanto apretarlos, me crujían.
+333|Sentía como si me estuvieran haciendo pedazos.
+334|Aquel día fui a una tienda de fotografía cercana a recoger la foto de Minamo.
+335|Ya estaba revelada.
+336|Estaba ilusionado por ver la sonrisa llena de vida de Minamo.
+337|...Pero...
+338|Por más que dibujo, no me sale. En cuanto pasa un ratito, mi cara ya no es mi cara.
+339|¿Por qué será? ¿Por qué, Tomoya-san? Qué difícil es dibujar la cara de una misma. Ojalá revelen pronto la foto...
+340|Perdona, se me olvidó. Mañana mismo voy a buscarla. Perdóname, de verdad.
+341|No. Perdóneme usted, que no hago más que pedirle cosas.
+342|La foto de Minamo estaba dentro de mi maletín.
+343|Hacía un rato, delante de la tienda, la había sacado del sobre... y la vi.
+344|Me quedé helado...
+345|Completamente helado...
+346|Por eso no se la pude dar...
+347|¿Por qué será? Otra vez a empezar de nuevo.
+348|Se mira al espejo, compara con el dibujo, y borra, frota que te frota.
+349|Como ni así se borra, saca un papel nuevo.
+350|Es lo que te digo. Mi cara la recuerdas bien y la dibujas enseguida, pero la tuya no la recuerdas para nada, Minamo.
+351|¿Será... eso?
+352|Claro que sí.
+353|Pero yo lo sabía.
+354|Que la cara de Minamo se consume un poco más cada día...
+355|Que por eso tiene que volver a dibujar su retrato, para seguirle el paso a esa cara...
+356|Dibujarla tal como la veía en el espejo era imposible...
+357|Porque el cuerpo de Minamo adelgazaba y las mejillas se le hundían mucho más deprisa de lo que ella dibujaba.
+358|Minamo, que rehace su retrato una y otra vez.
+359|Pero yo no podía enseñarle aquella foto.
+360|...Si se la enseñara...
+361|Era fácil imaginar que, al comparar la foto con cómo está ahora, se vendría abajo.
+362|Yo no era capaz... de hacerle eso.
+363|Mi retrato es el único que ya está terminado.
+364|Y, arrimado a su lado, estaba el retrato de Minamo, sin cara.
+365|Después de aquello, Minamo casi no volvió a mencionar la foto.
+366|¿Lo pensaría, pero no lo decía para no preocuparme...?
+367|¿O acaso...?
+368|¿O acaso también ella se dio cuenta de por qué no quería enseñársela...?
+369|...Aquel día me hicieron las pruebas de donante.
+370|Minamo pinta en el papel que tiene al lado, con unos pasteles que le trajeron de casa.
+371|...El mar.
+372|Minamo se asoma a mirarme la cara.
+373|Yo, conteniendo con todas mis fuerzas las lágrimas, que se me desbordan, asiento una y otra vez.
+374|(Sí, sí. Vamos a ir al mar.)
+375|Minamo le va agregando al dibujo colores todavía más oscuros.
+376|...Era el mar de noche.
+377|Minamo vuelve a mirarme, como para asegurarse.
+378|(Sí.)
+379|Lo dije sin voz.
+380|(El mar de noche, el mar de noche.)
+381|Minamo agrega al mar nuestras siluetas, la suya y la mía, contemplándolo.
+382|Ya no intentó dibujar las caras...
+383|...El mar de noche parecía frío.
+384|Hago el gesto de tiritar.
+385|Entonces Minamo volvió a dibujar nuestras siluetas mucho, mucho más cerca, bien pegaditas la una a la otra.
+386|...Y... dibujó una hoja seca, cayendo sobre el mar de noche.
+387|Una hoja, en el instante de tocar el agua...
+388|¿La hoja se hundirá hasta el fondo del mar, sin poder brillar?
+389|¿O quizá...?
+390|El destino de la hoja, Minamo no lo dibujó.
+391|Una hoja que brilla dorada sobre el agua.
+392|Me acordé de lo que vimos aquel día, en el hojami.
+393|Seguro que Minamo también se estaba acordando.
+394|...Enseñándome el dibujo, ella me sonreía con dulzura.
+395|No veía la hora de tener los resultados.
+396|Seguro que serían buenos.
+397|Una y otra vez deseé que fuera así.
+398|Hoy, Minamo estaba dormida.
+399|Para no molestarla, me siento sin hacer ruido en el taburete que hay a su lado.
+400|Tiene húmedos los párpados cerrados.
+401|Parece que llora.
+402|Recuerdo la primera vez que vine a verla al hospital.
+403|Aquel día también tenía los ojos cerrados, así.
+404|Y también los párpados húmedos.
+405|De pronto, Minamo, a la que yo creía dormida, abrió los ojos.
+406|Tomoya-san, venga pronto a buscarme.
+407|Me mira con ojos tristes.
+408|Sí. Vendré a buscarte. En cuanto te pongas bien del todo, lo primero que...
+409|¿Cuando me ponga... bien del todo...?
+410|Sí.
+411|Bien del todo... ¿Hasta entonces no va a venir a buscarme?
+413|¿Hasta que no me ponga bien del todo, no va a venir a buscarme?
+414|Minamo...
+415|Y si... y si antes de ponerme bien del todo, yo... desaparezco de su...
+416|¡¡Minamo!!
+417|Grité.
+418|No era por hacerla entrar en razón ni por darle ánimos... Gritaba solo por mí.
+419|No quiero perderla.
+420|No quiero perder a Minamo... A todo lo que me lo hiciera imaginar, quería gritarle: "¡Desaparece!".
+421|¿Qué va a ser de mí...? No puedo estudiar como quiero, no puedo salir como quiero, no puedo dibujar como quiero...
+422|Usted viene a verme todos los días, todos los días. Y yo no puedo darle nada a cambio.
+423|Solo lo hago venir, solo lo hago enseñarme. Pero yo... yo no puedo hacer nada por usted, Tomoya-san.
+424|Ir yo a su casa, salir a dibujar con la comida que yo haya hecho, ir a su salón a estudiar juntos...
+425|Todo, todo lo hace usted por mí, y yo no puedo hacer nada por usted...
+426|No pasa nada. No pasa nada, Minamo.
+427|Cuando salgas del hospital, ya lo harás todo lo que quieras. Por ahora, está bien así.
+428|Por ahora...
+429|Minamo sonrió en silencio.
+430|Perdone. Sin querer me puse caprichosa...
+431|No es ningún capricho.
+432|No es ningún capricho...
+433|El que no puede hacer nada por ti soy yo...
+434|...Al día siguiente, por fin, me dieron los resultados.
+435|Por desgracia...
+436|Esa fue la respuesta del doctor.
+437|Contra esto no se puede hacer nada.
+438|Ya... veo...
+440|¿Va a estar bien? Si no se encuentra pronto a alguien, Minamo...
+441|Sí, hay que encontrarlo pronto...
+442|¡¿Por qué no lo han encontrado hasta ahora?!
+443|Sabía que era una pregunta sin sentido.
+444|No podía haber ningún motivo.
+445|Pero no pude evitar hacerla.
+446|...Entonces, el doctor me contestó algo que no me esperaba.
+447|...Lo hubo.
+449|Hubo alguien. Un donante compatible con ella.
+451|Lo hubo, pero...
+452|...falleció.
+453|¿Falleció...?
+454|Justo antes del trasplante... en un accidente...
+455|...Un accidente...
+456|Era una prima de Ibuki-san. Sí, igual que tú, venía siempre a verla, con toda su entrega.
+457|Fue hace tres años...
+458|...Quién iba a pensar que moriría en un accidente...
+459|Ayaka... Es Ayaka...
+460|Si Ayaka siguiera viva, Minamo...
+461|Si aquel día yo no hubiera llamado a Ayaka, ella no habría tenido el accidente...
+462|Y, sin aquel accidente, Minamo también...
+463|Ya no fui capaz de ir a ver a Minamo al hospital.
+464|Ahora que sé lo de Ayaka, ¿con qué cara voy a ir a verla?
+465|...Minamo lo sabía todo.
+466|Sabía que, si yo no hubiera llamado a Ayaka, ella habría podido vivir.
+467|Y, aun sabiéndolo, no me guardaba ningún rencor.
+468|Para no hacerme daño, se lo había guardado todo este tiempo.
+469|"Ayaka-chan no era de las que les guardan rencor a los demás."
+470|Aquellas palabras que me dijo una vez Minamo hablaban, en realidad, de ella misma.
+471|Al pensarlo... al pensarlo, me invadió una tristeza que no podía contener.
+472|Me daba tanta vergüenza de mí mismo, tanta, que sentía como si me estrujaran el pecho.
+473|Por un tiempo interminable... las lágrimas me cayeron sin parar.
+474|¿Cuánto tiempo habrá pasado?
+475|¿Cuántos días habrán pasado?
+476|¿Y Minamo?
+477|¿Estará Minamo luchando contra su enfermedad?
+478|Tomo...
+479|Tomo-chan...
+480|Una voz conocida.
+481|¿Tomo-chan?
+482|...¿Yue?
+483|Tomo-chan, Minamo-chan...
+485|Vengo del hospital. Estuve con Minamo-chan.
+487|Minamo-chan... ¿sabes?...
+489|...¿Me oyes? Me estás oyendo, ¿verdad? ...¿Tomo-chan?
+491|Minamo-chan, ¿sabes?...
+493|Minamo-chan... ¿Qué hago...? Yo... ¿qué hago...? Minamo-chan...
+494|Yue llora al otro lado del teléfono.
+495|Tomo-chan, ¡ve a verla! Ve con Minamo-chan. Se está esforzando mucho.
+496|Pero... se está esforzando sola. Sola... Por eso... ve a verla, por favor, ve a verla, por favor, ¡Tomo-chan!
+498|Sin falta, ¿eh? Sin falta...
+500|¡Sin falta!
+501|(¿...Qué quieres que haga? ...¡¿Qué quieren que haga yo?!)
+502|Si aquel día yo no hubiera llamado a Ayaka, no habría pasado nada de esto...
+503|Es culpa mía... ¡Es culpa mía...!
+504|A estas alturas, ¿cómo voy a ir a verla?
+505|Dime, Yue, ¿cómo voy a ir a verla?
+506|...¿Yue?
+507|Ya basta. Déjame en paz.
+508|Déjame solo.
+509|Qué insistente eres, Yue.
+510|Ya está bien, ¿no?
+511|Taparme los oídos
+512|Ir a la entrada
+513|Me tapé los oídos.
+514|Como para escapar del timbre, que sonaba una y otra vez...
+515|..................
+516|En algún momento me quedé dormido.
+517|¿Cuánto tiempo habrá pasado?
+518|El timbre había dejado de sonar.
+519|..................
+520|Sin darme cuenta, estaba pensando en el pasado.
+521|...Ayaka...
+522|Mis recuerdos de Ayaka... Creía haberlos olvidado todos.
+523|Pero solo me lo había hecho creer a mí mismo.
+524|Así... al volver a recordarlos...
+525|...fui a visitar la tumba de Ayaka, después de mucho tiempo.
+526|Un lugar al que ni me había acercado en este último año.
+527|Y... me di cuenta...
+528|Salí a la entrada.
+529|La que tocaba el timbre...
+530|...no era Yue.
+531|(Minamo...)
+532|Minamo estaba muy delgada. Tenía un cuerpo tan frágil que partía el alma.
+533|Apenas podía respirar, y las piernas no la sostenían...
+534|Minamo... ¿Por qué...?
+535|Es que... por más que lo esperaba, no venía a buscarme...
+536|¡¿No me digas que te escapaste?!
+538|Asiente con la cabeza.
+539|¡Eso no puede ser! Si haces eso, Minamo, tú...
+540|Minamo sacudió la cabeza con fuerza.
+541|Sin decir nada, solo sacudía la cabeza, una y otra vez.
+542|Vamos, volvamos al hospital. Todos estarán preocupados.
+543|No. Ya no vuelvo. Yo vine a verlo a usted, Tomoya-san.
+544|¡¿Por qué?! Lo sabes, ¿no? ¡Sabes lo que te puede pasar si haces esto!
+545|Lo sé. Precisamente por eso vine.
+546|¡No, no lo sabes! ¡Vamos, volvamos!
+547|¿Por qué? ¿Y nuestra promesa?
+549|¡Me prometió que iríamos juntos a ver el mar de noche!
+550|¡No estamos como para hablar de eso!
+551|¡Sí que estamos! ¡Se lo digo ahora porque es ahora! ¿No ve que a lo mejor no lo vuelvo a ver? ¡¡No lo voy a ver más, Tomoya-saaan!!
+552|Se muerde con fuerza el labio, y le caen unos lagrimones enormes.
+553|Pero... yo...
+554|Yo... a Ayaka...
+555|Este mes que he pasado con usted ha sido el tiempo más feliz de toda mi vida.
+556|Yo no le guardo rencor, igual que Ayaka-chan. Es que... lo quiero. Lo quiero muchísimo, Tomoya-san.
+557|¡En mis recuerdos no hay nadie más que usted! ¡Quiero estar con usted! ¡¡Mi último segundo quiero pasarlo con usted!!
+558|Minamo...
+559|(Yo...)
+560|(¡¡¡Yo...!!!)
+561|...Cargué a Minamo a cuestas.
+562|Y eché a andar.
+563|Hacia el mar...
+564|Despacio... despacio...
+565|...Pero no aguanté.
+566|No aguanté más, y eché a correr.
+567|Corrí como un loco.
+568|Minamo se agarró a mí con más fuerza.
+569|...Perdona, Minamo. No puedo ser como Narihira.
+570|Junto a mi oído, Minamo se rio muy bajito.
+571|No... No...
+572|La playa desierta, en plena noche.
+573|No hay nadie...
+574|Solo Minamo y yo, los dos...
+575|No se oye más que el romper de las olas.
+576|Un espacio de un azul profundo.
+577|Acostados boca arriba en la arena, muy juntos, contemplábamos las incontables estrellas que parpadeaban en el cielo.
+578|Minamo, es el mar de noche.
+580|Mira, ahí brilla Orión.
+581|...Sí.
+582|Ya empieza el invierno.
+583|......Sí...
+584|¿No tienes frío?
+585|......
+586|Minamo...
+587|Mira, el cielo empieza a clarear.
+588|Pronto va a amanecer.
+589|Pronto va a amanecer...
+590|Un rayo de luz llega hasta nosotros desde más allá del horizonte lejano.
+591|El mar azul oscuro, allí donde lo toca la luz, se irá tiñendo de un lila pálido, y luego de un azul transparente...
+592|...O eso debería ocurrir.
+593|Pero el mar no se volvió azul.
+594|Era todo dorado...
+595|Un sinfín de hojas de ginkgo, sin hundirse, cubría el mar hasta donde alcanzaba la vista.
+596|Cada una de aquellas hojas recibía de lleno la luz de la nueva mañana que estaba naciendo, y la devolvía con todo su cuerpo, con todas sus fuerzas.
+597|...Un mar dorado.
+598|Cuanto más se asomaba el sol ante nosotros, más dorado se volvía el mar.
+599|(...Existía...)
+600|(...De verdad existía...)
+601|(Existía, Minamo...)
+602|(El mar que brilla dorado...)
+603|El mar dorado del que hablaba Minamo...
+604|Se me cayeron las lágrimas.
+605|Me brotaban, gota tras gota, sin parar.
+606|Cada gota era un lienzo de luz que absorbía con todas sus fuerzas el sol de la mañana...
+607|Sí... Aquella vez, yo veía a Minamo en aquel lienzo de luz.
+608|Y este paisaje, casi un milagro, que se extendía ante mis ojos, tenía que ser también una inmensa pintura nacida de la luz.
+609|...Este mar de oro, seguro que...
+610|...Minamo... lo pintaste tú para mí, ¿verdad?

@@ -1,0 +1,409 @@
+0|Desde aquí se puede seguir la historia con mis ojos...
+1|Oye, ¿con cuáles quieres empezar?
+2|Los de Yue
+3|Los de Tomoya
+4|Bueno, entonces empezamos con los de Tomo-chan, ¿eh?
+5|Bueno, entonces empezamos con los míos, ¿eh?
+7|%LC——Un viernes de junio.
+8|Al otro lado de la ventana seguía cayendo una lluvia fina, como niebla.
+9|Hace fresquito en el salón; debe de ser por la humedad.
+10|Con hoy, ya van tres días desde que empezó a llover...
+11|Estoy más que harta.
+12|Con tanta humedad, la camisa se me pega y es muy incómodo... y encima no hay manera de peinarme bien.
+13|(Aaah... De verdad...)
+14|(¡De verdad, de verdad, que despeje de una vez!)
+15|¿Verdad, Aya-chan?
+16|...¿Eh?
+17|Tú también lo piensas, ¿verdad, Aya-chan?
+18|...¿Qué cosa?
+19|Que, si llueve todos los días, una se deprime, ¿no?
+20|...¿?
+21|Por muy temporada de lluvias que sea, ¡esto es demasiadooo!
+22|Aya-chan asintió varias veces, como si hubiera comprendido algo...
+23|¡Yue-chan, no me cambies de tema!
+24|...me dijo, regañándome.
+25|Nadie te ha preguntado por el tiempo, ¿no?
+26|Sí, es verdad. Eso ya lo sé.
+27|Pero ¿sabes, Aya-chan?
+28|Es que ahora no puedo pensar en nada que no sea el tiempo.
+29|Cada vez que intento buscar la respuesta, algo me agarra del cuello de la ropa y me lleva a otra parte.
+30|Creo que es que... me da miedo pensar.
+31|Porque, si encuentro la respuesta, a lo mejor me duele tanto, tanto, que me muero.
+32|¡¿Yue-chan, me oyes?!
+33|Terminadas las clases, no queda nadie en el salón.
+34|En cuanto acabó la última, Aya-chan vino enseguida a este salón, el de la A.
+35|"Tomoya se saltó las clases de la tarde y se fue a los videojuegos con unos amigos."
+36|Eso me contó Aya-chan.
+37|Y...
+38|"Tengo que hablar contigo de algo importante."
+39|...Eso me dijo, y me hizo quedarme aquí.
+40|Ese "algo importante" resultó ser cientos de veces más importante de lo que yo me imaginaba.
+41|Porque era...
+42|En realidad te gusta, ¿verdad, Yue-chan?
+43|...Tomoya, digo.
+44|...En cuanto lo oí, sentí un dolor en el fondo del pecho, como si me lo apretaran.
+45|Me entró calor por todas partes, y la cabeza se me quedó en blanco.
+46|Fue como si, de repente, me hubieran lanzado dentro de un sueño.
+47|¡¿Yue-chan?! ¡¿Me estás escuchando?!
+48|Sí.
+49|Entonces, ¿sí o no?
+50|Sí.
+51|Con ese "sí" no me entero de nada, ¿sabes?
+52|Sí.
+53|...............
+56|Aya-chan suspiró.
+57|Limpió con la mano el vidrio empañado y se puso a mirar afuera, igual que yo.
+58|Oye, Yue-chan.
+59|¿Sabes? Desde que estoy en la misma clase que Tomoya, me di cuenta de una cosa.
+60|...¿?
+61|De que seguro que a Tomoya también le gustas tú, Yue-chan.
+62|...¿Eh?
+63|Es que Tomoya siempre está pendiente de ti...
+64|"¿Estará estudiando de verdad Yue?", por ejemplo.
+65|"Hoy también llegó Yue con el pelo revuelto", por ejemplo.
+66|"Así como es, va a tardar mucho en tener novio", por ejemplo...
+67|Viéndolos a los dos, soy yo la que se está poniendo nerviosa...
+68|Y a veces pienso: ¿no será por mi culpa?
+69|Que a lo mejor no están juntos por no hacerme daño a mí...
+71|Por eso lo decidí. Voy a hacer de Cupido para ustedes dos.
+72|Aya-chan...
+73|¿Mm?
+74|Aya-chan... Te estás equivocando.
+75|¿¿??
+76|A mí Tomo-chan... Tomo-chan... no me importa nada.
+77|Yue-chan...
+78|En cambio, tú sí que, Aya-chan...
+79|Empecé a decirlo, pero no pude seguir.
+80|No... No es... nada.
+82|Así que, venga, ¡vámonos ya! Ya pasó la hora de volver a casa.
+83|Dicho eso, salí del salón sin volverme.
+84|¡Yue-chan!
+85|¡No puedes seguir escapando! ¡No puedes mentirte a ti misma!
+86|La que se miente... eres tú, Aya-chan, ¿no?
+87|¡¿Eh?!
+88|Aya-chan... A ti... te gusta Tomo-chan, ¿no?
+89|De la cara de Aya-chan desapareció, de golpe, toda la tensión.
+90|En sus grandes ojos asoman unas lágrimas.
+91|Sí... Es verdad... A mí Tomoya... me gustaba.
+92|Pero ¿sabes? Ahora ya no. Ahora ya... me di por vencida...
+93|Tomoya no me hace ningún caso...
+94|Parecía que solo tenía ojos para ti, Yue-chan...
+95|Pero, como eras tú, Yue-chan, pude darme por vencida.
+96|Es que a ti... te quiero tanto... como a Tomoya...
+97|Su voz, tan frágil, se deshizo flotando en el aire frío.
+98|Cada vez que respiraba, sentía punzadas en el fondo del pecho.
+99|Sin darme cuenta, ahí mismo había encontrado la respuesta.
+100|En ese instante comprendí que ya no podía escapar.
+101|Aya-chan...
+102|Yo... Yo...
+103|Aya-chan, de pie delante de mí.
+104|Una franja de luz blanca le dibuja la silueta.
+105|Parecía tan frágil... como una chica salida de un sueño.
+106|...Aya-chan.
+107|Lo murmuré y me lancé a sus brazos.
+108|Me lancé y la abracé con todas mis fuerzas.
+109|Para que no se fuera a ninguna parte...
+110|Para que no desapareciera entre la niebla...
+111|Hay que ver... ¿Qué te pasa?
+112|Es que... es que...
+113|Tranquila. Tranquila, que no pasa nada... ¡Venga, no llores más!
+115|Tú no estás sola, Yue-chan... Yo siempre voy a estar a tu lado...
+116|Aya-chan me lo dijo en voz baja.
+117|Mientras me acariciaba el pelo despacito...
+118|¿Sí? Así que... así que díselo, díselo bien.
+119|A Tomoya. Prueba a decírselo, ¿eh?
+122|...Sí.
+123|Hundí la cara en su hombro.
+124|Su calor era tan bueno conmigo que no pude dejar de llorar...
+128|La llovizna, que llevaba tres días cayendo, por fin paró después del mediodía.
+129|El asfalto, que todavía no se ha secado del todo, brilla con el sol de la tarde.
+130|Después de clases, Tomo-chan y yo volvíamos a casa los dos solos.
+131|Oye, Yue.
+132|De pronto, fue él quien me habló.
+133|¿Y Ayaka? ¿Qué le pasó?
+134|¿Cómo que qué le pasó? ¡Si están en la misma clase, Tomo-chan!
+135|Sí, pero, cuando me di cuenta, ya no estaba en su asiento.
+136|No será "cuando me di cuenta", será "cuando me desperté", ¿no?
+137|Bueno, también se puede decir así...
+138|Aya-chan tiene comité.
+139|¿Comité? ¿El de los delegados de clase?
+140|Eso, eso. A fines de junio es el concurso de coros, ¿no? Parece que hoy se reúnen para organizarlo.
+141|Hmm... El concurso de coros, ¿eh...?
+142|P-por cierto... mañana... también tienen.
+143|¿Eh?
+144|C-comité... Dijo... que mañana también tenían, ¿sabes?
+145|Armándome de valor, le mentí.
+146|Aunque lo único que hice fue repetir lo que Aya-chan me había dicho muy seria: "¡Tienes que decírselo así!"...
+147|¿Mm? ¿Qué te pasa, Yue?
+148|¿Eh? ¿Q-qué me va a pasar?
+149|¿Ves? ¡Esa forma de hablar! Estás como... inquieta, no sé...
+150|¿Inquieta? ...Y-yo creo que nooo...
+151|¡Uaaah! ¿Qué hago, qué hago, qué hago, qué hago...?
+152|Así se va a dar cuenta de que es mentira...
+153|Tengo que disimular como sea...
+154|Pobre Aya-chan, ¿nooo? Tener que ir a la escuela un domingooo...
+155|¿Eh? ¿No te parece, Tomo-chan?
+156|S-sí...
+157|Yyy... ¿tú, Tomo-chan?
+158|¿Eh?
+159|¿Tú tienes algo que hacer mañana, Tomo-chan?
+160|No, nada en especial...
+161|Ah, yaaa, no tienes nada que haceeer... Yo mañana también estoy libre, libríííísima.
+162|Hmm.
+163|Estoy tan, tan libre que ya no sé ni qué hacer con tanto tiempo libreee.
+164|Vaya.
+165|"Vaya", dice...
+166|¡Jooo! ¿Por qué me contestará tan seco...?
+167|Aaah, ¿qué podría hacer mañanaaa...?
+169|De verdad, de verdad que estoy libre a más no podeeer...
+171|Oye, ¿qué crees que puedo hacer?
+172|¡No se lo preguntes a los demás! ¡Piénsalo tú solita!
+173|Ah... ¡Qué maaalo! Si te lo pregunto a ti, Tomo-chan, es porque yo sola no lo sé, ¿no?
+174|Pues invita a alguna amiga y vete por ahí, ¿no?
+175|¡Jooo! Si pudiera hacer eso, no estaría dándole tantas vueltas... ¡Mis amigas salen todas mañanaaa!
+177|Aaah, ¿no habrá nadie que esté libreee...?
+181|Al final, llegamos a casa sin que Tomo-chan me dijera lo que yo estaba esperando.
+182|Bueno, nos vemos.
+183|Yo estaba ya delante de la puerta; Tomo-chan levantó un poco la mano y echó a andar.
+184|¡¿Ah...?! ¡E-e-e-espera!
+185|¿Mm?
+186|Lo detuve a toda prisa.
+187|Qué remedio... Ya no me queda otra que decírselo yo.
+188|¡P-por cierto, Tomo-chan! Mañana... tú estabas libre, ¿no?
+189|Sí.
+190|Q-qué... casualidad, ¿no?
+191|¿Casualidad?
+192|Es que, mira, tú estás libre, Tomo-chan, y yo también estoy libre...
+193|Eso es... una casualidad, ¿no?
+194|¿Tú crees?
+195|¡Claro que sííí! ¡Seguro, segurííísimo! Sí, sí, sí.
+196|...¿Y?
+197|Pues queee... ya que, por casualidad, nos hemos encontrado dos personas que están libreees...
+198|a lo mejor mañana... podríamos ir juntos a alguna parte o algo asííí...
+199|Vamos, que se me había ocurrido, así, nada mááás...
+200|¿Juntos...? ¿A alguna parte...?
+201|...S-sí.
+202|Por ejemplooo... al parque desde el que se ve el mar, que hace muchísimo que no vamos...
+203|De chiquitos íbamos mucho, ¿no? Los tres... a ese parque... desde el que se ve el mar...
+204|...El parque... desde el que se ve el mar...
+205|¿No... quieres?
+206|En cuanto lo dije, Tomo-chan puso una cara muy seria.
+207|Como si le hubieran cargado de golpe con algo muy pesado...
+208|y no pudiera disimular el fastidio. Esa cara me pareció.
+209|Lo sabía... No tenía que habérselo dicho...
+210|Claro... Seguro que era eso...
+211|A quien esperaba Tomo-chan no era a mí...
+212|Perdona.
+213|Murmuró solo esa palabra.
+214|Me quedé sin aire, y se me heló el corazón.
+215|Es que acabo de acordarme de que tengo algo que hacer...
+217|Es una cosa que tengo que hacer sin falta...
+219|Así que... otro día, ¿eh?
+220|...¿Otro día?
+221|S-sí...
+222|En medio de la desesperación, el corazón se me hizo pedazos.
+223|¡Bueno, entendido! ♪ ...Entonces, otro día, ¿eh?
+224|Sí...
+225|Prometido, ¿eh?
+226|Sí...
+227|Bueno, Tomo-chan, nos vemos, ¿eh?
+228|¡Adiooós! ♪
+229|Aguantando con todas mis fuerzas las ganas de llorar, me hice la alegre.
+230|Es que ya no quería... caerle peor todavía...
+234|Ahora estoy yo sola en la biblioteca.
+235|Si me quedaba quieta en mi cuarto, parecía que la soledad me iba a aplastar...
+236|Y además, si me llamaba Aya-chan, no iba a saber qué contestarle.
+238|Que hoy iba a pedirle una cita, a Aya-chan ya se lo había dicho.
+239|O, mejor dicho, cómo pedírsela, qué decir, qué hacer después... todo eso me lo había enseñado ella.
+240|Aya-chan me lo enseñó pensando en mí.
+242|Si oigo ahora la voz de Aya-chan, seguro que me pongo a llorar...
+243|Hoy no quiero llorar, pase lo que pase.
+245|Porque, si lloro, ya no voy a poder levantarme nunca más...
+246|...Esa impresión me da.
+247|(A lo mejor... ya le caigo mal...)
+248|La cara tan seria que le vi antes a Tomo-chan se me había quedado grabada, y no se me iba.
+249|Creo que Tomo-chan se dio cuenta de lo que siento por él.
+250|Por eso, en realidad, Tomo-chan...
+251|"No creía que fueras de las que dicen esas cosas, Yue."
+252|"La verdad, esas cosas me parecen un fastidio."
+253|"No te hagas ideas raras, Yue..."
+254|...Eso es lo que me querías decir, ¿verdad?
+255|Perdóname, Tomo-chan.
+256|De verdad, perdóname.
+257|Pero, si lo pienso, a lo mejor era lo más normal.
+258|Cómo se va a fijar Tomo-chan en una chica como yo...
+259|Cómo le va a gustar a nadie una chica como yo, tan torpe, tan tonta y tan inútil...
+260|La que le gusta a Tomo-chan no soy yo...
+261|...Era... Aya-chan, ¿verdad?
+265|Cuando me di cuenta, ya casi había anochecido.
+266|Falta menos de media hora para que cierren.
+267|Los chicos que preparaban el examen en la sala de estudio empiezan a recoger sus cosas para irse.
+268|Yo los miraba distraída...
+269|y, de pronto, me acordé de aquel día.
+270|Del día que estudié con Tomo-chan en esta misma sala de la biblioteca...
+271|Aquel día, solo con que me rozara el hombro de Tomo-chan...
+272|solo con eso, a mí se me aceleraba el corazón.
+273|No conseguía concentrarme en el estudio, y me quedaba embobada mirándolo de perfil.
+274|Recortamos mi cuaderno de Inglés, jugamos juntos...
+275|Y, al final, cuando le regalé el tulipán de papel...
+276|...le pregunté una cosa, ¿verdad?
+280|Pero Tomo-chan no se acordaba de nada...
+281|Yo sí que me acuerdo.
+282|Es que para mí es uno de mis recuerdos más valiosos, irreemplazable.
+283|Lo que pasó entonces, en aquel jardín de niños que tanto echo de menos...
+284|¿Tendrá todavía aquel tulipán celeste?
+286|Cómo lo va a tener, ¿verdad...?
+287|Lo murmuré y me levanté.
+288|En la biblioteca ya no quedaba nadie.
+289|Dejé ahí aquellos recuerdos queridos y la tristeza de hacía un rato...
+290|y salí corriendo a la calle, llena de energía.
+291|Miré hacia arriba: el cielo se había teñido de un rojo que parecía derretirse.
+295|Hacía mucho que no iba a aquel parque, y no había cambiado en nada.
+296|El sol que caía a raudales, el verde de los árboles, el mar azul intenso y resplandeciente... Todo estaba igual que aquel día.
+297|Miré a mi alrededor.
+298|Niños que corrían despreocupados, algunas parejas sentadas muy juntas en los bancos...
+299|...Ah.
+300|De pronto me di cuenta de que estaba buscando la espalda de Tomo-chan.
+301|No viniste para eso, ¿no?
+303|%LC%FSEntonces, ¿para qué viniste?%FE
+304|Pues... para darme por vencida...
+306|%LC%FSMentira.%FE
+307|Es verdad. Si Tomo-chan no va a venir...
+308|Tomo-chan me dijo que no... A mí me dijeron que no...
+310|%LC%FSPero, en realidad,%N¿no tienes esperanzas?%FE
+311|No... No es eso...
+312|Es solo que... tenía que venir, no podía no venir...
+314|%LC%FSNo eres muy sincera, ¿eh?%FE
+315|No puedo... ser sincera...
+316|¡Y justo entonces!
+317|Se oyó un ruido, como si alguien le hubiera dado una patada a algo.
+318|Venía de detrás de un árbol que tenía justo delante.
+319|Me acerco, como atraída por él.
+320|Y me asomé despacito al otro lado.
+321|.....................
+322|¿Qué te pasa...?
+323|Se me escapó la voz sin querer.
+324|Yue...
+325|¿Por qué...? Tomo-chan...
+326|¿No será que... para verme a mí...?
+327|No, no... No puede ser...
+328|La esperanza y la inquietud se mezclaban y me zarandeaban el corazón.
+329|Es que tenía algo que hacer...
+330|¿Algo que hacer...?
+331|Es que... Mira...
+333|Quería ver el mar...
+334|...¿Eh?
+335|Tenía que ver el mar, como fuera...
+336|...¿Y eso... es lo que tenías que hacer?
+337|S-sí...
+338|...Eso... es lo que tenía que hacer.
+339|El motivo ya me daba igual.
+340|Hoy, aquí, Tomo-chan había venido.
+341|Solo por eso, yo ya estaba tan contenta, tan contenta, que no sabía qué hacer.
+342|Mira que encontrarnos aquí... Qué casualidad, ¿no?
+343|Sí... Qué casualidad, ¿verdad?
+344|Ya que nos encontramos por casualidad...
+345|¿Paseamos... un rato?
+346|Dicho eso, Tomo-chan sonrió con dulzura.
+347|Con esa sonrisa, parecía que el corazón me iba a estallar.
+348|Quiero abrazarlo ahora mismo y contarle todo lo que siento.
+349|Pero...
+350|Sí.
+351|...al contrario de lo que quería, eso fue lo único que conseguí decir.
+352|Tomo-chan y yo paseamos despacio, uno al lado del otro, por el camino del parque.
+353|Los gritos alegres de los niños y el rumor de las hojas con la brisa sonaban con dulzura.
+354|Oye, Yue.
+355|¿Sí?
+356|Te quería preguntar una cosa...
+357|¿Queeé?
+358|El día de la ceremonia de inicio... fuimos juntos a la florería, ¿no?
+360|¿Qué ibas a decir ese día?
+361|¿Eh?
+362|Lo del lenguaje de las flores.
+363|Lo que significa el tulipán celeste...
+364|No te dejé terminar, ¿no?
+365|Ah... Eso...
+366|Lo dije mirando al mar.
+367|Noté que Tomo-chan me miraba desde un lado.
+368|Su mirada me hacía como cosquillas y, sin querer, entrecerré los ojos.
+369|Eso... Eso, ¿sabes...? No existe.
+370|¿Eh?
+371|El tulipán celeste no significa nada.
+373|Es que en este mundo no hay tulipanes celestes, ¿no?
+374|Por eso tampoco... significan nada.
+375|Me volví hacia Tomo-chan.
+376|Me daba un poquito de vergüenza, pero me esforcé y lo miré a los ojos.
+377|Sentí que esos ojos tan claros me iban a absorber.
+378|Pero ¿sabes? Yo me lo puedo imaginar...
+379|El sitio donde florecen los tulipanes celestes...
+380|De un cielo azul, limpio después de la lluvia, cae una gota sobre la hierba, y ahí florece un tulipán celeste, muy clarito, pequeño y lindo.
+381|Una flor que solo puede florecer en mi imaginación... La única del mundo, una flor solo mía...
+382|Cuando terminé de decirlo, me quedé de golpe sin fuerzas.
+383|Me tiemblan las piernas y no puedo caminar bien.
+384|¿Me habrá entendido...? Eso es... lo que yo siento, ¿sabes?
+385|Ya no podía más.
+386|Creo que no voy a poder contener lo que me sube por dentro.
+388|Y, justo cuando Tomo-chan empezaba a abrir la boca...
+389|——¡Pataplaf!
+390|Me caí. Tropecé con el desnivel del empedrado y acabé sentada en el suelo.
+391|Tomo-chan me tendió la mano con suavidad.
+392|La mano de Tomo-chan, tan grande...
+393|Su calor me llega hasta el corazón.
+394|Tomo-chan...
+395|Yo... te estaba esperando...
+396|Siempre... siempre... te estaba esperando...
+397|Pensaba... que no ibas a venir...
+398|Pensaba... que yo ya te caía mal...
+399|Pero no... no pude darme por vencida...
+400|Quería... decírtelo, como fuera...
+401|Había decidido... que te lo decía hoy, sin falta...
+402|Lo que había estado aguantando se desbordó, una cosa detrás de otra.
+403|No sé por qué, pero se me cayeron las lágrimas.
+405|A mí... desde hace mucho, mucho tiempo... Tomo-chan, a mí tú...
+406|Me limpié con el dorso de la mano las lágrimas, que no paraban de salir.
+407|Por más que me las limpiaba, seguían saliendo y cayendo.
+408|Tomo-chan me miraba con unos ojos que parecían abrazarme.
+409|Esa mirada me apretaba el corazón...
+410|...y las lágrimas, claro, no paraban.
+411|Yue... No llores más...
+412|No eres de las que lloran... Yue...
+413|Tú, siempre... tienes que sonreír...
+414|Al oír esas palabras, me volví a acordar de aquel día.
+415|El día que le regalé el tulipán celeste...
+416|Aquel día, Tomo-chan me consoló también con esas mismas palabras.
+456|Por eso no tienes que llorar.
+457|Yue... Todavía no te he devuelto el regalo, ¿verdad?
+458|...¿Eh?
+459|El del tulipán celeste.
+460|(Tomo-chan...)
+461|(Se acordaba...)
+462|(De aquel tulipán... celeste...)
+463|Tomo-chan se llevó la mano derecha a la espalda.
+464|Sacó algo de ahí y me lo tendió.
+465|Era un tulipán, rojo como el fuego.
+466|¿Esto... es para mí?
+468|¿Por qué...?
+469|Ya te lo dije: es para devolverte el regalo, ¿no?
+470|Pero...
+471|Yo no sabía qué hacer; Tomo-chan me tomó del brazo y me puso el tulipán en la mano.
+473|Me llevé el tulipán rojo al pecho, y volvieron a caerme unas lágrimas calientes.
+477|¿Qué pasa?
+480|...Gracias.
+481|Lo murmuro con la voz ronca.
+482|Mordiéndome un poco los labios, aspiré con todas mis fuerzas el aroma de la flor.
+483|Jijí...
+484|Huele a ti, Tomo-chan...
+485|Al oírlo, Tomo-chan me sonrió.
+486|Era una sonrisa cálida, como la brisa del mar a principios del verano.
+487|De vuelta a casa, Tomo-chan y yo caminamos por primera vez tomados de la mano.
+488|Él, con la boca bien cerrada, no decía nada...
+489|y yo también iba callada, muy pegadita a su lado.
+490|El silencio no era incómodo...
+491|Era algo natural, como si fuera lo más normal que estuviera ahí.
+492|Sentía que podíamos seguir así, sin decir nada.
+493|Me parecía que lo importante era eso, caminar los dos juntos.
+494|Tomo-chan me miró un momento de reojo.
+495|Pero ahora su mirada ya no me daba ninguna vergüenza.
+496|Con el calor de su mano en la mía, me acordé de pronto de lo que dije aquel día.
+497|En la florería, el día de la ceremonia de inicio... mis propias palabras.
+509|%LC...Una declaración de amor.

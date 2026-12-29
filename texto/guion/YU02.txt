@@ -1,0 +1,427 @@
+0|Pasaron unos días desde que Yue y yo empezamos a salir.
+1|Lo que se había torcido volvió a su sitio.
+2|Por todas partes rebosaba una vida cotidiana de lo más normal.
+3|Era, sin duda, un espacio agradable.
+4|Tenía el corazón en calma, y no me dolía nada...
+5|La felicidad de un día a día en paz...
+6|¿Felicidad...?
+7|...Está bien así.
+8|...Así está bien.
+9|Flotar en un remanso también es una manera de vivir.
+10|...Proteger hasta el final lo que hay que proteger.
+11|Con eso bastaba.
+12|No necesito nada más...
+13|Nos envolvía un torbellino de luz deslumbrante.
+14|Las nubes, como un banco de peces, se extienden en hilera hasta el confín del cielo transparente.
+15|La agradable brisa de la mañana le meció suavemente el flequillo a Yue.
+16|Oye, Yue.
+17|¿Mm? ¿Quééé?
+18|El otro día viste una película, ¿no?%K A ver, creo que era...
+19|¿"El clan Girasol"?
+20|¡Eso, esa!%K ¿Y qué tal? ¿Estaba buena?
+21|Mmm... La verdad es que no me acuerdo mucho de qué ibaaa...
+22|¿Por qué?
+23|Es que, todo el rato que la estuve viendo, estuve pensando en algo...
+24|¿Y en qué pensabas?
+25|Eso... se sabe sin que te lo diga, ¿no?
+27|Pues en ti, Tomo-chan. ¿En qué va a ser?
+28|Las mejillas de Yue se habían teñido de un leve rubor.
+29|Ante unas palabras tan directas, no pude evitar desconcertarme.
+30|Pero, sin que se me notara en absoluto, le pregunto:
+31|Hmm. Qué desperdicio, ¿no? Con las ganas que tenías de ver esa película...
+32|Jiji ♪ ...La verdad es que no tenía muchas ganas de verlaaa... Es más, no me interesaba para nadaaa...
+33|¿Qué? ¿Y eso? Si me insististe hasta el cansancio con que fuéramos...
+34|Pues porque escogí a propósito una película que pareciera que querrías ver tú, Tomo-chan. ¡Solo por eso!
+35|¡Con tal de ir contigo a algún sitio, Tomo-chan, a mí me daba igual de qué fuera, aunque fuera de yakuzas!
+36|Esas palabras volvieron a desconcertarme.
+37|Pero...
+38|¡¿Tú eres tonta o qué?!
+39|...eso es lo que le digo.
+40|¿P-por qué soy tontaaa?
+41|Mira, yo esas películas en las que sale sangre a chorros por todas partes las dejé atrás hace tiempo. Ya no me dan ningunas ganas de verlas.
+42|¿Eeeh? Entonces, ¿ahora cuáles te gustaaan?
+43|Mmm, a ver...%K Puestos a decir algo,%T30 ¿las de guerra, quizá?
+44|Pero si en esas también sale sangre a chorros por todas partes...
+45|Rebosaba una vida cotidiana de lo más normal.
+46|Ni Yue ni yo hemos cambiado en nada.
+47|Claro que Yue expresa ahora sus sentimientos con más sinceridad que antes.
+48|Pero me parece que, en realidad, hasta eso era igual desde hace mucho.
+49|Ponerlo en palabras o no... Solo había esa diferencia.
+50|Pensaba que así estaba bien.
+51|Pensaba que eso era lo mejor.
+52|Porque ya%T30 no quería herir a nadie...
+53|Llegamos al salón.
+54|Casi todos habían llegado ya, y el ambiente estaba caldeado.
+55|En un rincón del salón se amontona un grupo de chicos sudorosos.
+56|Entre ellos estaba también Shin.
+57|¡Hola! ¿Qué haces, Shin?
+58|Shin me ignora por completo.
+59|En el fondo de sus ojos, que parecían fulminar, bullía una furia que daba escalofríos...
+60|¡¡Preparaaados... yaaa!!
+61|Con el grito de uno de los chicos, empiezan a cruzarse con una fuerza tremenda vítores, insultos y alaridos.
+62|Por un momento, todo se llenó de alboroto.
+63|Hasta que...
+64|¡Clanc, clanc, clanc, claaanc!
+65|¡¡El vencedor, Inaho Shin!!
+66|...El que hacía de árbitro levanta en alto el brazo derecho de Shin mientras lo proclama a gritos.
+67|En ese instante, un clamor de gemidos, unos de alegría y otros de pena, se extendió por todo el salón.
+68|¡Hay que ver! ¡No me hables cuando estoy concentrado!
+69|Con cara de orgullo, Shin se abrió paso entre todos y se me acercó.
+70|¡Cinco victorias seguidas! ¡Jajajajá!
+71|Shin se ríe a carcajadas mientras se masajea el bíceps derecho con la mano izquierda.
+72|¿Mm? Aquí hay algo raro...%T30 Para empezar, tú no eres tan bueno en los pulsos, Shin, ¿no?
+73|Sin decir nada, Shin abrió la palma de la mano derecha y me la enseñó.
+74|¿U-una chinche...?
+75|Bueno, es que esto se gana con esto, con esto...
+76|Se da unos golpecitos en la sien con el índice.
+77|Hay que ver, no cambias, Shin...
+78|...Aunque también hay que ver los rivales, que ni se dan cuenta...
+79|Sí.
+80|Mi relación con Shin también seguía como siempre.
+81|Al día siguiente de aquello, lo primero que hice fue ir a pedirle perdón a Shin.
+82|Interrumpí la declaración de otro... y al final acabé saliendo con esa chica... y eso después de fingir que no me interesaba en absoluto...
+83|Me parecía natural pedirle perdón.
+84|Y, encima, lo de Yue también tiene lo suyo.
+85|Eso de que "aceptó la invitación de Shin para olvidarme"... ¡es prácticamente lo mismo que haberlo utilizado!
+86|Era como si entre los dos nos hubiéramos burlado de él.
+87|Pensé que era normal que lo malinterpretara así.
+88|Por eso, aquel día fui a ver a Shin un poco nervioso, pensando qué me diría...
+89|¿Tomoya? Oye, eso es una falta de respeto hacia mí, ¿eh?
+91|Tuvimos una pelea justa. El que gana, que presuma con todas las de la ley. No hace falta tenerle lástima al que pierde.
+93|...Aunque la verdad es que ya me iba oliendo que esto acabaría así.
+94|¡Es que hay que ver lo sospechoso que te comportas, Tomoya! Se te notaba a la legua que ocultabas algo, ¿eh?
+95|Ya veo...
+96|Me pareció que por fin entendía el porqué de aquellas miradas de Shin, como si me leyera por dentro.
+97|Así que, bueno... pensé que no tenía nada que perder y me lancé a la "apuesta".
+98|La apuesta...
+99|Y, como me temía, ¡derrota aplastante! Pero, en cierto modo, ya contaba con eso... Así que no me preocupa.
+100|No supe qué responderle.
+101|Me daba la impresión de que, dijera lo que dijera, en ese momento sonaría fuera de lugar.
+102|En fin, yo ya no tengo nada más que decir. "General vencido no habla de batallas". ...Aunque ya he hablado hasta por los codos...
+103|Dicho esto, Shin puso una sonrisa sin una sola sombra.
+104|¡Ah, es verdad! ¡Se me olvidaba decirte una cosa más!
+105|Es que parece que entendiste algo mal, Tomoya.
+106|¿Algo mal?
+107|Sí. ...Cuando apareciste, no es que yo estuviera a punto de declararme.
+109|No estaba a punto de declararme: ya me había declarado.
+110|¡¿A-ah, sí?!
+111|¿Y qué crees que me dijo Yue-chan?
+113|"Perdóname. Hay otra persona que me gusta..." Un rechazo de manual, ¿no?
+114|Y encima me remató: "...La verdad es que acepté salir contigo, Shin-kun, para intentar olvidarlo".
+115|Pensé en irme de viaje una temporada, en serio...
+116|Pero, mira, después me pidió perdón tantas, tantas veces, tan apenada, que hasta a mí se me hizo insoportable...
+117|Así que le puse la mano en el hombro... "Yo... a Yue-chan la..."
+118|"A Yue-chan... la voy a apoyar, así que no te rindas y ánimo", iba a decirle, cuando apareciste tú, Tomoya... ¡Y eso es todo!
+119|...En fin, que te preocupabas por nada, Tomoya. Ya estaba todo resuelto.
+120|La expresión radiante de Shin me tranquilizó no poco.
+121|Suena la campana que anuncia el comienzo de la quinta hora.
+122|Por último, Shin me dio una palmadita en el hombro y echó a andar.
+123|Ya no hacía falta ni pensar qué quería decir con eso...
+124|Por eso, entre Shin y nosotros dos no quedaba ningún rencor.
+125|Seguimos llevándonos igual que siempre.
+126|...A veces se me ocurre pensar esto:
+127|¿Y si todo aquello hubiera sido un plan de Shin...?
+128|Si lo pienso así, hasta sus actitudes y sus palabras incomprensibles tendrían una explicación convincente.
+129|Además...%T30 que alguien que se jacta de cruzar a rastras el puente de piedra después de hacerlo pedazos a golpes se lance a una "apuesta" que da por perdida...
+130|lo mire por donde lo mire, me parece imposible.
+131|Bueno, sea como sea, no hay duda de que le debo una a Shin.
+132|No es muy propio de mí decirlo, pero Shin es...
+133|...un buen amigo... Eso pensé, de todo corazón.
+134|El patio de la escuela por la noche, helado y sin un alma...
+135|Las clases, claro está, se terminaron hace una eternidad.
+136|¿Y qué hago yo en un sitio como este...?
+137|Pues no es otra cosa que atrapar aquellos grillos.
+138|Pero el avance de la operación era un desastre.
+139|Capturas hasta ahora⑳:⑳0
+140|Para empezar, el error era ponerse a buscar insectos en noviembre.
+141|Mi socio Shin, que al principio estaba entusiasmado, se echó atrás porque "odia los bichos", y por lo visto no quedaba otra que renunciar al "grillo raspado".
+142|Y entonces...
+143|¡Uah! ¡Qué casualidad, Yue! ¿Ya terminaste en el comité?
+144|Ah, Tomo-chan... ¿Hoy también me esperaste?
+145|Ya te lo he dicho mil veces: no es que te estuviera esperando, es que...
+146|¿Los grillos?
+148|Pues, para eso, no tienes nada sucias... las manos...
+149|Me miro la palma de las manos.
+150|Y, en efecto, no había en ellas ninguna señal de haber apartado hierba ni movido piedras.
+151|Perdóname por lo de siempre, Tomo-chan.
+152|Al final, puede que la verdadera razón de que yo estuviera ahí fuera solo esa.
+153|Y que los grillos no fueran más que un pretexto...
+154|Bueno, ya que nos encontramos por casualidad, ¿volvemos juntos?
+156|Yue sonríe contenta y me toma la mano con suavidad.
+157|Todos los días nos encontrábamos por casualidad en el patio y por casualidad volvíamos juntos a casa.
+158|Durante todo el camino, Yue me llevaba apretada la mano y no me la soltaba jamás.
+159|Como si fuera inevitable...
+160|En el vagón había un ambiente tranquilo y apacible.
+161|En las caras de la gente se notaba el alivio de haber terminado el día sin contratiempos.
+162|Qué ambiente más... apacible, ¿no?
+163|¿Apacible...?
+164|Como que se respira mucha paz, ¿no?
+165|Yo no lo creo.
+166|¿Por qué?
+167|Mira, ese oficinista de ahí, el de los lentes de montura negra.
+169|Ese hombre está dormitando agarrado de la correa, ¿ves?%K De vez en cuando se le doblan las rodillas, ¿no?%K Casi parece que ya se cansó de la vida.
+170|Mmm. Pero puede que, mientras dormita, esté soñando que fue a un concierto o algo así...
+171|Las conversaciones de Yue siempre empezaban sin venir a cuento y terminaban sin venir a cuento.
+172|Ni siquiera se sabía si tenían algún sentido.
+173|"Cómo se hace una buena hamburguesa", "los rumores de la clase", "por qué los seres humanos solo tienen pelo en la cabeza"...
+174|...No había la menor coherencia: dicho en pocas palabras, todas eran "conversaciones que dan igual".
+175|Si hubiera que encontrarles un sentido, seguramente sería el de "reconocer una presencia".
+176|...Que yo estoy a su lado.
+177|Creo que quería sentirlo con toda claridad.
+178|Seguro que por eso tampoco me soltaba la mano.
+179|Cuando estaba conmigo, la expresión de Yue siempre estaba llena de serenidad...
+180|Mientras la acompañaba a su casa, le pregunté esto:
+181|Oye, Yue. Hace mucho que te lo quería preguntar, ¿sabes?
+183|Hace unas semanas, después de clases... Creo que fue el día de mi recuperación...
+184|Esa vez, justo antes de que empezara el examen, ibas a decirme algo y no me lo dijiste, ¿no?%K ¿Qué era?
+185|Aaah, ¿eso?
+186|Sí, eso.
+187|Eso era...
+188|"La verdad es que yo... todavía no soy del todo una persona adultaaa..."
+189|"Las muelas de leche... todavía no se me caen. No me salen... los dientes nuevooos..."
+190|Pensaba confesarte ese secreto mío tan vergonzoso... pero me pareció que te ibas a burlar, así que no te lo dije.
+191|Yue se rio sacando un poquito la lengua.
+192|Era una sonrisa que todavía conservaba algo de inocencia.
+193|No sé si será verdad o no.
+194|No, seguramente sea una broma.
+195|Pero, a estas alturas, ya no hacía falta averiguar más.
+196|Porque, fuera lo que fuera, la respuesta ya la teníamos...
+197|Pensé que ahora quizá podría tomarme en serio hasta una broma tan tonta.
+198|Bueno, hasta mañana, ¿eh?
+200|¡Hasta luego, Tomo-chan!
+201|Yue me suelta la mano como si le diera pena y, de pie delante de la puerta, me dice adiós con un pequeño gesto.
+202|¡Hasta luego!
+203|...Ese era nuestro día a día.
+204|Yue siempre sonreía con dulzura, y yo intentaba proteger esa sonrisa.
+205|La felicidad de un día a día en paz...
+206|Tenía el corazón en calma, y no me dolía nada...
+207|Pero...
+208|Pero estoy descuidando algo muy importante.
+209|Le estoy dando la espalda por completo.
+210|La "herida".
+211|Aun sabiendo que no era algo tan simple como para que lo curara el tiempo, hice como que no la veía y seguí dejándola abandonada.
+212|Porque no podía hacer nada más...
+213|Yue no era lo único valioso que yo tenía... Había otra cosa más que debía proteger...
+214|Lo que debía proteger...%T60 Ayaka...
+215|El dolor llegó de repente.
+216|Quizá fuera por el cambio de estación.
+217|O porque me acordé de pronto de la gata que había desaparecido...
+218|No... Seguramente era por aquella lluvia fría que caía sin cesar.
+219|Esta lluvia, fina como la niebla, lleva ya tres días cayendo y no da ni señales de parar.
+220|Cada vez que caía una gota de la punta del paraguas, la herida me punzaba y me escocía.
+221|¡Perdooona! ¡Te hice esperar!
+222|Parece que Yue había venido corriendo: tenía las mejillas un poco coloradas.
+223|Ay, podrías haberme esperado adentro...
+224|No es que yo te...
+225|Ah, claro, claro. No es que me estuvieras esperando, ¿verdad?
+226|Yue se inclina un poco y me mira a la cara.
+227|...¿Vamos?
+228|Dije solo eso y eché a andar.
+229|Yue se mete corriendo bajo mi paraguas.
+230|Con la mano derecha, Yue me agarró apenas, como pidiendo permiso, del brazo con el que lo sostenía.
+231|En la izquierda llevaba bien apretado, junto con el maletín, un paraguas blanco, cerrado.
+232|Oye, Tomo-chan.
+234|Últimamente como que andas desanimado, ¿no?
+235|Palabras que me rozan suavemente el corazón...
+236|Qué...%T60 va.
+237|¿Tú crees?
+238|Pues claro...
+239|Hmm... Si es así... está bien...
+240|La voz de Yue se fundió en la niebla, que caía en silencio, y desapareció.
+241|Las gotitas de agua, a la luz de las farolas, pasan brillando como plata.
+242|A cada paso, solo resonaba, vacío, el chapoteo del agua.
+243|A diferencia de otras veces, de camino a la estación apenas cruzamos unas palabras.
+244|Al rato... Yue me soltó despacio el brazo.
+245|Oye, Tomo-chan.
+247|Cuando volví la cara hacia ella, Yue, de improviso, me pellizcó suavemente una mejilla con el índice y el pulgar.
+248|Pui, pui... Pui, pui...
+249|Yue aprieta más y menos, comprobando lo elástica que es mi mejilla.
+250|¿Q-qué haces, así de repente...?
+251|Pui, pui... Pui, pui...
+252|Con las dos manos ocupadas, no podía negarme y la dejaba hacer.
+253|¿Yue?
+254|Es que hace muchísimo que no la vemos...
+256|Ojalá vuelva pronto...
+257|¿...La gata?
+258|Yue asintió con la cabeza.
+259|Pero yo ni soy un gato ni estoy embarazado, ¿eh?
+260|Sí, es verdad... Tu mejilla no se siente para nada igual, Tomo-chan.
+261|Pues claro.
+262|Parece que tiene que ser ella... Tú no sirves de reemplazo, Tomo-chan...
+263|En la cara de Yue, al murmurarlo, se vio una leve sombra.
+264|No se puede ser... el reemplazo de nadie, ¿verdad?
+265|Yue me estira un poquito la mejilla y luego la suelta de golpe, como un resorte.
+266|El color de esos ojos... yo ya lo conocía.
+267|Ante aquella sonrisa, triste sin que yo supiera por qué, la herida del pecho me dolió como si me la abrieran.
+268|Por eso...
+269|¡Oye, Tomo-chan, este domingo vamos al parque de diversiones!
+270|A esa invitación solo podía contestar una cosa...
+271|Sí... ¡Claro que sí!
+272|"No se puede ser... el reemplazo de nadie, ¿verdad?"
+273|Ya había visto antes ese color en sus ojos.
+274|Aquellos ojos falsos, que no puedo olvidar...
+275|La sonrisa triste que juré no volver a ver...
+276|...Yue se ha dado cuenta de la honda cicatriz que todavía queda en mí.
+277|Pensándolo bien, puede que fuera lo más natural.
+278|Estos tres días no me pude quitar a Ayaka de la cabeza: a cada instante me volvía la escena de aquel día, y no había forma de borrarla.
+279|Al menos cuando estoy con Yue, no quería pensar en esas cosas...
+280|Con esta lluvia que no para, era absolutamente imposible borrar la imagen de Ayaka.
+281|Era imposible tratar a Yue fingiendo que no pasaba nada.
+282|La "herida" a la que siempre había dado la espalda, la que siempre había ocultado, quedó a la vista con toda facilidad...
+283|Pero todavía no es tarde.
+284|No puedo repetir otra vez el mismo error. Por eso no rechacé la invitación de Yue.
+285|Aun sabiendo que era un lugar lleno de recuerdos de Ayaka...
+286|Juré que no volvería a ponerla triste.
+287|Juré que estaría siempre a su lado.
+288|Quería proteger a Yue a toda costa.
+289|No hay ninguna duda de que esta...
+290|...es la última%T30 oportunidad.
+291|Se extendía un cielo de un azul inmenso.
+292|Sopla, fuera de temporada, una suave brisa del sur.
+293|Alguien disfrazado de conejo color crema retorcía un globo largo para hacer un caniche.
+294|Unos cuantos niños corren hacia el conejo entre gritos de alegría.
+295|Una pareja que pasa meciendo las manos entrelazadas...
+296|Una niña con cola de caballo que juega colgada de las manos de sus padres...
+297|Todo lo que alcanzaba la vista rebosaba de una calidez deslumbrante.
+298|Oye, oye, ¿a qué subimos primero?
+299|A Yue le brillan las tersas mejillas.
+300|¿Mm? Yo%T30 ...lo dejo en tus manos, Yue.
+301|Entonces... A ver...
+302|Yue piensa, con el índice apoyado en la mejilla.
+303|Parecía disfrutar de aquel instante de verdad, de todo corazón.
+304|¡Ya sé! ¡La rueda de la fortuna! ¡Vamos a la rueda de la fortuna!
+305|Y sin embargo...
+306|sin embargo, a mí no se me despejaba el corazón.
+307|Cuantas más escenas felices veía, más me crujía el pecho de pena.
+308|Si hoy se me nota lo más mínimo que estoy triste, se acaba todo...
+309|No puedo.
+310|Por más que me resistiera, desde el principio era imposible.
+311|¡Era imposible no acordarme de Ayaka!
+312|Allí...%T60 y aquí...%T60 En cada rincón de este lugar rebosaban los recuerdos de Ayaka.
+313|Entooonces, ahora, la montaña rusa, ¿sí?
+314|Ahora vamos a esa montaña rusa.
+315|Oigo las palabras de Ayaka superpuestas a las de Yue.
+316|¿Eeeh? ¿Qué te pasa, Tomo-chan?
+317|La mirada extrañada de Yue...
+318|Aaah, ¿a que te da miedo?
+319|Ah, ya sabía yo que a ti también te daba miedo, Tomoya.
+320|La mirada extrañada de Ayaka...
+321|El cartel de los helados, colgado del alero de un puesto, se mece con el viento.
+322|En la banca de al lado, una familia se come alegremente unos sándwiches...
+323|La verdad es que hoy les puse algo que te encanta, Tomoya... ¿Lo adivinaste?
+324|Creo que...%T30 pollo frito...%T30 ¿verdad, Ayaka?
+325|¡Correeecto!
+326|El sándwich de Ayaka, ¿eh...?
+327|¡Uf, qué miedo más tremendo, ¿no?!
+328|Esos ojos húmedos no son los de Ayaka...
+329|Era como si el estómago se te subiera de golpeee...
+330|Ni el pelo suave que ondea al viento ni el aroma que me hace cosquillas en la nariz eran los de Ayaka.
+331|A mí todavía me tiemblan las piernaaas.
+332|La boca pequeña, que deja ver los dientes blancos...
+333|Las mejillas, levemente sonrosadas...
+334|¡Ah! ¡Oye, Tomo-chan, mira, miraaa!
+335|El dedo fino que señalaba a lo lejos...
+336|La espalda que se alejaba corriendo...
+337|La que estaba ahí no era Ayaka...
+338|...Un malabarista que hace girar unas mazas encendidas como si nada.
+339|Yue contempla las llamas fijamente, con exclamaciones de admiración.
+340|La luz anaranjada se reflejaba en sus ojos húmedos.
+344|Sentados en una banca, mirábamos distraídos el carrusel, que daba vueltas despacio.
+345|Un padre le saca una foto a una niña que hace la señal de la victoria sobre un caballo blanco.
+346|Unos cuantos chicos corren en sentido contrario por la plataforma que gira.
+347|El sonido de un organillo gastado seguía tocando un vals que no se acababa nunca.
+348|Oye, Tomo-chan.
+350|En inglés, al carrusel le dicen "merry-go-round". ¿Sabes qué quiere decir "merry"?
+351|Ni idea...
+352|Pues ese "merry" es el mismo que el de "Merry Christmas". O sea, que quiere decir "alegre", "divertido"...
+353|Vaya...
+354|A medida que se acerca la hora de cierre, va quedando menos gente.
+355|Aquí y allá había niños que lloriqueaban porque querían seguir jugando.
+356|Sin que nos diéramos cuenta, la brisa del sur había perdido su calor.
+357|Tomo-chan, tú...
+358|Tomo-chan, tú... ¿lo pasaste bien?
+359|...Se me cortó la respiración.
+360|Yo lo pasé superbién, ¿sabes?
+361|De verdad... Superbién...
+362|Pero tú, Tomo-chan... no tanto... ¿no?
+363|Yo sé desde hace mucho tiempo lo que piensas, Tomo-chan...
+364|Yue intenta sonreír con todas sus fuerzas.
+365|Con los ojos llenos de lágrimas...
+366|Tú todavía... no puedes olvidar a Aya-chan... ¿verdad, Tomo-chan?
+367|Dentro de ti... solo está... Aya-chan, ¿verdad?
+368|Yo no puedo ser... el reemplazo de Aya-chan, ¿verdad?
+369|Fueron palabras que me dejaron por los suelos.
+370|Un dolor sordo, que me pesaba en el fondo del pecho...
+371|Pero, ¿sabes?, a mí me da igual.
+372|Porque lo pasé de verdad, de verdad, superbién.
+373|Hoy, claro, pero también estas dos semanas... todo el tiempo.
+374|Tomo-chan, tú decías que era "casualidad", pero me esperabas hasta la noche... y siempre volvías conmigo de la mano, ¿verdad?
+375|Yo, por más veces que volviéramos juntos, no me acostumbraba: todos los días el corazón me latía tanto que parecía que se me iba a romper...
+376|Estas dos semanas contigo, Tomo-chan... fueron el tiempo... más, más feliz... de toda mi vida.
+377|A mí ya, con eso, me basta.
+378|Por eso...
+379|Yue se muerde con fuerza los labios.
+380|Por eso, aunque me separe de ti, Tomo-chan...
+381|yo no estoy nada triste...
+382|No estoy... nada triste, ¿eeeh?
+383|Una lágrima se le cayó de los ojos.
+384|¡No estoy triste... para nadaaa!
+385|Unos lagrimones le caen, uno tras otro, sin parar...
+387|No encontré ninguna palabra que decir después.
+388|¿Qué puedo hacer...?
+389|¡¿Qué le tengo que decir...?!
+390|Estas dos semanas... lo pasé bien todo el tiempo.
+391|Gracias... Tomo-chan...
+392|Con el índice un poco doblado, Yue se seca despacio las lágrimas.
+393|Luego alarga la mano lentamente y, con la punta de los dedos, me pellizca suavemente la mejilla.
+394|...Pui, pui.
+395|El roce de sus dedos, que se deslizan...
+396|Una sonrisa frágil, a punto de desvanecerse...
+398|Sin poder siquiera ir tras ella... me quedé ahí de pie...
+399|"Solo está... Aya-chan, ¿verdad?"
+400|"No puedo ser... el reemplazo de Aya-chan, ¿verdad?"
+401|El rastro de las gotas en la mejilla, con el viento, estaba frío...
+402|Tan frío...
+403|que dolía...
+404|Las dos semanas que pasé con Yue... Ahí había una vida de lo más normal.
+405|Una vida de lo más normal...
+406|O sea, que no había cambiado nada respecto a antes.
+407|Lo que se había torcido no había vuelto a su sitio.
+408|Yo solo seguía ahí de pie, solo, bajo una lluvia que no paraba nunca.
+409|El dolor no había desaparecido: simplemente estaba oculto.
+410|Igual que un analgésico no cura una caries, la "herida" que no había hecho más que ocultar había empeorado hasta un punto que ya no tenía remedio.
+411|Al final...%T30 había sacrificado a Yue.
+412|Para proteger los recuerdos de Ayaka...
+413|Por un lado, me reprochaba con dureza haberle hecho algo tan cruel; por otro, había en mí una resignación que decía "no quedaba otra".
+414|Me pareció que la sombra que hay en mí se estaba burlando.
+415|Desde aquel día no volví a hablar con nadie.
+416|No, para ser exactos, no podía hablar.
+417|Igual que aquella vez, había perdido las palabras...
+418|Tenía la cabeza borrosa, como cubierta por una niebla espesa, y la conciencia hecha un caos.
+419|No tenía noción del tiempo, y los recuerdos se me hicieron pedazos, como un rompecabezas.
+420|Lo ocurrido horas antes me parecía de hacía un minuto, y lo de hacía un minuto me parecía de ayer.
+421|En el salón, las palabras que cruzaba con Yue eran poquísimas.
+422|Es más, aquello ni siquiera se podía llamar conversación.
+423|Yue me decía, con reparo, poco más que un saludo o alguna cortesía, y yo le respondía moviendo la cabeza de arriba abajo o de un lado a otro.
+424|Yue me miraba preocupada, pero...
+425|siempre parecía contenerse: sin preguntarme nada más, se iba en silencio.
+426|Una vez pasó esto.
+427|Mientras yo miraba distraído hacia afuera, Yue se me acercó de improviso.
+429|Con cara de estar un poco nerviosa, Yue dejó con cuidado una llave plateada sobre mi pupitre.
+430|Era la llave de mi casa.
+431|Tras dejarla, Yue vuelve a su sitio como si retrocediera.
+432|Solo eso...
+433|Ni un reproche ni un consejo...
+434|Fue un instante terriblemente frío y forzado.
+435|Y todo era así, siempre así.
+436|Por la mañana, aunque íbamos en el mismo vagón y pasábamos los torniquetes a la misma hora, no subíamos juntos la cuesta.
+437|Aunque nos cruzáramos por casualidad en el pasillo, Yue escogía con cuidado dos o tres palabras inofensivas y nada más.
+438|O sea, que todo lo que había entre Yue y yo se había esfumado, como si se hubiera desprendido por completo.
+439|Alguien que, en el verdadero sentido de la palabra, no tiene nada que ver conmigo...
+440|Alguien a quien ni le gusto ni le disgusto,%K un simple... compañero de clase...
+441|Me dolía...
+442|Sentía como si mi propia existencia hubiera quedado sepultada en el fondo de una oscuridad profunda.
+443|Habría preferido que me odiara...
+444|Si pudiera, querría volver a aquel tiempo...
+445|Quería volver a aquel tiempo en que los tres jugábamos juntos en el agua teñida de naranja...
+446|Y así...%K desde aquel día... estaba a punto de cumplirse una semana...

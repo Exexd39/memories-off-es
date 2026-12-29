@@ -1,0 +1,622 @@
+0|Aquel día, como siempre, me disponía a volver a casa.
+1|Me despido de mis compañeros y bajo las escaleras saltándome los escalones de dos en dos.
+2|¿Por qué el cuerpo se vuelve tan ligero cuando se acaban las clases?
+3|Con lo pesado que lo tenía hasta hace un momento...
+4|Será verdad eso de que la mente y el cuerpo están muy unidos...%T30 Bueno, tampoco es para tanto.
+5|Pensando en esas cosas, me cambio los zapatos...
+6|cruzo el portón de la escuela...
+7|y ahí estaba ella, que hoy también se alejaba a paso rápido... Futami.
+8|¡Eeeh! ¿Hoy también vuelve temprano tu papá?
+9|...Buenas tardes. No, hoy no es por eso...
+10|Entonces, ¿qué pasa?%T30 Te veo con prisa igual.
+11|...Es que ayer mi padre no regresó.
+12|¿Eh? Pero si ayer...
+13|Sí. Pero se retrasó un día, y llega hoy. Me dijo que hoy por la noche...
+14|Al decirlo, a Futami se la ve, no sé por qué, contenta.
+15|...Quieres mucho a tu papá, ¿verdad, Futami?
+16|¿Eh? ...Sí, así es. Me crio él solo hasta que me hice así de grande.
+17|Ya veo.%T30 Ah, pero falta bastante para la noche, ¿no?
+18|Son apenas las cuatro y algo. Por mucho que se hayan acortado los días, todavía queda un rato para que anochezca.
+19|...Ya que viene, he pensado en preparar yo la cena. Voy a comprar los ingredientes.
+20|¿Se te da bien cocinar?
+21|...No especialmente, pero... Ah, disculpe, ¿puedo preguntarle una cosa?
+22|¿Mm? ¿Qué?
+23|¿Hay por esta zona... algún castañar?
+24|¿U-un%T30 castañar?
+25|Es verdad que ahora es justo la época de las castañas, pero...%T30 ¿a qué viene...?
+26|¿No conoce ninguno? Es que el arroz con castañas es el plato preferido de mi padre...
+27|Así que era eso...%T30 Para ser alguien que trabaja por medio mundo, el señor tiene unos gustos de lo más japoneses.
+28|Aunque quizá sea justamente por andar de viaje por todo el mundo...
+29|Pero un castañar por aquí...
+30|...¿No te sirven las que venden en el supermercado?
+31|Hace poco vi en la televisión que las verduras de Japón están contaminadas...
+32|No, yo creo que no hay problema...
+33|Mientras no haya certeza, prefiero conseguirlas en plena naturaleza.
+34|Mmm...%T30 ¿Te importa ir un poco lejos?%K Aunque a lo mejor no es lo que esperas.
+35|Ah, entonces no crecen en cualquier parte.
+36|Pues no.%T30 Antes a lo mejor sí las había por todos lados...
+37|Últimamente han urbanizado mucho esta zona, y los montes y bosques donde jugaba de niño se han convertido casi todos en barrios nuevos.
+38|Lo que llaman "ciudades dormitorio".
+39|Pero, si no recuerdo mal, cerca de aquí queda un sitio...%T30 Vamos a ese...
+40|Bueno, ¿vamos?
+41|¿Eh? Con que me indique el lugar es suficiente...
+42|Tranquila, tranquila. Total, no tengo nada que hacer.
+43|...Se lo agradezco.
+44|Y, guiándome por un vago recuerdo, la llevé hasta aquel lugar.
+45|......
+46|...
+47|Estaba a unos diez minutos a pie de la estación Sumisora, o sea, cerca de la escuela.
+48|Esto... es un parque, ¿no?
+49|Así es. Pero si das la vuelta por detrás...
+50|¡Aquí está!%T30 Las castañas, grandes y hermosas, siguen todas ahí.
+51|Y, además, qué amabilidad: ¡si al lado hasta hay una vara preparada para bajarlas!
+52|¡Qué bien! ¡¡Hay un montón!!
+53|Ni siquiera Futami puede ocultar la emoción. De todos modos, es increíble que todavía queden.
+54|Y este...%T30 es también el parque al que venía mucho antes, con Ayaka y con Yue.
+55|Descubrimos este lugar por casualidad, jugando a las escondidas, y lo convertimos en un secreto solo de los tres.
+56|Y hay otro secreto, el mayor de todos...%T30 pero ese mejor no se lo cuento a Futami.
+57|En silencio, vamos bajando castañas y juntándolas. Con todas estas tendrá de sobra hasta para la cena de mañana.
+58|Bueno, ¿nos va...?
+59|¡Aaah!"
+61|De repente, algo parecido a una vara, con la punta bien afilada, apareció ante mis ojos.
+62|¿E-esto%T20 es... u-una%T20 lanza de bambú...?
+63|¡Condenaaados! ¡¡¿Qué están haciendo ahí?!!
+64|¡Ay, no! ¡Corre!
+65|¿S-sí...?
+66|Agarré de la mano a Futami, que no entendía nada, y eché a correr sin darle explicaciones.
+67|¡Vengan acaaá, condenados!
+68|Pero, para entonces, yo ya lo había recordado todo.%T30 Si no me equivoco, se sigue por aquí, se entra por allá...
+69|Tras correr por un laberinto de callejones, por fin pudimos descansar.
+70|Uf...%T30 Aquí ya estamos a salvo.
+71|Ah, ah, ah... Ah... O-oye, ese señor parecía muy enojado...
+72|Mientras respira hondo para recuperar el aliento, Futami me hace la pregunta más lógica del mundo.
+73|Será cosa mía, pero me parece que habla con más confianza...
+74|Era el espíritu de las castañas.
+76|Parece que recogimos demasiadas, y se enfureció con nosotros.
+77|¿No viste que era un duende bastante espinoso?
+78|...
+79|Pero tranquila: luego basta con dejar una cáscara con púas mirando hacia allá e inclinar la cabeza tres veces.
+80|...Haga el favor de no confundirme con Imasaka-san...
+81|Ay...%T30 Se me escapó... La costumbre...
+82|Oye, ¿y nos las podemos quedar...? Quiero decir, ¿podemos quedárnoslas?
+83|Mmm... No hay problema. El castañar es de unos parientes míos. Luego les pido perdón.
+84|Eso es verdad. Aunque no por eso lo que hicimos deja de estar mal...
+85|Ja, jajajá...
+86|¡Oh,%T10 te reíste!%T30 Eso no se ve todos los días.
+87|Es que... ¡jajajajá!
+88|¡Jajajajá!
+89|Mikami-san... eres una persona muy rara...
+90|Jajajá...%T30 ¿Eh?%T20 ¿Qué?
+91|De repente me miraba muy seria, y el corazón me dio un pequeño vuelco.
+92|Ser tan amable con alguien como yo... Sí que eres raro.
+93|¿Alguien como tú...? ¿Acaso tienes algún problema?
+94|No... No es eso, pero...
+95|Entonces, ¿qué más da?%K Aunque eso de que soy raro... no me convence.%K Más rara es tu forma de hablar, Futami.
+96|¿Tú crees?
+97|Así lo creo.
+98|Así que lo cree... Ja, jajajá.
+99|Lo creo, lo creo... ¡Jajajajá!
+100|Y, después de reírnos un buen rato, la acompañé hasta la estación y nos despedimos.
+101|No sé por qué, pero hoy fue un día divertido.
+102|Aunque...%T30 yo también quiero comer arroz con castañas...
+103|Mmm... Ya son las diez.
+104|Y justo hoy no dan nada interesante en la tele.
+105|De los videojuegos que tengo en casa ya me cansé.
+106|Pero es temprano para dormir... ¿Y si llamo a alguien?
+107|A ver, alguien a quien se pueda llamar a estas horas...
+108|Shin...%K A ese lo puedo llamar a la hora que sea.
+110|...¿Hola? ¿Diga?
+111|Hola, Shin. Qué bien, estabas despierto.
+112|Ah, si eres tú, Tomoya... Y yo que contesté ilusionado, pensando que sería una chica linda... Snif...
+113|¿Una chica...?%T30 Pero, a ver, ¿acaso tienes alguna en mente?
+114|¡Cállateee! ¡¡Eso a ti no te importa!!
+115|Ah, por cierto, ¿no me estarás ocultando algo tú a mí?
+116|¿Qué? ¿De qué hablas?
+117|Vamos, vamos, no te hagas el tonto. De tu novia, hombre, de tu NO-VIA.
+118|¿Qué es eso? ¿Cuándo te he ocultado yo algo a ti?
+119|Ah... Que mi niño haya aprendido a poner esas excusas... Papá está muy triste.
+120|...¿Quién es papá?%T30 A ver, ¿de quién hablas?
+121|...¡De Futami, hombre, de Futami! Vas un día sí y otro también a la biblioteca, y a mí ni una palabra.
+122|¿C-cómo%T20 sabe este una cosa así? ¡¿No me digas que alguien me estuvo siguiendo...?!
+123|E-eso era para estudiar, ya te lo digo.
+124|¿Aaah, sí? Pues las chicas de la clase andan diciendo que te quedaste embobado mirando a Futami e hiciste el ridículo.
+125|¡M-maldicioooón! ¡Las que estaban ese día en la biblioteca eran de nuestra clase!
+126|¿D-de qué%T20 me estarás hablando, querido amigo Shin?
+127|Bueno, está bien. Como el gran amigo tuyo que siempre seré, te apoyaré desde las sombras.
+128|¡Queee%T20 nooo%T20 es%T20 esooo!
+129|Tranquilo, tranquilo. Ah, y otra cosa: parece que a ella le gustan los libros y el té.
+130|¿Por qué no la invitas a la cafetería que hay en la calle comercial?
+131|Ah, y para llegar: doblas a la derecha en la calle de enfrente del puesto de policía, y un poco más allá. Mi hermana no para de decir que el Darjeeling de ahí es exquisito.
+132|Sí, sí, ya entendí.%T30 Bueno, nos vemos pasado mañana en la escuela.
+133|O-oye, que todavía no termi...
+134|Hay que ver, me salió el tiro por la culata...
+135|Uf...%T30 No sé por qué, pero estoy cansado. Por hoy, a dormir.
+136|Bueno, al menos ya sé dónde está la cafetería. Me doy por satisfecho...
+137|Una mañana despejada.
+138|Son las nueve...
+139|Desayuné rápido y me di una ducha bien caliente.
+140|Normalmente, jamás me habría levantado a estas horas.
+141|El ser humano es una criatura misteriosa...%T30 Sí: hoy es el tan esperado domingo.
+142|El breve descanso que se nos concede a los que estamos agotados de tanto estudiar...%T30 Aunque tampoco es que estudie mucho.
+143|En fin, dejando eso aparte, ¿qué hago hoy?%T30 ...Ya que me levanté temprano, podría estudiar...
+144|...Qué tontería.%K Bah, voy a salir a alguna parte.
+145|Dar un paseo
+146|Pasar por la escuela
+147|Aaah...%T30 Me desperecé a gusto y di el primer paso hacia el mundo exterior, lleno del aire fresco de la mañana.
+148|Los días así de lindos son para pasear...%T30 Parezco un viejo, ¿no?
+149|En el cielo despejado del otoño, resuenan los gritos alegres de los niños por el tranquilo barrio...
+150|Un rato exquisito, de los que no puedo disfrutar normalmente.
+151|Podría ir al parque...%T30 De vez en cuando no está mal pasar un rato tranquilo ahí...
+152|Con esa idea, me encaminé a la estación.
+156|El parque, en domingo, estaba lleno de familias con niños...
+157|(Así no hay quien pase un rato tranquilo...)
+158|Volví a mirar a mi alrededor...%K ...¿Mm?%T30 Esa es...
+159|¡Eeeh, Futamiii!
+160|Aunque no había nadie más, Futami, como si no fuera con ella, miró a los lados, luego se volvió y me vio.
+161|...Buenas tardes. Gracias por lo del otro día.
+162|Como siempre, lleva en los brazos un montón de libros.
+163|¿S-se habrá leído todos esos en una sola noche...?%T30 Qué miedo...
+164|¿Vas de uniforme porque piensas ir a la biblioteca de la escuela?
+165|Sí. Voy a devolver los libros que saqué ayer.
+166|L-lo sabía...%T30 ¿Y los leíste todos?
+168|Me contesta al instante, con cara de extrañeza.
+169|No, si es que esa cantidad no está al alcance de una persona normal...%K ¿Cuándo dormirá?
+170|Mmm...%T30 ¿Puedo ir contigo a la biblioteca?
+171|Sí. No tengo inconveniente, aunque...
+172|¿Aunque...?
+173|En la biblioteca, no hagas ruido, ¿eh?
+174|Futami lo dijo con una ligera sonrisa.
+175|Ahí había una chica de lo más normal, sin la fría máscara de inexpresividad de siempre.
+176|...También sabe poner esa cara...
+177|Bien pensado, es de lo más natural, pero me quedé un poco pasmado.
+178|Bien, ¿vamos?
+179|Bueno, a cambiarme rápido y a la escuela...%T30 Un momento, ¿por qué?
+180|¿Por qué me pongo el uniforme un día libre para ir a la escuela...?
+181|Bah, da igual. Total, no tengo nada que hacer... Por la zona de la escuela seguro que hay algún conocido.
+182|Tomé el tren como siempre y me dirigí a la escuela.
+183|Como es otra hora, y encima domingo, todos los vagones van medio vacíos, claro.
+184|(Ojalá fuera siempre así...)
+188|(Me da la impresión de que llegué rapidísimo...)
+189|Sin saber muy bien por qué, había acabado en la escuela, pero no tenía ningún motivo especial para venir.
+190|"A ver si hay alguien...":%T30 un pasatiempo, nada más.
+191|Claro que tampoco iba a tener la suerte de encontrarme con un conoci...%T60 ¡Ahí hay una!
+192|Con su largo pelo meciéndose en la agradable brisa del otoño, justo en ese momento entraba en la escuela.
+198|Hola.%T30 Es que te vi justo cuando entrabas en la escuela.
+199|...¿Y usted, Tomoya-san... a qué ha venido? Hoy no hay clases, si no me equivoco...
+200|Por lo visto, ahora está en su modo de siempre, el de hablar con toda corrección.
+201|Nada, que hacía tan buen día que me puse a caminar sin rumbo y acabé en la escuela.%T30 ¿Tú vienes a la biblioteca, no?
+203|L-lo sabía...%T30 ¿Los leíste todos?
+206|No, si es que esa cantidad no está al alcance de una persona normal...%T30 ¿Cuándo dormirá?
+214|Bien pensado, es de lo más natural, pero me quedé un poco pasmado.%T60 Qué bien...%T30 que vine a la escuela.
+216|A lo mejor yo también saco algún libro hoy.
+217|En ese caso...
+218|Cuando se trata de libros, Futami se llena de vida de repente.
+219|Sorprendido por la transformación, yo le miraba el largo pelo.
+220|¿Le ocurre algo a mi pelo?
+221|N-no, no es nada.%T30 Solo pensaba que es muy bonito.
+222|...Muchas... gracias. Mi padre decía que este pelo es igualito al de mi madre... Por eso a mí también me gusta mucho.
+223|Es verdad,%T30 la mamá de Futami...
+224|...Así es. Ya se lo conté una vez.
+225|Le hice recordar... algo doloroso.
+226|...Perdona. No pensé en eso.
+227|¿Eh? No se preocupe. Usted no tiene la culpa, Tomoya-san. Solo que yo no he conseguido desprenderme del pasado.
+228|Pero esa frase, dicha como si nada, se me clavó hondo en el pecho.
+229|Desprenderse...%T30 del pasado...%T30 A mí me pasa lo mismo.%K Yo, a ella...
+230|¿Le ocurre algo?
+231|Futami se asoma a mirarme la cara, preocupada.
+232|No, estoy bien.%T30 Solo me estaba acordando de cosas de antes...
+233|...
+234|Pero dejemos eso. Hoy te voy a compensar por lo del otro día.
+235|...¿Compensarme?
+236|Sí. El otro día te hice tomar un té malísimo, ¿no? Así que llamé a un amigo y le pregunté por una buena cafetería.
+237|......
+238|Me mira con desconfianza.%K Bueno, con mis antecedentes, es normal.%K Pero...%T30 será buena de verdad, ¿no?
+239|E-es%T20 en serio.%T30 Dicen que los días libres la fila llega hasta el pueblo de al lado.
+240|...De acuerdo.
+241|Lo dijo como a regañadientes, pero parecía contenta.%K Bueno, pues en marcha...
+242|Espere un momento, por favor.
+243|Sí, sí. Espero lo que haga falta.
+244|Futami sonrió un poquito y se fue hacia las estanterías.%K Y yo, mientras tanto...%T30 me echaré una siestecita.
+245|Zzz, zzz...
+246|Zzz...
+247|Una sacudida...%T30 Otra sacudida...%T60 ¿Mm?
+248|Un roce ligero...
+249|Algo que me resultaba muy familiar me tocó la cara.%K ¿Un pelo largo...?
+250|...Ah...%T30 ¿Ayaka?
+251|Pero, cuando me levanté de un salto, a quien vi fue a Futami, con cara de no saber qué hacer.
+252|P-perdona...%T30 Me volví a confundir...
+253|No... Ya estoy lista.
+254|En efecto, llevaba en los brazos un montón de libros.
+255|Pero entre los dos flotaba un silencio incómodo que había caído de golpe.
+256|E-este...
+258|Al contestar, Futami se había vuelto a poner la misma máscara que les muestra a los demás de la clase.
+259|Es que...%T30 este...%T30 Ella era mi amiga de la infancia.
+260|Ya veo...
+261|...Pero%T30 ...ya... no está...
+262|Ya veo...
+263|¿Seré tonto?%T30 Ya no está, ¿verdad?%T30 Si eso ya lo sé.%T30 Pero...%T30 pero...
+264|Las palabras que seguían se me escaparon convertidas en sollozos. Soy...%T30 un tonto...
+266|Perdona.%T30 Bueno, vamos por ese té...
+267|Intenté disimular, pero, al ver su expresión de pena, me quedé sin palabras.
+268|A mí... me pasa lo mismo...
+270|...No, no es nada. Pero ¿no me iba a llevar a tomar un té?
+271|S-sí, es verdad. Ya que estamos, vamos yendo.
+272|Que Futami me tratara como siempre me alegraba...%T30 y, al mismo tiempo, me dolía...
+273|Al final, yo a ella,%T30 y a ella%T10 también...
+274|Uf...%T30 ¡Bien! ¡En marcha!
+275|Respiro hondo, muy hondo.%T30 Quedarme aquí dándole vueltas no arregla nada.
+277|Dejamos atrás la biblioteca, donde no quedaba nadie, y nos pusimos en camino hacia la cafetería de la calle comercial.
+278|Futami y yo caminamos uno al lado del otro hacia la calle comercial, bajo el sol que se colaba entre las hojas.
+279|A ojos de los demás, quizá pareciéramos una pareja muy bien avenida.
+280|Pero nosotros, aunque pendientes el uno del otro, íbamos guardando siempre la misma distancia.
+281|...Esta distancia.%K Pequeña, pero que nunca se acorta.%K Eso... es por mi culpa...
+282|¿Vamos... bien por aquí?
+283|S-sí. Hay que doblar a la derecha en esa calle, y debería estar ahí mismo.%T30 Ah, ¿no será ese letrero?
+284|Encontramos enseguida la cafetería de la que me habló Shin.
+285|Un local pequeño y cuidado, con un letrero rojo que se ve desde lejos.
+286|¡Bienvenidos! ¿Mesa para dos?
+288|Por aquí, por favor.%T30 Cuando hayan elegido, no tienen más que llamarme.
+289|Dicho esto, la camarera nos dejó unas toallitas húmedas y agua, y desapareció hacia el fondo.
+290|A ver, ¿qué tomo?%K Darjeeling, Orange Pekoe...%K Bien, un Darjeeling.
+291|Para elegir, movilicé todos mis conocimientos sobre el té.
+292|Yo también... Lo mismo, por favor.
+293|Muy bien. ¿No quieres nada de comer?
+294|No tengo hambre.
+295|Ya, pero es casi mediodía... Voy a pedir un sándwich, así que lo compartimos.
+297|Llamé a la camarera y pedí el té y la comida.
+299|......
+300|...
+301|...Perdona por lo de antes.
+303|No, déjame pedirte perdón.%K Si no, no me quedo tranquilo.%T30 Mira que confundirte con otra chica... Fue una falta de respeto.
+304|...No. Estaba dormido, así que es comprensible. Yo... yo también tengo la culpa...
+305|¿La culpa... tú?%T30 ¿Por qué?
+306|...Porque...
+307|Iba a decírmelo, cuando, de lo más inoportuna, llegó la camarera con el té y el sándwich.
+308|¡Aquí tieneeen! ¡Que aproveche!
+309|Bueno, de momento comamos.
+311|Ñam, ñam...%T10 Ñam, ñam...%T10 ¡Glup!%K Pues sí, está muy bueno.
+312|Está rico.
+313|Está muy rico.
+314|...Ñam, ñam...%T10 Ñam, ñam...
+315|Uf... Por fin siento que puedo respirar. Al levantar la vista, Futami justo la levantaba también.
+316|¿Qué tal el té de aquí? Japón tampoco está tan mal, ¿no?
+317|...Pues... diría que unos 75 puntos. Digamos que aprueba.
+318|Mmm, qué exigente. Yo le pondría unos 95...
+319|¿Usted cree...? A mí me parece que las hojas todavía no han reposado de manera del todo uniforme...
+320|(¿E-esas%T30 cosas se notan...?)
+321|Yo hasta ahí ya no llego...
+322|Eso es porque normalmente no toma un buen té.
+323|Ya veo.%T30 No le falta razón.
+324|Entonces, prepárame tú un buen té un día de estos. Uno riquísimo, de 100 puntos.
+325|La puntuación máxima... De acuerdo. Me esforzaré para no quedar por debajo de mi madre.
+326|¡Muy bien! Entonces lo espero con ganas.
+327|Y así pasamos un rato de lo más agradable.
+328|La escena de un día tranquilo cualquiera.
+329|Una cafetería como las que hay en todas partes, en un día libre.
+330|A mí, un rato así me parecía algo valiosísimo.
+331|Alguien como yo... ¿tiene derecho a pasar un rato así?
+332|Después de despedirme de Futami, ya solo, camino a casa, iba pensando en eso.
+333|Ella es ella...
+334|Sí, llegará el día en que tenga que resolverlo de una vez...
+335|Por mí,%T30 por Futami%T30 y%T30 por Ayaka...
+336|Pasaron los exámenes, y el salón, después de clases, volvía a tener el bullicio de antes.
+337|Bueno... ¿Qué hago hoy...?
+338|Eh, Tomoya. ¡Que te hablo, Tomoya!
+339|Como siempre, Shin se toma la molestia de venir hasta mi pupitre para hablarme.
+340|¿Mm? ¿Qué pasa?
+341|Vaya, vaya, ya me enteré. Con que ayer tuviste una cita con Futami-san, ¿eh?
+342|¿Q-quién%T30 le fue con%T20 ese cuento?%T30 ¡¿No me digas que Futami...?!
+343|Me volví hacia el sitio de Futami, pero su dueña ya había desaparecido.
+344|¿Q-quién te dijo eso?
+345|Entonces, a Shin se le dibujó en la cara una sonrisa siniestra, de oreja a oreja.
+346|Ayer fuiste a esa cafetería, ¿no?
+347|¿Eh? ¿D-de qué me hablas?
+348|No te hagas el tonto a estas alturas. ¿No ves que mi hermana trabaja ahí?
+349|¡¿Q-queeeé?!%T30 Pero serás...
+350|Ya, ya, no te enojes. Dice que se los veía muy a gusto.
+351|Shin me acorrala, sin dejar de sonreír con malicia.%K ¡Rayos...!%T30 Era una trampa bien preparada...
+352|A ver... ¿Qué es lo que quieres?
+353|Así me gusta, Tomoya, directo al grano. Nada del otro mundo: que nos olvidemos de la apuesta del otro día... Es que el examen me fue fatal. O sea, eso.
+354|Ah... Qué remedio.%T30 Si este abre la boca, en tres días se entera hasta la ciudad de al lado.
+355|Está bien, está bien.
+356|Oh, ¿así que te declaras culpable?
+357|¿Culpable de qué? Yo solo...
+358|¿Solo...?
+359|Cuidado, cuidado. Por poco caigo en su interrogatorio capcioso.
+360|Solo conversábamos sobre la cultura japonesa.
+361|¿Eh? ¿Pero qué estás diciendo?
+362|Pues eso es todo. ¡Hasta mañana!
+363|Dejé a Shin con la boca abierta y salí del salón. A ver, ¿adónde voy?
+364|Ir a la cafetería
+365|Ir a la biblioteca
+366|Tras los exámenes, la biblioteca había recuperado el silencio de siempre...%T30 Aunque tampoco es que cambie mucho.
+367|Pero hoy no se ve ni un alma. Tampoco a Futami, claro.
+368|...Futami...%T30 ¿Estás ahí?
+369|.........
+370|......
+371|No contesta... ¿Se habrá ido ya a casa?
+372|Bueno, qué se le va a hacer. Tampoco es que hubiéramos quedado.
+373|Aunque me habría gustado preguntarle por lo de Shin...
+374|Ya sé: total, no tengo nada que hacer. Voy a la cafetería de ayer a ver quién es la hermana de Shin.
+375|No quiero que me vuelva a salir con lo mismo.
+376|Bien, voy a la cafetería de ayer, a ver quién es esa hermana de Shin.
+377|A ver, a ver... Hoy no entro: voy a observar desde afuera.
+378|A ver, una mujer que se parezca a Shin...%T60 ¡Ahí está!%T30 ¡Si son idénticos!
+379|La nariz, los ojos, la boca...%K ¿No serán gemelos?
+380|¿Cómo no me di cuenta ayer...? ¿Sería que yo también estaba nervioso?
+381|Hay que ver, uno nunca sabe quién lo está mirando. La próxima vez tendré cuidado de que no me descubran.
+382|...Un momento, ¿y qué tendría de malo que me descubran?
+383|...No, no, yo no soportaría ser la comidilla de toda la clase.
+384|Además, Futami...%T30 Claro, a ella seguro que tampoco le gustaría.
+386|De pronto me entró tristeza, y me fui de la cafetería sin más.
+387|En días así, lo mejor es pasar por los videojuegos y despejarse un poco antes de volver a casa.
+388|¿Y eso...?
+389|Vaya, buenas tardes.
+390|A veces uno se encuentra a quien menos espera donde menos espera.
+391|La que estaba ahí parada, en medio del gentío del centro, no era otra que Futami.
+392|Hola, qué casualidad. ¿Qué haces por aquí?
+393|Verá, he oído que por esta zona hay una librería de viejo muy grande.
+394|Ya veo: por eso carga con esa bolsa de papel tan enorme.
+395|No hace falta ni comprobarlo: seguro que va llena de libros.
+396|¿Mm?%T30 ¿Y por aquí también hay algo?
+397|Esto queda bastante lejos de la librería que dice.%T30 ¿Habrá algo por este lado...?
+398|...¿Qué... es aquello?
+399|Donde señalaba el dedo de Futami había un salón de videojuegos.
+400|Y, en la entrada, unas estudiantes se lo pasaban en grande con las foto-pegatinas.
+401|Es esa máquina en la que pagas 300 yenes, te saca una foto ahí mismo y sale en pegatinas.
+402|¿Qué es aquello?
+403|Ah, perdona. Es una máquina de foto-pegatinas. ¿No había cuando viniste la otra vez?
+404|No. ¿Y qué es lo que están haciendo?
+405|Al ver a unas chicas de su edad pasándolo tan bien, hasta a Futami le entró un poco de curiosidad.
+406|A ver, eso es...
+407|Le expliqué a Futami, para que lo entendiera bien, en qué consiste todo eso de las foto-pegatinas.
+408|Entiendo. Un fotógrafo ambulante.
+409|S-sí, algo así...
+410|¿Por qué será que solo sabe de cosas tan antiguas...?
+411|¿Quieres probar?
+412|¿Yo...?
+413|Claro, porque hacerlo yo solo no tendría gracia. Y además daría miedo.
+414|Medio resignado, la llevé hasta la máquina.
+415|Mira, te pones así, delante de esta pantalla.
+417|Avísame cuando estés lista, que yo aprieto el botón.
+418|¿Usted no sale conmigo, Tomoya-san?
+419|...Ah,%T30 está bien, está bien. Yo también me pongo.
+420|Y así fue como acabé sacándome una foto-pegatina con Futami.
+421|Eso sí, para caber en ese marco tan chico hay que ponerse muy juntos...
+423|N-no,%T20 no,%T10 no es nada. Saquémosla de una vez.
+424|Futami mira fijamente la cámara que hay al fondo del marco.
+425|Este... Creo que sería mejor que sonrieras un poco más.
+426|...¿Usted cree...?
+427|¡Clic!
+428|Brrr...
+429|¿E-eh? ¡¿Ya?!
+430|En la foto que salió de la máquina estábamos yo, con cara de bobo, y Futami, con una mueca rarísima de tanto forzar la sonrisa.
+431|...¡Pf...%T20 jajajajá!
+432|¡...No se ría tanto!
+433|Se hizo la enojada, pero también ella sonreía.
+434|De verdad que no sabes nada de nada, ¿eh?
+435|...Es verdad...
+436|Asintió levemente, con cierto aire de tristeza.
+437|Ha vivido siempre en el extranjero, así que es normal.
+438|¡Bien!%T30 ¡Entonces yo le enseñaré cómo vive (¿?) la típica estudiante japonesa!
+439|Oye, Futami, ¿y esto lo conoces?
+440|Le señalé la máquina de la garra que había al lado.
+441|Dentro sonreía un osito naranja con cara de felicidad.
+442|No. ¿Es un juego?
+443|Sí. Metes una moneda, así...
+444|Aunque no lo parezca, con la máquina de la garra soy todo un experto.
+445|Tanto, que en el armario de mi cuarto hay una montaña de peluches que gané para nada...%K Tampoco es como para presumir...
+446|A ver, ¿a cuál le apunto...?
+447|A uno de delante, que parece fácil
+448|A uno que está tumbado al fondo
+449|Bien, este osito de aquí delante.%T30 Ante todo, porque parece fácil.
+450|¡Ah, lo levantó!
+451|¡...Bien, lo tiene agarrado!%T30 Ahora solo falta que...
+452|Los dos seguimos el recorrido de la garra conteniendo el aliento.
+453|Ah, ah...
+455|¡Clonc!
+456|¡¿Queeeé?!
+457|¡P-pero%T20 cómo!%T30 El osito chocó con el poste de la salida y cayó a un lado.%T30 Qué trampa más astuta...
+458|Yo también quiero... Permítame intentarlo a mí.
+459|¿Eh?%T30 ¡¿F-Futami?!%T10
+460|Antes de que pudiera detenerla, ya había metido una moneda en la máquina.
+461|Este de aquí parece que se puede.
+462|Vaya, qué rápida es cuando quiere.
+463|Mmm, no, espera.%T30 Ese se va a atascar ahí.
+464|...Entiendo. ¿Y este otro?
+465|A ver, ese...
+467|Brrr...%T30 ¡Clac!
+468|¡Oh,%T20 va bien!
+469|¡Ah, falta poquito!
+470|La garra levantó al osito y lo llevó hasta la salida.
+471|¡Síii!%T30 ¡¡Muy bien, Futami!!
+472|¡Síii! ...O eso creo...
+473|Tras decir algo que no se sabía muy bien a qué venía, Futami abrazó al osito que había ganado y le acarició la cabeza con cariño.
+474|Ajá... A mí no me van a engañar tan fácil.
+475|¡El que está más cerca es una trampa! ¡¡Seguro que se atasca con el poste de la salida!!
+476|Con esa intuición, decidí apuntarle al osito que estaba tumbado al fondo.
+477|Brrr...%T30 ¡Clac!
+478|¡¿Qué tal?!
+479|...Parece... que va bien.
+480|La garra levantó al osito y lo llevó hasta la salida.
+481|¡Bien!%T30 ¡¡Un osito para mí!!
+482|¡Increíble...!
+483|Sí, pero yo no sé qué hacer con él, así que te lo regalo, Futami.
+484|¿Eh? ...Sí... ¿De verdad?
+485|Claro. Llévatelo de recuerdo de hoy. Si es que quieres una cosa así.
+486|¡Sí, quiero! ...N-no, digo... Sí. Se lo agradezco mucho.
+487|Con las mejillas rojas de alegría, Futami le acaricia la cabeza al osito con cariño.
+488|Ya veo:%T30 Futami es de las que, cuando se emocionan, muestran cómo son de verdad.
+489|Pues no creo que le haga falta esforzarse por fingir todos los días...
+490|Bueno, ¿vamos volviendo?
+491|Cuando nos dimos cuenta, ya casi anochecía.
+492|El viento de otoño, cada vez más fresco, nos envuelve con suavidad.
+494|Futami levantó su equipaje, ahora todavía más voluminoso, y sonrió.
+495|...¿Puedes con todo?%T30 Te lo llevo hasta la estación.
+496|...No es necesario.
+497|El pelo de Futami, que contestó con una leve sonrisa, baila con el viento.
+498|...Es verdad: hay algo que tengo que decirle.
+499|No puedo seguir así.%K De esta manera, no...
+500|...¿Le ocurre algo?
+501|...Futami, ¿tienes libre el fin de semana?
+502|¿Eh? ...Sí.
+503|Me gustaría enseñarte muchas más cosas. Vayamos juntos a pasear a algún lado.
+505|¡Bien! Entonces, no hagas planes para el fin de semana.
+506|Este... ¿Puedo preguntarle una cosa?
+507|No sé por qué, Futami, roja hasta las orejas, me miró a los ojos.
+508|Este... ¿Esto... es... una cita?
+509|Mm... También se podría decir así.%T60 No, es una excursión educativa.
+510|...Ya veo.
+511|Futami parece un poquito decepcionada.
+512|N-no,%T20 bueno,%T20 si es lo otro, también está bien...
+513|¿Lo otro?
+514|¡Ay,%T10 ya está bien!%T10 ¡O sea...!
+515|...Ji, ji, ji...
+516|Futami se ríe divertida al verme así.
+517|¿N-no será%T30 que me está tomando el pelo?
+518|Está bien.%T30 Pues sí, tengamos una cita.
+520|Ah...%T30 Después de soltarlo de un tirón, caí en la cuenta de que había dicho algo muy, pero muy serio.
+521|¿Mm?%T30 Pero Futami también...
+523|¿Te parece bien?
+524|Sí. Con mucho gusto.
+526|.........
+527|Bueno, está bien.%T30 Hasta entonces, mejor me callo aquello...%K Pero, cuando se lo confiese, ¿será capaz de perdonarme?
+528|Y, antes que eso, ¿qué es lo que pienso yo, en el fondo?
+529|¿Lo que yo busco es a ella...?%T30 ¿O acaso...?
+530|Cuando me despedí de Futami y tomé el camino a casa, otra vez con la cabeza hecha un lío, ya eran casi las seis.
+531|Una casa sin nadie. Después de haber estado con ella hasta hace un momento, se siente todavía más sola.
+532|Nadie puede vivir solo... Me acordé de esa frase.
+533|Pero ¿con quién?%K ¿Puedo elegirlo yo?%K ¿Acaso tengo ese derecho?
+534|No lo sé...%K No lo sé.
+535|Y así, dejando la respuesta para más adelante, me dormí.
+536|..................
+537|Uf, hoy también terminaron las clases sin novedad...%T30 creo.
+538|Ay... Qué duro fue. Sin exámenes a la vista, no hay manera de no dormirse.
+539|¿Mm?%T30 Pero si dormir no es duro... ¿Qué fue lo duro, entonces?
+540|Mientras me hacía esas preguntas sin sentido, apareció Shin, muy sonriente.
+541|Hola, buen trabajo.
+542|Buen trabajo.%T30 ¿Qué pasa? Te ves muy contento.
+543|Je, jeee. ¿Se me nota?
+544|Hombre, con esa cara de bobo feliz, cualquiera se da cuenta.
+545|¿Mm? ¿Yo tengo esa cara? Malo, malo...
+546|La verdad sea dicha, se le cae la baba.%K Tanto, que da escalofríos.%K Diez de cada diez personas estarían de acuerdo.
+547|A ver, ¿qué te pasó?
+548|Pues verás... Acércate un poco...
+550|¡¿Q-qué%T20 dices?! ¡¿Que te tocó?!
+551|¡B-bobo, no grites!
+552|En efecto, al oírme, unos cuantos de los que quedaban en el salón se volvieron.
+553|...Bueno, ¿y cuánto?
+554|Resulta que a Shin le había tocado la lotería.%T30 Mira que gastar la suerte en eso...
+555|...Treinta... mil yenes.
+556|...Baaah, ¿nada más que eso?
+557|¡¿Cómo que "bah"?! ¡¡Que son treinta mil!!
+558|Ah...%T30 ¿Y cuánto llevas gastado en lotería hasta ahora?
+559|E-eso es...
+560|¿Lo ves? Te están engañando.%K Como esta vez te tocó, vas a seguir comprando, ¿no? Pues esa es la trampa.
+561|¡Grrr...! ¡A-a ti no te pienso invitar a nada, ni loco!
+562|Tras soltarme eso, Shin se fue corriendo, rojo como un tomate.
+563|Rayos... O sea que me pensaba invitar...
+564|A veces hablo más de la cuenta...%T30 De aquí en adelante me controlaré.
+565|...Pues entonces, hoy...
+566|A ver... Voy a ir a ver a Futami.
+567|En el salón, aunque nos veamos, Futami sigue saludándome solo por cortesía.
+568|Y eso... me pone un poco triste.
+569|Abrí la puerta, que rechinaba, y entré en la biblioteca.
+570|Hay que ver la poca gente que viene siempre a este sitio...
+571|Hasta parece que flota un aire helado...%T30 Para conservar los libros será muy bueno.
+573|Hola. Pasé un ratito a verte.
+574|...En la biblioteca, guarde silencio...
+575|Lo dice y se ríe. Hasta hace poco, ni me lo habría podido imaginar...
+576|Sí, me voy al fondo a leer algo.
+577|...Después iré a verlo.
+578|A ver, ¿qué hago hasta que venga Futami?
+579|Leer un libro
+580|Dormir
+581|Mmm, qué silencio.%T30 Es una biblioteca, así que es normal, pero, como además no hay nadie, es demasiado silencio.
+582|Tampoco tengo nada que hacer, así que una siestecita...%T60 Zzz, zzz...
+583|En el instante en que pensé en dormir, ya estaba perdiendo la conciencia.
+584|Tardé 0,4 segundos.
+585|Presumo de haber alcanzado un nivel al que no llega la gente normal.
+586|Zzz...%T30 zzz...%T30 zzz...
+588|......
+589|...
+590|...por favor...
+591|...Ñam, ñam... Un pulpo, un pulpo...
+592|Despierte, por favor.
+593|Con esas palabras, me arrancaron a la fuerza algo calentito que me cubría.
+594|Con la sensación de que me despellejaban vivo, por fin me desperté.
+595|...¿Mm? ¿Futami?
+596|Ya es hora de irse a casa.
+597|Al decirlo, llevaba en los brazos un abrigo que parecía suyo.
+598|...Me lo puso encima mientras dormía...
+599|Ay, perdona. Dormí de más.
+600|...Es verdad, ya son las seis. ¿Nos vamos?
+601|Y Futami y yo dejamos atrás la biblioteca, donde ya no quedaba nadie.
+602|Afuera del edificio, también empezaba a oscurecer.
+603|...Mmm... Qué bien dormí.
+604|Si ya es de noche.
+605|Lo dijo como resignada.
+606|...Aunque todavía no sé leerle la expresión del todo...
+607|Ah, por cierto, sobre lo del fin de semana...
+609|Tú decías que querías conocer a un samurái o algo así, ¿no?
+610|Me había acordado de lo que me dijo Futami una vez.
+611|De vez en cuando podría seguir su ejemplo y leer algo...
+612|Tomé un libro cualquiera de la estantería que tenía delante y empecé a pasar las páginas.
+614|......
+615|...do.
+616|...Sí...
+617|El trabajo de la biblioteca ha terminado.
+619|¿Qué está leyendo?
+620|¡¿A-ah?!
+621|Qué susto.%T30 De repente, sin darme cuenta, tenía delante la cara de Futami.
+622|...Una novela histórica... Es de espadachines, ¿no?
+623|Sí, está muy buena. Me enganché sin darme cuenta.
+624|Es verdad. A mí también me gustan.
+625|Por cierto, tú decías que querías conocer a un samurái, ¿no?
+627|...Sí. Una amistad mía decía que le gustaría mucho ver uno. Quisiera hacerme una foto de recuerdo.
+628|Pues puede que lo conozcas.
+629|¿De verdad?
+630|Al decirlo, se le veía en la cara que estaba contenta de verdad.
+631|Sí, resulta que...
+632|Fue anoche...
+633|Estaba tan tranquilo en casa, cuando alguien tocó el timbre.
+634|Ni que decir tiene, en casa no hay nadie más que yo.
+635|Así que no me quedó otra que dejar el juego a medias e ir a la entrada.
+636|Y miré afuera por la mirilla de la puerta...
+637|...Estaba oscuro y no se veía nada.
+638|Bueno, tampoco tengo nada que me puedan robar.
+639|Con toda despreocupación, abrí la puerta.
+640|¡Hola, buenas noches! ¡¡Vengo del periódico Asa Asa!!
+641|......
+642|Sin hacerle caso, cerré la puerta...%T30 pero...
+643|¡E-espere, escúcheme al menos! ¿No estarán su papá o su mamá?
+644|El vendedor grita, tras meter a la fuerza en la puerta un zapato de cuero todo gastado.
+645|Oiga... No haga tanto ruido. Y saque el pie de ahí.
+646|¡Ay, ya está bien! ¡Si no se suscribe, me pongo a gritar! ¡¡Buaaaaa!!
+647|¡C-cállese! ¿Cómo se le ocurre molestar así al cliente? ¿Se leyó bien el manual?
+648|...Pues también es verdad...%T30 Está bien, tesoro, esto es para ti. Pero dales muchos recuerdos a tu papá y a tu mamá, ¿eh?
+649|Dicho esto, el vendedor, que hablaba con muchísimo remilgo, me dio dos papelitos y se fue.
+650|¡Volveré muy prontooo!
+651|...¿Q-qué habrá sido eso?
+654|Y así fue como conseguí estas entradas.
+655|...¿Es un parque de diversiones...?
+656|Sí,%T30 pero... mira esto de aquí.
+657|Futami examina con mucha atención las entradas que tengo en la mano.
+658|Y, al entender lo que yo le señalaba, se le iluminó la cara de golpe.
+659|¡El Gran Festival de Edo de invierno...!
+660|Sí, dicen que es solo por tiempo limitado. ¡Si vamos ahí, seguro que hay samuráis!
+661|Entiendo.
+662|Así que este fin de semana vamos a este parque de diversiones. ¿Sabes dónde queda?
+663|Le enseño el mapa del reverso para que lo compruebe.
+664|Futami asiente, contenta.%T30 Ah, qué bien que le haya gustado.
+665|Bueno, por hoy, ¿vamos a casa?
+669|Y los dos dejamos atrás la escuela.
+670|Caminábamos uno al lado del otro, igual que ayer; pero, no sé si sería cosa mía, hoy sentía que íbamos más cerca.
+672|...¿Mm?%T30 No, que está empezando a hacer frío.
+674|¡Bien, corramos hasta la estación!%T60 ¡En sus marcas,%T20 ya!
+675|Ah, espere un momento, por favor...
+676|Futami corre apurada detrás de mí.
+677|Poder verle esa expresión...: solo con eso yo ya era feliz.
+678|Si este momento%T30 durara para siempre...
+679|Aquella noche dormí a pierna suelta, como pocas veces.
+680|Así de feliz fue aquel día.

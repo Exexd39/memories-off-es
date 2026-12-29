@@ -1,0 +1,505 @@
+0|La hora de salir, después de clases.
+1|A mi alrededor veo a otros alumnos que también vuelven a casa.
+2|No es que tenga nada que hacer.
+3|Solo me llevo el cuerpo a casa en busca de un rato que ni siquiera se puede llamar tranquilo.
+4|Saco del bolsillo interior del uniforme el abono del tren y estiro la mano para pasarlo por el torniquete.
+5|Ah...
+6|Retiro la mano y me alejo de los torniquetes.
+7|Podría dejarlo para mañana, pero, habiéndome acordado así, de repente, ya no puedo aguantarme.
+8|¿Paso antes de ir a casa o...?
+9|Doy vueltas en el sitio, sin decidirme.
+10|Tampoco es que vaya a pasar nada malo por ir ahora.
+11|Pero también es verdad que quiero volver a casa y tirarme a ver la tele.
+12|Mmm... Podría ir mañana, pero, ya que me entró la curiosidad, rendirme tan fácil tampoco...
+13|Sin embargo, tanto cavilar no servía de nada.
+14|¿Por qué...?
+15|...Muy sencillo: porque ya estaba dentro de la tienda.
+16|Un sinfín de libros se apretujan por todo el local.
+17|Es la librería más surtida de toda esta zona.
+18|Revistas, novelas, ensayos, columnas; libros para niños, para amas de casa... El local es pequeño, pero su encanto está en que tiene prácticamente de todo.
+19|Yo había venido a uno de sus rincones: la sección de manga.
+20|A ver...%T30 Ah, aquí está...
+21|En la estantería, montones de mangas.
+22|Tomo uno de los que están justo delante de mí.
+23|...Era un manga para chicas.
+24|Uno que se viene publicando desde hace mucho.
+25|Ya van a hacer cinco años que lo empecé.
+26|Trata de lo de siempre: los amores de una chica.
+27|Pero la verdad es que es bastante bueno.
+28|Eso sí, comprarlo da vergüenza.
+29|Alguna vez pensé que, a mi edad, tener estos gustos...%T30 Pero, cuando me doy cuenta, ya lo tengo en la mano y lo estoy comprando, así que qué se le va a hacer.
+30|Es que, por encima de todo, tengo metida la idea de que "quiero leer este libro".
+31|Esas ganas me hacen olvidar, aunque sea por un rato, la vergüenza de comprarlo.
+32|"Una vez comprado, ya se verá."
+33|Pero, al llegar a la caja, esa seguridad siempre se me va volando no sé adónde.
+34|Por eso, cada vez que compro este manga, me muero de nervios y de vergüenza.
+36|...Si aquella vez no hubiera leído este manga, a lo mejor ahora no tendría que pasar por esta vergüenza...
+37|Para empezar, la que me hizo leerlo fue...
+39|...De nada sirve acordarse de cómo empezó.
+40|Sacudo la cabeza unas cuantas veces, como para ahuyentar las distracciones, y vuelvo a la realidad.
+41|De todos modos, hoy la caja va más lenta que de costumbre...
+42|Tenía a tres clientes delante, y aquella parsimonia empezaba a ponerme un poco nervioso.
+43|Además, si me viera aquí algún conocido, no podría volver a mirarlo a la cara nunca más.
+44|Por ejemplo, si fuera Shin...
+45|Aaay... ¿Pero qué te estás comprando...? ¿Eso no es lo que leen las chicas de nuestra edad?
+46|...Seguro que lo diría a gritos por todo el salón, sin el menor reparo.
+47|Una cosa así... ¡Ni hablar!
+48|Mientras me preocupaba por eso, ya me había llegado el turno.
+49|Adelante.
+50|Al llamado de la cajera, le tiendo el libro con timidez.
+51|A ver, ¡son 410 yenes!
+52|Saco de la billetera 1010 yenes y los dejo en la bandejita.
+53|Para terminar rápido, quería que me diera el menor cambio posible, pero...
+54|¿Eh? ¿Eeeh?
+55|Por lo que se ve, tiene problemas con la caja.
+56|A ver... ¿Así?
+57|No sé si estará apretando botones al azar, pero la caja no reacciona a nada de lo que hace.
+58|Viéndola, a mí también me crecían la prisa y los nervios.
+59|(No puede ser... No me hagas esto...)
+60|Conteniendo las ganas de decirlo en voz alta, sigo pendiente de sus movimientos.
+61|Así tampoco...
+62|Sin darme cuenta, detrás de mí se va formando poco a poco una fila.
+63|Yo solo deseaba que se diera prisa.
+64|...............
+65|Y entonces......
+66|A ver... ¡Ah, se abrió!
+67|Por fin se abre la caja, y ella saca el cambio con soltura.
+68|Pero yo ya no podía más.
+69|En la fila de la caja ya había casi diez personas.
+70|Y, para colmo, como yo era el primero, atraía casi todas las miradas.
+71|A este paso, es como anunciarle a toda la fila que me compré un manga para chicas.
+72|En fin, hay que huir de aquí lo antes posible.
+73|Perdone la demora. ¡Su cambio, 600 yenes!
+74|Le arrebaté el cambio y el recibo que me tendía y salí corriendo de la tienda como alma que lleva el diablo.
+75|Ah, Mikami-ku...
+76|En ese momento me pareció que alguien me llamaba, pero no le hice caso y crucé a toda carrera la calle comercial.
+77|Corro y corro, mientras me aguanta el aliento.
+78|Ah, ah...
+79|A toda velocidad, consigo llegar a la estación Sumisora.
+80|Siento que me ahogo, pero lo aguanto como puedo y paso el torniquete.
+81|Justo en ese momento entraba el tren.
+82|¡Qué puntería!
+83|Me cuelo en él casi de un salto, y arranca enseguida.
+84|Apoyado en la puerta cerrada, jadeé una y otra vez, tratando de recuperar el aliento.
+85|(A-a lo mejor... n-no hacía falta... huir de esta manera...)
+86|Cuando por fin me calmé, sentí algo duro en la mano izquierda, y abrí despacio el puño, que no había aflojado en todo ese rato.
+87|Dentro, bien agarrados, había dos monedas y un recibo alargado.
+88|Las monedas, una grande y otra pequeña, brillan un poco, sudadas, con el sol del atardecer.
+89|Y en la mano derecha llevaba solo el abono con el que había pasado el torniquete.
+91|......%T30 ¿Eh...?
+92|Me da la impresión de que falta algo...
+93|Me palpo el uniforme.
+94|En lo que llevo encima no falta nada.
+95|Entonces, ¿qué será?
+96|No veo nada raro.
+97|No veo nada raro, pero siento que falta algo.
+98|Como si...%T30 me faltara algo mucho más simple, algo evidente...
+99|Vuelvo a repasar todo lo que hice hasta ahora.
+100|Primero...%T30 entré en la librería...%T30 agarré el libro...%T30 pagué...%T30 la cajera tardaba...%T30 por fin terminó de cobrarme...
+101|...y, por último, me dio el cambio.
+102|Bah, no hay ningún probl...
+103|¡¡Aaaaaah!!
+104|Suelto un grito en pleno vagón, y todo el mundo se queda mirándome.
+105|Hasta en el vagón de al lado hay gente que se asoma a ver qué pasa.
+106|Pero ahora no estoy para fijarme en esas cosas.
+107|Recién ahora, a estas alturas, el hombre que soy yo se había dado cuenta.
+108|...Me olvidé el manga que compré...
+109|Aquella voz tan patética, murmurada en voz baja, no llegó a oídos de nadie.
+110|El sol de la mañana me da en la piel, un día más.
+111|Ya nos hemos acostumbrado al tiempo de otoño, y es agradable el viento que apenas me roza las mejillas.
+112|Todo va a juego con este cielo despejado.
+113|Eso es lo que uno siente.
+114|Pero justo hoy ese ánimo se me había ido volando.
+115|Aaah...
+116|No me sale más que un suspiro hondo, muuuy hondo.
+117|La verdad es que anoche no pude dormir.
+118|Con ese ánimo y todo, hay que ir a la escuela. Al salir de la estación, ahí estaba Yue, esperándome como siempre.
+119|¡Buenos díaaas, Tomo-chan!
+120|Aaaaah...
+121|¿Aaaaah? Qué saludo más raro...
+123|No era ningún saludo.
+124|Pero es que ni saludar me sale...
+125|Sin hacerle caso a Yue, tan alegre desde temprano, sigo mi camino a la escuela.
+127|Yue viene detrás de mí.
+128|Y así empezó un día más.
+129|Una clase como todas.
+130|...Eso me gustaría decir, pero...
+131|Aaah...
+132|Desde la mañana no me sale más que el mismo suspiro.
+133|No tengo ganas de nada, lo que se dice nada.
+134|Todo me da pereza.
+135|El motivo...%T60 es lo que me pasó ayer.
+136|Después de pasar semejante vergüenza, me fui sin el libro que había comprado.
+137|Cuanto más me acuerdo, peor día me parece.
+138|Ah, a este paso, seguro que...
+139|Bueno, el siguiente...%T30 Mikami, lee tú.
+140|...ni me enteraría si me llamaran para leer...
+141|Eh, Mikami, ¿no me oyes?
+142|Tirón, tirón...
+143|Mikami-kun, te están llamando.
+144|¿Qué?
+145|Que te está llamando el profesor...
+146|Me lo dijo Otowa-san en voz baja...
+147|...¿El profesor me está llamando...?
+148|¡Ah, sí!
+149|Me puse de pie de un salto, derecho como una vara.
+150|¿Qué pasa? ¿Durmiendo ya en la segunda hora?
+151|No, cómo cree...%T30 Es que estaba pensando un poco...
+152|...Antes que pensar, preferiría que atendieras en clase.
+153|S-sí... Perdone...
+154|Quién iba a decir que me habían llamado de verdad...
+155|De momento, levanto el libro.
+156|A ver, ¿qué tenía que hacer?
+157|¿Contestar una pregunta?
+158|Paso las páginas, tratando de averiguar para qué me llamaron.
+159|Pero, si acabo de enterarme de que me llamaban, ¿cómo voy a saber lo que dijo?
+160|Lee desde la línea ocho de la página cincuenta y uno.
+161|En cuanto le oigo ese susurro, vuelvo atrás las páginas.
+162|Oye, tienes el libro al revés. Vamos, tranquilo...
+163|Me lo advierte Otowa-san en voz todavía más baja.
+164|Doy la vuelta al libro y ahora sí me pongo a leer.
+165|Eh... "En ese momento, de pie en el andén de la estación..."
+166|Oye, espera un momento.
+167|¿Sí?
+168|¿Pero qué estás leyendo? O, mejor dicho, ¿qué libro es ese?
+169|¿Cómo que qué libro? El de clase...
+170|Lo dije con toda naturalidad, pero el profesor, con cara de preocupación, empezó a apretarse la frente con los dedos.
+171|...¿Qué clase tenemos ahora?
+172|Si está usted aquí, será Inglés, ¿no?
+173|¿Y de qué materia es el libro que tienes en la mano?
+174|¿Cómo que de qué materia? Se ve a la legua que es de Japonés...
+175|Y ahí se me cortaron las palabras.
+176|Prefería no pensar en la cara que tendría yo en ese momento.
+177|Vuelvo a mirar el libro.
+178|Sin que me diera cuenta, el libro de Inglés se había convertido en el de Japonés...
+179|...¡¡Pero bueno!!
+180|...¡¿Oooh?!
+181|¿Quién lo habrá hecho, y en qué momento?
+182|Ni yo mismo me había dado cuenta, y no pude evitar soltar un grito de sorpresa.
+183|Miro a mi lado: Otowa-san, temblando de risa, tenía la cara hundida en el pupitre.
+184|Pero ¿por qué tenía yo el libro de Japonés y no el de Inglés...?
+185|...O sea, que había dejado puestas las cosas de la clase anterior.
+186|Por lo visto, fue eso.
+187|Ja, jajajá...
+188|A esas alturas, no me quedaba más que salir del paso con una risa ronca.
+189|..................
+190|Después de eso, en cuanto terminó la clase, el profesor me hizo salir al pasillo.
+191|De vuelta en el salón, voy derecho a mi sitio.
+192|Pero ahí me esperaba Otowa-san.
+193|Parece que te regañaron a base de bien, ¿eh?
+194|Bueno, después de una cosa así... se enojaría cualquier profesor.
+195|Me siento en mi silla y me burlo un poco de mí mismo, arrepentido.
+196|Eso es lo normal...
+197|Es que, Mikami-kun, con lo que me esforcé por ayudarte, ¡y tenías un libro que no era!
+198|Ahí ya no supe qué decir...
+199|No, de verdad, perdona. Con lo que me ayudaste...
+200|Bueno, da igual. Fue divertido.
+201|¿Qué? ¿Al final te estabas divirtiendo?
+202|Solo un poquitito... Ah...
+203|A media conversación, Otowa-san junta las manos de repente, como si se acordara de algo.
+204|...Es verdad, casi se me olvida.
+205|Y va a buscar su maletín.
+206|Saca una bolsita de papel.
+207|Y la pone encima de mi pupitre.
+208|¿Qué es esto?
+209|¡Lo que olvidaste ayer! ♪
+210|Lo dice con una gran sonrisa.
+211|¿Eh? No recuerdo haber olvidado nada...
+212|¿Te había prestado algo, Otowa-san?
+213|No, a mí no me prestaste nada.
+214|¿Verdad que no? Entonces, ¿qué será?
+215|Hay que ver, no te hagas. ¿No te suena este libro?
+216|Otowa-san va abriendo la bolsa con cuidado. Cuando el contenido quedó del todo a la vista, se me congeló la expresión: "¡crac!".
+217|Ah...
+218|Se me escapa una voz seca, indescriptible.
+219|¿Te acordaste?
+220|Con una sonrisita maliciosa, Otowa-san dejó el libro en el pupitre.
+221|¿Cómo no me iba a acordar?
+222|Por culpa de este libro, ayer lo pasé fatal, y hoy también.
+223|Le expliqué a la de la tienda que la persona que se lo olvidó era un amigo mío, y me lo dio para que te lo entregara.
+224|E-entonces, Otowa-san, ¿no me digas que tú, ayer...?
+225|Sí, estaba ahí. La librería de delante de la estación, ¿no?
+227|Me dice algo espantoso con toda la tranquilidad del mundo.
+228|Yo no me enteré para nada...
+229|...No, espera.
+230|Creo que ayer, al salir de la tienda, me pareció que alguien me llamaba...
+231|Pero que fuera Otowa-san...
+232|¿N-no me digas que me llamaste... cuando salía de la tienda?
+233|Sí, te llamé.
+234|Aaah... Ya me lo temía.
+235|Había dado en el clavo...
+236|Pero tú saliste corriendo con una cara de desesperación, Mikami-kun...
+237|que, como no te iba a alcanzar, a mitad de camino me rendí.
+238|A-ah, ya veo...
+239|¿Y te tomaste la molestia de traérmelo?
+240|Así es. Los favores hay que aceptarlos sin peros, ¿eh?
+241|Vuelve a meter el libro en la bolsa y me lo tiende, bien envuelto.
+242|No aceptarlo
+243|Aceptarlo
+244|Sin embargo... no quise aceptar la bolsa.
+245|Que Otowa-san hubiera presenciado aquella escena había puesto en marcha varias ideas dentro de mí.
+246|Quizá esto que hago venga de ahí.
+247|De hecho, llegué a una de esas ideas y estaba a punto de ponerla en práctica.
+248|¿Eh? ¿No lo quieres, Mikami-kun?
+249|Me lo pregunta Otowa-san.
+250|Seguro que se esperaba verme hacer el ridículo.
+251|Pero se va a llevar un chasco.
+252|No, no lo quiero.
+253|¿Eh...? Pero si lo compraste tú, ¿no?
+254|Sí.
+255|Lo digo con la mayor indiferencia.
+256|Tal como preveía, mi reacción desconcertó a Otowa-san.
+257|¿Lo compraste tú y no lo quieres? ¿Cómo es eso?
+258|La verdad es que no es para mí.
+259|Pero antes hablabas como si te sonara, ¿no?
+260|Serán imaginaciones tuyas.
+261|...¿Eso no es un poco contradictorio?
+262|¿T-tú crees?
+263|......
+264|......
+265|.........
+266|.........
+267|Yo, haciéndome el tonto, y Otowa-san, acorralándome.
+268|Se mire como se mire, el malo de la película soy yo.
+269|Para quien nos estuviera viendo, sería una discusión absurda que no iba a ninguna parte.
+270|Quizá porque comprendió que no pensaba aceptarla, Otowa-san agarra bien la bolsa, me la pone delante y me pregunta:
+271|Entonces, ¿la guardo yo?
+272|¿Eh?
+273|Si no es tuyo, no te importará que me lo quede yo, ¿no?
+274|Ugh...
+275|Ahí sí que me quedé sin respuesta.
+276|Visto por el lado fácil, desaparecen las pruebas y asunto arreglado...%T30 o eso quisiera decir.
+277|Pero Otowa-san es muy capaz de contar que lo compré yo.
+278|Me gustaría creer en ella, pero, si le diera por hacerme la maldad de contarlo...
+279|Ugh...%T30 No quiero ni pensarlo, pero no solo Shin: toda la clase me vendría con algo.
+280|Eso hay que evitarlo a toda costa...
+281|Pero, si lo acepto aquí, es como proclamar ante la clase entera "lo compro porque me gusta".
+282|Y tampoco puedo echarme atrás ahora.
+283|Mmm...
+284|...Qué remedio.
+285|No las tengo todas conmigo, pero hay que pensar en cómo salir de esta.
+286|Me armo de valor y le digo:
+287|...B-bueno, por mí...
+288|......
+289|En cuanto dije esas palabras, algo cambió en ella.
+290|Como si le hubieran rechazado en su propia cara un regalo que apreciaba muchísimo...
+291|...Esa fue la expresión que puso.
+292|E-este...
+293|Trato de pensar en algo que decir para aliviar un poco aquel ambiente tan incómodo.
+294|Pero, antes de que pudiera decir nada, Otowa-san...
+295|Hay que veeer... ¡Qué poco sincero eres!
+296|...¿Eh?
+297|Entonces te guardo yo el libro. Cuando tengas ganas de leerlo, me avisas.
+298|Y ese día te lo traigo.
+299|Ah, sí. Así quedamos... Digo, no, no es eso...
+300|Hay que ver... De verdad, qué torpe eres, Mikami-kun...
+301|¿Cómo que torpe...?
+302|Con la bolsa todavía en la mano, Otowa-san vuelve a su sitio al oír la campana.
+303|Al final, el libro volvió al maletín de Otowa-san, y yo no llegué a recibirlo.
+304|Tal como la veo, no creo que lo vaya contando por ahí.
+306|A cambio, me quedó una sensación insoportable: la de haberme portado mal con ella.
+308|...De verdad... me porté mal...
+309|Y eso era también la prueba de que no confiaba en Otowa-san.
+310|Y lo que lo prueba es...
+312|...Ayaka%T30 ...¿no?
+314|...Es imposible que la olvide...
+315|No soy capaz de olvidarla...
+319|E-entonces, acepto tu favor sin pero...%T30 ¿pe...%T30 ros...?
+320|Estiré la mano para recibir la bolsa, pero no agarré más que aire.
+321|¿E-este...?
+322|Sin entender nada, se lo pregunto con timidez.
+323|Y entonces veo que tiene una sonrisa traviesa, casi infantil.
+324|Claro que un pequeño agradecimiento tampoco estaría de más, ¿no crees?
+325|¿U-un agradecimiento...?
+326|Lo digo echándome atrás, pero, por supuesto, sé muy bien a qué se refiere.
+327|O sea, que se lo tengo que compensar de alguna manera.
+328|Para empezar, ¿qué tal si hoy, a la salida, me acompañas?
+329|Ajá, ya me está citando para hoy mismo.
+330|Si es solo eso, no hay mayor problema.
+331|Total, con invitarla a algo en la calle comercial, asunto arreglado.
+332|No tenía ningún plan, así que bueno.
+333|Mmm... Así no se dice.
+334|¿Eh?
+335|...¿Que así no se dice?
+336|Pero si acepté su condición...
+337|Conozco tu punto débil, Mikami-kun, ¿recuerdas?
+338|En estos casos, no se habla con esa actitud, ¿no?
+339|Así que...
+340|......Ah, ya veo...
+341|Con eso entendí por fin lo que quería decirme.
+342|Que, aunque sea por guardar las formas, me comporte como corresponde.%T60 Parece que es eso.
+343|Me gustaría muchísimo que me permitiera acompañarla después de clases... ¿Así está bien?
+344|Eso, eso. ¡Es broma!
+345|Aaah... Mira que llegar a hacerme chantaje... Qué compañera de al lado más cruel me tocó.
+346|¡N-no era esa mi intención, para nada!
+347|Al oírme, se sobresalta y se justifica.
+348|Así es ella: infinitamente sincera, infinitamente inocente...
+349|Yo no pretendía obligarte a nada...
+350|...Ya lo sé.%T30 Era broma, claro.
+351|¡Ah! Se supone que yo llevaba la ventaja...
+352|Mi actitud la deja con cara de disgusto.
+353|Tiene los ojos enojados, pero su voz y sus gestos se reían.
+354|Jajajá...
+355|Jajajá...
+356|Aunque quedara yo como el malo, tratándose de Otowa-san, no me sentía mal.
+357|Otowa-san, tan sincera...%T30 y tan inocente.
+358|Hasta yo me daba cuenta de lo serena que era la cara que le mostraba a ella.
+359|Dejo atrás el salón, después de clases, y llego a la penumbra de los casilleros.
+360|Apartando la vista del sol del atardecer, que apenas se cuela, sigo el estrecho pasillo de mi clase.
+361|Saco del casillero de acero mis zapatos, bien gastados, y meto las zapatillas de cualquier manera.
+362|...Entonces, a mi lado se alargó la sombra de alguien.
+363|¿Por fin terminaste?
+364|Con el maletín a la espalda, Otowa-san me estaba mirando.
+365|Sabías que me tocaba limpiar de castigo. No hacía falta que me esperaras...
+366|Pero qué dices. Si después puedo llevarte por ahí, estoy más que preparada para esperar un ratito.
+367|Si quisiera olvidarse, podría olvidarse sin ningún problema...
+368|Se la ve con muchísimas ganas...
+369|Sí, tengo muchísimas ganas. ¡Así que vamos de una vez!
+370|Sí, sí...
+371|Le hice caso sin rechistar.
+372|Ya está muy cerca la época en que sopla el viento helado.
+373|Las hojas rojas bailan, y, al caer, a ratos me tapan la vista.
+374|Oye, Mikami-kun.
+375|¿Mm?
+376|Yo iba caminando detrás de ella, cuando de repente se dio la vuelta.
+377|Ese libro... ¿de verdad lo lees tú?
+378|Se refiere al manga que me acaba de devolver.
+379|Claro. Los compro sin falta, y nunca me he perdido uno.
+380|Si quieres, te cuento hasta donde sé...
+381|Eso lo dejamos para otra ocasión, ¿eh?
+382|......
+383|Me rechaza a la velocidad del rayo.
+384|¿Debería alegrarme de que me crea o ponerme triste por lo rápido que me rechazó?
+385|...Bueno, da igual.
+386|¿Y por qué me lo preguntas?
+387|Nada, me preguntaba si los chicos también leen esos mangas para chicas... Solo eso.
+388|¿Es raro?
+389|Raro no, pero...
+390|...No es raro, pero hay algo que no le cuadra.
+391|¿Será eso lo que quiere decir?
+392|Pero yo no quería que siguiera indagando.
+393|Entonces, no tiene nada de malo, ¿no?
+394|Cada cual es libre de leer lo que quiera.
+395|¿Eh...?
+397|Qué manera tan desagradable de decirlo...
+398|Se me había escapado sin darme cuenta.
+399|Claro... tienes razón...
+400|Perdona, hablé como si tuviera algo contra ti, Mikami-kun...
+401|No, no pasa nada...
+402|...Eso no me molesta.
+403|Lo que me molesta es lo que le dije yo a ella.
+404|Pero yo creo que sí que eres raro, Mikami-kun.
+405|Mmm... ¿Raro, yo?
+406|Bastante.
+407|Mmm...
+408|¡Jajajá, mentira!
+409|...Quién sabe...
+410|Pero que tú leas los libros de "Ayase Misaki", Mikami-kun... Eso sí que no me lo esperaba.
+411|...¿Ayase Misaki?
+412|...¿Quién es esa?
+413|¿Cómo que quién...? La autora del libro que compraste...
+414|......%T30 ¿Qué?
+415|Es que de verdad no lo sabía...
+416|......
+417|Otowa-san se queda petrificada.
+418|Pero, si no lo sé, no lo sé. Qué se le va a hacer.
+419|Es que es la primera vez en mi vida que oigo ese nombre.
+420|Vaya, así que se llama así...
+421|Si tuviera con qué escribir, hasta me lo apuntaría.
+422|Ah, pero tú sí que estás enterada.
+423|Ah... Bueno, es que yo también tenía sus libros.
+424|Ya veo. Eso lo explica.
+425|Claro, al fin y al cabo es un manga para chicas. No es raro que Otowa-san lo conozca.
+426|En este mundo hay gente que lo tiene en casa y ni así lo sabe.
+427|...O sea, yo...
+428|Pero que Otowa-san leyera un manga tan empalagoso...
+429|Un paisaje conocido, poco antes del atardecer.
+430|Amas de casa que piensan en la cena y oficinistas que vuelven del trabajo animaban las tiendas.
+431|Y yo iba todo el rato caminando detrás de Otowa-san.
+432|Bueno, ¿entramos ahí?
+433|Lo que señalaba era el local de comida rápida de siempre.
+434|Esto me salva el bolsillo. Perfecto.
+435|De acuerdo.
+436|A ver, no creo que con esto quedemos en paz, ¿verdad?
+437|Ya hemos pedido y por fin estamos tranquilos, así que se lo pregunto directamente.
+438|Sí, lo entiendes muy bien.
+439|Otowa-san soltó la pajilla de su malteada y asintió con una sonrisa.
+440|Es que descubrí un secreto tuyo que ni me imaginaba.
+441|Pienso seguir aprovechándolo.
+442|Bueno, si eres tú, Otowa-san, no me...
+443|¡Alto ahí!
+444|¿Q-qué pasa?
+445|De repente, Otowa-san me interrumpe.
+446|¿Habré dicho algo malo?
+447|Eso lo vamos a cambiar.
+448|¿Eh?
+449|¿Qué tal si empezamos por cambiar la forma de llamarme? Sí, hagamos eso.
+450|¿Pero qué me sale diciendo de repente?
+451|A mí no me gusta mucho que me llamen por el apellido.
+452|Entonces, ¿cómo hacemos?
+453|¡Llámame por mi nombre! ♪
+454|...¿Por tu nombre?
+455|Para empezar, a partir de ahora me tienes que llamar por mi nombre. Sin excusas, ¿eh?
+456|Entonces... por ejemplo, ¿Kaoru-san?
+457|Si ni siquiera soy mayor que tú, no me vas a llamar así, ¿no?
+458|Entonces, ¿Kaoru-chan?
+459|¿Tú crees que soy de las que se dejan llamar así?
+460|Kaoru-chan......%T60 ¡Pf!...%T30 Ji, ji...
+461|E-es verdad... No le pega para nada.
+462|...No lo creo.
+463|¿Verdad que no?
+464|Entonces, ¿por qué no decides tú cómo quieres que te llame?
+465|Llámame Kaoru, a secas.
+466|¿A secas...?%T30 Pero eso...
+467|Prueba.
+468|P-pero...
+469|...Mira que toda la clase se va a enterar de tu secreto...
+470|K-Kaoru...
+471|Se me escapó sin pensarlo.
+472|Y Otowa-san, al oírlo...
+473|Sí, está mucho mejor así. Suena más a amigos.
+474|¿Eh? ¿Amigos?
+475|Claro. Desde hoy, tú eres mi mejor amigo, Mikami-kun. ¿Te parece bien?
+476|Otowa-san... No, Kaoru vuelve a la pajilla, un poco avergonzada.
+477|Aquel gesto me pareció de lo más tierno.
+478|Siempre me habla con toda franqueza y, a menudo, me pone en aprietos.
+479|Y ahora era ella quien buscaba así ese "lazo" conmigo.
+480|Yo, gran amigo de Oto...%T30 de Kaoru. Tampoco está nada mal.
+481|Le sonrío con dulzura.
+482|Entonces, tú también tendrías que llamarme a mí por mi nombre, ¿no?
+483|¿Eh?
+484|Si somos amigos, no me vas a seguir llamando siempre "Mikami-kun".%T30 Yo tampoco quiero que me llames así.
+485|Además, a mí tampoco me gusta que me llamen por el apellido y esas cosas.
+486|¿A-ah, no?
+487|Esto no tiene nada que ver con mi punto débil. Bueno, si somos amigos...%T30 ¿no?
+488|E-entonces... Tomoya-kun...
+489|Lo murmura Kaoru, avergonzada.
+490|¿Será cosa mía, o se ve de lo más inocente?
+491|¿Cómo? ¿A ti hay que llamarte a secas, y a mí me sales con un "-kun"?
+492|Entonces... ¿Tomo-chan?
+493|Tomo-chan...%T30 Tomo-chan...%T30 Tomo-chan...
+494|Esas palabras me revuelven la cabeza, como un eco.
+495|Así sí que no, ¿eh...?
+496|...Así mejor no.
+497|De inmediato se me cruza por la mente alguien que ya me llama así.
+498|A ser posible, que sea de otra manera.
+499|Mmm... ¿Lo dejamos a secas, igual que tú?
+500|¿Eeeh?
+501|Eso está bien.%T30 Bien, decidido.
+502|Pero eso...
+503|¿Eeeh? ¿No éramos amigos?
+504|............
+505|...To... Tomoya...
+506|Sí, desde ahora llámame así. Si somos amigos.
+507|Mm... Aunque me da un poquito de vergüenza...
+508|...Sí, era evidente que los dos estábamos pendientes el uno del otro, y que nos daba vergüenza.
+509|Visto desde afuera, quizá pareciéramos un par de tontos.
+510|Pero yo sé muy bien que hoy empieza una nueva relación entre nosotros.
+511|(Aunque no hacía falta todo esto...)
+512|Aunque Kaoru no hubiera hecho nada de esto, hacía tiempo que yo estaba convencido de que podía llamarla "amiga".
+513|Bueno, con esto, Mika... Tomoya, ¿lo de tu punto débil queda en nada?
+514|¿Eh?
+515|Es que entre amigos no tiene gracia hacer eso, ¿no?
+516|Lo dice sonriendo, y su expresión es la de una "amiga" con la que de verdad quisiera contar muchísimos años.
+517|Yo también le sonrío.
+518|Fue el primer paso: nos habíamos reconocido el uno al otro como "amigos".

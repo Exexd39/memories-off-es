@@ -1,0 +1,422 @@
+0|Me acordé de lo de ayer.
+1|Es verdad...%T30 Hoy Koyomi-san me va a preparar la comida...
+2|Me levanté de la cama y encendí la tele.
+3|Los domingos por la mañana, en la tele solo hay política, variedades insulsas o anime.
+4|Ya sé que no hay nada que me interese, pero, como estaba inquieto, me puse a verla.
+5|Sin saber por qué, me levanto, me siento...
+6|¿Por qué estoy tan nervioso?
+7|Ya sé, voy a ordenar el cuarto.
+11|Lo ordené hace muy poco, así que terminé enseguida...
+15|...Qué aburrimiento.
+16|¿Me doy un baño?
+17|¿Lavo la ropa...?
+18|Me voy a dar un baño.
+19|Lavé la bañera y empecé a llenarla de agua caliente.
+20|...Este rato también es de lo más aburrido...
+21|No tengo ganas, pero tampoco hay otra cosa que hacer... Supongo que veré la tele...
+23|Desde la mañana no dan más que programas que no le importan a nadie.
+24|¿A qué clase de espectadores irán dirigidos?
+28|Y así, sin darme cuenta, el baño ya estaba listo.
+29|Miré el teléfono, pero no daba señales de ir a sonar.
+30|...Me voy a bañar, ¿eh...?
+31|...¿A quién se lo estoy diciendo?
+32|Fui al baño, me quité el pijama y me metí en la bañera.
+33|...Uuuuuuuuf.
+34|Qué gusto.
+35|No creo que haya casi nadie a quien no le guste este momento.
+36|Tras relajarme un rato en la bañera, me lavo el pelo.
+37|Me echo champú en la mano y hago espuma.
+38|Me la unto en la cabeza y hago todavía más.
+39|Ay, ay, ay...
+40|Me entró espuma en los ojos.
+41|La ducha, la ducha...
+42|¿...Mm?
+43|¿Está sonando el teléfono?
+44|Serán... imaginaciones mías.
+45|A tientas, abrí la llave de la ducha y me quité la espuma.
+46|Superado el apuro, cierro la ducha y aguzo el oído.
+48|...No se oye nada. Sí, serían imaginaciones mías.
+49|Me recompongo y me lavo también el cuerpo. Con más esmero que de costumbre, por supuesto.
+50|Me enjabono, me enjuago y vuelvo a meterme en el agua caliente.
+51|Aaah, qué gusto...
+52|Salí del baño y volví a la sala.
+53|Por si acaso, miro el teléfono.
+54|Voy a lavar la ropa...
+55|Junté la ropa que me puse ayer y demás y la metí en la lavadora.
+56|En teoría es automática, pero ya está que se cae a pedazos.
+57|Con un fuerte rugido, la lavadora empieza a girar.
+58|Sigue haciendo muchísimo ruido. Ya podrían comprar un modelo nuevo...
+59|Cuando vi que la lavadora se estabilizaba, volví a la sala.
+60|¿Mm?%T30 La luz del contestador está parpadeando.
+61|Pulsé a toda prisa el botón de reproducir.
+62|Ah, ¿hola? Soy Kirishima.
+63|Eeeh... Te llamaba para quedar en lo de hoy, pero...
+64|Parece que no estás. Yo ya voy a salir, así que podemos encontrarnos directamente allá.
+65|Mmm, ¿te parece bien a las cuatro en la estación Sumisora?
+66|Bueno, ¡hasta luego! ¡Cuento contigo!
+67|¡Piii! Mensaje reproducido.
+68|...Así que era Koyomi-san...
+69|Con tanto como lo esperé, me da un poquito de rabia no haber podido contestar.
+70|...Bueno, qué más da.
+71|A las cuatro... Quedan unas cuatro horas...
+72|¿Salgo yo también temprano y doy una vuelta por ahí?
+73|Me eché a la calle.
+74|Los domingos, la ciudad está atestada de gente.
+75|¿Es que toda esta gente no tiene otro sitio adonde ir?
+76|...Aunque yo también soy uno de ellos.
+77|...¿Adónde voy?
+78|En el salón de videojuegos es muy probable que me quede sin dinero antes de darme cuenta...
+79|Y la cafetería, como luego Koyomi-san me va a preparar la comida, preferiría saltármela...
+80|Ah...
+81|Ahora que me acuerdo, salió un tomo nuevo de ese manga.
+82|Decidí ir a la librería.
+83|Busco el tomo que quería, pero no hay forma de encontrarlo...
+84|Bueno, que ese autor no cumpla la fecha anunciada ya es lo habitual...
+85|A ver...
+86|Total, no tengo nada que hacer. Leeré algo aquí mismo.
+87|Me puse a leer de pie, sin comprar.
+88|Por suerte, en esta librería los mangas no vienen envueltos en plástico.
+89|Por eso, cuando hay que matar el tiempo, niños y adultos suelen venir aquí.
+90|Sale muchísimo más barato que ir a una cafetería de manga cualquiera.
+91|...Si no fuera porque se te duermen las manos, porque las piernas se te quedan como palos%T30 y porque tienes que estar pendiente de los que te rodean...
+92|Eso sí, cuando compro, no compro aquí.
+93|No tengo intención de pagar el precio completo por un libro con la faja rota.
+94|Los compro tranquilamente en la librería que está dos locales más allá, la que los envuelve en plástico.
+95|A ver, ¿qué leo...?
+96|Una revista de manga
+97|Una revista de videojuegos
+98|Una revista de cocina
+99|Ah, sí, esta semana todavía no he leído la "Midnight".
+100|Tomé un semanario de manga de los algo atrevidos.
+101|Esta revista presume de tener quinientas páginas en cada número.
+102|Por tamaño es toda una ganga, pero casi todo son mangas picantes y, como la tinta es mala, te deja los dedos sucios.
+103|Y encima pesa. No es nada apropiada para leer de pie.
+104|Además, como son unas 250 hojas grapadas a la fuerza por el medio, se rompe enseguida.
+105|Se mire como se mire, está mal hecha, pero ese debe de ser el secreto de su éxito.
+106|Dejando eso aparte, quien es capaz de leer esta revista de pie en la tienda puede llamarse profesional.
+107|...Cómo pesa...
+111|Bueno... Ahora, una revista de videojuegos...
+112|¿Habrá salido algún juego nuevo...?
+113|De vez en cuando podría leer una de cocina...
+114|La cocina de hoy
+115|...Qué título tan poco imaginativo.
+116|100 recetas de hombre: fines de semana con ella
+117|...Qué descarado.
+118|¡Lo vio el ama de casa! ¡Al asalto! El almuerzo del vecino: el arte de los almuerzos en serie de la guía turística entre vapores
+120|Como ya me daba igual cualquiera, tomé un libro de la pila que tenía delante.
+121|A ver... "Lo básico de la cocina empieza por el 'sa-shi-su-se-so'. Es algo que inventaron nuestros antepasados..."
+122|...Suena a sermón...
+123|Devolví el libro a la pila.
+127|Bueno... Ahora, una revista de videojuegos...
+128|Fui hacia la sección de revistas de videojuegos.
+129|...Pero bueno, hay tantas que no sé cuál leer.
+130|"Super Blade Engine", "Blade Engine Trueno", "The Blade Engine", "Bladetsu"... Todas son revistas de una consola que se llama "Blade Engine".
+131|Bueno... Voy a leerlas todas.
+132|<¡Exclusiva! Llega "Remontada", el esperado juego de Grandpa>
+133|<¡Un, dos y a la venta "Remontada"!>
+134|<¿"Remontada" costará 5100 yenes?>
+135|<¡Lo nuevo de Grandpa es "Remontada"!>
+136|...Mmm... Son todas más o menos iguales.
+137|Además, ¿por qué la foto del juego nuevo es la misma en todas?
+138|Hasta parece que las haga el mismo redactor.
+139|Por cierto, ¿qué saldrá la semana que viene?
+140|Quise echar un vistazo al calendario de lanzamientos, pero, al verlo repleto, con más de cuarenta títulos por día, se me quitaron las ganas.
+141|¡¡...Quién va a poder comprar tanto!!
+142|Y fue entonces.
+143|¡Agh...!
+144|De repente sentí que me quedaba sin aire.
+145|Un ahogo, como si me apretaran el cuello.
+146|En el cuello, el tacto fresco de unas manos.
+147|...Es más, me están estrangulando, oigan.
+148|Al darme la vuelta, ahí estaba Koyomi-san.
+149|Hola, estudiante descarriado. Mira que encontrarnos aquí. ¿Oíste mi mensaje?
+150|◎※→÷Å←ＰＫＫ～～
+151|Ah, perdona, perdona.
+152|Uuuf.
+153|Creí que me moría.
+154|¿Será que esta mujer saluda siempre así?
+155|¿Y el mensaje?
+156|¡Si estoy aquí es porque lo oí!
+157|Ah, pero habíamos quedado a las cuatro. Todavía es un poco temprano, ¿no?
+158|Lo dijo Koyomi-san mirando el reloj que llevaba en la muñeca izquierda.
+159|Por cierto, ¿qué estabas leyendo?
+160|Mm, ah, nada, nada.
+161|¿Eh? ¿Lo escondes? ...Qué sospechoso. ¿...Era algo picante?
+162|¡Como si fuera a leer eso aquí de pie!
+163|Entonces, ¿manga para chicas?
+164|...Ah... ¡N-no!
+165|No está bien tener secretos. ¿...Una revista de anime?
+166|De vez en cuando...%T30 ¡Que no las leo!
+167|Jiji, si estás en la sección de videojuegos, no sirve de nada que lo escondas. No hacía falta ocultarlo...
+168|A-ah,%T10 o sea que lo sabía desde el principio...
+169|Vuelvo a empezar.
+170|¿Y ahora qué hacemos?
+171|No tienes nada que hacer, ¿no? ¿Tomamos un té?
+172|Si invita usted...
+173|...Claro, claro, eres un estudiante sin un yen. Te invito.
+174|¡Gracias! ♪
+175|Entramos en una cafetería de por ahí cerca.
+176|Quizá por ser domingo, no había el bullicio habitual; se respiraba un aire más bien adulto.
+177|Por cierto, usa la entrada que te di el otro día, ¿eh?
+178|Ah, sí, la usaré. Será un honor usarla.
+179|...¿Y qué? ¿Te va bien con tu novia?
+180|Mi novia...
+181|...¿Mi novia...?
+182|¿Eh? Mmm... ¿Bien, en qué sentido?
+183|¿En qué punto están?
+184|...Mmm.
+185|¿No me digas que ni siquiera se han dado un beso...?
+187|Al menos habrán salido juntos, ¿no?
+189|¿Qué le digo?
+190|¿Eeeh? ¿No me digas que no es correspondido? Qué repelús. Díselo de una vez.
+191|...¿Se lo puedo decir?
+192|Mira, esas cosas, si te callas, no las va a saber jamás.
+193|Si quieres, te ayudo.
+194|...S-si%T10 fuera posible...
+195|Bueno, da igual. Por de pronto, si no la invitas con la entrada del otro día, no hay nada que hacer.
+196|Sí.
+197|Ánimo, muchacho.
+198|Sííí.
+199|Así me gusta... Oye, como que me dio hambre, ¿eh?
+200|Todavía no es hora de cenar.
+201|¿Tú no quieres nada, Tomoya-kun?
+202|Ahora que lo dice, yo también tengo hambre.
+203|Como en casa no hay nadie, no he comido nada desde la mañana.
+204|En cuanto lo pienso, me entra un hambre tremenda.
+205|Por cierto, Tomoya-kun, tú siempre comes pan. ¿Tu mamá no te prepara el almuerzo?
+206|A veces sí, pero este mes no está, así que imposible.
+207|Hmm, ya veo. Pero bueno, qué hambre tengo, Tomoya-kun.
+208|Pues pida algo.
+209|Mmm... Es que me da pena gastar...
+210|¿Es para pensárselo tanto?
+211|¡Bien! Entonces vamos ya a hacer las compras y compramos también algo para picar. Decidido.
+212|De verdad tiene hambre, ¿eh?
+213|Sí. ¡Vamos, vamos, a picar, a picar!
+214|Quizá por ser domingo por la tarde, la calle comercial está bastante animada.
+215|Padres con sus hijos, niños, y también parejas...
+216|Todos hacen sus compras con cara de felicidad.
+217|A ojos de los demás, ¿nosotros también pareceremos una pareja...?
+218|¿Qué quieres comer, Tomoya-kun?
+219|Mmm, una hamburguesa.
+220|Rechazado. ¿Otra cosa?
+221|Mmm, ramen.
+222|Eso lo puedes comer cualquier día.
+223|Entonces, tortilla.
+224|...Te estás burlando de mí... Ya basta, lo decido yo.
+225|...Como guste.
+226|Koyomi-san se mete de un salto en el supermercado de enfrente y enseguida vuelve con una bolsa en cada brazo.
+227|Tomoya-kun, sostenme esto.
+228|Me pasó las bolsas y volvió a irse a alguna parte.
+229|...Y ya estaba de vuelta. Parece que el pescado y la carne los compra en tiendas pequeñas.
+230|Así hay menos basura de bandejas y eso.
+231|Le gusta bastante cocinar, ¿no?
+232|Es que, con la madre que tengo... Me tocaba preparar también la comida de mi hermano pequeño.
+233|Vaya, así que tiene un hermano.
+234|No sé si no me oyó, pero me pareció que hacía como si no hubiera dicho nada.
+235|En tu casa hay utensilios de cocina, ¿no?
+236|Sí, bueno, lo básico...
+237|Entonces, solo falta...
+238|¡Todo listo! Bueno, ¡vamos a tu casa, Tomoya-kun!
+239|Vaya, qué casa más amplia... Y el baño está bien limpio. ¿Te lo pido prestado?
+240|¡¿Eh?!%T30 ¿Prestado...?
+241|O sea...
+242|Glup...
+243|Te tomo prestada la cocina, ¿eh? Vamos, ayuda tú también.
+244|Sí, señora.
+245|Te tomo prestado el delantal.
+246|Adelante.
+247|A ver, ¿cuál será el menú de hoy?
+248|Ante mis ojos hay un trozo de cerdo, bardana, zanahoria, jengibre, puerro, tofu y demás.
+249|¿Sopa de cerdo?
+250|¿Hamburguesa de verduras?
+251|Sorpresa: ¿filete ruso?
+252|Si hay cerdo y bardana, tiene que ser sopa de cerdo.
+253|¿Sopa de cerdo?
+254|¡Meeec! ¡No!
+255|Si hay bardana y zanahoria, tiene que ser hamburguesa de verduras salteadas.
+256|Me encanta lo crujiente que es.
+257|¿Hamburguesa de verduras?
+258|¡Meeec! Estuviste muy cerca, pero no... Es más, ¿cómo que "hamburguesa"?
+259|A lo mejor hace un filete ruso con el tofu.
+260|Sorpresa: ¿un filete ruso?
+261|Uy, no. ¿Cómo se hace un filete ruso con estos ingredientes...? ¿...O sí que se podría?
+262|La respuesta es: cerdo estofado, bardana y zanahoria salteadas, y sopa de miso con tofu.
+263|A-ah,%T10 así que era eso. Yo pensaba que era un solo plato.
+264|Nadie dijo que fuera uno solo, ¿eh?
+265|Nada más decirlo, Koyomi-san se puso a cocinar.
+266|A mí también me toca ayudar, medio a la fuerza.
+267|Anda, lava el arroz. Primero ponle mucha agua y tírala enseguida.
+268|¡Fsssss...! ¡Plosh...! Plic, plic...
+269|¡Aaah! ¡No, que se te cae el arr...!
+270|Luego lo frotas, le pones agua y la tiras. Y repites hasta que el agua salga limpia.
+271|A duras penas terminé de lavar el arroz y puse en marcha la arrocera.
+272|¿Y ahora qué?
+273|Ahora, a preparar el estofado.
+274|Primero, ata el cerdo con un cordel.
+275|Lo ato como me dice.
+276|Y echa a la olla el jengibre, el puerro, todo.
+277|Lo echo.
+278|Primero que hierva para quitarle la espuma, luego a fuego lento, la tapa encima y listo.
+279|A fuego lento, la tapa encima y listo.
+280|Tienes cara de no cocinar mucho.
+281|Pues claro que no.
+282|¿Conoces el "sa-shi-su-se-so" de la cocina?
+283|Lo conozco.
+284|Mentira. La verdad es que no.
+285|Como me da rabia ir siempre perdiendo, me hago el enterado.
+286|¿De verdad lo conoces?
+287|Que sí lo conozco.
+288|Entonces, ¿la "sa"?
+289|Azúcar (satou)
+290|Paparda (sanma)
+291|Pimienta (sansho)
+292|La "sa" de "satou", azúcar. Aunque no sé por qué hay que echarla primero.
+293|La "sa" de "sanma", paparda. ¿Por qué estará tan rica cuando llega el otoño?
+294|La "sa" de "sansho", la pimienta japonesa. Son unos frutitos comestibles que hay en el monte.
+295|Mmm.
+296|¿Y la "shi"?
+297|Calamar en salazón (shiokara)
+298|Salsa de soja (shoyu)
+299|Sal (shio)
+300|La "shi" de "shiokara", calamar en salazón. Pide a gritos un arroz blanco.
+301|La "shi" de "shoyu", salsa de soja. En mi casa somos de la oscura.
+302|La "shi" de "shio", sal. "Salt", en inglés.
+303|Vaya.
+304|¿Y esa reacción...?
+305|Bueno, bueno. Ahora, la "su".
+306|Vinagre (su)
+307|Sandía (suika)
+308|Nabo (suzuna)
+309|La "su" de "su", vinagre. Esta es segura, ¿no?
+310|Mmm, la "su" de "suika", sandía...%T30 Aunque eso no se le echa a la comida...
+311|Su... su... ¿"Suzuna"? Creo que es otra manera de llamar al nabo.
+312|Ya veo.
+313|Esto me da mala espina.
+314|Vamos con la siguiente. Adelante. La "se".
+315|Perejil japonés (seri)
+316|Sal (shio)
+317|Salsa de soja (shoyu)
+318|Se... se... ¿"seri", el perejil japonés? Es una de las siete hierbas y huele muy bien.
+319|¿No será "shio", sal...?%T30 Se pronuncia "seeeo".
+320|¿Será "shoyu", salsa de soja? Creo que antiguamente se escribía "seuyu".
+321|Ajá, ajá.
+322|Ay, dígame ya la respuesta.
+323|Y la última. ¿La "so"?
+324|Salsa (soosu)
+325|Miso
+326|Fideos soba
+327|Esta es "soosu", salsa. Como tiene un sabor fuerte, se echa al final.
+328|¿No será el miso? Es que no se puede dejar que hierva.
+329|Mmm,%T10 mmm,%T10 mmm...%T10 ¿"Soba"...?%T30 No, ¿verdad?
+330|Lo sabes muy bien. ¿No será que en realidad te gusta cocinar?
+331|Mmm, no está mal. Dicen que, si los echas en ese orden, el sabor penetra bien. Te conviene recordarlo.
+332|No diste ni una. Esto es cultura general, ¿eh?
+333|...Bueno, yo voy a preparar lo demás, así que puedes esperar allá.
+334|Sííí.
+338|Tomoya-kun, la comida está lista.
+339|La voz de Koyomi-san me llega desde la cocina.
+340|Que una mujer que no es mi madre me diga "la comida está lista"%T20 es toda una novedad.
+341|Me senté a la mesa.
+342|¡Uah! ¡Qué increíble, Koyomi-san!
+343|¿Sí? Perdona que sean todo cosas tan sencillas.
+344|¡Buen provecho!
+347|...Qué rico.
+348|En parte será porque hacía mucho que no comía algo casero, pero Koyomi-san tiene buena mano.
+349|¿No está rico? Dejaste de comer...
+350|Estoy saboreando la emoción.
+351|Así me gusta, sincero.
+352|Quizá por lo distinto que es de lo que he comido últimamente, no puedo parar.
+353|Cuando me di cuenta, me lo había comido todo yo solo.
+354|Muchas gracias, estaba riquísimo.
+355|De nada.
+356|¿Cómo es que sabe cocinar, Koyomi-san?
+357|Mm, ¿no te dije que era porque mi mamá no cocina?
+358|¿Me lo dijo?
+359|A veces, con el inventario y eso, trabajaba hasta la noche.
+360|Y entonces siempre traía comida preparada, así que empecé a cocinar yo.
+361|Vaya.
+362|Casi nunca cocino para alguien que no sea de mi familia. Tuviste el privilegio de probar la rarísima cena de Koyomi. ¡Qué suerte la tuya!
+363|Jaja, qué cosas dice.
+364|...¿Casi nunca quiere decir que...?
+365|Las palabras de Koyomi-san me habían despertado cierto interés.
+366|"¿Casi nunca...?"
+367|"Estaba riquísimo"
+368|"Koyomi-san, ¿usted...?"
+369|Casi nunca... O sea, ¿que a veces sí le cocina a alguien?
+370|Jeje, puede ser.
+371|Ah, lo sabía...
+372|¿Qué pasa? ¿Te interesa?
+373|Un poquito...
+374|Te falta como un millón de años. Cuando seas un poco mayor, quizá te lo cuente.
+375|¿Un millón de años...?
+376|Te lo puedo dejar en unos veinticinco años luz.
+377|No, los años luz no se usan así...
+378|Muy propio de ella: se salió por la tangente.
+379|Bueno, yo ya me voy yendo. Otro día te vuelvo a cocinar. Adiós, adiós.
+380|Después de lavar los platos, Koyomi-san se fue a su casa.
+381|La despedí y volví a mi cuarto.
+382|Me dejo caer boca arriba en la cama y pienso en Koyomi-san.
+383|Hasta hace un momento, Koyomi-san estaba aquí.
+384|Había venido a esta casa.
+385|Tomó el cuchillo en la cocina y me preparó la cena, a mí.
+387|...A lo mejor a mí...
+388|...a lo mejor a mí me gusta Koyomi-san.
+390|...Pero ¿qué pensaría Ayaka?
+391|...Ayaka...
+392|Pero...
+393|Ah, pero estaba riquísimo de verdad. Puede que cocine mejor que mi mamá.
+394|...Preferí no tocar el tema y desvié la conversación hacia otro lado.
+395|¿De verdad? Qué alegría...
+396|De verdad, de verdad. Hasta querría que fuera mi mamá.
+397|Ah, tu mamá... Total, para ti, Tomoya-kun, soy una señora mayor, ¿no?
+398|Ah, no lo decía en ese sentido... Este, es que...
+399|Jiji, no lo digo en serio. Qué lindo eres, te lo tomas todo tan a pecho...
+400|...¿Y ahora qué? Encima de que lo intento arreglar...
+408|Ahora que lo pienso, en aquel momento...
+409|Ah, tu mamá... Total, para ti, Tomoya-kun, soy una señora mayor, ¿no?
+411|"Ah, tu mamá..."%T30 Eso dijo...
+412|¿Qué habrá querido decir?
+413|Me cocina, pero no es mi mamá...
+414|Entonces...
+422|Koyomi-san, ¿usted sale con alguien?
+423|...¿Eh?
+424|Mm, mmm... Es un secreto...
+425|...Sale con alguien, ya lo sabía...
+426|Por su actitud, me lo imagino.
+427|Pero ¿por qué me preguntas eso?
+428|Me preguntaba qué tipo de persona le gusta.
+429|Pues claro... Mira, me gustan los que son como tú, Tomoya-kun.
+430|Uy, qué mentira.
+431|Qué maleducado. ¿Crees que iría a cocinar a casa de alguien que no me cae bien?
+432|...También es verdad.
+433|Un momento... Uno no va a cocinar a casa de alguien que no le gusta.
+434|O sea...%T30 ¡¿O sea que a Koyomi-san le gusto?!
+435|Pero no tiene por qué gustarte una sola persona...
+436|Lo contrario de gustar es no gustar, y si cocinas o no cocinas...
+437|...Ya me estoy haciendo un lío.
+438|¿Qué pasa? Te quedaste callado.
+439|Ah... No, es que la comida estaba tan rica...
+440|Qué adulador. A ver si te vuelvo a cocinar otro día.
+441|¡Ay, pero qué tarde es! Me tengo que ir.
+442|Sí. Entonces la ayudo a lavar.
+443|Después de recogerlo todo conmigo, Koyomi-san se fue a su casa.
+446|Hasta hace un momento, Koyomi-san estaba aquí de visita.
+448|¿Solo para mí...%T30 solo por hoy?
+449|Seguro que hay alguien que le gusta de verdad.
+458|No, Ayaka está aquí.
+459|Me llevo la mano al pecho y me acuerdo de Ayaka.
+460|Su aroma me hace cosquillas en la nariz.
+461|Y así caí en un sueño profundo.
+462|No, así no puedo seguir.
+463|Es cierto que perdí a Ayaka por mi culpa.
+464|He vivido hasta ahora pensando solo en eso. Porque creo que es lo único que puedo hacer por ella.
+465|Y así seguirá siendo. Jamás me voy a olvidar de Ayaka, ni siquiera un minuto.
+466|Pero...
+467|Que yo salga con alguien que no sea ella no tiene por qué ser una traición.
+468|Seguro que Ayaka tampoco querría verme así.
+469|¿Me estoy... justificando?
+470|Es verdad, puede que sí. Me justifico.
+471|Pero vivir mirando hacia atrás tampoco es expiar una culpa.
+472|Eso es.
+473|A mí me gusta Koyomi-san.
+474|Cerré despacio los ojos.

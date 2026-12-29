@@ -1,0 +1,745 @@
+0|En el cielo vuela un halcón.
+1|Con las anchas alas agitándose en la brisa marina, contemplaba la tierra con su mirada penetrante.
+2|A lo lejos, un mar azul intenso y resplandeciente.
+3|Sentada sobre un mantel de pícnic, una familia se comía unos sándwiches alegremente.
+4|Los dos que parecían los padres charlaban y reían mirando el mar.
+5|Dos niñas pequeñas, una frente a la otra, estaban absortas jugando a las muñecas.
+6|Y había alguien más... un niño.
+7|Con un sándwich a medio comer en una mano y un robot de juguete en la otra, jugaba él solo.
+8|Al rato, la niña del pelo largo le habló.
+9|Oye, no juegues solito, juega con nosotraaas.
+10|La otra niña, con un vestido rosa pálido y la muñeca apretada en la mano, también miraba al niño.
+11|Bruuum, bruuum, fiuuu, ñiiic, ¡pum, cataplum, plaf...!
+12|El niño fingía descaradamente que no la oía.
+13|Oye, haz de papá, andaaa...
+14|¡Pum, pum! ¡Fsssh...!
+15|¡Oyeeeeee!
+16|¿Quién hace... de mamá?
+17|Lo preguntó el niño por lo bajo, sin dejar de mover el robot.
+18|Ahora, yo.
+19|Dicho esto, la niña bajó un poco la barbilla y se señaló la punta de la nariz.
+20|¡Pues entonces no!
+21|La niña del vestido ladea la cabeza, extrañada, mientras juguetea con el pelo de la muñeca.
+22|Pues... cambiamos. Yo hago de hija...
+23|Al oírlo, la niña del vestido se volvió de golpe, como apurada, y empezó a tirar del borde de la falda de la muñeca.
+24|¡Tampoco quiero!
+25|La mano de la niña del vestido se detiene.
+26|Es que ese juego es aburrido.
+27|La niña del pelo largo se tragó las palabras.
+28|Respiró hondo, apartó la mirada y pareció ponerse a pensar en algo.
+29|Brrrrrrrrrum, clanc...
+30|Al cabo de un rato, la cara de la niña del pelo largo se iluminó de golpe, como si se hubiera quitado un peso de encima.
+31|Oye, oye...
+32|Fiuuu, ñiaaaun...
+33|Si en todo el mundo solo quedáramos nosotros tres...
+35|Entonces...
+37|¿con cuál de las dos te casarías?
+38|Fiu...%T30............................
+39|El niño se queda paralizado.
+40|La niña del vestido también.
+42|Eso repitió la niña del pelo largo.
+43|Una brisa suave pasa acariciándoles el pelo.
+44|Nadie se mueve.
+45|Nadie dice nada.
+46|Solo corría, despacio, aquella brisa cálida.
+47|Y entonces, de repente, una sombra negra cruza ante los ojos del niño.
+48|Al mirarse la mano izquierda, el sándwich que debía estar ahí había desaparecido sin dejar rastro.
+49|Fue cosa de un instante, como por arte de magia.
+50|Al levantar la vista, se ve que el halcón, que aletea hacia lo alto, lleva la presa bien sujeta entre las patas.
+51|Las dos niñas se miraron y, como si algo estallara, se echaron a reír a carcajadas.
+52|El niño, en cambio, no hacía más que mirar el cielo, atónito.
+53|Pero su mirada no estaba puesta, ni mucho menos, en aquella gran ave que volaba en lo más alto.
+54|El cielo...%T30 Solo estaba mirando el cielo azul...%T30 limpio, sin una sola mancha.
+55|Como si más allá buscara algo...
+56|Como si buscara una respuesta...
+57|Para ocultar un corazón hecho un lío...
+58|Las palabras de la niña del pelo largo se le quedaron en el pecho, como la nieve que se va acumulando.
+59|Oye, Tomo-chan. ¿Cómo hacemos?
+60|¿Cómo hacemos%T30 con qué?
+61|Pues con la hora, el lugar para encontrarnos y eso.
+63|¿Eeeh? No me digas que se te olvidó.
+65|¿Habíamos quedado en algo...?
+66|¡El cine! ¡Me prometiste ir al cineee! Quedamos en ir juntos, ¿no?
+67|Hay que ver, ¿cuántas veces te lo tengo que decir? Te repetí mil veces que cuando terminaran los exámenes.
+68|¿Eeeh? ¿Pero qué dices? ¡Si hace mucho que terminaron!
+69|Todavía no...%K Mientras no se sepan los resultados de todas las materias, no se puede decir que los exámenes hayan terminado.
+70|B-bueno, eso es verdad, pero...
+71|Si me toca examen de recuperación, será el lunes. Así que pasado mañana tengo que estudiar, pase lo que pase.
+72|Ah, ya...
+74|Sopló el viento.
+75|Era un viento transparente.
+76|Las hojas caídas del borde del camino revolotearon con un ruido seco.
+77|Pero, no sé, Tomo-chan...
+78|De pronto pone una cara como si algo la atormentara.
+79|Tomo-chan... Te alegras, ¿no?
+80|¿Eh...?
+81|Fueron palabras que me tocaron en lo más hondo del pecho...
+82|¿En realidad no tenías muchas ganas de ir?
+84|Lo hacías por compromiso, ¿no...?
+85|N-no,%T30 qué%T30 va...
+86|Me quedo sin saber qué responder.
+87|Porque es verdad...
+88|Que no quería ir...
+89|No, no es que no me guste el cine, claro, ni que tenga nada contra Yue. No es por esa clase de motivos.
+90|Era que una sombra, como una pequeña niebla, había empezado a doler.
+91|Al otro lado de un muro muy grueso,%T30 callada, en silencio,%T30 como en un susurro,%T30 esa sombra me dice:
+92|"No debes ir..."%T30 Eso me dice.
+93|¿Porque hay examen de recuperación?
+94|Eso no es más que una excusa muy oportuna.
+95|Yue se dio cuenta.
+96|Se dio cuenta de la sombra que hay en mí.
+97|¡La semana que viene, la que viene! La semana que viene, seguro.
+98|No finjas.
+99|De qué sirve hacer eso...
+100|No. Da igual... Da igual.
+101|La sonrisa de Yue.
+102|Sus ojos mienten.
+103|Nunca había visto una sonrisa tan triste.
+104|¡Pues no te voy a invitar nunca más, Tomo-chan! ¡Beee!
+105|El perfil de Yue, que miraba hacia otro lado.
+106|Solo por un instante, bajó los ojos.
+107|¿Qué haces ahí parado como un tonto? ¡Si no te das prisa, llegaremos tardeee!
+108|No fui capaz de mirar a Yue mientras se alejaba corriendo.
+109|Aparto la vista de una manera poco natural y contemplo las hojas secas del borde del camino.
+110|Una de aquellas hojas, parda y reseca, rodó junto a mis pies con un ruido áspero, como gastado.
+111|Una mañana radiante...
+112|...aunque, claro, no para mí.
+113|Mi estado de ánimo: una gran inquietud y una pizca de confianza, revueltas en pleno caos.
+114|¿Por qué? Pues porque...
+115|Tomo-chan, hoy, después de clases, por fin es la recuperación, ¿eh?
+116|...Pues por eso.
+117|¿Qué tal? ¿Crees que te irá bien?
+118|Quién sabe.%K Bueno, creo que hice todo lo que tenía que hacer. Ahora solo queda dejarlo en manos del destino.
+119|Ah, ya.
+121|¡Ánimo, Tomo-chan!
+122|Asentí ligeramente.
+123|Normalmente le habría contestado alguna impertinencia, como "aunque no me lo digas", pero hoy, no sé por qué, agradecí sin más aquellos ánimos.
+124|Si hay algo que no entiendas, pregúntame lo que sea, ¿sí? Creo que hasta yo te puedo servir de algo. ...Aunque solo quedan unas ocho horas.
+125|Te lo agradezco, pero creo que no hace falta que te preocupes. En principio, todo lo que entra me lo aprendí bien.
+126|Hmm... Hoy estás un poco distinto, ¿no, Tomo-chan? Se te nota como un aura de que lo vas a lograr.
+127|Con cara de orgullo, asiento, esta vez exageradamente.
+128|Me quedo un poco más tranquila.
+129|Al decirlo, Yue se llevó la mano al pecho, aliviada.
+130|...¡Ah!%T30 Pero, ahora que me acuerdo, ¡había solo una cosa que no entendía!
+131|¿Eh? ¿Cuál, cuááál?
+132|Perdona que me desdiga, pero ¿te puedo preguntar algo?
+133|Claro.
+134|A ver...
+136|¿Qué es...%T30 una raíz cuadrada?
+137|Yue frunce el ceño y tuerce la boca.
+138|Mmm... Como me temía, la pregunta era un poquito difícil para Yue...
+139|Bueno, da igual.
+140|Que no sepa qué es una raíz cuadrada no tiene la menor importancia.
+141|No es ningún problema, no es ningún problema.
+142|No es%T30 ningún problema...%T30 ¿verdad...?
+143|Uf. Por fin se terminaron las dichosas clases.
+144|...Aunque no es momento de relajarse...
+145|Echo un vistazo al reloj.
+146|Faltaban todavía unos quince minutos para que empezara la recuperación.
+147|Enseguida saco del maletín el libro de Matemáticas y lo abro con decisión sobre el pupitre.
+148|Al ver las hileras de símbolos impresos,%T30 estuve a punto%T20 de sufrir un ataque de palpitaciones,%T20 ahogos%T20 y mareos.
+149|Siento el impulso violento de cerrar el libro de inmediato, pero aquí hay que aguantar.
+150|Puede pasar que en el examen caiga, tal cual, el problema que uno se aprendió de memoria justo antes de empezar.
+151|Apretando los dientes, empiezo un duelo de miradas con el libro de texto.
+152|(Pero es que las Matemáticas no hay quien las entienda. No sé si son integrales o pan integral, pero ya podrían explicarlo en un idioma más claro...)
+153|Y mientras aguantaba con la cara desencajada, como un reo en pleno tormento, se me acercó Yue.
+154|¿T-Tomo-chan? ¿Q-qué te pasa? ¿Estás bien? ¿Te duele algo?
+155|Sin dejar de apretar las muelas, le contesto con la voz que se me cuela entre los dientes.
+156|Nu tu prucupus.%T60 Ustuy bun.%T30 Nu mu dulu nudu.
+157|"No te preocupes, estoy bien, no me duele nada"... Pues no lo parece en absoluto, ¿eh?
+158|Sentí un poquito de respeto por Yue...
+159|¡Buaaah!
+160|Solté todo el aire y cerré el libro.
+162|Yue me miraba a la cara, preocupada.
+163|...¿Y? ¿Qué pasa?
+164|¿Eh...? Ah... Sí...
+165|No sé por qué, de golpe Yue se pone nerviosa.
+166|Tiene la cara tensa.
+167|A ver... Este... ¿Tomo-chan?
+168|¿Mm? ¿Qué?
+169|E-eeeh...
+170|Balbucea, con la mirada baja.
+171|Eeeste... O seaaa...
+172|¿Qué pasaaa?
+173|Y en ese momento...
+174|¡Hola! ¡Tomoya, tontooo!
+175|Nos interrumpió un tipo de lo más maleducado.
+176|O-oye, tú... Hace tiempo que te lo quería decir, pero yo no soy tan...
+177|¿Tan tonto? A saber. No estoy muy seguro. Tú eres capaz de creer que las integrales son un tipo de pan.
+179|Y que lo niegue alguien que va a hacer ahora un examen de recuperación es de lo menos convincente, Tomoya.
+180|Por lo visto, venía a aprovechar la ocasión para burlarse.
+181|Si le hago caso, me puede dejar destrozado el estado mental justo antes de un examen tan importante.
+182|Así que decidí ignorar a Shin y volver a dirigirme a Yue.
+183|A veeer, ¿y? ¿Qué me ibas a decir, Yue?
+184|¿Eh? ¿Q-qué?
+185|¿Cómo que qué? ...Lo que me ibas a decir hace un momento.
+186|Ah... Aaah... Aaah... ¿Eso?
+187|Eso era... Eeeh... Es queee...
+189|...No, nada, déjalo.
+191|¿Mm?
+192|¡Nada, nada! ¡Otro día te lo digo!
+193|¿Eh? ¿No será que es algo que no quieres que yo oiga?
+194|¡No!
+195|Yue lo niega sacudiendo la cabeza con todas sus fuerzas.
+196|No es nada de eso, ¿eh?
+197|Pues entonces dilo...
+198|¿Mm? Que no, que no, que no importa. ¡Otro día, otro día! Otro día te lo cuento...
+199|¿?
+201|¡Bueno, tengo reunión del comité, así que me voy!
+202|Sin esperar respuesta, Yue sale corriendo, atropellada, como si huyera.
+203|Y justo antes de cruzar la puerta, se da la vuelta...
+204|¿Tomo-chan?
+206|Mucho ánimo... con la recuperación, ¿eh?
+208|Shin y yo nos quedamos callados, viendo cómo Yue salía apurada del salón...
+209|Aquí hay algo, seguro.
+210|Shin lo murmuró con una risita, mirando la puerta del salón, donde ya no había nadie.
+211|¿Algo...?%T30 ¿Qué?
+212|A ver... En abstracto, algo así como "el conflicto de querer decir algo y no poder".
+213|¿Y en concreto?
+214|Sí. Por ejemplo, puede que en realidad quisiera decirte algo así:
+215|"La verdad es que yo... todavía no soy del todo una persona adultaaa..." O algo así.
+216|...¿Qué?
+217|"Las muelas de leche... todavía no se me caen. No me salen... los dientes nuevooos..."
+218|¿Y dices que Yue tiene un conflicto por eso?
+219|...O-oye, oye, ¡no te lo tomes en serio! ¡Es broma, es broma!
+220|¿Broma?
+221|¿Eh? ¿Qué te pasa? El Tomoya de siempre jamás se tomaría en serio una cosa así, ¿no?
+222|¿T-tú%T30 crees...?
+223|Entonces Shin apartó la mirada solo un instante y se le dibujó en los labios una sonrisa como de resignación.
+224|Bueno, por ahora, de este asunto no voy a decir nada más. Lo dejo a tu imaginación, Tomoya.
+225|¿A mi...%T30 imaginación...?
+226|Es que prometí que no volvería a tocar ese tema...
+227|De pronto, un leve ruido resonó en el fondo de mis tímpanos.
+228|El muro que hay en mí...
+229|Al otro lado de ese muro tan grueso, alguien está llamando: toc, toc.
+230|Seguro que es... una señal de advertencia.
+231|En realidad, puede que yo entienda qué es lo que Shin intenta decir.
+232|Bueno, yo también me voy a ir yendo...
+233|Entra un profesor al que no había visto nunca, con las hojas del examen bajo el brazo.
+234|No sé qué habrá pasado, pero seguro que se lo endosaron a última hora, solo para vigilar esta recuperación.
+235|Tenía una cara de fastidio tremenda.
+236|Shin lo vio, me dio una palmada en la espalda y se fue.
+237|Al rato me entregan la hoja del examen.
+238|Mientras la miraba distraído, me puse a pensar en Yue.
+239|(¿Qué demonios me querría decir Yue...?)
+240|Pero ahora no es momento de pensar en eso.
+241|Lo primero es quitar de en medio el obstáculo que tengo delante.
+242|Respiré hondo una vez y agarré con fuerza el portaminas.
+243|Conteniendo a duras penas un rechazo cada vez más fuerte...
+247|Me había salido más que bien.
+248|También porque era muchísimo más fácil que el examen normal, pero, bueno, dejemos eso aparte...
+249|¡Si es que, cuando quiero, puedo!
+250|...Decido felicitarme a mí mismo como es debido.
+251|Bueno, me voy a casa de una vez.
+252|Puse la mano en la puerta de mi casillero.
+253|Y, con la mano ahí puesta, me quedé pensando un momento.
+254|Había sentido por dentro algo así como un pequeño murmullo.
+255|Era un impulso sincero que me salía de dentro.
+256|En el fondo, me intriga...
+257|Lo que venía después de aquello que Yue no llegó a decir no se me va de la cabeza...
+258|Aparté despacio la mano del casillero.
+259|Sin darme cuenta, estaba subiendo la escalera.
+260|Seguramente la reunión del comité todavía no ha terminado.
+261|No se llevó el maletín, así que, si la espero, seguro que vuelve al salón.
+262|Hay que ver, esta Yue... Mira que dejar las cosas a medias en un momento así...
+263|Aunque refunfuñaba, subía los escalones más rápido que de costumbre.
+264|Tratándose de Yue, total, seguro que es alguna tontería...
+265|Pero, no sé por qué, el corazón me latía más rápido.
+266|A medida que me acercaba al salón, sentía que aquel murmullo de dentro iba creciendo poco a poco.
+267|Por las ventanas se colaba el sol del atardecer.
+268|En este momento, todo el largo pasillo está rojo.
+269|Había un silencio que parecía mentira.
+270|Siento como si el silencio me fuera empapando el cuerpo.
+271|El olor del polvo, un poco húmedo, traía consigo el presagio de la noche que se acercaba.
+272|(Eso se lo puedo preguntar hoy, cuando llegue a casa, por teléfono.)
+273|Echo a andar despacio hacia el salón.
+274|(No hay ninguna necesidad de preguntárselo ahora.)
+275|Avancé con cuidado, consciente de cada paso.
+276|(No hay por qué esperarla solo para oír una tontería.)
+277|Cuanto más me fijo, más me parece que esos pies no son los míos.
+278|(Si solo voy a perder el tiempo...)
+279|Llegué incluso a tener la ilusión de que no era yo el que se movía, sino el pasillo.
+280|(Y entonces... ¿por qué estoy...?)
+281|...Y en ese momento...
+282|Me llegó al oído una voz queda, como ahogada.
+283|Era una voz de verdad muy tenue.
+284|Pequeña...%T30 fina...%T30 débil... Una voz imposible de oír si uno no aguza bien el oído...
+285|Y, sin embargo, tenía un eco que oprimía el pecho.
+286|Salía de nuestro salón, justo ahí delante.
+287|No hay duda: al otro lado de esa puerta entreabierta...%T60 está ella.
+288|En ese instante, el murmullo llegó a su punto más alto.
+289|(N-no%T30 puede ser...)
+290|A cada respiración, la boca del estómago me arde y me duele.
+291|(Es imposible...%T30 ¿verdad...?)
+292|Mientras me lo repetía, contuve la respiración y miré hacia el otro lado de la puerta.
+293|No puedo moverme.
+294|Me había quedado como congelado.
+295|Fue un impacto como si me desgarraran el cuerpo.
+296|...Yue está llorando.
+297|En aquel espacio teñido de rojo,%T30 cabizbaja, como si la hubieran dejado ahí sola,%T30 llora callada,%T10 en silencio.
+298|¿Por qué...?
+299|Hasta desde aquí se veían con claridad los lagrimones que le corrían por las mejillas.
+300|Una lágrima...
+301|Y, siguiendo su rastro,%T30 otra%T10 más...
+302|Sin parar, sin fin, se le desbordan y caen.
+303|Sacude los hombros, como si tratara de aguantarse...
+304|Le tiembla la vocecita...
+305|¿Por qué?
+306|¿Por qué lloras?
+307|Yue...
+308|Yue...
+309|...no es de las que lloran, ¿no?
+310|Buaaa, buaaa...
+311|¿Alguien te moleztó?
+312|Snif... Snif...
+313|Al que te molezte, Yue-chan, yo le pego un puñetazo.
+314|No es ezo.
+315|¿Eh?
+316|Me corté un dedo.
+317|¿Un dedo...?
+318|Me corté con las tijeras.
+319|...¡Ez verdaaad! ¡Te zale zangre!
+320|Quería hacerte un legalo, Tomo-chan...
+321|...¿Y ezto qué ez?
+322|Un tulipán... ¿A que es bonito?
+323|Corté papelitos, los pegué con cinta, y así lo hice, ¿zabes?
+324|¿Un tulipán?
+325|El rosa es el mío. El celeste es el tuyo, Tomo-chan. Toma.
+326|Un tulipán celeste no...
+327|¿?
+328|...G-gracias.
+329|Y entonces, me corté el dedooo...
+330|Me... me... me duele muchooo... Buaaa...
+331|¡Ya zé, pero no llores más! ¡No puedes llorar!
+332|¡Buaaa...!
+333|Pase lo que pase, tú, solo... ¡tienes que sonreír!
+334|Por eso te pusieron Yue: quiere decir "solo sonreír"...
+335|Ezo me dijo tu mamá, Yue-chan.
+336|...Snif... Snif...
+337|Por ezo tú no eres de las que lloran, Yue-chan. Nunca, ¿eh?
+338|¿Entendizte?
+339|No enten... d... ¡Buaaa, buaaa!
+340|...¡El tulipán!
+341|¿Bua...?
+342|El tulipán... Te zalió muy bien, ¿eh?
+343|...¿Me zalió bien?
+344|Ez muy bonitooo.
+345|...¿De verdad?
+346|Zí.
+347|...Jiji ♪
+348|¿Ves? Por ezo...
+349|Por eso Yue... no puede llorar.
+350|Pensé en entrar corriendo en ese mismo instante.
+351|Si me burlo de ella,%T30 si la molesto,%T30 si le suelto una broma tonta como siempre%T30 y hago el payaso,%T20 seguro que enseguida se echa a reír.
+352|Saca la lengua,%T30 sonríe con un poco de vergüenza%T30 y se hace la fuerte:%T30 "No estoy llorando, ¿eeeh?".
+353|Seguro que sería así.
+354|Y sin embargo...
+355|Sin embargo, los pies no se me movían.
+356|Tampoco me sale la voz, como si me hubieran aplastado la garganta.
+357|Estaba rígido, como si se me hubieran paralizado todos los nervios.
+358|...Lágrimas.
+359|Unas lágrimas que no habría querido ver jamás.
+360|En sus mejillas transparentes, dos surcos brillantes.
+361|Hasta el pelo, que se curva suavemente hasta la boca, está mojado.
+362|En el dorso de la mano, unas cuantas gotas.
+363|La punta de los dedos, dorada por el sol poniente.
+364|Y...
+365|Lo que esos dedos sujetaban con fuerza era...
+366|...una fotografía.
+367|Una fotografía...
+368|Yue mira fijamente esa foto.
+369|Aunque llora a mares, no aparta la vista;%T30 aunque le tiemblan los dedos, no la suelta...
+370|Cayó otro lagrimón.
+371|Estalló sobre la foto en gotitas finísimas.
+372|Gotitas doradas.
+373|La foto mojada.
+374|Desde aquí no puedo ver qué hay en ella.
+375|Pero lo sé.
+376|Seguro que es...
+377|...una foto del pasado que quiere olvidar.
+378|...Del pasado que no quiere olvidar.
+379|...Del pasado que no puede olvidar.
+380|...Lágrimas,%T30 y una foto.
+381|En un rincón del pecho, algo me dolía con un crujido de pena.
+382|Al final, no fui capaz de hablarle a Yue.
+383|Para empezar, no tenía nada que decirle.
+384|Dejarla tranquila era la mejor opción.
+385|Para Yue...
+386|Y también para mí...
+387|Durante todo el camino a casa no hice más que pensar en Yue.
+388|Las lágrimas de Yue.
+389|Seguro que han corrido muchas veces sin que yo me enterara.
+390|Me dio pena pensar que, detrás de esa sonrisa tan despreocupada, se escondían en realidad lágrimas incontables.
+391|Igual que yo, Yue tampoco ha podido olvidar aquel pasado.
+392|Me invadió una sensación insoportable y, como siempre, me metí bajo las sábanas y cerré los ojos.
+393|Quiero olvidarlo todo cuanto antes...
+394|Pero, precisamente hoy, por más que pasaba el tiempo, no lograba dormirme.
+395|El sol de la mañana, en otoño, deslumbra.
+396|Creo que es porque el aire está seco y transparente.
+397|Además, esta mañana ando falto de sueño.
+398|La luz intensa me quema las retinas cansadas, y me escuecen.
+399|A mi lado, Yue no está.
+400|Claro.
+401|Porque voy a la escuela una hora antes de lo normal...
+402|No quería verle la cara a Yue.
+403|Aunque la viera, no sabría de qué hablarle.
+404|Seguro que Yue me saludará con la misma sonrisa de siempre.
+405|Para Yue, tanto ayer como hoy no son más que trozos de una vida cotidiana de lo más normal.
+406|Pero yo, seguramente, no podré tratarla con normalidad.
+407|Estaba claro que, cuanto más lo intentara, más forzado se me vería.
+408|Sé muy bien, claro, que evitarla así no está bien.
+409|Pero es que... ahora no puedo hablar con ella.
+410|Lo más incómodo de todo es estar los dos solos.
+411|Creía que, con llegar a la escuela, me las arreglaría de alguna manera.
+412|Si hay más gente, me parece que podré volver a ser el de siempre.
+413|Por eso, solo por hoy, quería ir solo.
+414|Para convertir el día de hoy en un día de lo más normal...
+415|Falta un minuto para que empiece la tutoría.
+416|El salón está tan ruidoso como siempre.
+417|Ya habían llegado casi todos mis compañeros.
+418|Menos una persona...
+419|¿Eeeh? ¿Hoy no viniste con Yue-chan?
+421|¿Eh? ¿Y eso?
+422|No, por nada en especial.
+423|Además, no es que hayamos quedado en venir juntos. Siempre coincidimos en el mismo tren, y por casualidad acaba siendo así...
+424|Hmm...
+425|Shin me mira otra vez con esos ojos tan suyos.
+426|Es una mirada que parece leerte por dentro, como si ya lo hubiera comprendido todo.
+427|Aunque me achiqué un poco, puse cara de no haber roto un plato y le sostuve la mirada.
+428|Por fin llegó Yue.
+429|Justo después, el profesor abre la puerta.
+430|Los que estaban charlando de pie se sentaron todos a la vez.
+431|Yue también se apresuró a ir a su sitio.
+432|Por supuesto, no pude hablar con ella.
+433|El profesor sube a la tarima.
+434|Bueno, voy a pasar lista.
+435|¿Qué habrá estado haciendo Yue...?
+436|¿No será que me estaba esperando?
+437|Pero, si fuera así, me habría hecho alguna señal de reproche.
+438|Tuvo tiempo de sobra para decirme con los ojos:%T30 "¡¿Por qué te adelantas sin míííí?!".
+439|Pero Yue no miró hacia mí ni un solo instante.
+440|Eso me preocupa un poco.
+441|Miro a Yue de espaldas, sentada en diagonal delante de mí, pero no se puede adivinar nada.
+445|En clase, yo estaba en las nubes.
+446|Dentro de unos minutos sonará el timbre del final de la primera hora.
+447|Y entonces, seguro que Yue vendrá a hablarme.
+448|Lo de esta mañana, la recuperación de ayer... Tendrá un montón de cosas que preguntarme.
+449|¿Y qué hago entonces?
+450|Si es posible, me gustaría meter a una tercera persona.
+451|...Y, en ese caso, solo hay un candidato perfecto.
+452|...Shin.
+453|Lo primero será hablarle a Shin.
+454|El tema es lo de menos.
+455|Me invento cualquier cosa.
+456|Con que Shin esté a mi lado, me basta.
+457|Así, seguro que hasta yo podré tratarla con normalidad.
+458|Terminó la clase.
+459|Voy enseguida adonde está Shin.
+460|Oye, Shin.
+461|¿Mm?
+462|¿Tú eres grupo sanguíneo?
+463|¿¿¿Eh???
+464|Que si eres grupo sanguíneo.
+465|¿No será que me preguntas... de qué grupo soy?
+466|...También se puede decir así.
+467|¿Cómo que "también"...? Bueno, da igual. El grupo sanguíneo, ¿no? Soy del A.
+468|Del A,%T30 ¿eh...?
+469|Miro de reojo a Yue.
+470|Seguía sentada en su sitio.
+471|Serán cosas mías, pero su perfil parece apagado.
+472|¿Por qué me lo preguntas?
+473|Bueno, bueno, bueno... ¿Y tu signo del zodíaco?
+474|...¿Leo...?
+475|Hmm... Leo, ¿eh...?
+476|Mientras lo digo, vuelvo a mirar hacia el sitio de Yue.
+477|Pero ahí...
+478|...no había nadie sentado.
+479|Miro instintivamente hacia la puerta.
+480|Y vi la espalda de alguien que estaba saliendo del salón.
+481|(¿Yue...?)
+482|(¿Habrá ido al baño?)
+483|¡Oye, Tomoya! ¿Y para qué era?
+485|Me preguntas el grupo sanguíneo, el signo... ¿Me vas a adivinar algo?
+486|¿Adivinarte?
+487|Tal como va la conversación, sería eso, ¿no?
+488|Ah... Bueno, si tanto insistes, te lo voy a adivinar. Leo y del grupo A, ¿no?
+489|Shin asiente.
+490|Eres bastante caprichoso, pero, por otro lado, siempre actúas pensando en los sentimientos de los demás.
+491|Eres decidido, pero también tímido, y, para lo ordenado que eres, tienes un carácter más bien descuidado.
+493|¿Qué tal? ¿Acerté?
+494|I-increíble... Soy exactamente asííí...
+495|Shin se maravilla, con los ojos húmedos.
+496|Pensé que la adivinación, al fin y al cabo, no es más que eso.
+497|Después, aunque terminó la clase, Yue no volvió al salón.
+498|A la hora del almuerzo oí de pasada a una chica de la clase:%T30 "Imasaka-san se sentía mal y se fue temprano".
+499|Me convencí de que por eso había llegado casi tarde, por eso se la veía desanimada y por eso se había ido sin decirme nada.
+500|Sea como sea, hoy me libré de hablar con Yue.
+501|En cierto modo, se puede decir que me vino bien.
+502|Pero no puedo seguir arrastrando siempre estos sentimientos.
+503|Para mañana por la mañana tengo que ser otra vez el Mikami Tomoya de siempre.
+504|Voy a volver pronto a casa y a dormir a pierna suelta.
+505|Ya sabía que ese era el método más eficaz.
+506|Una pareja que pasa ante mí jugueteando.
+507|Una chica con pinta de alumna modelo, con una montaña de hojas en los brazos.
+508|El profesor de Química, que camina arrastrando las sandalias.
+509|Un día normal y sin nada especial que va pasando despacio.
+510|El sol, entre las ramas, entraba hasta la mitad de la entrada.
+511|Cada vez que se mecía una rama, se mecían las sombras, y con ellas cambiaba también la luz.
+512|Un enjambre de luces titilantes, flotando.
+513|Poco a poco se me va nublando la conciencia.
+514|Será por la falta de sueño.
+515|Eché muchísimo de menos mi cama blandita.
+516|Tras frotarme varias veces los pesados párpados, agarro el tirador de mi casillero y abro la puertecita.
+517|Ahí estaban mis zapatos, un poco gastados, y...
+518|(¿¿¿???)
+519|...no sé por qué, un sobre de color celeste pálido.
+520|Un sobre bonito, puesto como si nada encima de mis zapatos mugrientos...
+521|No tengo la menor idea de qué puede ser.
+522|(¿Qué será...?)
+523|Tomé el sobre con cuidado.
+524|Tiene un tacto liso y suave.
+525|No está cerrado.
+526|La solapa se había levantado un poco y dejaba una rendija.
+527|Lo miro por detrás,%T30 por delante...%T30 Le doy la vuelta una y otra vez, pero no se ve nada escrito en ninguna parte.
+528|Ni siquiera letra impresa.
+529|Era un sobre celeste completamente en blanco.
+530|Miro dentro.
+531|Hay un papel blanco doblado.
+532|Lo saqué y lo desdoblé.
+533|Y en el centro de aquel papel sin renglones, blanco como la nieve recién caída, solo había una línea...
+535|%C0000%LC%FS¿Cuándo dejará de llover?⑳%FE
+537|...La lluvia.
+538|Un temblor se me extiende desde la nuca.
+539|No puedo respirar bien.
+540|Tengo la garganta tan seca que me duele como si me la pincharan.
+541|...La lluvia.
+542|La sangre me recorre todo el cuerpo con tanto ímpetu que parece retorcerme las venas.
+543|El cuerpo me arde como el fuego.
+544|En la espalda me brota un sudor pegajoso.
+545|Fue un impacto como si me hubieran abierto el pecho y arrancado el corazón.
+546|...La lluvia.
+547|Aquella tarde de lluvia.
+548|El mundo perdió el color...%T30 El tiempo se detuvo...
+549|Los recuerdos que quiero olvidar...
+550|Los recuerdos que no puedo olvidar...%T30 están ahí...
+551|...
+552|...Aquel día, por un asunto sin importancia, me hicieron ir a la escuela a ayudar, aunque era día libre.
+553|Cuando por fin me dejaron libre y salí del edificio, la lluvia ya se echaba encima, y una gota fría me rozó la mejilla.
+554|Pensándolo bien, era una lluvia de nada: si me hubiera ido rápido a casa, no habría pasado nada.
+555|Pero entonces yo...
+557|Ah, ¿hola? ¿Es la casa de Hizuki-sa...?
+558|Ah, ¿Tomoya?
+559|Oh, esa voz... ¿Ayaka?
+560|Sí. ¿Qué pasa? ¿Hoy no ibas a estar en la escuela?
+561|Y en la escuela estoy.
+562|¿Y ya terminaste lo que tenías que hacer?
+563|Sí. Me preocupaba qué me iban a hacer hacer, pero solo era poner en orden unas hojas impresas y engraparlas... Nada más.
+564|Hay que ver, ya podría hacerlo solo... Algo así, ¿no?
+565|Bueno, eso te pasa por saltarte clases para irte a los videojuegos y esas cosas.
+566|Qué bien que haya quedado en eso, ¿no?
+567|Ah... Es verdad. Oye, te llamaba porque... allá también está lloviendo, ¿no?
+568|Sí. Y eso que por la mañana no llovía nada.
+569|Pues, perdona que te lo pida, pero... ¿me podrías traer un paraguas? Es que hoy mi mamá no está.
+570|Ah, hoy no está tu mamá... Qué remedio, te lo llevo.
+571|Gracias. Ya te lo compensaré.
+572|Sí. Esperaré sin hacerme ilusiones...
+574|Bueno, voy en unos diez minutos. Estás en la entrada, ¿no?
+575|Sí. Cuento contigo.
+576|Aquella llamada, que terminó así, como si nada, fue la última conversación entre Ayaka y yo.
+577|En ese momento, sin saber nada, solo esperaba a que llegara Ayaka.
+578|De pronto... me pareció oír una sirena a lo lejos.
+582|Como si aquella sirena me lo hubiera dicho en secreto...
+583|Por más que esperé, Ayaka no apareció.
+584|Volví a llamar, pero esta vez solo me respondió la voz mecánica del contestador.
+585|Un murmullo, una inquietud que casi me daba náuseas...
+586|Con un mal presentimiento, salí corriendo bajo la lluvia, sin importarme mojarme.
+587|Como un animal que no sabe hacer otra cosa que correr...
+588|Corrí...%T30 solo corrí...
+589|Y al final de la carrera, lo que había era...
+590|Ah...%T30 Aaah...
+591|Sobre el asfalto, donde la lluvia formaba una corriente delgada... poco profunda... estaba tirado...
+592|...estaba tirado%T30 ...un paraguas blanco, abierto,%T30 meciéndose bajo las gotas...
+593|Yo sabía que era el paraguas de Ayaka...%T30 y por eso...
+594|Ayaka se había ido por mi culpa...
+596|Por eso...%T30 todo...
+598|La tierna sonrisa de Ayaka...
+599|Las lágrimas que le corrían por las mejillas...
+600|Su pelo suave...
+601|El aroma a cítricos...
+602|Un calor... que no volverá nunca...
+603|Quiero... estar contigo siempre...
+604|Eso dijo Ayaka.
+605|"Siempre...%T30 contigo..."
+606|Durante un tiempo, después de aquello, no pude hablar.
+607|Había perdido las palabras.
+608|No oía nada,%T30 no veía nada,%T30 por dentro me quedé vacío.
+609|Deseé que desapareciera el mundo entero.
+610|Me encerraba todo el día en el cuarto y me dejaba flotar en un tiempo que no se acababa nunca.
+611|Pasaron varios meses hasta que por fin pude volver a conversar con la gente.
+612|Para vivir...%T30 Sí,%T30 literalmente para poder vivir, guardé los recuerdos de Ayaka en lo más hondo del corazón.
+613|Los guardé, cerré la puerta...%T30 pero no fui capaz de echarle la llave.
+614|Dejaba la puerta abierta a propósito.
+615|Para poder ir allí en cualquier momento...
+616|Para poder estar... siempre juntos...
+617|Si hubiera cerrado esa puerta, puede que no hubiera tenido que sufrir nunca más.
+618|Pero no quise.
+619|No quería olvidarla.
+620|Por mucho que doliera...
+621|Ese sentimiento no ha cambiado hasta hoy.
+622|El tiempo sigue detenido, sin transcurrir.
+623|Siempre, para siempre,%T60 sigue lloviendo.
+624|Me guardé la carta en el bolsillo y salí al patio.
+625|Sopla un viento frío del norte.
+626|Mientras camino despacio, pienso con calma en la carta.
+627|...¿Cuándo dejará de llover?
+628|Una sola línea.
+629|Aquellas letras impresas eran tan impersonales que, justamente por eso, daban todavía más pena.
+630|Quien la mandó seguro que es...
+631|Seguro que fue Yue.
+632|Para Yue, Ayaka, su amiga de la infancia, había sido tan importante como para mí.
+633|Siempre estaban juntas: cuando reía, cuando lloraba, cuando se enojaba, ahí estaba siempre Ayaka.
+634|Las dos eran prácticamente como hermanas.
+635|Fuera adonde fuera, aunque fuera al baño, a diez metros, Yue iba siempre detrás de Ayaka con sus pasitos.
+636|Enseguida le copiaba las frases y los gestos, y una vez hasta quiso hacerse el mismo peinado.
+637|Y creo que Ayaka también quería mucho a Yue.
+638|Si alguien se peleaba con Yue, Ayaka siempre se ponía de su parte.
+639|Aunque ese alguien fuera una persona adulta.
+640|Ayaka, desesperada por protegerla, soltaba una parrafada hecha una furia, y Yue, escondida detrás, se envalentonaba y decía todo lo que se le antojaba.
+641|No había rival para esas dos cuando se compenetraban.
+642|Esa cercanía no se podía explicar con unas palabras tan simples como%T30 "se llevan bien".
+643|Puede que las uniera un lazo más fuerte que el de dos hermanas de sangre.
+644|Y a esa Ayaka, para siempre...%T30 la perdió.
+645|Yue, a la que le habían arrebatado el corazón entero, tuvo que sentir un vacío sin fin.
+646|Desesperación.
+647|Más allá de la tristeza solo hay desesperación.
+648|Le quedó una herida profunda que no se cura jamás.
+649|Una herida%T30 igual que la mía...
+650|Una foto mojada de lágrimas.
+651|Es fácil suponer que era un retazo de aquellos días tranquilos de antes.
+652|Esa foto de recuerdo le oprimió el pecho a Yue con todas sus fuerzas...
+653|También dentro de Yue seguía lloviendo...
+654|...¿Cuándo dejará de llover?
+655|Con esa única línea, Yue intenta%T10 decírmelo todo.
+656|Está pidiendo ayuda.
+657|Me dice que la tristeza%T30 está a punto de aplastarla...
+658|Pero yo no puedo hacer nada por ella.
+659|Solo seguirá lloviendo, siempre, eternamente.
+660|La lluvia...%T30 no va a parar nunca...
+661|Llegó la mañana.
+662|Curiosamente, tengo el ánimo tranquilo.
+663|Siempre ha sido así.
+664|A la mañana siguiente de acordarme de Ayaka y retorcerme de tristeza, siempre vuelve una calma lisa y llana.
+665|Será que, al verme otra vez frente a una realidad que no tiene remedio, me resigno del todo.
+666|Era una quietud como la del mar en calma tras la tormenta.
+667|Esta mañana salí de casa a la hora de siempre.
+668|Porque lo único que puedo hacer por ella es comportarme con normalidad, como si no hubiera pasado nada...
+669|Convertir el día de hoy en un día de lo más normal.
+670|Pensé que esa era la única manera de aliviar el dolor.
+671|Pero Yue no está a mi lado.
+672|¿Pensará faltar...?
+673|Con esa preocupación crucé la puerta de la escuela.
+674|Abro la puerta del salón y lo primero que miro es el sitio de Yue.
+675|Yue había venido...
+676|Está ahí sola, sentada en silencio.
+677|Fui a mi sitio y dejé el maletín sobre el pupitre.
+678|Contemplo a Yue de espaldas.
+679|(¿No habrá cambiado de hora a propósito?%T30 Igual que hice yo ayer...)
+680|...Pero ¿por qué?
+681|...¿Por qué tiene que evitarme?
+682|Los pies se me habían ido solos hacia Yue.
+683|Algo está empezando a torcerse.
+684|Tuve la sensación de que algo que se había torcido en algún lugar, sin yo saberlo, se iba agravando por momentos.
+685|Tengo que hablar con Yue como es debido.
+686|A este paso, a lo mejor llega un punto en que ya no tenga remedio...
+687|¿Yue?
+688|Le hablé fingiendo toda la calma que pude.
+689|Por un instante, Yue pone cara de desconcierto.
+690|¿Tienes... un momento?
+691|Ah... P-perdona. Ahora... estoy ocupada...
+692|Dicho esto, apartó la mirada y bajó la cabeza.
+693|(¿Ocupada...?)
+694|En el pupitre de Yue no hay nada.
+695|En las manos tampoco tenía nada.
+696|Pero es algo importante. Muy importante...
+697|De verdad, perdona.
+698|Yue me corta e intenta levantarse.
+699|¡Espera!
+700|Sin pensar, la había agarrado de la muñeca.
+701|¡¿Te parece bien que sigamos así?!
+702|Las palabras me salieron solas.
+703|Dejándome llevar, estuve a punto de soltar todo lo que pensaba.
+704|Pero no es algo que se pueda hablar aquí.
+705|Así que...
+706|Después de clases%T20 te espero...
+707|Le dije solo eso y la solté.
+708|No puedo... Es que yo... estoy en el comité...
+709|Yue lo murmura con un hilo de voz, sin levantar la vista.
+710|Entonces, te espero hasta que termines.
+711|Yue no contestó.
+712|Callada, no se mueve.
+713|Los de la clase deben de haberse dado cuenta de la situación, porque cuchichean entre ellos.
+714|Era un ambiente muy desagradable.
+715|Por fin...
+716|Da igual...
+717|Se le escapó una voz muy pequeña, como un susurro.
+718|Ya da igual...
+719|Déjame en paz, por favooor...
+720|¿Que te deje en paz?%T30 ¿Cómo que te deje en paz...?
+722|No entiendo nada de lo que dices.
+724|Si no hablas, no me entero de nada...
+726|No reaccionó en absoluto.
+727|Ya... De acuerdo...%T30 Pero después de clases te voy a esperar, ¿eh?
+728|Que te digo que da igual...
+729|No da igual.
+730|De verdad que da igual...
+731|No, seguro que no da igual.
+733|Te espero, ¿eh?
+734|No me esperes...
+735|¿Eh...?
+736|No podía creer lo que oía.
+737|¡¡¡Que no me espereees!!!
+738|De repente soltó un grito ensordecedor.
+739|Todo quedó en silencio en un instante.
+740|¡Ya da igual! ¡Ya da igual todo! ¡Déjame en paz! ¡No te preocupes por mí!
+742|¡Por alguien como yo...!
+743|Y, mordiéndose los labios con fuerza, me miró a los ojos.
+744|Tiene los ojos húmedos.
+745|Era una mirada como de reproche.
+746|Sin poder abrir la boca ni moverme, solo pude quedarme ahí de pie, atónito.
+747|En la palma de la mano tenía un sudor desagradable.
+748|Yue no dijo nada más y se fue corriendo, como si se librara de mí.
+749|Pasa entre los pupitres,%T10 aparta a los demás,%T10 abre la puerta con todas sus fuerzas y sale.
+750|Vuelve el alboroto...
+751|Todos me miran con extrañeza...
+752|La mente se me quedó en blanco...
+753|Termina la primera hora...
+754|Termina la segunda...
+758|Yue ya no volvió en todo el día.
+759|Sentado en mi sitio, en el salón vacío, yo solo sigo esperando a Yue.
+760|Una promesa es una promesa.
+761|Si le dije "te espero", lo responsable es esperarla hasta el final.
+762|Aunque solo fuera algo que anuncié yo por mi cuenta.
+763|El salón, que ha perdido el calor.
+764|Unas motas de polvo flotan en la luz de la tarde.
+765|¿Se le habrá olvidado apagarlo a alguien?
+766|Del altavoz de la escuela llegaba un leve chisporroteo.
+767|Sonaba como la aguja de un tocadiscos que salta al final del surco.
+768|Miro por la ventana e intento averiguar qué fue lo que lo torció todo, cada vez más.
+769|Creo que lo que lo desencadenó fue aquella foto.
+770|Esa foto abrió en Yue la puerta de los recuerdos.
+771|Hasta ahora yo pensaba lo siguiente:
+772|que, al llegar la mañana, Yue ocultaría su tristeza y aparecería ante mí%T30 con una sonrisa...
+773|Pero me equivocaba.
+774|La tristeza se le había acumulado dentro hasta tal punto que ya no podía soportar su peso.
+775|...La carta.
+776|Aquella línea lo decía todo.
+777|Pero...%T30 entonces, ¿qué fue lo que me dijo esta mañana?
+778|"Déjame en paz, por favooor..."
+779|Eso dijo Yue.
+780|Por un lado, escribe una carta como pidiendo ayuda y, por otro, me suelta unas palabras como si me rechazara.
+781|No se le puede encontrar la menor relación.
+782|Solo me quedaba una irritación confusa, como si tuviera algo atravesado en el pecho.
+783|(No lo entiendo...)
+784|(No entiendo nada... Yue...)
+785|El altavoz suelta un último chasquido y enmudece.
+786|Solo en el pupitre de Yue, como olvidado ahí, colgaba el maletín negro.

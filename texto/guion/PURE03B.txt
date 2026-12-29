@@ -1,0 +1,425 @@
+0|...Bueno, pasemos a la siguiente página. Primero, traduce esta frase, la de más arriba.
+1|"Ride on this bus"...
+2|"Súbete a este autobús", ¿no?
+3|Sí... A ver, ¿y la siguiente?
+4|"Kick that ball."
+5|Es "Patea esa pelota".
+6|Correcto... A ver, ¿y la siguiente?
+7|Como dice "Kiss me softly"...
+8|"Dame, suavemente..."
+9|¿Dame, suavemente...?
+10|...............
+11|...¿Mm? ¿Y qué más?
+12|A-a ver...
+13|L-los imperativos los entiendo perfectamente, así que no hace falta que los hagamos.
+14|¿¿¿???
+15|O sea que, ¡siguiente página!
+16|Agobiado, pasé la página para disimular.
+17|¿Eeeh? ¿De verdad te sabes bien los imperativos?
+19|Hmm, entonces, bueno.
+20|Al decirlo, Ayaka estaba igual que siempre.
+21|Bueno, la siguiente página, ¿eh? ¿Vamos traduciendo en orden, desde arriba, como hasta ahora?
+22|Entendido. En orden, desde arriba, ¿no?
+23|"He likes to play tennis."
+24|"A él le gusta jugar al tenis."
+25|¡OK! ...A ver, la siguiente.
+26|"She came to study in Japanese."
+27|"Ella vino para estudiar japonés."
+28|¡Uaaah, increíble, increíble! ♪ ...A ver, ¿y la siguiente?
+29|"I want to touch her lips."
+30|"Yo quiero tocar sus..."
+31|¿Tocar sus...?
+33|...¿Eh? ¿No me digas que no lo sabes?
+34|N-no... No es eso...
+36|B-bueno, pues creo que con esto ya terminamos más o menos todooo...
+37|¿Eh? ¿Qué dices, Tomoya? ¡Si no vamos ni por la mitad!
+38|B-bueno, con lo que me enseñaste, el resto ya me las arreglo yo solo... Además... mira qué hora es...
+39|Muy nervioso, cerré a toda prisa el libro y los cuadernos.
+40|Y, con el movimiento, un lápiz salió rodando por el escritorio.
+41|Rueda, rueda, rueda... y cae.
+42|Me agaché y recogí el lápiz del suelo.
+43|Y, cuando levanté despacio la cabeza, delante de mis ojos...
+44|...estaba la cara de Ayaka.
+45|A menos de diez centímetros de mi nariz...
+46|Quise apartarme de un salto, pero, no sé por qué, el cuerpo no me respondía.
+47|Con los ojos transparentes de Ayaka clavados en mí, me había quedado paralizado, como si me hubieran hechizado.
+48|A... Ayaka...
+49|A duras penas conseguí que me saliera la voz.
+50|Pero Ayaka no contesta. Me mira fijamente a los ojos.
+51|Me pareció que en los suyos asomaban unas lágrimas.
+52|Oye... Tomoya...
+53|Ante aquella voz, que era casi un susurro, tragué saliva.
+54|.........¿Probamos?
+55|(...¿Eh?)
+56|No me salió la voz: las palabras se me quedaron pegadas al fondo de la garganta.
+57|¿Sí...?
+59|...¿Probamos?
+61|Ayaka cerró los ojos despacio.
+62|Tenía las pestañas largas y curvadas, y sus pequeños labios brillaban.
+63|Siento su aroma muy cerca.
+64|"¿Probamos?"... Lo dijo, sin ninguna duda.
+65|Tal como están las cosas, está claro a qué se refiere.
+66|O sea, que Ayaka...
+67|¡quiere un beso!
+68|¿quiere un beso?
+69|...¡quiere un beso!
+70|Seguro. No puede ser otra cosa.
+71|La sangre me hervía. Tenía la garganta seca y me costaba respirar.
+72|Ayaka, sin moverse, solo esperaba en silencio a que llegara el momento.
+73|Me armé de valor y le puse una mano en el hombro.
+74|Noté que aquel hombro delgado temblaba ligeramente, como si tuviera miedo de algo.
+75|(Tranquila...)
+76|Mientras lo murmuraba para mis adentros...
+77|...¿quiere un beso?
+78|¿Será eso? ¿De verdad será eso?
+79|Pero... ¿por qué?
+80|O sea, que... Ayaka... ¿¿¿a mí me...???
+81|Su leve respiración me hacía cosquillas en la cara.
+82|La cara de Ayaka, con los ojos cerrados, era tan bonita que me revolvía por dentro.
+83|En ese instante, mi corazón me dijo:
+84|(¡Los motivos, a estas alturas, qué más dan!)
+85|Dejándome llevar, me armé de valor y le puse una mano en la mejilla.
+86|Era tan suave que me eché a temblar de pies a cabeza.
+87|Obligando a moverse a mi cuerpo, tieso como un palo...
+88|yo, muy despacio...
+89|hacia Ayaka...
+90|¡Tooo-mooo-chaaan!
+92|Tom, tom, tom, tom, tom, tom...
+94|Se oyó la voz de Yue, que subía las escaleras a toda velocidad.
+95|Por puro reflejo, me aparté de la silla de un salto y me puse en pie...
+96|O eso pretendía, porque las piernas no me respondieron: me fui hacia atrás dando tumbos y acabé sentado de golpe en el suelo.
+97|Sentada en el taburete, Ayaka me miraba con los ojos como platos.
+98|¡Pam!%T30 ...La puerta se abrió con todas sus fuerzas.
+99|¡Tomo-chaaan! ¡Oye, escucha, escucha!
+100|¡¿Eh?! ...¡Aya-chan, tú también estabas aquííí!
+102|Es que... le estaba enseñando... a estudiar...
+103|Ah, ya veo, ya veo...
+104|¿Y tú qué haces ahí tirado, Tomo-chan?
+105|¿Eh? ¿Yo? N-no... Este... Pensé en hacer unos abdominales...
+106|¿...Eeeh?
+107|Mira, hay que estar en forma antes de un examen, ¿no?
+108|...18... 19... 20... 21...
+109|Como si nada, me pongo a hacer abdominales.
+111|¿Y qué te pasa, Yue-chan?
+112|¡Ah! ¡Es verdad, es verdad!
+113|¿Sabes? ¡Me di cuenta de una cosa increíble! ♪
+114|¿Una cosa... increíble?
+116|Página doce, tercera línea empezando por arriba...
+117|Aquí pone "gave", ¡¿no?!
+118|Después de eso, hasta muy entrada la noche, Yue y yo recibimos las severas clases de la profesora Ayaka.
+122|Y al día siguiente, después de clases...
+123|¡Oye, mira, mira, Aya-chaaan!
+124|Dando saltitos, Yue nos plantó delante la prueba de Inglés que habíamos hecho ese día.
+125|A ver, a ver...
+126|Me asomo por un lado para verla.
+127|¡Ooooh, ochenta y cinco! ¡Si es que tú, cuando quieres, puedes, Yue!
+128|¡Todo, todito, es gracias a Aya-chan!
+129|Si no me hubieras enseñado ayer, Aya-chan, no sé si habría llegado ni a la media...
+130|¡Gracias, Aya-chan! ♪
+131|Con una sonrisa avergonzada, Ayaka asintió levemente.
+132|Por cierto, ¿y a ti qué tal te fue, Tomo-chan?
+133|¿A mí? A mí...
+134|Mientras lo decía, rebusqué en el bolsillo, saqué la prueba y se la enseñé con orgullo.
+135|...¿Eh?
+136|...¿Noventa y dos?
+137|Ayaka y Yue se miraron.
+138|¡Es increíble, Tomoyaaa! ♪
+139|Darle las gracias a Ayaka
+140|Darme aires
+141|Bueno, esto también es gracias a ti. Gracias, Ayaka...
+143|Contestó Ayaka con una sonrisa.
+144|Dudé si darle las gracias a Ayaka.
+145|Pero, a estas alturas, ponerme tan solemne me daba vergüenza.
+146|Por eso...
+147|(Gracias, Ayaka.)
+148|...mientras lo murmuraba para mis adentros...
+149|¡Jajajajá! ¡¿Vieron de lo que soy capaz?!
+150|...a propósito, me puse a reír a carcajadas.
+151|Hay que ver, si te das tantos aires, después lo vas a pagar caro, Tomo-chan.
+152|Yue me regañó, pero Ayaka se reía sin decir nada.
+153|A lo mejor lo que murmuré para mis adentros sí le había llegado a ella.
+154|¿Y tú, Ayaka? ¿Cuánto sacaste?
+155|¿Eh? ¿Yo? Lo mío... da igual.
+156|Ah... No me digas que, por habernos enseñado a nosotros...
+157|No, no es eso...
+158|¿¿¿???
+159|...Está bien. Bueno...
+160|Ayaka sacó su prueba del maletín y nos la tendió, como disculpándose.
+161|La desdoblamos: en grande, ponía "100".
+162|¡Uaaah! ¡Aya-chan, eres única!
+163|Y eso que ayer te pasaste todo el rato enseñándonos a nosotros... No tuviste tiempo ni de estudiar tú, ¿no?
+164|Bueno... Esta vez, ¿cómo decirlo?, dio la casualidad de que cayó lo que me sabía...
+165|Oye, oye, no seas tan modesta. Tú atiendes de verdad en clase, así que es lo más normal, ¿no?
+166|Mmm... Puede que eso sea verdad, pero...
+167|Dicho eso, apartó la vista.
+168|Y, como si mirara al aire, siguió así:
+169|...Yo tengo un amuleto.
+170|Lo llevo siempre, siempre, en el bolsillo...
+171|Por eso, creo que ha sido ese amuleto el que me ayudó.
+174|...Ese amuleto, ¿saben?, es un "tesoro" que guardo desde que era chiquita...
+175|Ayaka miraba hacia la lejanía del cielo.
+176|En lo alto del cielo de mayo, azul y transparente, un avión iba dejando una estela blanca...
+177|(¡Bien, se lo voy a contar a Yue!)
+178|Descolgué el teléfono de mi cuarto.
+179|...Cuatro... Cinco, nueve, uno...
+180|Tuuu... Tuuu...
+181|(¿Mm? Pero ¿por qué me sé de memoria el teléfono de Yue?)
+182|(Si tampoco la llamo tanto...)
+183|Y, mientras pensaba en eso...
+184|——Clic.
+185|Sí, casa de los Imasaka...
+186|Ah, soy yo...
+187|Ah, ¿Tomo-chan? ¿Qué te pasa?
+188|Es que, verás... Descubrí una cosa increíble y te la quería contar.
+189|¿Una cosa increíble? ¿Y qué eees?
+190|Lleno de orgullo, le conté dónde estaba esa errata, "gave".
+191|¿Eh? ¿Eh? Es una errata, ¿no?
+192|T-Tomo-chan...
+194|¡E-es increíble, Tomo-chaaan! ¡Increíble, increííble!
+195|¡Seguro que es un gran descubrimientooo!
+196|¿Verdad?
+197|Si se lo decimos a los de la editorial, ¡a lo mejor nos dan algo!
+198|¿Eh? ¿En serio?
+199|¡Sí, sí! Seguro que nos dan algo... ¡un salmón, por ejemplo!
+200|...¿Un salmón?
+201|¡Gracias por contármelo! ♪
+202|No hay de qué, no hay de qué.
+203|Ya veo, ya veo... Así que había hecho algo así de grande...
+204|Oye, oye, Tomo-chan.
+205|¿Mm? ¿Qué pasa?
+206|Ya que estamos, hay una cosa que no entiendo. ¿Te la puedo preguntar?
+207|Claro, pregunta lo que quieras.
+208|A ver, ¿cuál era el pasado de "give"?
+209|Jajajá, Yue, ¿ni siquiera sabes eso?
+210|El pasado de "give" es "G, A, V, E": se lee "gueiv", ¿no?
+211|Ah, es verdad, es verdad...
+212|...G, A, V, E...
+213|...G, A, V, E...
+214|...............
+218|...O-oye, Tomo-chan... ¿No sería mejor... que estudiáramos juntos?
+219|S-sí... Puede que sí...
+223|Y así, Yue y yo estamos ahora en la sala de estudio de la biblioteca.
+224|Adentro, varios chicos que preparan el examen de ingreso estudian en silencio, con los ojos enrojecidos.
+225|Bueno, pues vamos a empezar...
+227|Nos sentamos los dos juntos ante una mesa larga.
+228|..................
+229|Ya veo... "Read" se escribe igual en presente, en pasado y en participio, ¿no?
+230|"Riid, red, red"... Hmm, así que se lee distinto...
+232|¿Mm? Yue... ¿Adónde estás mirando?
+234|¿Eh? ¿Q-qué?
+235|Ah, tú estabas pensando en otra cosa, ¿verdad?
+236|N-no, qué va...
+237|A ver, ¿el pasado de "read"?
+238|"Readed".
+239|¡¿Ves?! ¡No me estabas escuchando!
+241|¡Para empezar, tienes el libro abierto por otra página!
+242|Mientras lo decía, le pasé las páginas del libro que tenía delante.
+243|Sin querer, se nos rozaron los hombros.
+244|En ese instante, noté que Yue se encogía de golpe.
+245|¿Estás bien, Yue?
+246|¿No te estarás poniendo colorada?
+247|...¿Estás bien, Yue?
+248|¿Mm? ¿D-de qué?
+249|Tienes la cara... como si tuvieras fiebre.
+250|¿Eh? ¿De verdad?
+251|A toda prisa, Yue se tapó con las dos manos las mejillas coloradas.
+252|Ah... Mira... Seguro que es por eso, ¿no?
+253|¿Eh?
+254|Es que en esta sala... tienen la calefacción muy fuerte...
+255|¿La calefacción? ...Yue, estamos a finales de mayo.
+256|¿Eh? ¿A-ah, sí?
+257|¿De verdad estás bien? ¿Te diste un golpe en la cabeza?
+258|No, estoy bien, estoy bien... Así que no te preocupes, ¿sí?
+259|(Si tú lo dices...)
+260|Ah... ¿No me digas que... te da vergüenza?
+261|¡N-no me da ninguna vergüenza!
+262|...¿No?
+263|C-claro que no... Cómo me va a dar vergüenza... porque nos rocemos los hombros...
+264|Bueno, claro. Si nos conocemos desde que éramos así de chiquitos...
+265|S-sí... Eso, eso.
+266|Jooo, pero qué cosas tienes, Tomo-chan...
+269|A ver, ¿el pasado de "read"?
+270|"Readed".
+271|(Ah...)
+272|(Para esto, ¿no habría sido mejor estudiar yo solo?)
+273|Entonces, por la ventana, abierta de par en par, se coló la brisa de principios del verano.
+274|A Yue se le meció el flequillo, y me llegó un aroma dulce, como un caramelo.
+275|Me fijé bien y vi que en las pestañas se le había posado un pétalo.
+276|No sé de qué flor era.
+277|Era un pétalo blanco, pequeñito.
+278|...¿Eh? ...¿Q-qué? ...¿Qué pasa?
+279|Yue estaba muy alterada, pero yo solo miraba fijamente aquel pétalo.
+280|¿Q-q-q-qué te pasa, Tomo-chan?
+281|Le puse la mano derecha detrás de la cabeza y la acerqué despacio hacia mí.
+282|¿Eh.........?
+283|Yue se tragó las palabras y contuvo la respiración.
+284|Tranquila... No te preocupes...
+285|Yue temblaba un poco.
+286|Cierra... los ojos...
+287|se lo susurré.
+288|Casi podía oír los latidos de su corazón, pum, pum.
+289|Ya tenía la cara de Yue justo delante de mis ojos.
+290|Se notaba que contenía la respiración.
+291|N-no... Tomo-chan...
+292|¿No? ...¿Por qué?
+293|Es que... es que... las cosas tienen un orden...
+295|Me lo tienes... que decir... con palabras...
+296|Las palabras no hacen falta.
+297|...¿Eh?
+298|Tú cierra los ojos y ya.
+299|...............
+300|Yue bajó despacio los párpados. Tenía todavía la cara inocente de un niño dormido.
+301|Con la punta de los dedos de la mano izquierda, le quité el pétalo de las pestañas...
+302|¡Listo! ¡Ya está!
+303|¿¿¿???
+304|Yue abrió los ojos y se me quedó mirando.
+305|Parpadeó una y otra vez, como si no entendiera qué había pasado.
+309|——Una hora después.
+310|Yue hacía girar el portaminas, jugueteaba con el pelo... seguía sin estarse quieta.
+311|Lo que escribía en el cuaderno estaba lleno de errores, y había restos de goma de borrar por todas partes.
+312|Oye, Tomo-chan.
+313|¿Sí?
+314|¿Hacemos ya un descanso?
+315|¿Un descanso? ¡Si no vamos ni por la mitad!
+316|Es queee... estoy un poco cansada...
+318|¡Oye, vamos a jugar al fu-fú, al fu-fú! ♪
+319|¿P-perdón? ¿Qué es eso del fu-fú?
+320|O, si noo, ¿jugamos al pom-pom?
+321|D-disculpa... No entiendo muy bien lo que dices...
+322|¡Que elijas: el fu-fú o el pom-pom!
+323|El fu-fú... o el pom-pom...
+324|No tengo ni idea de qué son, pero, no sé por qué, el nombre me picaba la curiosidad.
+325|Entonces, yo...
+326|Probar el fu-fú
+327|Probar el pom-pom
+328|Pues el fu-fú, por favor.
+329|¡OK! ♪ El fu-fú, ¿eh?
+330|Dicho eso, Yue sacó unas tijeras de no sé dónde.
+331|Y con ellas se puso a recortar las páginas en blanco de su cuaderno.
+332|Yue... ¿Por qué andas con unas tijeras encima?
+333|Es que son muy útiles, ¿no? Por ejemplo, si te atrapan los malos y te atan de pies y manos con una cuerda...
+334|Los malos... ¡Pero si estás atada de pies y manos, no puedes usar las tijeras!
+335|...Ah... Eso es verdad...
+337|Bueno, eso da igual...
+338|...¡Toma!
+339|Yue me tendió una de las hojas en blanco.
+340|¿Y?
+341|¡Haz un avión de papel, por favor! ♪
+342|Un avión de papel...
+343|Cuando los tengamos, ¡competimos a ver cuál se queda más rato en el aire!
+344|¿Y eso... es el fu-fú?
+346|Pues no se mataron mucho con el nombre.
+347|Y yo que me había hecho ilusiones...
+348|..................
+349|Al rato, ya teníamos hechas varias decenas de aviones.
+350|Yue y yo agarramos uno cada uno y los lanzamos a la vez.
+351|Como es lógico, ella tiene práctica, y los suyos se quedan muchísimo rato en el aire.
+352|Los míos, en cambio, casi todos salían en línea recta, chocaban con la pared o con alguno de los que estudiaban y caían enseguida.
+353|¿Ves? ¿A que son increíbles mis aviones?
+354|Yue, contentísima, siguió doblando aviones...
+356|Cuando nos dimos cuenta, ya no quedaba ni una hoja en blanco en su cuaderno.
+357|Los aviones que habían salido volando los recogimos todos...
+358|...y ahora forman una montaña sobre la mesa.
+359|¡Ah, ya sé!
+360|¿Te hago una cosa bonita?
+361|¿Una cosa bonita?
+362|Con una sonrisa traviesa, Yue agarró uno de los aviones del montón.
+363|Lo desdobló con cuidado hasta dejarlo como al principio y empezó a hacerle unos cortes con las tijeras.
+364|(¿Qué será esa cosa bonita?)
+365|Muerto de curiosidad, seguí en silencio el movimiento de sus manos.
+367|Pues el pom-pom, por favor.
+368|¡OK! ♪ El pom-pom, ¿eh?
+372|Es que son muy útiles, ¿no? Por ejemplo, para cortarte el pelo cuando lo tienes demasiado largo...
+373|¿El pelo? No me digas, Yue... que tú a la peluquería...
+374|¿No he ido nunca? No. ¡Siempre me lo corto yo sola!
+380|¡Haz un luchador de sumo, por favor! ♪
+381|¿Un luchador de sumo?
+382|Cuando los tengamos, ¡jugamos al sumo de papel!
+383|¿Y eso... es el pom-pom?
+384|¡Sí! ♪ Es que hay que golpear el ring de papel, pom, pom, pom, pom, ¿no?
+388|Al rato, ya teníamos hechas varias decenas de luchadores y un ring de papel.
+389|¡Preparados... a luchaaar!
+390|A la voz del árbitro, nos ponemos los dos a golpear el ring.
+391|Pom, pom, pom, pom, pom, pom, pom, pom...
+392|Como es lógico, ella tiene práctica, y sus luchadores eran bastante fuertes.
+393|Los míos, en cambio, casi todos se caían nada más empezar, y fueron poquísimos los que ganaron algún combate.
+394|¿Ves? ¿A que son fuertes mis luchadores?
+395|Yue, contentísima, siguió haciendo luchadores...
+398|Sobre la mesa se amontona, como una montaña, una cantidad enorme de luchadores.
+402|Con una sonrisa traviesa, Yue agarró el ring que habíamos montado.
+403|Lo desarmó con cuidado hasta dejarlo como al principio y empezó a hacerle unos cortes con las tijeras.
+407|¡Listooo! ♪
+408|Lo que Yue puso de pie sobre la mesa, muy orgullosa...
+409|...era un tulipán blanco.
+410|Estaba doblado en tres dimensiones, y entre los pétalos tenía hasta sus estambres y su pistilo.
+411|Era tan perfecto que, pintado con cuidado, se podría haber llevado a una exposición.
+412|¡Toma! ¡Te lo regalo, Tomo-chan!
+413|...¿A mí?
+415|Las mejillas blancas de Yue, casi transparentes, se veían brillar con el sol de la tarde.
+416|Tomo-chan... ¿Se te habrá olvidado?
+417|Ya te regalé uno una vez, hace tiempo, ¿sabes?
+418|Hecho de origami... celeste... un tulipán...
+419|¿Eh? ¿Cuándo?
+420|Cuando acabábamos de entrar en el jardín de niños.
+421|¡H-hace tantísimo ti...!
+422|Ah... No te acuerdas, me lo imaginaba...
+424|¿Sabes? Cuando estaba haciendo ese tulipán, me corté un dedo con las tijeras.
+425|Y entonces, Tomo-chan... tú me consolaste...
+427|Me puse... un poquito contenta...
+428|Por eso... de aquel día... me acuerdo muy bien...
+429|En los ojos de Yue asomaban unas lágrimas.
+430|¿Solo por una cosa así?
+431|No, puede que para ella sea un pedacito de un recuerdo irreemplazable.
+432|Pero, por desgracia, yo de verdad que no me acordaba de nada.
+433|Y, claro, tampoco sé qué palabras debería decirle ahora.
+434|Los pétalos del tulipán blanco temblaban con la brisa...
+438|Llegó la hora de cerrar, y Yue y yo salimos de la biblioteca y fuimos a la calle comercial.
+439|En realidad, no tenemos tiempo de andar pasando por aquí...
+440|¡Ah, es verdad! ¡Tengo que comprarme otro cuaderno de Inglés!
+441|...Y por eso, qué remedio, decidí acompañarla.
+442|Entramos enseguida en la papelería y fuimos a la sección de cuadernos.
+443|Estaba repleta: cuadernos gordos de universidad, cuadernos con dibujos de personajes simpáticos...
+444|Ah, yo quiero este...
+445|¿Este? ¿Cuál?
+446|¡Este, este! ¡Este de rayitas rosas!
+447|Hmm... Pues llévate ese, ¿no?
+448|Oye, Tomo-chan.
+450|¿Me lo compras?
+451|De pronto, Yue me salió con eso.
+452|Y yo...
+453|Comprárselo
+454|No comprárselo
+455|Hay que ver, qué remedio...
+456|...Refunfuñando, le compré el cuaderno.
+457|Quizá fuera porque me acordé de pronto de los ojos tristes con que me había mirado antes.
+458|¡¿P-por qué tengo que comprarte yo un cuaderno, Yue?!
+459|Es que tú también usaste la mitad, ¿no, Tomo-chan?
+460|Usarla, usarla... Fuiste tú la que me pidió que hiciera eso...
+461|Para empezar, la culpa es tuya, que te entusiasmaste y cortaste más hojas de la cuenta, ¿no?
+462|Ah... Aaah... Así que me sales con eso...
+463|¡Y, de repente...!
+464|¡Uaaah! ¡Un abusadooor! ¡Un abusadooor!
+465|¡Disculpeee! ¡Aquí hay un abusadooor!
+466|No sé qué se le pasó por la cabeza, pero Yue se puso a gritar cosas sin sentido.
+467|Y tan fuerte que se debía de oír hasta en la calle...
+468|D-de acuerdo, de acuerdo... De acuerdo, pero para, por favor...
+469|¿Eh? Entonces, ¿me lo compraaas?
+470|...............
+471|Salimos de la tienda y caminamos juntos de vuelta a casa.
+472|A mi lado, Yue, abrazada a su cuaderno de rayitas rosas, sonríe de oreja a oreja.
+473|Tomo-chan, muchas gracias por lo de hoy.
+474|Delante de su puerta, Yue me hizo una pequeña reverencia.
+475|¿Gracias...? ¿Por qué?
+476|Por el cuaderno... y por muchas cosas más.
+478|¡Bueno, Tomo-chan, hasta mañana! ¡Adiooós! ♪
+479|Como siempre, Yue desapareció llena de energía en la entrada.
+480|Nadie diría que era la misma que había puesto aquella cara en la biblioteca.
+481|Cuando llegué a mi cuarto, estaba agotadísimo.
+482|Dejé en la ventana el tulipán que me regaló Yue y me desplomé en la cama.
+483|(¿Por qué estaré tan cansado?)
+484|(De lo que estoy seguro es de que no es por haber estudiado...)
+485|(Será mejor que duerma un ratito...)
+486|Y, con esa idea, cerré los ojos despacio, en silencio.
+487|Lo último que vi fue el álbum de cuando era niño, sobre el escritorio.
+491|No volví a despertarme hasta la mañana siguiente.
+492|De cómo me fue en la prueba, creo que ya no hace falta ni hablar...

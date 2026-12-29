@@ -1,0 +1,444 @@
+0|Cruzo el bullicioso pasillo de después de clases y me dirijo a la biblioteca.
+1|A ver...%T30 Si no me equivoco, está al final de este pasillo...
+2|Avanzo a buen paso.
+3|Entonces, de repente, un largo pelo que me resultaba conocido se me cruzó por delante.
+5|Por un instante me miró como tanteándome, pero siguió de largo como si no le importara lo más mínimo.
+6|Abrió la puerta de enfrente y entró.
+7|¿Mm?%T30 La puerta de enfrente...%T30 ¿Entró en la biblioteca?
+8|O sea, ¿ella también tiene algo que hacer ahí?
+9|Como siguiendo a Futami-san, me encaminé a la biblioteca.
+10|Desde que entré en esta escuela, habré venido aquí contadas veces.
+11|Desde la pared, un cuadro famoso...%T30 o eso parece, me mira de frente.
+12|...Da bastante miedo.
+13|En la biblioteca, sumida en la calma y el silencio, tampoco se ven muchos alumnos.
+14|Miré alrededor y vi el mostrador de los préstamos.
+15|Y detrás estaba...
+16|Como un niño que tiene en las manos algo divertidísimo, no levanta la vista ni un momento.
+17|Delante de sus ojos hay un libro abierto.
+18|Pasa una página.
+19|De inmediato, se le dibuja en la cara una leve sonrisa.
+20|Pasa otra página.
+21|Ahora se le ensombrece la expresión y pone cara de tristeza.
+22|Pasa una página más.
+23|Otra vez le cambia la cara, y ahora sonríe un poquito.
+24|Cambiaba tanto que uno no se cansaba de mirarla.
+25|Cada vez que pasaba una página, a Futami-san, a quien yo creía incapaz de cambiar de expresión, se le iba transformando la cara como a una actriz.
+26|Y eran todas caras que nunca había mostrado en clase.
+27|¿Qué dirá ese libro que toca con la punta de los dedos?
+28|Me entró tanta curiosidad, que llegué a hablarle.
+30|...Y entonces sentí que alguien me miraba, y giré la cabeza.
+31|Y...
+32|...Bis, bis... Ay, qué horror...
+33|...¿Verdad que sí? Ya decía yo...
+34|Unas alumnas me miraban con recelo: había entrado en la biblioteca y me había quedado ahí plantado, mirando a Futami-san como si la estuviera observando.
+35|Al notar sus miradas, por fin volví en mí.
+36|Es verdad que ahora mismo resulto sospechoso para cualquiera.
+37|Encajaba a la perfección con "el tipo raro que mira de forma extraña a una alumna".
+38|Incapaz de soportar esas miradas, me tragué las palabras que iba a decir.
+39|Cambié de idea y me alejé de ahí.
+40|Para calmar el ambiente, lo mejor es hacer como si no hubiera pasado nada.
+41|Bueno, me voy al fondo a estudiar...
+42|Dejé atrás a Futami-san, que no se había enterado de nada, y fui hacia una mesa libre del fondo.
+43|Pero...
+44|¡Ay!
+45|Al primer paso, se me enganchó el pie en un escalón.
+46|Me di un porrazo monumental, como los que resbalan con una cáscara de plátano en las historietas.
+47|Y, a pesar de una caída tan espectacular, el ambiente siguió en completo silencio, como si nada hubiera ocurrido.
+48|El peor desenlace posible.
+49|...¿Y eso?%T30 Qué exagerado...
+50|...Es verdad... ¿Qué pretende...?
+51|Yo no pretendo nada: de verdad que me caí por casualidad.
+52|¿Por qué tienen que andar cuchicheando esas cosas de mí?
+53|Pero no había forma de que mis razones les llegaran, y, por lo visto, me gané una pésima fama.
+54|¿Mm?%T30 Como todavía no saben mi nombre, ¿estoy a salvo?
+55|¿Podría guardar silencio, por favor?
+56|Lo dijo en voz baja, y Futami-san ya había vuelto a su cara inexpresiva de siempre.
+57|Ah, perdona...
+58|La biblioteca es un lugar para leer en silencio.
+59|Ya, yo también venía a estudiar en silencio...
+60|En ese caso, hay mesas al fondo. Pase, por favor.
+61|G-gracias.
+63|Tras lanzarme una mirada, Futami-san volvió a bajar la vista al libro que leía.
+64|Decidí hacerle caso y moverme de ahí.
+65|Mientras camino, siguen clavándoseme las miradas llenas de sospecha de aquellas alumnas.
+66|(¿Por qué me tiene que pasar esto a mí...?)
+67|Con ese ánimo, me instalé en un asiento de lectura, al fondo de todo.
+68|...Vaya, hay algo escrito en la mesa.
+69|A ver, a ver...
+70|%FS<¡¡Declaro mi amor a Imasaka!!>%FE
+71|%FS<¡¡Yo solo quiero a Yue-chan!!>%FE
+73|Estos... No sé qué pretenden, pero nos dejaron un monumento de lo más interesante.
+74|Oh, este todavía es reciente.
+75|¿De quién será ahora...?
+76|%FS<Se buscan miembros para la guardia de la gran Kaoru...>%FE
+78|¿Y-y%T20 este...?
+79|%FS<¡Nace la princesa lectora! Y su nombre es...>%FE
+81|Clac...
+82|Me aparté de esa mesa y me corrí un poco hacia un lado.
+83|En la de al lado, por suerte, no había nada grabado.
+84|¿Por qué serán tan raros todos los tipos de esta escuela?
+85|Y encima, todas son chicas que conozco: qué pequeño es el mundo.
+86|De todos modos, Yue sí que es popular, ¿eh?
+87|Es verdad que, a primera vista, no está mal...
+88|Pero si supieran cómo es en realidad, se les irían las ganas de andar grabando esas cosas.
+89|Bueno, da igual...%T30 A ver, ¿y si yo también, como un bobo más, grabo el nombre de Shin de recuerdo...?
+90|...Pero no estoy para eso.
+91|De momento, a estudiar, que a eso vine.
+95|Saco del maletín los libros y...
+99|...Pensándolo bien, ¿cómo va a haber libros en un maletín que siempre va vacío?
+100|¿Y cómo se supone que voy a estudiar así?
+101|Fracaso antes de empezar.
+102|Mmm...
+103|Pedirlos prestados
+104|Volver al salón
+105|Qué remedio, voy a pedirle el libro a alguien.
+106|Pero...%T30 ¿a quién?
+107|Esas chicas me miran como a un bicho raro...
+108|Y tampoco me atrevo a pedírselo a esos tipos que estudian en grupo, como si estuvieran estrechando su amistad.
+109|Si lo llego a saber, arrastro a Shin hasta aquí.
+110|Está en mi misma clase y decía que iba a estudiar, así que tendría el libro.
+111|...Mi misma clase...%T30 ¡¡Eso es, alguien de mi clase!!
+112|Claro, si está Futami-san.
+113|Voy a pedírselo a ella.
+114|Dicho y hecho.
+115|Me levanté y fui hacia el mostrador.
+116|Futami-san seguía detrás, igual de sumergida en la lectura.
+117|Como otra vez iba cambiando de expresión, me quedé mirándola.
+119|...Ay, no...%T30 Ahí está otra vez...
+120|Ah...
+121|Reacciono de inmediato al oír eso.
+122|Cómo no: ahí estaban otra vez aquellas alumnas.
+123|Malo, malo...
+124|Si me quedo mirando a Futami-san, se crean malentendidos.
+125|Será mejor que le diga de una vez lo que quiero...
+126|Este... Futami-san.
+128|Futami-san.
+130|¡Futami-san!
+131|...En la biblioteca, guarde silencio, por favor.
+132|Me lo suelta, tajante.
+133|Si me hubieras contestado a la primera, no habría levantado la voz...
+134|Lo pensé con resignación, pero me esforcé por fingir una sonrisa.
+135|Ah, yo soy de tu misma clase, me llamo...
+136|Mikami-kun, ¿verdad?
+137|Eso, Mikami...%T30 Un momento, ¿cómo lo sabes?
+138|Ya se presentó en otra ocasión.
+139|Ah, ¿sí?
+140|Por lo visto, ya me había presentado.
+141|...¡Pero si se lo dije un montón de veces!
+142|Desde el punto de vista de Futami-san, lo habrá oído hasta el cansancio. Es normal que se acuerde.
+143|Más mérito tendría no acordarse.
+144|¿Qué se le ofrece?
+145|Ofrecérseme, nada importante, pero... ¿no tendrás algún libro de clase, el que sea?
+146|No tengo.
+147|Me contesta al instante.
+148|No me dejó ni un resquicio...
+149|¿Y un cuaderno o...?
+150|No tengo.
+152|Que me conteste así, una tras otra, despierta en mí una especie de terquedad.
+153|Ya que estamos, voy a preguntarle por todo.
+154|¿No tienes nada de nada?
+155|Tengo un libro para leer.
+156|Mi terquedad queda frenada en seco.
+157|Duró bien poco.
+158|Entonces, ¿me prestas ese?
+159|¿Podría esperar a que termine de leerlo?
+161|Por lo visto, se refiere al que está leyendo ahora mismo.
+162|Tampoco es que yo quiera leer ese libro...
+163|Ah...%T30 Me da la sensación de que no llegamos a tener una conversación de verdad.
+164|No, déjalo.%T30 Perdona que te interrumpiera la lectura.
+166|Si con ese "sí" me quiere decir "sí que interrumpe", no me queda más que irme sin decir nada.
+167|Aunque quiero pensar que no es por eso, claro.
+168|...En fin, volvamos al problema que nos ocupa.
+169|Mira que venir a estudiar sin libros... Menuda idea la mía.
+170|Así, no tiene sentido quedarme en la biblioteca.
+171|Por hoy, será mejor volver a casa...
+172|Bueno, hasta luego.
+173|¿Le llegarán mis palabras?
+174|Futami-san, que había vuelto a su lectura, siguió con la cabeza baja, sin reaccionar en absoluto.
+175|Ya no se oía el bullicio de la salida, y apenas quedaba gente.
+176|Mis zapatillas resuenan secas por el pasillo.
+177|El eco llega hasta bastante lejos, así que debo de ser el único que camina por aquí.
+178|De todos modos, qué duro es tratar con Futami-san.
+179|Así, tampoco con los demás podrá tener una conversación como es debido.
+180|Bueno,%T20 no gano nada con preocuparme yo por eso.
+181|Sin pensar más en ella, tomé el camino a casa.
+182|Pero...
+183|justo cuando me disponía a estudiar de verdad, me di cuenta de un error garrafal.
+184|...Los libros...%T30 los dejé en la escuela...
+185|Al final, aquel día me acosté sin haber estudiado nada.
+186|Qué remedio. En el casillero del salón tengo que tener los libros. Voy a buscarlos.
+187|Pero, al levantarme, vuelven a caerme encima palabras sin piedad.
+188|Ah, sigue ahí...
+189|...Es verdad, qué horror...
+190|Cada vez que hago algo, me sueltan una crítica, como si lo tuvieran calculado.
+191|Y ahora que ni siquiera hice nada, ¿también me tratan así...?
+195|...No sé por qué, pero de repente se me quitaron las ganas de estudiar.
+196|¿Qué necesidad tengo de estudiar aquí, aguantando que me critiquen de esa manera?
+197|Vine aquí porque sí, pero estudiar se puede en cualquier parte.
+198|Claro.%T30 No hay ninguna necesidad de hacerlo aquí.
+199|Bien,%T30 decidido.
+200|Me voy a casa.
+201|Para esto, estudio muchísimo mejor en casa.
+202|Eso es, me voy.
+203|Agarré el maletín y me levanté.
+204|Tras lanzarles una mirada a las alumnas que tanto me habían criticado, veo a Futami-san en el mostrador.
+206|No hace nada por detenerme: sigue con la vista clavada en el libro.
+207|Mejor no la molesto y me voy a casa.
+208|Sin decirle nada, me fui en silencio.
+209|Justo cuando me disponía a recuperar en casa lo que no estudié en la biblioteca, me di cuenta de un error garrafal.
+211|A buenas horas recordé que todos mis libros están guardados en el casillero del salón.
+212|Al final, aquel día me acosté tranquilamente sin haber estudiado nada.
+213|A ver... La biblioteca quedaba por aquí.
+214|Voy por el mismo camino, así que no me puedo perder.
+215|Si me perdiera, solo estaría dando un espectáculo con mi falta de orientación.
+216|Después de lo del otro día, hoy voy a procurar no hacer ruido.
+217|Es prácticamente la única sala a la que nunca le da el sol.
+218|Adentro no se ve más que a los mismos de la otra vez.
+219|¿Serán clientes fijos? ¿O es que en realidad están estudiando?
+220|Sea lo que sea, para mí solo son parte del paisaje, así que no hay por qué preocuparse.
+221|Bueno, vamos al fo...%T30
+222|Y, al dar el primer paso...
+223|¡Aaah!
+224|Se me engancha el pie en el escalón de delante y me caigo exactamente igual que el otro día.
+225|No, peor, porque esta vez mis cosas quedaron desparramadas por todos lados.
+226|Ay... Ahí viene otra vez...
+227|Ah... Es verdad...%T30 Ya está bien, qué fastidio...
+228|...Oigan, un momentito...
+229|¿Por qué tienen que criticarme tanto solo porque me caí?
+230|...Sin hacer caso de mi mirada, me observan con frialdad y luego se ponen a cuchichear entre ellas.
+231|Si tienen algo que decir, díganlo claro.
+232|El fastidiado soy yo.
+233|Pero todavía me quedaba una crítica más por recibir.
+234|En la biblioteca, guarde silencio, por favor.
+235|Una voz conocida me llegó desde bastante cerca.
+236|Ah...%T30 Hoy también está Futami-san...
+237|Esto empieza igual que la otra vez.
+238|Ay, perdona. No fue a propósito.
+239|Como la culpa es mía y no tengo excusa, de momento me disculpo.
+241|Ya no hago más ruido. Por favor.
+242|Junto las manos ante ella y agacho la cabeza, suplicante.
+243|...La próxima vez, tendrá que salir de la sala.
+244|Me lo advierte en un tono tranquilo, pero que deja sentir algo más.
+245|Asentí, y Futami-san volvió a desaparecer tras el mostrador.
+246|Qué remedio. Estudiaré haciendo el menor ruido posible.
+247|De momento, me siento exactamente en el mismo sitio de la otra vez.
+248|Justo al lado hay algo recién grabado...
+249|Alcancé a ver que decía no sé qué de la cooperativa.
+251|...Bueno, ¿qué voy a estudiar?
+252|No estoy como para perder el tiempo con lo que proclaman los demás.
+253|De momento, tendría que hacer algo con las materias que se me dan mal.
+254|Lo que pasa es que... la verdad, son bastantes...
+255|Inglés, Matemáticas... Solo esas dos ya son cuatro horas de exámenes.
+256|Antes que nada, tengo que vencer a esas.
+257|Mmm... Bien, empiezo con Inglés.
+258|La razón es muy sencilla.
+259|Simplemente me acordé de que había metido en el maletín el libro de Inglés.
+260|Será cosa del destino. Las Matemáticas las dejo para cuando llegue a casa.
+261|Por cierto, si me preguntan qué tan mal se me da el inglés, digamos que, en segundo de preparatoria, sigo leyéndolo como en la secundaria.
+262|Aunque algo sé de los términos de videojuegos y de computadoras... La probabilidad de que salgan en el examen es prácticamente nula.
+263|No, si el profesor escribe los exámenes a mano. ¿Cómo va a preguntar una cosa así?
+264|Así que lo más prudente será seguir el libro e ir traduciendo los textos.
+265|El problema es que, como en clase casi no escuché, no tengo ni idea de qué tratan.
+266|Pero hay que hacerlo igual: es la triste condición del estudiante.
+267|Ah...
+268|Con un suspiro, meto la mano en el maletín.
+269|El libro de Inglés, el cuaderno, los lápices...
+270|...¿Eh? No está el diccionario...
+271|¡...Rayooos!
+272|Como pesa mucho, lo dejé tirado en el casillero del salón...
+273|¿Por qué todo se pone en contra de mis estudios?
+274|Así no puedo saber qué significan las palabras, y no hay forma de traducir.
+275|O sea, suspendido antes de empezar.
+276|Mmm... ¿Qué hago?%T30 ...Un momento, si esto es una biblioteca, ¿no tendrán uno por aquí?
+277|Es más: siendo la biblioteca de una escuela, lo raro sería que no lo hubiera.
+278|Así que voy a buscarlo.
+279|Me levanto de la silla sin hacer ruido y busco por los alrededores.
+283|¿Mm? Vaya,%T30 en esta parte hay una cantidad tremenda de novelas históricas.
+284|Para ser libros de la escuela, no llevan etiqueta con el número. ¿Serán de alguien?
+285|En un rincón de una pequeña estantería se alinean las novelas del mismo autor.
+286|También hay de otros, pero todas tratan más o menos de lo mismo.
+287|Las habrá puesto alguien a quien le encantan estas novelas... pero ¿se puede hacer eso sin permiso?
+288|De la mitad de la estantería para abajo, en un lugar en el que nadie se fijaría, están esos libros alineados.
+289|O sea que más abajo también...
+290|Encojo el cuerpo y me agacho para mirar el estante de abajo.
+291|Ajá, ya decía yo...
+292|Igual que en el estante del medio, hay toda una fila de novelas de esas.
+293|Qué bien camufladas están.
+294|Así, ni los alumnos las ven, y a los profesores también se les escapan.
+295|Dándole vueltas a esas ideas, sigo avanzando...
+296|¡Ay!
+297|De repente, choqué con algo con la coronilla.
+298|No me dolió mucho, pero del susto se me escapó la voz.
+299|Me tapo la boca con la mano a toda prisa.
+300|Para no darles a aquellas alumnas la ocasión que estarían esperando de volver a criticarme.
+301|Aguzo el oído, pero no se las oye.
+302|Por lo visto, como no me ven, no tienen de qué hablar.
+303|Es molesto que me critiquen por todo, pero que en un momento así no puedan hacer nada también resulta bastante tonto.
+304|Bueno, tengo que salir de aquí...%T30 Un momento, ¿y estos pies...?
+305|Delante de mí, justo por donde iba a seguir...%T30 había dos piernas delgaditas.
+306|Levanto la cara, sin más.
+307|Y entonces...
+308|Ah...
+309|Aquella silueta me resultaba conocida.
+310|Se mirara por donde se mirara, era...
+312|Al ponerme de pie, tenía delante a Futami-san.
+313|Por lo visto, había venido a devolver unos libros a su sitio, y yo choqué de frente con ella.
+314|Ay, este...%T30 P-perdona...%T10
+315|Me pasan por la mente los antecedentes.
+316|Ya estaba preparado para que me dijera algo, pero...
+317|...No, perdóneme usted.
+318|Me contesta, mientras coloca los libros en el estante.
+319|No era la respuesta que me esperaba.
+320|Un poco sorprendido, abrí bien los ojos, que tenía bajos, y la miré.
+321|¿Eh...?%T30 Ah, no, de verdad que la culpa fue mía. Perdona.
+322|No es que no la creyera, pero las disculpas me salieron solas.
+323|Por lo visto, estoy desarrollando la costumbre de disculparme por reflejo cada vez que le veo la cara a Futami-san.
+324|¿Por qué se disculpa tanto?
+325|Deja de ordenar los libros, y hasta llega a preguntarme eso.
+326|Por un momento, no sé qué contestar en estos casos...
+327|Pues... porque no miraba por dónde iba... digamos.
+328|Improvisando sobre la marcha, encontré un motivo.
+329|La mía es una vida a lo que salga.
+330|"Digamos"... Si no lo siente de corazón, no hace falta que se disculpe.
+331|Dicho eso, suelta un ligero suspiro, como aburrida.
+332|¿Qué esperaría de mi respuesta?
+333|¿Será que tenía que decírselo de una forma un poco más original?
+334|En este país la costumbre no lo permite. Si no fuera por eso, me disculparía una sola vez y asunto terminado.
+336|Parece que me entendió...%T20 o que no...
+337|Al menos, la expresión le cambió, aunque fuera un poquito.
+338|El otro día también estabas. ¿Vienes aquí todos los días, Futami-san?
+340|Vaya, qué duro es ser encargada de la biblioteca.
+341|También es por eso, pero...
+342|¿Entonces por qué?
+343|Porque... me gustan los libros. ¿A usted no?
+344|¿A mí? A mí tampoco me disgustan, pero no vengo por eso.
+345|¿No viene a leer?
+346|No sé si sería cosa mía, pero me pareció que a Futami-san se le endurecía la expresión.
+347|Es que estamos en época de exámenes.
+348|...¿Exámenes?
+349|Me lo pregunta sorprendida, como si se acabara de enterar.
+350|En ella, que siempre parece tan tranquila, es una reacción rara.
+351|...¿No me digas que no lo sabías?
+353|No me contestes así de fresca...
+354|Los parciales empiezan la semana que viene. Eso es grave, ¿no?
+355|...Entiendo, son los exámenes periódicos.
+356|Es verdad que llegó hace poco, y es normal que no conozca el calendario de la escuela.
+357|Pero ya lleva un mes aquí. ¿No piensa hacer un pequeño esfuerzo por enterarse?
+358|¿No lo repitieron hasta el cansancio en todas las clases?
+359|No, es que no suelo prestar atención en clase.
+361|No sé si es una alumna seria o una descarada...
+362|Me deja con una sensación de lo más complicada.
+363|Al menos, no parece que se salte las clases.
+364|Un momento, ¿no será el típico caso de la que ya terminó hasta la universidad en el extranjero?
+365|Si es así, me explico esa expresión tan segura (¿?).
+366|Entonces, ¿qué haces en clase?
+367|Leo.
+368|¿Qué lees?
+369|Los libros que traigo de casa.
+370|Mmm... El otoño, estación de las artes.
+371|Dicen que en otoño a todo el mundo le da por leer, y, por lo visto, a ella, que viene del extranjero, también.
+372|De todos modos...
+373|no saber que hay exámenes, en cierto modo, es tan grave como lo mío, ¿no?
+374|Pero si la hipótesis de antes es cierta, por mí puede leer cuanto quiera.
+375|Bueno, por preguntar no se pierde nada.
+376|Por si acaso.
+377|Entonces, ¿los exámenes no te preocupan?
+378|...Sí me preocupan.
+379|Ah, sí te preocupan...%T60 ¡¿Cómo que sí?!
+380|¿No será que me equivoqué?
+381|Entonces, lo único que hace Futami-san en clase es leer, y no entiende nada de lo que explican...
+382|...Eso sí que es grave de verdad.
+383|Me sorprende tener tan cerca a alguien que me supera por varios cuerpos.
+384|No pensé que el "por si acaso" fuera a cumplirse de verdad.
+385|Mmm...%T30 ¿Quieres que estudiemos juntos?
+386|¿Con... usted?
+387|Es que seguramente ni sabes qué entra en los exámenes, ¿no?
+389|Entonces, algo te podré ayudar.
+391|Además, hablas inglés de corrido, ¿no, Futami-san?%T30 Me gustaría que me enseñaras...%T30 Ah, pero yo no puedo enseñarte gran cosa, así que no es un trato justo.
+392|...Historia...
+394|La palabra que soltó en un murmullo apenas me llegó a los oídos.
+395|¿Y la historia de Japón?
+396|Historia de Japón... Ahí no hay problema. Puede que hasta yo te pueda enseñar algo.
+397|Entonces, estudiemos juntos.
+398|Dijo solo eso, y se alejó.
+399|Habrá ido a buscar sus cosas, que están en el mostrador.
+400|Bueno, te espero en la mesa del fondo.
+401|Ella asiente ligeramente sin dejar de caminar.
+402|Y así fue como, de repente, me puse a estudiar para los exámenes con Futami-san.
+403|Bueno, es diez veces mejor que hacerlo solo.
+404|Y con el inglés me puede ir muy bien.
+405|Futami-san llegó enseguida con su maletín.
+406|A ver, la preposición que va delante de esta palabra es...
+407|¿No será... "in"?
+408|¡Oh, cómo se nota! ¿Tú también sueñas en inglés?
+409|No es así.
+410|Mi broma, tan mala, pasa sin pena ni gloria.
+411|Bueno, a mí tampoco me pareció graciosa.
+412|A ver... ¿Y esto cómo se traduce?
+413|"I found myself in the place..."
+414|"Me di cuenta de que estaba en ese lugar"... Creo.
+415|Ajá... Ya veo.
+416|Voy anotando en el cuaderno, tal cual, lo que traduce Futami-san.
+417|Qué gusto poder escribirlo sin dudar: por algo vivió en el extranjero y aprendió el inglés de verdad.
+418|Por cierto, ¿tú vas bien, Futami-san?
+419|Me acordé de que, por andar preguntando solo yo, había descuidado mi parte del trato: enseñarle historia de Japón.
+420|No entiendo bien la cronología... Parece que solo queda aprendérsela de memoria.
+421|¿En tu escuela de allá no dieron nada de Japón en Historia Universal?
+422|En aquella escuela, los alumnos podían elegir las materias que quisieran. Como no me gusta Japón, solo estudié la historia de Perú.
+423|¿Eh...?%T30 ¿No te gusta Japón?
+424|No me gusta.
+425|¿Por qué?%T30 Si es el país donde naciste.
+427|Futami-san se quedó callada y ya no dijo nada más.
+428|Yo tampoco le pregunté más, y volví a concentrarme en el estudio.
+432|Después pasamos un buen rato sin hablar, escribiendo cada uno en su cuaderno.
+433|Solo el raspar seco de los lápices me resuena en los oídos.
+434|Al levantar un momento la vista, veo delante de mí a Futami-san, que copia la cronología en silencio.
+435|Se la ve como siempre, pero, curiosamente, se le adivina el esfuerzo desesperado que hace por aprendérsela.
+436|¿Por qué será que a Futami-san no le gusta Japón?
+437|Y eso que sus padres son japoneses...
+438|Intentando descubrir lo que siente, me quedo mirándola.
+439|Entonces, quizá porque notó mi mirada, levanta la cara poco a poco, para ver qué pasa.
+440|...¿Hay algo que no entienda?
+441|N-no,%T20 no es nada...
+442|Ya veo.
+443|Uf... Sin darme cuenta, me había quedado mirándola demasiado.
+444|No quería molestarla, pero, al final, ¿le habrá parecido que sí?
+445|Ahora los dos estamos estudiando. Tengo que tener cuidado de no distraerla.
+446|Volví yo también a copiar en el cuaderno las frases en inglés del libro.
+450|...Es la hora.
+451|Cuando me faltaba poquito para terminar una parte, me llegó de repente la voz de Futami-san.
+452|¿Eh?%T30 ¿De qué?
+453|Dejo de escribir y levanto la cara.
+454|Futami-san ya estaba cerrando los libros.
+455|De cerrar la biblioteca.
+456|Ya veo...%T30 Ah, me falta poquito. ¿Me esperas un momento?
+458|¿Es cosa mía, o cierra muy temprano?
+459|Ni siquiera siento que haya estudiado tanto...
+460|Bueno, lo que queda lo hago en casa en un momento.
+461|Yo también empiezo a cerrar los libros.
+462|Bien, listo para volver a casa.
+463|Entonces, me despido aquí.
+464|¿Eh?%T30 ¿No volvemos juntos?
+465|¿Por qué motivo?
+466|No, es que, en este caso, me parecía lo natural, no sé...
+467|...Tengo que ordenar, así que no es necesario.
+468|Ah, entonces te ayudo. En agradecimiento por el inglés.
+469|No, no es necesario. Es mi trabajo.
+470|La cara era otra vez la de siempre.
+471|Cuando se pone así, ya puede uno decirle lo que quiera.
+472|Bueno... Entonces me voy yo primero. Si se da la ocasión, la próxima vez volvamos juntos.
+473|Es verdad.
+474|¿Eh...?
+475|Que tenga un buen día.
+476|Que tengas un bue...%T30 Digo, hasta luego.
+477|Cuando hablo con Futami-san, hasta mi propia manera de hablar se vuelve rara.
+478|Bueno, supongo que es muchísimo mejor que esas de ahí, que solo saben criticar sin motivo.
+479|Donde miraba yo estaban, cómo no, las alumnas que siempre me critican.
+480|En fin, Futami-san ya volvió a meterse tras el mostrador, así que yo también me voy a casa de una vez.
+481|Me eché el maletín al hombro y salí de la biblioteca sin más.
+482|Llegué a casa y, en ese momento, de verdad que pensaba seguir con lo de la biblioteca.
+483|Eso pensaba, pero... ¿por qué estoy tirado en la cama, listo para dormir?
+484|Arropado, y hasta con la luz apagada...
+485|Se mire por donde se mire, es la postura de quien está a punto de dormirse.
+486|...Bueno...%T10 da...%T10 igual...%T10 ...%T30 Zzz...
+487|Sin tiempo ni para pensar, el sueño me fue llevando, y empecé a roncar.

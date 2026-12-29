@@ -1,0 +1,492 @@
+0|Un domingo de cielo despejadísimo.
+1|Un sol cortante se cuela por la rendija de la cortina.
+2|El haz de luz me da en la cara.
+3|Si duermo unos diez minutos más, esta luz seguramente se irá a otra parte.
+4|Me doy la vuelta.
+5|Pero ahora la luz me da en la cara desde otro lado.
+7|Así no hay quien siga durmiendo.
+8|...Qué remedio, me levanto.
+9|Mañana empiezan los exámenes. A estudiar, supongo.
+10|Son las diez, así que, si sigo hasta las siete de la mañana...
+11|¡Uah! ¡Nada menos que veintiuna horas de estudio!
+12|Pero de seis y media a siete tengo que ver la tele, así que en realidad son unas veinte horas y pico.
+13|Bueno, en cualquier caso, sigue siendo muchísimo.
+14|Maravilloso. Qué sensación tan estimulante.
+15|Ya casi veo la cara de Shin llorando.
+16|Perdóname, Tomoyaaa. Perdóname. Déjamelo en un solo tazón de ramen, por favooor.
+17|¿Eh? ¿Qué es eso? ¿Así se piden los favores? ¿Eh? En esos casos hay que tratar de usted. Es de sentido común, ¿no?
+18|L-le ruego que me perdone, Tomoya-sama. Seré su siervo toda la vida. Puede cocerme, asarme, venderme o lo que usted guste...
+19|¡¿Qué tal?! ¡¿Ya viste de lo que soy capaz?!
+20|Jejejejé...
+21|...¡No es momento de perderse en fantasías absurdas!
+22|¡Hay que empezar cuanto antes a estudiar como un loco!
+23|¡Bien! A ver, ¿por dónde empiezo?
+24|Creo que lo primero de mañana es Biología.
+25|Entonces, empezaré ordenadamente por Biología.
+26|Bueno, ¿dónde está el libro de Biología...?
+27|Fras, fras, fras...%T30 ¿Mm?
+28|Fras, fras, fras...%T30 ¿Eh?
+29|En el maletín no está.
+30|En el escritorio tampoco.
+31|En la estantería tampoco.
+32|Y desde luego no va a estar enterrado en el abono de la maceta de la ventana.
+33|Oye, oye, oye, oye. Es mentira, ¿no? ¡No me vengas con bromas tontas!
+34|...Efectivamente, no estaba en ninguna parte.
+35|Es más: salvo los de Matemáticas e Inglés, que ayer me traje para estudiarlos a fondo, todos los libros, cuadernos y ejercicios...
+36|¡Casi todo el material para los exámenes de mañana brilla en este cuarto por su ausencia!
+37|O sea que... ¡¿me lo dejé todo en el salón?!
+38|Así no voy a poder estudiar.
+39|Y en ese momento...
+40|¿Mm? ¿Y ahora qué, justo en un momento tan importante?
+41|Un poco irritado, levanto el auricular.
+42|¿Diga? Habla Mikami.
+43|Ah, ¿hola?
+44|¿Sí?
+45|¿Adivinas quién soy?
+46|Llamar por teléfono a alguien%T20 y decirle "¿adivinas quién soy?"%T30 es de mala educación.
+47|...Aunque uno lo piense, la naturaleza humana es así: acaba intrigado, haciendo toda clase de deducciones.
+48|Yo no soy la excepción y, dejándome llevar por esa naturaleza, me puse a pensar:%T30 "¿De quién era esta voz?".
+49|Si no me equivoco, es...
+50|Yue
+51|Otowa-san
+52|Futami-san
+53|Colgar
+54|Yue
+55|Otowa-san
+56|Koyomi-san
+57|Colgar
+58|Yue
+59|Otowa-san
+60|Minamo-chan
+61|Colgar
+62|Yue
+63|Otowa-san
+64|Shin
+65|Colgar
+66|Eres Yue, ¿no?
+67|Se lo contesté al instante.
+68|¿Otowa-san?
+69|¡Meeec! ¡Te equivocasteee!
+71|...Eres Yue, ¿no?
+72|¿Futami-san?
+76|Usted es Koyomi-san, ¿no?
+80|Eres Minamo-chan, ¿no?
+84|Eres Shin, ¿no?
+88|Voy a colgar...
+89|¡Ay, ay, espera, no me cuelgueees!
+91|Si no quieres que te cuelguen, di tu nombre desde el principio, Yue.
+92|¡Ah! ¿Cómo lo supisteee?
+93|Son muchos años de conocernos.
+94|¡Jeje! ♪ Ah, claro.
+95|¿Y? ¿Qué querías?
+96|Ah, sí, sí. Mira, es que se me olvidó en el salón el libro de Inglés. Y ahora tengo que ir a la escuela a buscarlo...
+97|¡¿...?!
+98|Y como te conozco, Tomo-chan, pensé que a lo mejor tú también te habías olvidado algo, igual que yo.
+100|Si no dices nada, es que di en el clavo, ¿no?
+101|En el clavo...
+102|Lo sabía.
+103|Y ya que vas, me traes lo mío también,%T30 ¿es eso?
+104|¿Eeeh? ¿Y por qué tengo que ir yo a buscar lo que se te olvidó a ti?
+105|¿No es eso?
+106|Nooo. Te llamé para ver si, en caso de que tú también te hubieras olvidado algo, íbamos juntos.
+107|Juntos, ¿eh...?
+108|Qué pereza
+109|Bueno, está bien
+110|Qué pereza, y además no es práctico. No veo la necesidad de ir yo también.
+111|Ya que vas tú, puedes traer lo mío de paso, ¿no? Es lo que se llama matar dos pájaros de un tiro.
+112|¡Pues entonces ve tú y trae también lo mío!
+113|¡¿Q-qué...?!%T10 ¡¿Y%T10 por%T10 qué tengo que ser yo tu mandadero?!
+114|Pues por eso, a mí me pasa lo mismo.
+115|...Qué remedio. ¿Vamos juntos...?
+116|Eso, eso. Así me gusta. Eso sí que es matar dos pájaros de un tiro.
+117|¿Mm? ¿Por qué?
+118|¿Eh? No, no. Por nada, por nada.
+119|¿...?
+120|Entonces, dentro de quince minutos en los torniquetes de la estación, ¿eh?
+121|Sí, entendido.
+122|¡Chao!
+123|Hay que ver con Yue, para estas cosas es de lo más tacaña.
+124|Aaah, qué perezaaa...
+125|Sentí que me quedaba sin fuerzas y me desplomé en la cama.
+126|Y mientras tanto, el valioso tiempo se me va escapando.
+127|Era como si me hubieran cortado el impulso, y se me quitaron las ganas de todo.
+128|Durante un rato, tumbado así, sin hacer nada...
+129|¡Me das pena, así que ya te lo traigo yooo!
+130|...tuve la leve esperanza de que me llamara para decirme algo así, pero, por supuesto, no llegó tan buena noticia.
+131|Aaaah...
+132|Entre suspiros, por fin me decido y levanto mi pesado cuerpo.
+133|Me estiré bien una vez, relajé los hombros, agarré la manija, contemplé la puerta unos tres segundos y la abrí de un empujón.
+134|Quedaban menos de cinco minutos para la hora acordada.
+135|Bueno, vamos juntos.
+140|Habíamos quedado, sí, pero, al pensar que tenía que ir a la escuela en pleno domingo, me entró de golpe la pereza.
+141|Bueno, quedé con ella, así que hay que ir...
+142|Ah...
+143|Llevas un buen rato suspirando sin parar.
+144|Sí. Me muero de pereza. Este agotamiento brutal de tener que ir a la escuela un día en que no hay que ir a la escuela...
+145|Pero ¿tú por qué estás tan contenta? Eso sí que es un misterio.
+146|E-es que...
+147|¿Tanto te gusta la escuela?
+148|No me gustaaa.
+149|¿Entonces qué? ¿Te pasó algo bueno?
+150|Mmm... Digamos que frío no, pero caliente tampoco.
+151|Hmm. Pues qué envidia.
+152|Dicho esto, no indagué más.
+153|Que ahora me cuente lo feliz que es no me sirve de nada.
+154|Y, además, si la historia fuera como para morirse de envidia, seguro que me deprimiría todavía más.
+155|Aunque, por supuesto, no es que no me intrigue en absoluto...
+156|Llegamos a la escuela antes de lo que pensaba.
+157|"Cuando me di cuenta, ya estaba aquí": esa sería la expresión exacta, sin exagerar.
+158|Un patio vacío.
+159|Un salón vacío.
+160|Un pasillo vacío.
+161|La escuela en un día sin clases resulta un tanto desangelada.
+162|Es como un juguete a motor al que le han quitado las pilas.
+163|La sensación de que falta algo, como si le hubieran robado entero el núcleo, lo más importante...
+164|En este espacio encerrado entre fríos muros, nosotros, moviéndonos, parecíamos cuerpos extraños que estorbaban.
+165|...Oyendo nuestros propios pasos pegajosos, avanzamos sin más hacia el fondo del pasillo en silencio.
+166|Entramos en el salón: yo voy primero a mi casillero, y Yue, a su asiento.
+167|Clac, clonc.
+168|Al abrir el casillero, ahí estaban los libros, embutidos a montones.
+169|Los saco todos de una vez y los pongo sobre el pupitre más cercano, que no sé de quién es.
+170|Luego vacié también mi pupitre y lo amontoné todo sobre la pila de antes.
+171|De entre los libros asomaban unas cuantas hojas dobladas de cualquier manera.
+172|Saco esas hojas, ya descoloridas, las arrugo hasta hacer una bola y las lanzo al basurero.
+173|Con un hueco "poc", mi tiro entró limpiamente en la canasta.
+174|¡Ah, qué bieeen!
+175|Yue, que lo había visto desde su asiento, golpea la silla con el libro de Inglés, toc, toc, como si aplaudiera.
+176|Pensé que no era para emocionarse tanto, pero la verdad es que por dentro me alegré bastante.
+177|Bueno, larguémonos de aquí cuanto antes.
+178|¿Cómo que larguémonos? Ni que estuviéramos haciendo algo malo...
+179|Bueno, eso es verdad.
+180|...Por cierto, Tomo-chan.
+182|Toda esta pila de libros... ¿cómo piensas llevártela a casa?
+183|¡...Ay!
+184|No trajiste bolso ni nada, ¿no?
+185|...No traje.
+186|¿Y qué vas a hacer? ¿Buscamos una cuerda o algo para atarlos?
+187|Me puse a pensar.%T30 ¿No habrá algo que pueda usar en lugar de un maletín?
+188|El basurero...
+189|Una caja de la cooperativa...
+190|Si voy a la cooperativa, a lo mejor hay alguna caja vacía...
+191|No, un momento. Me parece que tengo algo mejor, y más a mano...
+194|¡Ya lo tengo!
+195|Me acerco al basurero que hay en un rincón del salón.
+196|Era un basurero de plástico blanco, más bien grande, y todo lo mugriento que se puede esperar.
+197|Sin hacer caso de la mirada suspicaz de Yue, saco la bola de papel que tiré antes y me la meto en el bolsillo.
+198|No hay más basura.
+199|Está vacío.
+200|O sea que, ahora mismo, este basurero se ha convertido en una simple caja.
+201|...Eso me dije a mí mismo.
+202|¡Ah! ¡Pero mira qué caja tan oportuna hay aquí tirada!
+203|¿No me digas... que piensas volver a casa con el basurero en brazos?
+204|Más que una pregunta, era casi el lamento de quien ya se ha resignado.
+205|La caja pesaba muchísimo.
+206|Tras varios intentos, me di cuenta de que lo más cómodo era llevarla abrazada por delante, y en esas estoy.
+207|¿Y así vas a subir al tren?
+208|Si volvemos andando, se nos hará de noche.
+209|¿No te da vergüenza? Es más, la que tiene vergüenza soy yo.
+210|"Con la mente en blanco, hasta el fuego es fresco". Me da vergüenza si pienso que es un basurero, pero si pienso que es una simple caja, no pasa nada.
+211|¿T-tú crees...?
+212|Mientras habla, Yue rebusca en el bolsillo del uniforme.
+213|Y lo que sacó fue un anillo de juguete, de goma blanda.
+214|Un anillito barato, posado en la palma de su mano.
+215|En el engaste lleva algo así como un plástico blanco.
+216|¿Qué es eso?
+217|El regalito de un chocolate Joya. Me daba pena tirarlo y lo guardé.
+218|¿Y para qué guardas eso? No sirve para nada.
+219|Pero, según tu teoría, si me convenzo de que esto es un diamante, un diamante, ya no pensaré que es una baratija, ¿no?
+221|Y empezaré a verlo, así sin más, como algo valioso, ¿no?
+223|¿Ves?
+224|Yue se pone en el meñique ese aro, que le queda demasiado pequeño.
+225|Si las cosas se cumplieran solo con pensarlas, nadie sufriría por nada.
+226|Abriendo y cerrando la mano, Yue contempla el aro, distraída.
+227|Si se cumplieran... solo con desearlas...
+228|Yue lo repitió en un murmullo.
+229|¿Y yo qué quieres que le haga? Era lo único que había cerca que pudiera servir...
+230|¿...?
+231|Para empezar, subir al tren con un basurero en brazos no es tan vergonzoso como dices. Es de lo más normal.
+232|...¿Eh?
+233|En el tren hay montones de gente mucho más rara.
+234|¡¡¡Está, está, está, estáaa!!!
+235|¿A que sí? ¿Ves que hay? ¡Vaya si hay!
+236|Qué lindaaa.
+237|¿Eh?
+238|¿La cargo otra vez?
+239|¿Qué?
+240|¡Yupi, Ninnin Nekopyooon! ♪
+241|Yue sale corriendo, como si no pudiera estarse quieta.
+242|A-ah... Quien está es la gata...
+243|Pero hay que ver lo gorda que sigue.
+244|¡Ah! ¡¿Por qué dices eso?! ¡Ya te expliqué que es porque está embarazada!
+245|Aun así, ¿no se ha puesto demasiado enorme? Creo que está bastante más gigantesca que cuando la conocimos.
+246|¿Tú crees?
+247|Mira, en los cachetes tiene la carne así, colgando, ¿no?
+248|¿Eh?
+249|Con el índice y el pulgar, Yue le pellizca un cachete a la gata.
+250|¡Jajajajajá! ¡Es verdaaad!
+251|Parece que le hizo mucha gracia.
+252|Pui, pui... Pui, pui...
+253|Con esos efectos de sonido, le pellizca y le suelta el cachete con dos dedos.
+255|Tenía una sonrisa radiante, de oreja a oreja.
+256|Una sonrisa que parecía calarme hasta lo más hondo...
+258|Por lo visto, sin darme cuenta, le enseñé algo que supera al juego de estrujarle la cara.
+260|¡Ah, ya sé!
+261|De repente, a Yue parece que se le ocurre algo.
+262|Detiene los dedos y, con las dos manos, empieza a quitarle el collar a la gata.
+263|Yo me limito a observar sin intervenir.
+264|Libre del collar, la gata sacudió el cuerpo, estiró las patas delanteras y se desperezó a sus anchas.
+265|Yue, mientras tanto, se quitó el anillo de juguete del meñique y pasó el collar de la gata por el aro.
+266|Luego le volvió a poner el collar...
+267|¡Listo!
+268|...dijo, y se dio una palmada en las rodillas.
+269|¿No me digas que es un collar de joyería?
+270|Eso es un conjuro, ¿no?
+271|¿No me digas que con eso pretendes hacerle un collar de joyería...?%T30
+272|No. No se lo puse por eso.
+273|¿Y entonces qué sentido tiene?
+274|...Es un conjuro.
+275|¿Un conjuro?
+276|¿No lo conoces?
+277|¡Sé lo que significa la palabra "conjuro", claro, pero nunca había oído eso de ponerle un anillo de juguete al collar de un gato!
+278|Eso es un conjuro para algo, ¿no?
+280|¿Y para qué es?
+281|Ah, ¿no lo sabes...? Pues te lo cuento, ¿eh?
+282|Así es.
+283|Es un conjuro de enlace, para encontrar el amor. Dicen que viene de enlazar un aro con otro.
+284|Hmm.
+285|Pero con el collar de un perro no vale, ¿eh? Si no es de gato, no hace efecto. Ya sabes que siempre se ha dicho que los gatos son animales con mucho poder espiritual, ¿no?
+286|¿Sí?
+287|Sí. Por ejemplo, para que prospere un negocio se pone un gato de la suerte, ¿no? Y de los malos también hay muchos cuentos: gatos embrujados, gatos demonio...
+288|Ahora que lo dices, puede que sí...
+289|O sea que, si pones un aro en el collar de un gato, encuentras un buen amor.
+290|Vaya, vaya...
+291|¿Convencido?
+292|Mmm... Pero, Yue, creo que a estas alturas ya no tiene sentido un conjuro de enlace.
+293|¿P-por qué?
+294|Es que ya tiene un enlace hecho y derecho...
+295|¡¿Eeeh?! ¡¿C-con quién?!
+296|No sé qué decirte... Será con algún gato macho de por ahí.
+297|¿Con un gato macho?
+298|Claro. Si está esperando crías, es que ya se enlazó con alguno. A estas alturas no hace falta pedir más amores, ¿no?
+299|...N-no, Tomo-chan, que no es eso. El conjuro no es para ella, es para mí.
+300|...¿Para ti?
+302|Ah, era eso.%T30 Ya, ya, ya, ya, o sea que es eso. Entiendo.%T30 Pero entonces, ¿no habría que ponerle unos veinte anillos más?
+303|......Mm.
+304|...E-era broma. Broma, broma.%T30 Por cierto, ¿el aro ese puede no ser un anillo?
+305|A ver... Sí, creo que sí. En el Japón antiguo no se usaban anillos. Me parece que ponían monedas antiguas o algo así...
+306|Ah, ¿sí? Pues entonces yo también...
+307|Dicho esto, rebusqué en el bolsillo del pantalón.
+308|A lo mejor hay algo que pueda hacer de aro.
+309|...Pero, al abrir la mano, solo tenía la hoja hecha una bola que había sacado del basurero.
+310|Bueno, esto mismo...
+311|Estiré la bola de papel y luego la doblé a lo largo, como una tira.
+312|Y, tal como se atan los papelitos de la fortuna a las ramas de los templos, se la até bien fuerte al collar.
+313|¡Cuento contigo, gatita!
+314|Miaaauuu.
+315|¿Habrá dicho "¡okey!" o habrá protestado "¡no me cuelgues porquerías, tonto!"...?
+316|La verdad es que me cuesta entender los sentimientos de los gatos.
+317|...Entonces, la gata se levantó sin prisa.
+318|Como si nunca le hubiéramos importado lo más mínimo, volteó la cabeza y echó a andar hacia alguna parte con toda calma.
+319|Ojalá funcione, ¿eh? El conjuro...
+320|Lo dijo Yue mientras miraba alejarse la cola de la gata, que se balanceaba de un lado a otro.
+321|Con el regalito de un chocolate de 100 yenes y un papel que ya era basura, no creo que haga ningún milagro.
+322|Es verdad... Puede que no.
+323|En el centro del patio se arremolinaba el viento, y una polvareda dorada bailaba en el aire.
+324|Con esto ya vas perfecto, ¿no, Tomo-chan?
+325|De camino a la estación, Yue lo dijo dándole una palmadita al basurero que yo llevaba en brazos.
+326|¿Y tú qué tal vas?
+327|Mmm... Creo que bien... Ya tengo también el libro de Inglés.
+328|¿Y la Geografía de la tercera hora?
+329|¿Geografía? Eso ya lo tengo dominado.
+330|Vaya. Cuánta confianza.
+331|Es que en esa basta con memorizar las hojas que nos dieron en el primer trimestre. ¡Pan comido, pan comido!
+332|Las ho-jas...
+333|Tuve un presentimiento pésimo.
+334|Vuelvo a repetirme sus palabras para pensarlo mejor.
+335|"...basta con memorizar las hojas..."
+336|¿Eh? ¿Las hojas?
+337|Las hojas. Yo ya me las aprendí tooodas de memoria.
+338|¡U-u-u-u-un momento!
+339|Me detuve a mitad de la cuesta y dejé en el suelo el basurero que llevaba en brazos.
+340|¿...?
+341|El motivo, por supuesto...
+342|...no hace falta ni decirlo.
+343|Yue me dijo:
+344|Es que como ya no las necesito, las tiré.
+345|Llamé por teléfono a Shin.
+346|¡Idiota! ¿Cómo voy a darle más ventaja al enemigo? ¡No soy ningún ángel!
+347|...Solo me llegó esa respuesta, de lo más natural.
+348|...Y cinco horas después...
+349|...seguíamos buscando a la gata.
+350|O, para ser más exactos, buscábamos la hoja que llevaba atada al cuello.
+351|Oye, ya va siendo hora de rendirse, ¿nooo?
+352|¡No quiero!
+353|Que ya te digo yo todo lo que me aprendí.
+354|Tonta. A estas alturas ya no se trata de eso. Es una batalla entre la gata y yo, con el orgullo en juego.
+355|Eso solo lo piensas tú. Seguro que ella ni se lo imagina.
+356|¡Pues eso me da todavía más rabia!
+357|Además, no va a andar por la calle hasta tan tarde. Seguro que ya volvió a su ca...
+359|¡Aaah!
+360|¡¿Está ahí?!
+361|¡Mira, mira, ahí! ¡Al otro lado de la fuente!
+362|¿Al otro lado de la fuente?
+363|¡¿No ves que hay un gato?!
+364|...¡¡¡Uaaah!!! ¡¡¡Así que estabas ahí, gataaa!!!
+365|...Y, nada más gritarlo, ¡salí disparado!
+366|¡T-tomo-chan! ¡No salgas corriendo así de golpeee!
+367|Yue tenía razón.
+368|Al percibir al instante que me le echaba encima a toda velocidad, la gata se impulsó contra el suelo y salió como una bala.
+369|¡Tsk! ¡Espera, granujaaa!
+370|Era el momento de sacar las fuerzas que siempre me guardo, y corrí con toda mi alma tras la gata fugitiva.
+371|¡E-espérameee, Tomo-chaaan!
+372|Bajo corriendo la cuesta...
+373|Cruzo a toda velocidad frente a la estación...
+374|Atravieso la calle comercial...
+375|Y por fin la acorralé aquí.
+376|La gata se detiene, se da la vuelta y se relame con una sonrisa desafiante.
+377|"No lo haces nada mal, muchachito".
+378|Parecía estar diciendo algo así.
+379|Por primera vez pude leerle la mente a un gato.
+380|Sin mover un músculo, la gata y yo nos medimos con la mirada.
+381|No puedo dar un paso en falso.
+382|Ella también parece estar esperando a ver qué hago.
+383|Al rato, en el borde de mi campo de visión, vi una figura que se acercaba despacio a la gata.
+384|...Una anciana.
+385|Un traje de color crema, sin una sola arruga.
+386|En los pies, unos zapatos elegantes, pulidos con esmero.
+387|Lleva un collar corto de perlas, y en el pecho brilla un broche a juego.
+388|Guantes de un blanco puro, de suave lustre.
+389|En la mano izquierda llevaba una sombrilla blanquísima, con pájaros bordados.
+390|...¿Quién es?
+391|Entonces, aprovechando que yo había apartado la vista, la gata salta a los brazos de la anciana.
+392|Por acto reflejo, la anciana suelta la sombrilla.
+393|Vaya, vaya, ¿estabas aquí? Te estuve buscando un buen rato. Ya, ya...
+394|La sombrilla, arrastrada por el viento, viene rodando hacia mí, dando vueltas y vueltas.
+395|Dando saltitos...
+396|Como un gato que corre hacia su dueño...
+397|Llegó hasta mis pies. Me agacho y la recojo.
+398|Sostengo el mango con la mano derecha y apoyo la izquierda en las varillas abiertas.
+399|Una sombrilla...
+400|Me quedo mirándola...
+401|...Una sombrilla... de un blanco deslumbrante.
+402|¿No va a llover...?
+403|Con las manos en el marco de la ventana, Ayaka miraba hacia afuera.
+404|¿Eh?%T30 ¿Cómo que si va a llover? ¿No está lloviendo ya?
+405|Me pongo al lado de Ayaka y miro afuera en la misma postura que ella.
+406|Una lluvia menuda caía en silencio.
+407|No. No así, digo una mucho más fuerte.
+408|Una lluvia de esas en que el cielo se pone tan negro que parece mentira que sea de día, y golpea con tanta furia el asfalto que el ruido llena el salón.
+409|De las que dejan en el aire una especie de neblina finísima y húmeda, y cada vez que respiras te da tanta pena que se te oprime el pecho.
+410|¿...Eh?
+411|Es que el otro día me compré un paraguas perfecto para una lluvia así.
+412|Hmm.
+413|Por eso no me sirve una lluvia mansa como esta. Con ese paraguas tiene que ser una mucho más espectacular.
+414|Ya veo. O sea que lo tienes ahí esperando su turno, hasta que se dé la escena que tu paraguas favorito merece, ¿no?
+415|¡Ah! Para ser tú, Tomoya, lo explicaste bastante bien.
+416|O sea, es como mi billete de mil yenes. Se necesita mucho valor para gastarlo en un chicle de diez.
+417|...C-creo que no es exactamente lo mismo, pero...
+418|¿Y cómo es el paraguas? Si hablas así de él, tendrá algo especial, ¿no?
+419|¿Eh...? Es un paraguas normal. El mango es de madera, y la parte que protege de la lluvia es de tela.
+420|¿Y el color?
+421|Blanco.
+422|¿Blanco?
+423|Un paraguas de un blanco deslumbrante.
+424|Un paraguas blanco... ¿eh?
+425|No sé por qué, pude imaginarme con toda claridad a Ayaka, de pie bajo el aguacero, con un paraguas blanquísimo al hombro.
+426|Esa imagen le quedaba tan bien que me disgustó un poco.
+427|Con lo poco que le va la lluvia a Ayaka...
+428|Dicen que, si cuelgas boca abajo un muñequito para el buen tiempo, llueve. ¿Será verdad?
+429|Quién sabe...
+430|Contesto sin interés.
+431|Seguro que no llueve.
+432|Ojalá... no llueva.
+433|Lo pensé así, sin más...
+434|Le devuelvo la sombrilla a la anciana.
+435|Muchas gracias.
+436|La anciana me da las gracias curvando los ojos en una forma apacible.
+437|Pero aquello no pasaba de ser una "forma".
+438|En las pupilas que escondía detrás se adivinaba, como entre niebla, un matiz de rechazo.
+439|Al tomarla, sacó con disimulo un pañuelo del bolsillo y cubrió con él el mango de la sombrilla.
+440|Sobran las palabras.
+441|Disculpe, ese papel que tiene el collar de la gata...
+442|Lo dije fingiendo calma, como un adulto.
+443|La gata, en el otro brazo de la anciana, mira a otra parte, haciéndose la desentendida, que es lo suyo.
+444|La anciana baja la vista hacia el cuello del animal...
+445|¿Mm? ¿Qué es esto?
+446|...y esta vez muestra abiertamente su desagrado.
+447|No, es que... una travesura del viento...
+448|¿Y una travesura del viento hace que se pegue una cosa como esta?
+449|Al decir "una cosa como esta", lo que sujetaba no era la ajada hoja de Geografía, sino el regalito del chocolate.
+450|Si usted le parece bien, ¿me lo podría devolver usted...?
+451|Se me da fatal hablar con formalidad.
+452|Sé cómo es, pero no consigo usarla bien.
+453|Como burlándose de eso, la anciana apartó un instante la mirada.
+454|¿Cómo que si me parece bien...?
+455|"Lo que me molesta es que lo lleve puesto", le habría gustado añadir.
+456|Y, con una sola mano, le quitó hábilmente el collar a la gata.
+457|Tenga.
+458|Sujetando el collar con la punta de las uñas del índice y el pulgar, me lo tiende a la altura del pecho.
+459|Este... Me basta con el papel y el anillo...
+460|No, no...
+461|"Total, con esa basura pegada ya no va a servir para nada, así que quédeselo". Eso querría decir.
+462|La anciana abrió los dedos y dejó caer el collar en mi palma.
+463|Con permiso.
+464|Antes de terminar de decirlo, ya se alejaba a paso rápido.
+465|Fuimos nosotros los que le pusimos un objeto extraño sin permiso, así que quizá lo correcto habría sido pedirle disculpas sin más...
+466|Pero no sé por qué, no me salía hacerlo.
+467|Me quedó en el pecho una especie de pequeño nudo.
+468|Por encima del hombro de la anciana que se marcha, asoma la carita de la gata.
+469|Miau, miau.
+470|Maulló dos veces, con tristeza.
+471|A mí me suena como si se lamentara de separarse de un viejo amigo.
+472|Aquel maullido fue deshaciendo poco a poco el nudo que me había quedado.
+473|Tomo-chan... Uf, uf... ¿Por qué...? Uf, uf... ¿Por qué me dejas atrás...? Uf, uf...
+474|Yue, que por fin me había alcanzado, jadeaba con todo el cuerpo.
+475|Tonta, ¡la estaba persiguiendo! ¿Cómo te iba a esperar?
+476|N-nooo... Uf, uf... Digo esto... Uf, uf... Esto es lo que... Uf, uf...
+477|Diciendo eso, Yue dejó caer en el suelo, ¡pum!, el mugriento basurero que llevaba a la espalda.
+478|¡Pfff!
+479|Sin querer, se me escapa la risa.
+480|Solo de imaginarla corriendo, encorvada, con el basurero a la espalda, entre la gente que llenaba la calle comercial al atardecer, me parecía comiquísimo.
+481|¡Aaah! ¡No tiene graciaaa!
+482|Vamos, vamos, qué más da. Ya ves que recuperamos la hoja y el anillo...
+483|Abro la mano y se lo enseño.
+484|La hoja toda arrugada y...
+485|...el anillo de juguete.
+486|Ese anillo, que hasta hace un momento me parecía una baratija, ahora, curiosamente, se me antojaba algo valioso.
+487|De hecho, dentro de la piedra blanquecina había quedado encerrado el rojo encendido del atardecer, y brillaba como nunca había visto brillar nada.
+488|"Si las cosas se cumplieran solo con pensarlas, nadie sufriría por nada", había dicho Yue.
+489|Quizá sea verdad.
+490|Pero en este mundo también hay cosas que se cumplen sin haberlas pensado.
+491|A veces basta con cambiar un poco la mirada para descubrir el verdadero valor que estaba enterrado.
+492|Este brillo era justamente eso.
+493|Es verdad... Pero habría sido mejor no recuperar el anillo... Al final, quiere decir que se deshizo el enlace, ¿no?
+494|...Pero, si hacemos esto...
+495|Diciendo eso, tomé el fino meñique de Yue y le puse el anillo de juguete.
+496|¿Eh...?
+497|Así, el enlace queda restablecido, ¿no?
+499|Bueno, en tu caso, como no había ningún enlace que restablecer, a lo mejor no tiene nada que ver...
+500|¡Qué malooo! ¡Hum! ¡Pues ya no te hablo!
+501|Enfurruñada, Yue echa a andar a zancadas hacia el sol poniente.
+502|Detrás de ella se alarga una sombra larguísima, y queda muy bien, pero...
+503|Yue, que la salida no es por ahí.
+504|Yue se da la vuelta en redondo.
+505|¡Ya lo sé!
+506|Con los cachetes inflados, camina ahora hacia aquí.
+507|¡Arriba!
+508|Levanté el basurero de un impulso y, antes de que ella llegara, eché a andar hacia la estación.
+509|Como era de esperar, en el tren de vuelta fui el centro de todas las miradas, con un gigantesco basurero en brazos.
+510|Como era un poco duro aguantar yo solo las miradas curiosas de la gente, me puse a hablarle a Yue a la fuerza, para que se notara que venía acompañado.
+511|Oye, qué rollo, ¿eh?%T30 Los exámenes...%T30 Los parciales...%T30 Qué pereza,%T30 hay que ver,%T30 aquí va lleno de libros, ¿eh?, esto que llevo...
+512|¡Pero! ¡Yue fingió todo el rato que no me conocía y siguió leyendo en silencio el libro de Inglés!
+513|Claro, a ojos de los demás, aquello solo podía ser "un estudiante abrazado a un basurero que molesta a una estudiante mascullando cosas".
+514|A pesar de ser finales de otoño, tenía la espalda empapada en sudor.
+515|Uf... Por lo menos llegué a tiempo para mi programa.
+516|...Y aprieto el botón.
+517|...Me quedo un rato enfrascado en la tele...
+521|Bueno, perdí unas nueve horas... pero entrará dentro del margen de error.
+522|Si a partir de ahora sigo sin parar, todavía puedo estudiar más de doce horas.
+523|Jajajajá, voy sobrado, sobrado.
+524|...¡Así que voy a echarme una siestecita!
+525|Que por algo dicen que niño que duerme, niño que crece.
+526|Ya con un pie en los sueños y pensando cosas sin sentido, me hundí en un sueño más insondable que la fosa de las Marianas...

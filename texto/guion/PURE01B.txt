@@ -1,0 +1,425 @@
+0|Entro en el salón de segundo B.
+1|En el pizarrón, con tiza blanca, estaba escrito dónde se sentaba cada uno.
+2|Mi asiento estaba justo en la fila del centro, el segundo empezando por adelante.
+3|¡Ugh! ¡Estoy casi pegado a la mesa del profesor!
+4|(¡Esto seguro que es una conspiración!)
+5|Pensando en eso, me dejé caer en mi asiento.
+6|Y entonces...
+7|Ah, ¿tú te sientas ahí, Tomoya?
+8|...Ayaka se me acercó con paso decidido.
+9|Pues sí...
+10|Le contesto así, seco.
+11|¿Eh? ¿No me digas que estás de mal humor?
+12|Pues claro. En un sitio así, dormirse es imposible.
+13|¿Dormirse...? ¿No pensarás dormirte en clase estando ya en segundo?
+14|Precisamente porque ya estoy en segundo...%T30 ¿no?
+15|Ah...
+16|Con cara de resignación, Ayaka se sentó en el asiento de mi derecha.
+17|...¿¿¿???
+18|Oye, Tomoya, ¿qué me miras tanto?
+19|Es que ese asiento...
+20|Dicho eso, volví a comprobar el pizarrón.
+21|A la derecha de "Mikami" está escrito "Hizuki".
+22|Mucho gusto. Cuento contigo.
+23|Ayaka hizo una pequeña reverencia.
+24|(...¿E-en serio?%T30 ¿De verdad?)
+25|Si Ayaka se sienta a mi lado, ¿quiere decir que voy a estar con ella desde la mañana hasta el final?
+26|Eso quiero evitarlo
+27|Bueno, da igual
+28|Si ya de por sí pasamos juntos muchísimo rato, preferiría que no fuera todavía más.
+29|Oye, ¿tienes un momento?
+30|Agachando la cabeza para que Ayaka no me viera, le hablé en voz baja al chico de mi izquierda.
+31|Perdona, ¿no me cambiarías el asiento?
+32|¿Eh...?
+33|Al decirlo, el chico se asomó a mirar hacia mi derecha.
+34|Parecía que estaba viendo quién era Ayaka.
+35|Por mí, no hay problema...
+36|¿De verdad? ¡Mil gracias!
+37|Junté las manos, le di las gracias y cambié de asiento con él.
+38|Ah... ¡Tomoyaaa! ¿Qué quiere decir esto?
+39|Mira, cuanto más lejos de la mesa del profesor, mejor, ¿no?
+42|Hmm...
+43|Ayaka, muy digna, miró para otro lado.
+44|Al rato...
+45|¡Din%T20 don%T20 din%T20 don! ♪
+46|Se abre la puerta...
+47|El profesor entró en el salón.
+48|Pasa lista, se presenta brevemente y se pone a charlar.
+49|Mientras hablaba... miré de reojo a Ayaka.
+50|El chico con el que cambié de asiento la estaba molestando.
+51|Oye, oye, Hizuki-san, ¿tú en qué clase estabas antes?
+53|¿Dónde vivías?%T30 ¿A qué primaria ibas?
+54|El chico, mientras le tocaba con la punta de los dedos el pelo, largo y suave...
+55|Yo, aunque no lo parezca, soy bastante listo, ¿sabes?
+57|Si hay algún ejercicio que no entiendas, yo te lo explico.
+59|Ayaka, con el ceño fruncido, pone una sonrisa forzada.
+60|Sentí, no sé por qué, que me ardía el pecho.
+61|Y, fuera de mí...
+62|¡¡Profesor!!
+63|...sin darme cuenta, había soltado un grito.
+64|El profesor, interrumpido tan de repente, se desconcertó un poco...
+65|¿Q-qué pasa? Tú eras... Muroi-kun, ¿no?
+66|No. Yo soy Mikami. Mikami Tomoya.
+67|¿Eeeh? Pero en el plano de asientos pone Muroi...
+68|Creo que Muroi es este.
+69|Mientras lo decía, le di un coscorrón al chico de mi derecha.
+70|Me amenazó: "¡Si no me cambias el asiento, te meto una cucaracha en las zapatillas!". Así que no me quedó otra que cambiárselo.
+71|¡¿P-pero qué dices?!
+72|¡Muroi-kun! ¡Nadie ha dicho que puedan cambiarse de asiento por su cuenta!
+73|P-pro...%T30 profesor...
+74|¡Vuelve ahora mismo a tu sitio!
+75|......
+76|Al rato, ya de vuelta en mi asiento, me llegó al pupitre un papelito.
+77|Era una nota de Ayaka.
+78|En ella solo decía:
+79|"Gracias."
+80|...Eso ponía.
+81|Bueno, da igual...
+82|Lo mismo digo, cuento contigo...
+83|Sí...
+84|Si te duermes, Tomoya, te voy a despertar sin compasión, ¿eh?
+85|Sí, te lo encargo...%T30 ¡Qué te voy a encargar! ¡Ni hablar!
+86|¿Por qué?
+87|¡Porque sí! Te lo pido por favor: cuando esté dormido, déjame en paz.
+88|Ni hablar. Si te duermes aquí a mi lado, no te lo puedo dejar pasar.
+89|Además, tu mamá se enojaría conmigo... ¿no?
+90|Mamá no tiene nada que ver.
+91|Claro que tiene que ver. Ahora que estamos en la misma clase, tendré que informarla todos los días, ¿no?
+92|¿Informarla?%T30 ...¿Y de qué piensas informar a mamá?
+93|¡De tu comportamiento en clase de cada día, Tomoya!
+94|Oye, oye... Así, estaba mucho mejor en la misma clase que Yue.
+95|Aunque... según las condiciones, podría dejártelo pasar...
+96|¿Eh?
+97|¿Sabes? El otro día perdí el paraguas que acababa de comprarme...
+99|Cómo me gustaría... tener un paraguas nuevo...
+101|Oye, Tomoya, ¿me lo compras?
+102|¡No digas tonterías! ¡¿Por qué voy a tener que comprarte yo un paraguas, Ayaka?!
+103|¿Qué dirá tu mamá... cuando sepa cómo te comportas en clase...?
+105|Es muy capaz de decir: "¡Te voy a bajar la mesada!".
+106|Ayaka...%T30 ¿Desde cuándo usas esas artimañas...?
+107|Visto así, ¡ni ganas ni pierdes! No, a la larga, yo creo que hasta sales ganando...
+108|Grrr...
+109|Bueno, señorita Ayaka, ¿y qué paraguas desea usted?
+110|¡Jajá! ♪ ¡Me lo vas a comprar! ♪
+111|Todavía no dije que te lo fuera a comprar...
+112|A ver... ¿Un paraguas amarillo, quizá? El amarillo es como más bonito, ¿no?
+114|Ah, pero uno rojo también quedaría muy vistoso...
+116|Mmm... No, mejor uno blanco, blanquísimo.
+117|¿Blanquísimo?
+118|Sí. ¡Un paraguas tan blanco que deslumbre! ¿Qué te parece?
+119|Quién sabe... Si me lo preguntas a mí...
+120|¡Je, je, je! ♪ Mentira, mentira. Era broma.
+121|¿Eh?
+122|Me basta con uno de plástico, de los que venden en la tienda.
+123|¿Uno de esos transparentes, que cuestan unos 350 yenes?
+125|Total, por más caro que sea, seguro que enseguida me lo dejo olvidado por ahí.
+126|Bueno, si es ese precio, más o menos puedo...
+127|¿Mm? Pero, ahora que lo pienso, esta mañana también quedé en invitarle takoyaki.
+128|¿No será que, sin darme cuenta, estoy haciendo todo lo que me dice Ayaka?
+129|Bueno, no queda más remedio... Mejor eso que quedarme con menos mesada.
+133|¡Din%T20 don%T20 din%T20 don! ♪
+134|Terminó la ceremonia de inicio, tuvimos una breve tutoría, y enseguida se acabaron las clases.
+135|El reloj del salón marca las once. Ni siquiera es mediodía.
+136|Ayaka y yo salimos del salón y echamos a andar hacia los casilleros.
+137|Y, por detrás...
+138|¡Tomo-chaaan! ¡Aya-chaaan!
+139|...llegó corriendo Yue, igual que siempre.
+140|Oigan, ¿volvemos juntos?
+141|Y así, los tres, Ayaka, Yue y yo, vamos ahora camino a casa.
+142|Ah, por cierto, ¿qué tal tu clase, Yue?
+143|Se lo pregunté como si nada.
+144|¿Cómo que qué tal?
+145|El profesor, por ejemplo
+146|Los chicos guapos, por ejemplo
+147|Las chicas lindas, por ejemplo
+148|Por ejemplo... el profesor.
+149|Ah, ¿el profesor? Es el profesor Kumoda, como "kumo", araña.
+150|Pues eso te pregunto: qué tal ese profesor Kumoda.
+151|¿Que qué tal...? Es un profesor de lo más normal, sin nada de especial.
+152|Hmm...
+153|Eso sí, mientras hablaba, a veces le salía del trasero una cosa como un hilo.
+154|Este... Yo creo que ese no es un profesor normal...
+155|Por ejemplo... los chicos guapos.
+156|Los chicos guapos... A ver... Si tuviera que decir alguno...
+157|...¿Arai-kun, quizá?
+158|¿Arai?
+159|Aunque Ito-kun también es buen mozo... y Utsui-kun es guapo... y Endo-kun tiene pinta de buen chico...
+161|¡Y también Oda-kun!
+162|Oye, Yue-chan. Espera un poquito.
+164|¿No me digas que los estás diciendo a todos por orden de lista?
+165|...¡Jejé! ♪ ¿Se notó?
+166|Por ejemplo... las chicas lindas.
+167|¿Las chicas lindas?
+168|Me pareció que la mirada de Yue, al repetirlo, se había vuelto un poco más dura.
+169|¡De esas hay muchííísimas!
+171|Es que en nuestra clase están Maria-chan y Megumi-chan, ¿sabes?
+172|¿¿¿Maria-chan???%T30 ¿¿¿Megumi-chan???
+173|¿Eh? ¿No las conoces, Tomoya?
+174|No.
+175|Dicen que son las dos más bonitas de toda la escuela.
+176|Mmm... No sé yo si había unas chicas así...
+177|Ya estás otra vez haciéndote el tonto...
+178|No, si no me hago el tonto...
+179|Por cierto, ¿y qué tal en la B, Tomo-chan?
+180|...¿Eh?
+181|Estás en la B, ¿no, Tomo-chan?
+182|¿C-cómo...%T30 cómo lo sabes...?
+183|Es que Aya-chan y tú salieron juntos del salón de la B, ¿no?
+185|¿Y? ¿Qué tal, Tomo-chan? ¿Aya-chan?
+186|¿Que qué tal...?%T30 ¿Verdad?
+188|Ante mi pregunta, que no iba a ninguna parte, Ayaka se limitó a asentir.
+189|No hay nada en especial que contar de nuestra clase.
+191|Ah... Aunque hay una cosa espantosa...
+192|¿?
+193|Me tocó sentarme al lado de una vieja regañona.
+194|¡¿U-una vieja... regañona?! ¡Oye, ¿a quién te refieres?!
+195|A Ayaka.
+196|Uh... Uuuh... Uuuuuh...
+197|A Ayaka, con el puño bien apretado, le temblaban las sienes.
+198|¡Ya... ya... ya... ya bastaaaaaa! ¡Me enojé!
+199|¡Yo también me enojé!
+200|¿¿¿Eh...???
+201|¡¿Por qué soy yo una vieja?!
+202|¡¿Por qué se sienta a tu lado Aya-chan?!
+203|¡¿En qué soy yo una regañona?!
+204|¡Si a mí no me ha tocado ni una sola vez!
+205|¡Tomoya, idiotaaa!
+206|¡Diosito, idiotaaa!
+209|Desde primero de primaria, siete años enteros en la misma clase... y ni una sola vez me ha tocado sentarme al lado de Tomo-chan...
+210|............¡Ah!
+211|A media frase, Yue se tapó la boca a toda prisa.
+214|¡J-jooo! ¡Ya no sé nada! ¡Hum!
+215|Yue intenta disimular, pero sigue enfurruñada.
+216|Yo no tenía ni idea de por qué se había enojado...
+217|Mientras tanto... Ayaka, al ver a Yue todavía más acalorada que ella, parecía haber recuperado la calma.
+218|Me miró de reojo y sonrió, como diciendo "ay, ay, ay".
+219|Hay que ver, qué remedio...
+221|Bueno, te invito un helado en la tienda de la calle comercial, y con eso se te pasa, ¿eh?
+223|¿Sí?
+224|......¡Jejé! ♪
+226|¿De verdad? ¿De verdad me lo invitas?
+228|¡Bieeen! ♪
+229|Yue se puso a dar saltos con una sonrisa de oreja a oreja.
+230|Es que ella es así... Yue es ese tipo de chica...
+231|Al llegar a la calle comercial, le compré el helado a Yue, tal como quedamos.
+232|Será porque todavía es por la mañana, pero hay poca gente.
+233|Como daba pena volver a casa tan pronto, decidimos dar una vuelta por las tiendas antes de regresar.
+234|Paseando los tres por la calle, me saltó a la vista un puesto.
+235|En una cortinilla muy roja, con letras blancas, ponía "Takoyaki".
+236|Y, de repente...
+237|¡Ah!
+238|...Ayaka soltó un grito.
+239|Se volvió hacia mí de golpe...
+240|¡Lo que quedamos esta mañana!
+242|Esta mañana quedamos en que me invitabas takoyaki, ¿no?
+243|No quedamos en nada.
+244|¡Sí quedamos! ¡Claro que quedamooos!
+245|Ah, ¿sí?
+246|¡¿Eeeh?! ¡Qué trampaaa! ¡¿A mí un helado de cien yenes y a Aya-chan unos takoyaki de cuatrocientos?!
+248|Tomoya, lo prometido es deuda, ¿eh?
+249|¡Eso! ¡Lo prometido es deuda!
+250|¡Oigan, ustedes dos! ¡¿Se pusieron de acuerdo para arruinarme?!
+251|Además, contigo no recuerdo haber quedado en nada, Yue.
+252|Es queee...
+253|Entonces, los tuyos te los compro yo, Yue-chan.
+254|¿Eeeh?
+255|¿Sí? Así está bien, ¿no?
+256|¡U-un momento! ¿No hay algo raro aquí?
+257|Sin hacerme el menor caso...
+258|Sí, está bien...
+259|...contestó Yue, muy contenta.
+260|Entonces, ¡los tuyos te los compro yo, Tomo-chan!
+265|El dueño del puesto tenía la cabeza rapada, reluciente, con una cinta retorcida alrededor.
+266|Será que bebe ya desde el mediodía, porque se le ve la cara un poco colorada. Y tiene los labios bastante gruesos.
+267|Al verlo, Ayaka y Yue tuvieron que hacer un esfuerzo enorme para no soltar la carcajada.
+268|Le pago cuatrocientos yenes y me da ocho takoyaki recién hechos.
+269|Después, Ayaka y Yue compran lo mismo.
+270|Y...
+271|...Ayaka le entregó a Yue los takoyaki que tenía en la mano.
+272|Yue me dio los suyos a mí, y yo le tendí los míos a Ayaka.
+273|Gracias, Tomoya.
+274|Gracias, Aya-chan.
+275|(Me da la impresión de que esto no tiene ningún sentido...)
+276|Mientras lo pensaba...
+277|Gracias, Yue.
+278|...murmuré.
+279|¡A comeeer! ♪
+280|Fu, ju, fu, ju...
+281|Yue devoraba los takoyaki con toda la boca llena de salsa.
+282|Ayaka mordisqueaba uno con su boca pequeña...
+283|¡Quema!
+284|...y, al decirlo, cerró los ojos con fuerza.
+285|En sus largas pestañas brillaba la luz del sol.
+286|Fue cuando volvíamos a casa, después de comernos los takoyaki.
+287|Ah, es verdad.
+288|Ayaka se detuvo de pronto.
+289|Yue-chan, ya que estamos, ¿por qué no compramos eso?
+290|¿Eso? ¿Qué es eso...? ¡Aaah, eso!
+291|¿Sí?
+292|Sí. Vamos, vamos.
+293|Oigan, ¿qué es... eso?
+294|Eso es... eso.
+295|¿Eh?
+296|¿Verdad, Yue-chan?
+297|¿Verdad, Aya-chan?
+299|Oye, Tomoya, ¿tú no quieres comprar nada?
+300|Comprar... No, nada en especial.
+301|Ah, bueno. Entonces, espéranos aquí, Tomoya.
+302|¿Eh?
+303|Yo voy a la papelería, así que tú, Yue-chan...
+304|A la florería, ¿no?
+305|Sí. Bueno, nos vemos luego, ¿eh?
+306|Dicho eso, las dos echaron a andar en direcciones distintas.
+307|Yo...
+308|Seguir a Ayaka
+309|Seguir a Yue
+310|Que me digan que las espere aquí, donde no hay nada, me pone en un apuro.
+311|Salí enseguida detrás de Ayaka.
+312|Vi que entraba en la papelería y entré yo también.
+313|Adentro lo llenaba todo el olor a papel nuevo, recién estrenado.
+314|Ah, Tomoya...
+315|¡Oye, mira, mira esto! Qué lindo, ¿no...?
+316|Donde señalaba Ayaka había portaminas de todos los colores.
+317|Sacó uno y se puso a apretar el botón, clic, clic.
+318|En el botón lleva una mascota: un osito que sonríe haciendo un gesto gracioso.
+319|Baaah, ese ya lo tengo yo.
+320|¿Eh? ¿Sí?
+321|Se llama Kumapo.
+322|¿Kumapo?
+323|Sí. El nombre se lo puse yo, por supuesto.
+324|Lo dije con total seguridad.
+325|Hmm...
+326|Kumapo, ¿eh...?
+327|Lo murmuró y, sin más, devolvió a Kumapo a su estante.
+328|Bueeeno, ¿dónde estará la sección de pinceles...?
+329|¿Eh? Ayaka, ¿no te ibas a comprar el Kumapo?
+330|Sí. Ese, otro día, ¿eh?
+331|Ayaka va hacia la sección de pinceles.
+332|(Vaya... Y yo que creía haber encontrado a alguien con quien compartir lo adorable que es Kumapo...)
+333|Refunfuñando, la seguí.
+335|La sección de pinceles, en un rincón de la tienda.
+336|Agachada delante, Ayaka iba tomando pinceles y los examinaba con una mirada muy seria.
+337|Por lo visto, los "pinceles" que decía no eran de los que se usan para caligrafía.
+338|Eran de pintar...
+339|Ayaka buscaba un pincel para pintar.
+340|Ayaka... ¿Tú pintabas?
+341|¿Mm? No, no. No es para mí.
+342|Entonces, ¿para quién es?
+343|¿Sí? Es que...
+344|¿Es que qué...?
+345|¡Bien, decidido!
+346|Ayaka eligió un pincel que parecía bastante más caro que los demás y se fue a la caja.
+347|Tomé uno igual al que había elegido ella y, sin pensar en nada, miré la etiqueta del precio.
+348|Dieciocho mil yenes...
+351|¡¡¡Dieciocho mil yeneees!!!
+355|Ayaka y yo salimos de la papelería y fuimos hacia donde estábamos antes.
+356|Ayaka llevaba contra el pecho, como un tesoro, el carísimo pincel que acababa de comprar.
+357|Oye, Ayaka, en realidad, ¿a quién se lo vas a dar?
+358|Je, je... ¿Quieres saberlo?
+359|Ayaka se inclina y me mira a los ojos.
+360|Algo aturdido por su mirada...
+361|¿Tenías algún amigo que pintara...? No me suena el tipo...
+362|No le digas "tipo"...
+364|Hay que ver, qué remedio... Te lo digo.
+366|Este pincel es para mi prima.
+367|¿Tu prima?
+368|Sí. Es una chica un año menor que yo... y le encanta pintar.
+369|Siempre nos hemos llevado muy bien, y todavía hoy seguimos en contacto.
+371|Pero ella... ¿cómo te lo digo...?, está un poco delicada de salud... y casi no puede ir a la escuela.
+372|Ya veo...
+373|Y pasado mañana... le van a hacer unos exámenes médicos.
+375|Por eso, con este pincel quiero decirle: "¡No te dejes ganar por la enfermedad!".
+376|Ya veo... Entonces, "eso" que decías antes era un regalo para ella.
+377|Así es.
+378|Al decirlo, en la cara de Ayaka había una leve sombra.
+379|(La prima de Ayaka, ¿eh...?)
+381|Salí enseguida detrás de Yue.
+382|Vi que iba hacia la florería y la seguí.
+383|Un perfume de flores que embriaga lo llenaba todo.
+384|No se parecía en nada al de los ambientadores: era el aroma fresco de las flores vivas.
+385|Ah, Tomo-chan...
+386|¡Oye, mira, mira esto! Qué lindos, ¿no...?
+387|Donde señalaba Yue había una explosión de tulipanes de todos los colores.
+388|Tomo-chan, ¿conoces el lenguaje de los tulipanes?
+389|Pues no...
+390|¿Sabes? Los tulipanes significan cosas muy distintas según el color.
+391|Vaya, ¿sí?
+392|El blanco, un amor perdido.
+393|El amarillo, un amor sin esperanza.
+394|El morado, el amor eterno.
+395|...¿Y el rojo?
+396|El rojo...
+398|...una declaración de amor.
+399|Y el celeste...
+400|¡¿Eh?! ¿¿¿Celeste??? ¿Pero qué dices, Yue? No existen tulipanes celestes.
+401|¿Eh...?
+402|"Ni siquiera hoy, con lo que ha avanzado la biotecnología, es posible crear tulipanes azules o celestes."
+403|Lo dijo el profesor de Ciencias en primero, ¿no?
+404|¿A-ah, sí?
+406|Jajajá... Entonces, ¿me habré confundido de algo?
+407|Con una sonrisa avergonzada, Yue se rascaba la cabeza.
+408|...Bueno, da igual.
+409|¡Disculpeee! ¿Tienen ranúnculos?
+410|Yue se vuelve y llama a la dependienta.
+411|¿Ranúnculos?
+413|¿No ibas a comprar tulipanes?
+414|Es que la flor de los que cumplen años el veinte de enero es el ranúnculo.
+415|...¿¿¿???
+419|Yue y yo salimos de la florería y fuimos hacia donde estábamos antes.
+420|Yue lleva en brazos un gran ramo de ranúnculos.
+421|O sea, ¿que para cada uno de los 365 días del año hay una flor según el día en que naciste?
+423|Ya veo... O sea, que ese ramo de ranúnculos es para algún tipo nacido un veinte de enero, ¿no?
+424|No le digas "tipo"...
+426|Es una chica un año menor que nosotros.
+427|Es la prima de Aya-chan, ¿sabes?
+429|Sí. Pero no es muy fuerte de salud...
+431|¿Sabes? Pasado mañana le van a hacer unos exámenes médicos.
+433|Por eso, con este ramo quiero decirle: "¡Ánimo!".
+434|Vaya... Entonces, "eso" que decía antes Ayaka era un regalo para ella.
+435|Así es.
+436|Dicho eso, Yue hundió la cara en el ramo.
+437|Respira hondo y suelta el aire.
+438|Desbordaba una sonrisa fresca, muy propia de ella.
+440|...llegamos los tres delante de la casa de Yue.
+441|Y, de pronto, Ayaka abrió el maletín y se puso a buscar algo.
+442|¿¿¿???
+443|Ah, aquí están, aquí están.
+444|Mientras lo decía, sacó tres fotografías.
+445|¿Qué es eso?
+446|Sin contestar, le dio una a Yue y otra a mí, y volvió a guardar la tercera en el maletín.
+447|Ah, esto es...
+448|Yue miraba fijamente la fotografía.
+449|Yo también, igual que ella, bajé la vista hacia la mía.
+450|——Era una fotografía de tres niños.
+451|El paisaje de la foto... A lo lejos, un mar azul intenso y resplandeciente.
+452|Y, con ese fondo...
+453|a la izquierda, una niña con un vestido rosa pálido; a la derecha, una niña de pelo largo; y, en el centro, un niño.
+454|Tres niños pequeños, cada uno con la mejor de sus sonrisas.
+455|Aquellas sonrisas llenaban de luz todo el paisaje; parecía que en cualquier momento fueran a desbordarse sus risas cristalinas.
+456|El otro día, ordenando mi cuarto, apareció junto con el negativo.
+457|Me dio nostalgia... y, ya que estaba, hice copias.
+458|¡Gracias, Aya-chan!
+460|¿Mm? Oye, Tomo-chan, tú también dale las gracias como es debido.
+462|Yo no fui capaz de decir nada.
+463|Lo que sentía cuando se hizo aquella foto me volvía a llenar el pecho.
+464|El corazón me late cada vez más fuerte.
+465|Hay que ver, tan poco sincero como siempre...
+467|Bueno, Aya-chan, Tomo-chan, hasta mañana, ¿eh?
+469|¡Adiooós! ♪
+470|Yue nos dice adiós con toda la mano y desaparece en la entrada de su casa.
+471|Después de verla entrar, Ayaka y yo seguimos nuestro camino.
+472|Me guardé con cuidado la foto que me dio Ayaka en el bolsillo derecho del uniforme.
+476|Me despedí de Ayaka delante de casa y volví a mi cuarto.
+477|Del fondo del armario saqué el álbum de cuando era niño y lo abrí por la última página.
+478|Fluuus...
+479|De entre las páginas cayó algo.
+480|Era papel de origami.
+481|Parecía hecho con papel verde y celeste, cortado con tijeras y pegado.
+482|Era tan deforme que ni siquiera se entendía qué representaba.
+483|Parecía una casa, aunque también podía pasar por un cohete destartalado.
+484|O a lo mejor era una chica con un suéter verde de cuello alto y una falda celeste.
+485|Podría haberlo hecho una bola y...
+486|...tirado a la basura, pero, no sé por qué, mi mano no lo hizo.
+487|Lo puse junto con la foto de antes, en la última página del álbum.
+488|Dejé el álbum de cualquier manera sobre el escritorio y me tiré en la cama, con el uniforme puesto.
+489|Cerré los ojos en silencio y respiré hondo, y me pareció oír, no sé de dónde, unas risas cristalinas de niños...

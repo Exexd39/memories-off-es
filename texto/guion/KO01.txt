@@ -1,0 +1,582 @@
+0|Que la cooperativa sigue cerrada es la noticia de la que habla toda la escuela.
+1|Para los que, como yo, compran ahí todos los almuerzos, es un problema gravísimo, claro, pero son todavía más los que se quejan de que Koyomi-san ya no venga.
+2|¿Todavía no se le habrá curado la lesión...?
+3|¿Debería ir a visitarla?
+4|No, a lo mejor lo único que hago es aplazar la conclusión.
+5|Debería invitarla a una cita o lo que sea, y aclarar de una vez lo que siento...
+6|(Es verdad... Voy a ir a visitarla.)
+7|En cuanto tuviera un rato libre, iría a visitarla.
+8|Ese día decidí ir a casa de Koyomi-san.
+9|Como es domingo, me da reparo pensar que estará su familia, pero no estoy para eso.
+10|Sobre todo, me preocupa no saber nada de ella.
+11|Aunque, la verdad, Koyomi-san no tiene ningún motivo para llamarme.
+12|El domingo, la escuela está casi desierta.
+13|Solo vinieron los de los clubes.
+14|El patio, aunque solitario, tiene vida.%K Pero del edificio no llega ningún bullicio.
+15|No es que el edificio tenga expresión los demás días, pero, por raro que suene, hoy parece un poco triste.
+16|Doy toda la vuelta a la escuela, hacia la casa de Koyomi-san.
+17|Bueno... Ya estoy delante de su casa.
+18|Suelto todo el aire de una vez.
+19|Y me lleno los pulmones hasta arriba.
+20|Una vez vi en la tele que la forma correcta de respirar hondo es empezar por echar el aire.
+21|Tranquilo.
+22|Cálmate.
+23|Tienes que calmarte.
+24|Toco el timbre con la mano temblorosa.
+25|No se oye a nadie.
+26|¿No habrá nadie...?
+27|Bueno, si no hay nadie, ya está.
+29|Pero...
+30|Volví a tocar el timbre.
+31|Sigue sin oírse a nadie.
+32|(Me voy a casa...)
+33|¿Mm?
+34|Desde adentro llega un ruido bastante fuerte.
+35|¿Qué es ese ruido...?
+36|¿Quién es?
+37|Entre el corazón y el estómago, algo se me encogió de golpe.
+38|Estaba.
+39|Koyomi-san estaba en casa.
+40|Contesto con la voz temblorosa.
+41|S-soy...%T30 soy Mikami.
+42|¿Mikami...? ¿Tomoya-kun?
+43|¿Está usted bieeen?
+44|La puerta se abrió enseguida.
+45|Hacía mucho que no veía a Koyomi-san. Llevaba el pie bien vendado e inmovilizado.
+46|Como no podía apoyar un pie, había tardado en llegar a la puerta.
+47|¿Qué haces por aquí?
+48|Vine a visitarla.
+49|¿Eeeh? ¿A mí?
+50|Sí.
+52|...¡Gracias!
+53|En cuanto me dio las gracias, Koyomi-san se puso a acariciarme la cabeza.
+54|¡E-este...!%T30 ¡¿Koyomi-san?!
+55|Buen chico, buen chico. Bueno, pasa.
+56|(...¿?)
+57|No se me escapó que en la entrada había unos zapatos de hombre. Al fondo se oye la retransmisión de una carrera de caballos.
+58|Detecté la presencia de su papá.
+59|N-no, gracias,%T30 aquí estoy bien.
+60|¿Qué dices? No hace falta que seas tan tímido...
+61|Es que solo me preguntaba si la señora todavía no va a volver,%K o cómo seguiría su pie,%K esas cosas...
+62|Mamá vuelve hoy a casa. Creo que, como pronto, la semana que viene estará otra vez en su puesto.
+63|Vaya...%T30 ¿Y su pie, Koyomi-san?
+64|¿Mi pie? Ya está muchísimo mejor. Al final era un esguince.
+65|Después de aquello fui al hospital. Dicen que, si lo dejas estar, empeora.
+66|Pues qué bien, ¿no?
+67|Es verdad, gracias, ¿eh? Fue gracias a ti, Tomoya-kun.
+68|¿Cómo que gracias a mí...?
+69|Que me lo diga así, tan directamente, me da un poco de vergüenza.
+70|Probé a bajar un poco la cabeza.
+71|Es broma.
+73|En fin, digamos que, a partir de la semana que viene, mejorarán tus problemas de almuerzo, Tomoya-kun.
+74|Sí...%T60 ...¿Eh?
+75|O sea, ¿que la culpa de mis problemas de almuerzo la tenía usted, Koyomi-san...?
+76|Ja, jajajá...
+77|Koyomi-san salió del paso con una risa.
+78|Bueno, estoy con ropa de estar por casa, así que me vuelvo adentro.
+79|¡Ah, espere un momento!
+80|¿Mm?
+81|La detuve sin pensarlo.
+82|Está muy bien haberla detenido, pero no me sale nada más.
+83|¿Por qué habré detenido a Koyomi-san...?
+84|Por nada...
+85|Querías invitarla a una cita, ¿no?
+86|No...%T30 No es nada...
+87|......
+88|Mm... Bueno, me vuelvo adentro. Gracias por haberte molestado en venir hoy.
+89|No, no es nada. Ojalá se cure pronto.%T30 Bueno...
+90|¡Adiós!
+94|¿Por qué no invité a Koyomi-san en aquel momento...?
+95|¿No será porque todavía no me he desprendido de lo que viví con Ayaka...?
+96|De pronto... me asaltó esa idea.
+97|Los recuerdos de entonces... lo que pasó... Creía haberlo olvidado todo.
+99|Es imposible que lo olvide...
+100|No puedo olvidarlo...
+104|...Es verdad.
+105|Yo vine a invitar a Koyomi-san.
+106|¿No era esa la idea desde el principio?
+107|O-oiga...
+108|¿Sí?
+109|Este...
+111|Es que...
+113|¿Qué? ¿Qué pasa?
+114|De pronto me pareció sentir, muy adentro de la nariz, un aroma a cítricos.
+115|Ah...
+116|¿Qué?
+117|Es que...
+119|La verdad es que...
+120|¿Olvidaste algo?
+121|Es esto...
+122|Saqué las entradas del bolsillo.
+123|Estas son... ¿las que te di yo? ¿No las quieres?
+124|(Es ahora o nunca.)
+125|No... No es eso.
+126|Yo quiero ir con usted, Koyomi-san.
+127|¿Eh?
+128|El domingo que viene, quiero ir con usted, Koyomi-san.
+130|Mm... Está bien. Qué le vamos a hacer. Esta hermana mayor le hará compañía a este chico solitario. ...Después te llamo, ¿eh?
+131|Ya hace frío... Me vuelvo adentro.
+132|Koyomi-san me dedicó una última sonrisa y volvió a entrar en casa.
+133|¿Habré hecho bien...?
+134|Por el momento, decidí volver a casa.
+135|Desde el día siguiente, volví a ir a la cooperativa, como siempre.
+136|La cooperativa había recuperado su alboroto de siempre.
+137|A la hora del almuerzo, todo se vende como pan caliente.
+138|La señora ya había salido del hospital y volvía a trabajar llena de energía.
+139|Resurrección...%K Quitando una sola cosa, que no está Koyomi-san, era una resurrección en toda regla.
+140|Le hablo a la señora.
+141|¡Señora, lo de siempre!
+142|¡Sííí, lo de siempre!%K Ah, Tomoya-kun, gracias por lo del otro día. Creo que Koyomi también se alegró.
+143|Mientras habla con ese vozarrón, la señora me entrega lo de siempre.
+144|"Lo de siempre" es un pan de curry, un pan de anko y un cartón de leche.
+145|Es tan clásico que no tiene gracia, pero, precisamente por clásico, nunca cansa.
+146|En esta época, el curry del pan va cuajando y se come mejor.
+147|En verano, en cambio, está muy líquido y es un engorro.
+148|Ah, ¿y Koyomi-san...?
+149|Koyomi volvió hoy a la universidad.%K ¡Aaah, Koyomi también sirve para algo de vez en cuando!%K Vuelve a salir con ella, ¿eh?
+150|Ah... Ah, sí...
+151|Me fui a la azotea con el pan.
+152|Ahora que lo pienso, hacía mucho que no comía "lo de siempre" en la azotea.
+153|Abro el envoltorio mirando el cielo azul, que resalta en el aire seco.
+154|...Qué rico.
+155|Llevo más de un año comiendo lo mismo, pero me pareció que el pan de hoy sabía distinto.
+156|"Después te llamo"...%T30 ¿eh...?
+157|Desde entonces, no he sabido nada de Koyomi-san.
+158|¿Cuándo es "después"?
+159|Hoy supe que no era ayer.
+160|¿Será mañana?
+161|¿Será pasado mañana?
+162|...El pan me sabe cada vez peor.%K Sí, es el pan de siempre.
+163|(...Es verdad, le voy a pedir el teléfono a la señora.)
+164|Me metí en el estómago lo que quedaba de pan y volví a la cooperativa.
+165|...Pero ya habían cerrado, así de temprano.
+166|Qué remedio...
+167|Volví al salón, decepcionado.
+168|Bueno, a dormir.
+169|Sentado en la silla, miro fijamente un punto de mi cuarto.
+170|Lo que miro es... el teléfono.
+171|"...Después te llamo, ¿eh?"
+172|Esas palabras no se me van de la cabeza por más tiempo que pase, y sigo vigilando el teléfono.
+173|...Una hora...
+174|......Dos horas...
+175|.........Cuatro horas...
+176|...Sin darme cuenta, me había quedado dormido.
+177|...Ya hasta me acostumbré a esperar.
+178|Aunque aquellas palabras fueran mentira, hasta empiezo a sentir que me da lo mismo.
+179|Y mañana, por fin, es el domingo en que quedamos.
+180|Si no me llama esta noche, a lo mejor no me queda más que rendirme.
+181|Y así, sigo esperando la llamada...
+182|Ri... ¿?
+183|¡El teléfono!
+184|Descolgué a toda prisa.
+185|¿Diga? Casa de los Mika...
+186|Ah, ¿Tomoya? Soy mamá.
+188|¿Por qué justo ahora...?
+189|Mamá ya vuelve dentro de poco, así que espérame un poquito más, ¿eh?
+190|Sí.
+191|¿Estás comiendo bien? No comas solo porquerías; de vez en cuando come algo decente, ¿eh?
+192|Que sí, ya lo sé.
+193|Ah, y otra cosa...
+194|Perdona, es que estoy esperando una llamada. Me lo cuentas todo cuando vuelvas.
+195|Colgué sin esperar respuesta.
+196|(...¿Otra vez? Qué insistente es.)
+197|Dejé sonar el teléfono un rato.
+198|...Pero el enemigo también tiene aguante.%K Vencido por el ruido, volví a contestar.
+199|...¿Diga?
+200|Ah, ¿Tomoya-kun?
+201|...Sí.
+202|Soy Koyomi. ¿Qué hacemos mañana?
+203|...Sí...%T30 ¡¿Eh, Koyomi-san?!
+204|No saben cuánto había esperado este momento.
+205|No exagero si digo que me pasé la semana entera esperando solo esta llamada.
+206|Este era el "después" de "después te llamo".
+207|El lunes también es "después",%T30 el martes también es "después",%T30 el miércoles también es "después".%T30 Y el jueves... (etcétera).
+208|...Pensándolo con calma, si quedamos en "el domingo que viene", a lo mejor lo normal es llamar el sábado, el día antes...
+209|Con esas cosas en la cabeza, quedamos para el día siguiente.
+210|Es por lo de mañana. ¿A qué hora te viene bien?
+211|A ver... Me gustaría ir desde la mañana. ¿Qué tal a eso de las diez, delante de la estación Sumisora?
+212|A ver... Sí, por mí no hay problema.
+213|Entonces, quedamos así.
+214|Mañana a las diez, delante de los torniquetes, ¿no?
+215|Sí. Hasta mañana.
+216|¡Sííí! Buenas noches.
+217|Buenas noches.
+218|Me metí en la cama con una sensación de felicidad.
+219|Hacía mucho que no me acostaba así.
+220|Creo que esta noche voy a tener buenos sueños.
+221|Me desperté.
+222|Eran las seis de la mañana.
+223|Falta muchísimo para la hora en que quedamos.
+224|Un ratito más...
+225|Levantarse
+226|Decidí quedarme dando vueltas en la cama un ratito más.
+227|En esta época, cuando ya se oyen los pasos del invierno, este es el mejor momento del día.
+228|Una vuelta para acá...
+230|(Zzz...)
+233|¿Habría pasado un rato? Volví a despertarme.
+234|Salí arrastrándome de entre las mantas y miré el reloj.
+235|Las nueve y cuarenta.
+237|Voy con el tiempo justísimo.
+238|Me di una ducha y fui derecho a la estación, el doble de rápido que cuando voy a la escuela.
+239|No, no puede ser.%K Si me duermo ahora, siento que no me vuelvo a despertar nunca más.%T60 A levantarse.
+240|Salgo a rastras de entre las mantas y me apoyo contra la cama.
+241|Qué buen día hace...
+242|Abrí la ventana buscando un poco de aire fresco.
+243|...El viento de la mañana era lo bastante frío como para despertarme del todo.
+244|Me arreglé con calma y salí temprano hacia la estación.
+245|¡Ah, tarde, tarde! ¡Cinco minutos de retraso!
+246|P-perdone, lo siento.%T30 E-es que el tren se retrasó...
+247|Un helado.
+248|¿Eh?
+249|La multa. Por cada vez que llegues tarde, me invitas un helado. ¿Entendido?
+250|Ah, sí, sí, un helado.
+251|Hombro con hombro, nos subimos al autobús que lleva al parque de diversiones.
+252|En menos de diez minutos, el autobús nos dejó en el parque.
+253|¡Uaaah, increíble, increíble! ¡Es enooorme! ¡Cómo se nota que es día libre, está lleno de gente!
+254|Está llenísimo...
+255|Bueno, ¿por cuál empezamos la masacre?
+256|¿Masacre...? ¿Piensa subirse a todos?
+257|T-tenga...%T30 tenga piedad de mí...
+258|¡Pero qué dices! Ya que vinimos, hay que sacarle el jugo al pase. Bueno, ¿empezamos por esa?
+259|Lo que señalaba Koyomi-san era el clásico de los clásicos: la montaña rusa.
+260|En estas cosas, lo básico es ponerse en la fila lo antes posible.
+261|¿Así, de entrada, esa?
+262|¡No te va a pasar nada! Ah, ya que estamos, ¿quieres que vayamos del brazo?
+263|No me esperaba semejante propuesta.
+264|Para tomar aunque sea un poco de ventaja, le ofrecí el brazo izquierdo.
+265|...Enseguida me di cuenta de que había sido un error.
+266|¡Uaah!
+267|Koyomi-san me agarró de la mano y echó a correr en línea recta hacia la montaña rusa.
+268|¡O-oiga! ¡¿Koyomi-san?!
+269|¿Quééé?
+270|N-no hace falta correr tanto...
+271|¡Si no corremos, no nos toca adelante!
+272|No, este... no hace falta que nos subamos adelante...
+273|¡Koyomi quiere ir adelante!
+274|...Por más que justo ahora hable de sí misma por su nombre, no sé si es adorable o si da miedo.
+275|S-sí, entendido.
+276|Gracias a la estrategia de Koyomi-san, en la montaña rusa todavía no hay casi nadie.
+277|Por lo visto, la montaña rusa se llama "Downhill".
+278|Glup...
+279|¿Eeeh? ¿Por qué te pones pálido? ¡Venga, que ya nos toca! ♪
+280|N-no, no...%T30 Pá-pá...%T30 ¡Pálido no estoy!
+281|Koyomi-san me miró un instante la cara y, tomándome de la mano, me llevó hasta el vagón.
+282|Venga, venga, baja la barra de seguridad. En la bajada, los dos brazos en alto, a la americana, ¿eh?
+283|...Síííí...
+284|Dicen los antiguos que "a los tontos y al humo les gustan las alturas".
+285|De tonto tengo de sobra, pero las alturas no me gustan.
+286|Así que...%T60 ¡no soy tontooo!
+287|¡Clac!
+288|Aaah, ¿no está por arrancar ya?
+289|Se suelta el freno, y en la plataforma resuena una alarma.
+290|Visto así, tiene algo de tren.
+291|Así... traca-traca, traca-traca...
+292|Aaah, bueno, si es un tren...
+293|No es un tren, es la "Downhill".
+294|Traca-traca, traca-traca.
+295|La vista es cada vez mejor...
+296|Es que, si no subes hasta lo más alto, no puedes bajar, ¿no?
+298|Aaah, ¿se verá mi casa?
+299|¡No se veee! ♪
+301|Papá, mamá, ustedes que están tan lejos: perdonen que este hijo se vaya antes que ustedes.
+302|¡Ya vieneee!
+304|Por cierto, lo del florero que rompí en la primaria...
+305|¡Clac!
+306|¡¿Y enton...?!
+307|Brooooooooooooooom...
+308|¡Kyaaa! ¡Quééé diver-tiii-dooo! ♪ ¡Kyajajá!
+309|¡¡Aaaaaaaaaah!!
+310|El paisaje pareció detenerse un instante, y al siguiente salió disparado entero hacia arriba.
+311|Un golpe tremendo me...
+312|¡Esto ya no hay quien lo narre!
+313|Grrraaaaaam... Brooooooom...
+314|¡¡Kyaaaaa!!
+315|¡¡Gyaaaaa!!
+316|Brooooooooom...
+317|¡¡Kyaaaaaah!!
+318|¡¡Buaaaaaaah!!
+319|Traca-traca, traca, clac...
+320|¡Uf! ¡Definitivamente, es divertidísimo! ♪
+321|Cualquiera le dice que "es un aburrimiento".
+322|Hice de tripas corazón.
+323|S-sí,%T30 di-di-di...%T30 divertido.
+324|¿Verdad? Entonces, ¡otra vez! ♪
+325|"Otra Vez" es el nombre de alguna atracción, ¿no?...%T30 Supongo.
+326|¡Eso, eso! ¡Otra Vez, Otra Veeez! ♪
+327|De la mano de Koyomi-san, me subí a una atracción llamada "Otra Vez".
+328|Traca-traca, traca-traca, traca-traca...
+329|Oiga...
+330|¡Aaah, esta tensión de aquí es lo mejor de todo!
+331|No, no, no es eso...
+332|¡Venga, venga, que ya vieneee! ♪
+333|Esto es...
+334|¡Kyaaaaaah!
+335|¡Lo sabíaaa...!
+336|Brooooooooom...
+337|¡Qué divertidooo! ¿Y ahora a cuál nos subimos?
+338|Uuugh...%T60 Ya me da igual, a lo que sea...
+339|¡Entonces, otra vez! ♪
+340|...¿Eh?
+341|¡Kyaaaaaaah! ♪
+342|¡Pugyeee...!
+343|Y así se fueron pasando aquellas horas tan divertidas.
+344|El sol bajó en un abrir y cerrar de ojos, y todo quedó envuelto en la penumbra.
+345|Pasamos por un parque desde el que se ve el mar, cerca del parque de diversiones.
+346|Aaah, qué cansancio, qué cansancio. ¡Pero le sacamos el jugo al pase!
+347|...Si ya se lo habíamos sacado con las tres veces seguidas en la montaña rusa...
+348|¿Tú crees? Bueno, bueno. Je, je... Me lo pasé bastante bien.
+349|Yo también me lo pasé bien.
+350|De pronto, el ruido de las olas interrumpió nuestra conversación.
+351|Aunque ya se oían antes, como si reclamaran su presencia, las olas suenan cada vez más fuerte.
+352|La espuma blanca, una capa tras otra, cubre el eco de las olas que se apagan y deja nuevas marcas en la arena.
+353|Sentí que, en el olor del mar, se mezclaba levemente un aroma a cítricos.
+354|...Tomoya-kun... Al final, las entradas se desperdiciaron, ¿no?
+355|No se desperdiciaron.
+356|¿No se... desperdiciaron?
+357|No, no se desperdiciaron.
+358|Las olas%T30 siguieron velando por nosotros dos...
+359|Desde entonces, no he visto mucho a Koyomi-san.
+360|Yo estoy ocupado con lo mío, como estudiante que soy, y mis días consisten en ir de casa a la escuela y de la escuela a casa.
+361|Mamá también volvió, y todo iba regresando a la vida de siempre.
+362|Por lo visto, si Koyomi-san no se pone a sumar asistencias, puede que el año que viene no pase a tercero.
+363|Su casa está detrás de la escuela, así que, si quisiéramos, podríamos vernos.
+364|Pero, con los quehaceres de cada día, siempre se nos hace tarde, y no encuentro el momento ni de llamarla por teléfono.
+365|La señora de la cooperativa parece totalmente recuperada, y sigue contando a gritos lo que no debe.
+366|Vaya, Tomoya-kun. Toma, lo de siempre.%K Ah, es verdad, Koyomi tenía ganas de verte.
+367|Al oírla, se me pone una sonrisa bastante forzada.
+368|Preferiría que no hablara de eso tan abiertamente en un sitio como este.
+369|Pero no es que me disguste.
+370|Solo que me gustaría que tuviera un poquito más de tacto.
+371|Por cierto, por culpa de la señora, Shin y Yue acabaron enterándose de lo mío con Koyomi-san.
+372|Bueno, tampoco es para esconderlo, pero, como no es común que un estudiante de preparatoria salga con una universitaria, a veces nos toman el pelo.
+373|Si esa señora fuera Koyomi-san, qué divertida sería la escuela.
+374|Bueno, lo que no me esperaba es que Yue no dijera nada de este asunto...
+375|Solo una frase...
+376|Creo que Aya-chan también está contenta...
+377|Nada más que eso...
+378|Mordisqueo mi pan en la azotea.
+379|El viento de otoño no es precisamente agradable: me lanza encima, sin piedad, todo el polvo y las hojas secas que arrastra.
+380|Una brisa ligera me roza la mejilla.
+381|Qué agradable es el viento que revolotea por el cielo de otoño.
+382|Le doy otro mordisco al pan.
+383|Está rico...%T30 Está rico, pero...
+384|esta situación no está nada bien...
+385|Al volver a mi cuarto, tiré las cosas y me eché en la cama con el uniforme puesto.
+386|Los adornos del techo me clavan la mirada.
+387|Y yo, sin dejarme ganar, se la devuelvo.
+389|Oigo abajo la voz de mamá, que avisa que está la cena.
+390|Solté un sonido que lo mismo podía ser un sí que un no.
+391|La cena, ¿eh?
+392|Mis ojos siguen clavados en el techo.
+393|¿Qué se contesta cuando te llaman a cenar?
+394|No es que no quiera comer, pero tampoco es que tenga hambre.
+395|A ser posible, preferiría dejarlo para después.
+396|Me llega de mamá la segunda sentencia.
+397|"Se te va a enfriar la sopa, baja ya"... ¿eh?
+398|Aaah, si esa fuera Koyomi-san...
+399|Me puse a meterme la cena en el estómago de cualquier manera.
+400|Debería saber igual que siempre, pero le falta algo.
+401|Agarré el picante de siete especias que había en la mesa y se lo eché a la comida.
+402|Me moría de ganas de algo fuerte.
+403|Mamá mira mi plato con cara de extrañeza.
+404|En ese momento oí, a lo lejos, sonar el teléfono.
+405|Dejé la cena a medias y corrí hacia él.
+406|...Pero parece que colgaron antes de que llegara.
+407|"Llamadas recibidas: 1."
+408|La pantalla del contestador anuncia que alguien había llamado.
+409|Me tumbo en la cama sin decir nada.
+410|Jugueteo con el inalámbrico en la mano derecha.
+411|Aprieto el botón de reproducir, pero, como colgaron a la mitad, el mensaje está en silencio.
+412|Aprieto el botón de llamar y lo apago enseguida.
+413|Lo vuelvo a encender y me quedo mirando, embobado, los botones iluminados.
+414|¿Y si la llamo...?
+415|Busqué el número de Koyomi-san en la memoria y llamé.
+416|Después de un rato de silencio, contestaron.
+417|El teléfono al que llama se encuentra apagado o fuera de cobertura...
+419|Colgué.
+420|¿Dónde estará...?
+421|Me levanto de la cama y miro por la ventana.
+422|Al abrirla, entró el aire frío en el cuarto.
+423|Dirijo la vista hacia la ciudad.
+424|Las luces brillan como si se reflejaran en el frío cielo de la noche.
+425|No soportaba seguir metido en ese cuarto.
+426|Me eché el abrigo encima y, sin pensarlo, salí de casa.
+427|Pasada la hora pico, en el tren solo iban unos cuantos borrachos y otros cuantos que miraban al suelo, callados.
+428|De pie junto a la puerta, contemplo el paisaje.
+429|En algún lugar de esta ciudad está Koyomi-san.
+430|No sé dónde, pero pensé que, en este tren, seguro que me acercaría a ella.
+431|(Por cierto, ¿de quién sería la llamada de antes...?)
+432|El tren se acerca a la estación de la escuela.
+433|En los barrios de casas, las luces son más escasas que en el centro.
+434|Iba a bajar aquí, pero, entre un pensamiento y otro, empezó a sonar el timbre de salida.
+435|Otro día habría bajado a toda prisa, pero hoy lo dejé estar.
+436|Esperé a que se cerraran las puertas y, sin saber muy bien por qué, seguí hasta la siguiente estación.
+437|Gracias por viajar con nosotros. En breves momentos...
+438|El revisor anuncia la llegada a la próxima estación.
+439|Me separo de la puerta en la que iba apoyado.
+440|Al poco rato apareció el andén, y el tren entró deslizándose en la estación.
+441|Los videojuegos y esas cosas todavía estarán abiertos...
+442|Lo murmuré para mí, sin consultárselo a nadie, y me bajé.
+443|...¿Tomoya-kun?
+444|Koyomi-san me llamó por mi nombre...%K ...o eso me pareció.
+445|Creo que tampoco es bueno obsesionarse tanto.
+446|Estar atontado de amor ayuda a levantar la moral, pero a veces quita resistencia y concentración.%K Todo en su justa medida.
+447|Bueno, los videojuegos, los videojuegos...
+448|Tomoya-kun.
+449|La alucinación sonaba cada vez más real.
+450|¿Tendré fiebre?
+451|Me detengo y levanto la cara.
+452|...Y ahí, delante de mí, estaba Koyomi-san.
+453|Tomoya-kun, caminas demasiado rápido.
+454|¡¿Oooh?!
+455|¿Cómo que "¡¿oooh?!"? Si te llaman, por lo menos párate, ¿no?
+456|Es Koyomi-san.
+457|Sí, es Koyomi-san.
+458|Cuánto tiempo, ¿no?
+459|Cuánto tiempo.
+460|Sin decir nada, caminamos sin prisa hasta llegar al parque.
+461|¿Cuántos días hacía que no la veía?
+462|¿Sabes? Tenía ganas de verte.
+463|Para llamarte, o no eran horas, o no contestabas...
+464|Yo también.
+465|Es que... qué mal nos coordinamos, ¿no?
+466|Y que lo digas.
+467|Nos pusimos a hablar, como para recuperar el tiempo que no nos habíamos visto.
+468|De tonterías.%T30 De lo que nos pasó estos días.%T30 De lo malo.%T60 ...Y de lo divertido.
+469|Habláramos de lo que habláramos, no me aburría nunca.
+470|¿Y a ella qué le parecerá?
+471|Hablando contigo no me aburro, Koyomi-san.
+472|Yo tampoco.
+473|En esta época, cuando se hace de noche, ya hace frío.
+474|Sí, hace frío...
+475|Koyomi-san me agarró de la mano.
+476|Sentí cómo su mano, blanca y fría, se iba calentando poco a poco.
+477|Sí, qué frío...
+479|Oye...
+481|¿Tu mamá no te ha dicho nada de mí?
+482|...Mmm, nada. ¿Por qué?
+483|Es que... que un alumno de la escuela salga con su hija... Que si "no le estorbes a Tomoya-kun en los estudios"... Esas cosas...
+484|¡Je, je!
+485|Lo de "estorbar en los estudios" lo dice la gente que estudia, ¿no?
+486|Ah, es verdad.
+487|Si es por preocuparse, yo tengo muchos más motivos que tú.
+488|¿Por qué?%T30 ¿Qué te preocupa?
+489|Por ejemplo, si más adelante tu mamá se entera de lo mío contigo, Tomoya-kun...
+490|Bueno, podría pasar.
+491|Tú tienes diecisiete y yo, veinte. A lo mejor me echa a mí la culpa de todas tus fechorías.
+492|¿Porque eres una mala influencia para mí, Koyomi-san?
+493|Eso, eso. "No salgas con universitarias raras."
+494|Je, je... Eso sí que es preocuparse demasiado.
+495|¿Tú crees...? Qué duro es ser la mayor.
+496|¿Mayor? Si apenas hay diferencia...
+497|...Esa diferencia es enorme.
+498|¿Tú crees...?
+500|Qué rara eres.
+501|Pues seré rara... Total, tú no lo entiendes, Tomoya-kun.
+502|¿Cómo que no lo entiendo?
+503|Me molesté un poco.
+504|A lo mejor no lo entiendes...
+505|O sea, que yo no soy capaz de entenderlo, ¿no?
+506|Yo no dije eso.
+507|Es que la diferencia de edad no se va a borrar nunca. Y te estoy diciendo que a mí no me importa.
+508|A mí sí me importa. Para ti solo soy tres años mayor, pero, para mí, que tú seas tres años menor es bastante.
+509|¿Será para tanto?
+510|En tres años, uno de secundaria pasa a ser de preparatoria, ¿sabes?
+511|Bueno, eso sí...
+512|...Uno de secundaria pasa a ser de preparatoria.
+513|¿Qué te pasa, así de repente?
+514|...Yo tenía un hermano tres años menor. De tu misma edad, Tomoya-kun.
+516|Sería hace dos años. Murió en un accidente de tráfico. Nos la pasábamos peleando.
+518|El día del accidente también, por la mañana, nos peleamos por una tontería. Y luego, en la escuela, me llamaron para decirme que mi hermano había tenido un accidente...
+519|Salí antes de clases y fui al hospital, pero me dijeron que había muerto nada más llegar en la ambulancia...
+520|(...Así que le había pasado algo así...)
+521|Por eso, desde que me hice amiga tuya, Tomoya-kun, sentía que mi hermano había vuelto, y me alegraba.
+522|Qué mala soy, ¿verdad? Hacerte mi hermano sin preguntarte. Sin pensar en lo que tú sientes.
+523|Pero, para mí, un chico tres años menor siempre va a ser... Ya sabes.
+525|Perdona que te cuente cosas raras. No te preocupes por eso.
+526|Me dice que no me preocupe, pero nadie puede no preocuparse cuando le cuentan algo así.
+527|Entonces, la forma en que me ha tratado hasta ahora...
+528|era por eso.
+529|Me solté de Koyomi-san y me puse de pie.
+530|Al instante, el viento de finales de otoño se me clava en el cuerpo.
+531|Perdona... Perdona...
+532|Koyomi-san me mira con ojos tristes.
+533|No pasa nada, yo no sabía que hubiera algo así.
+534|Perdona tú, por pedirte un imposible...%K Se me va el último tren, me voy a casa.
+535|No me sentía nada a gusto ahí.
+536|Eché a andar solo hacia la estación.
+537|Un hermano... ¿eh?
+538|Algo de eso se notaba en cómo me trataba, pero que me lo diga a la cara, la verdad, duele.
+539|¿No puedo aspirar a ser más que un hermano?
+540|A mí me gusta Koyomi-san.
+541|...Pero%T30 ...un hermano...%T30 ¿eh?
+542|Por muy en el centro que estemos, a la hora del último tren ya casi no pasa nadie.
+543|El viento frío se me cuela por el cuello de la ropa y me hace temblar hasta los huesos.
+544|A lo mejor este frío es justo lo que necesito ahora.
+545|Tac, tac, tac...
+546|Desde hace un rato oigo pasos a mis espaldas.
+547|A estas horas casi no hay nadie en la calle.
+548|Sin necesidad de volverme, me imagino que es Koyomi-san.
+549|Apreté el paso a propósito.
+550|Tac, tac, tac, tac...
+551|Los pasos de atrás también se aceleraron.
+552|¿Qué quieres? No me sigas.
+553|Perdona... Perdona...
+554|Esperamos el tren, procurando no mirarnos.
+555|Estamos en el andén, con un hueco como de dos personas entre los dos.
+556|............
+557|............
+564|Oye...
+565|Oye...
+567|¿Qué...?
+570|Qué incómodo.
+571|Pensándolo con calma, Koyomi-san no tiene la culpa.
+572|Aunque tampoco creo que la tenga yo.
+573|No la tiene ninguno de los dos.
+574|No, espera. Si la dejé ahí sola, ¿no la tendré yo?
+575|¿Qué estará pensando ella?
+576|Muevo apenas los ojos y trato de verle la cara.
+577|Sigue con la misma expresión de culpa y los ojos bajos.
+578|¿Querrá ella también decirme algo...?
+580|De momento, voy a pedirle perdón.
+581|Todo lo demás, después.
+582|Lo de su hermano también: tenemos todo el futuro por delante.
+583|Bien, le pido perdón.
+586|¿Qué...?
+588|No hay duda.%T30 Ella también quiere pedirme perdón.%T30 Yo lo sé.
+589|Yo siento lo mismo.
+590|Es que...
+591|¿Quééé?
+592|T-tú primero.
+593|No, tú primero, Tomoya-kun.
+594|¿Y si lo decimos a la de tres?
+595|.........Bueno.
+596|Un, dos, tres...
+597|Perdona.
+598|Gané.
+600|Miré a Koyomi-san a la cara.
+601|Je, je, je... ¿Perdona por qué? ...A ver, dímelo, muchachito.
+603|Jejeee... Todavía te falta mucho, jovencito.
+604|Q-qué tramposa...
+605|Por algo soy mayor que tú, To-mo-ya-kun. Je, je, je... ¿Perdona por qué?
+607|¿Me había leído el pensamiento?
+608|...Qué terrible es el poder de las mayores.
+609|Me resigné y decidí pedirle perdón con sinceridad.
+610|Perdona... La verdad, no me esperaba que me trataras como a un hermano.
+611|Tú me gustas, Koyomi-san.%K Por eso no quiero ser tu hermano, y...
+612|Por eso...
+613|Jejeee...
+614|Dicho esto, Koyomi-san se me acercó y me tomó del brazo.
+615|Esto es para hacer las paces.
+616|No me refería a eso... Yo...
+617|Al instante siguiente, Koyomi-san no me dejó decir nada más: me dio un beso.
+618|Un beso muy corto, apenas un roce.
+619|Este es el beso de "cuento contigo de aquí en adelante".
+620|Ah, bueno, Tomoya-kun, otro día te llamo, ¿eh?
+621|Me deja ahí, atónito, y se sube al tren, que justo acababa de llegar.
+622|Con un soplido de aire comprimido, se cierran las puertas.
+623|Koyomi-san me decía adiós con la mano desde el otro lado de la puerta.
+624|Me quedé un buen rato mirando cómo se alejaba el tren, sin poder dejar de pensar en aquel beso.
+625|("Otro día te llamo"%T30... ¿eh...?)
+626|Mientras esperaba el siguiente tren en el andén, ya desierto, me tomé hasta la última gota de un jugo de naranja de la máquina.
+627|La acidez que se me quedó en la garganta, no sé por qué, me traía recuerdos.

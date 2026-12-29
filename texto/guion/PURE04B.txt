@@ -1,0 +1,379 @@
+0|A ver, lo que hace falta para el curry...
+1|Papas
+2|Taro
+3|Camotes
+4|Esto, esto. Sin papas no hay curry.
+5|Si se cortan en trozos grandes, quedan más ricas, ¿sabe?
+6|Y además...
+7|Esto, esto. Esta textura así, como babosita...
+8|¿No van papas?
+9|Y además...
+10|De todas las papas, la más rica es...
+11|la papa dulce...
+12|¡el camote!
+13|Al fin y al cabo, el curry es del dulce.
+14|Parece que va a quedar dulcísimo...
+16|Zanahoria
+17|Bardana
+18|Nabo
+19|La zanahoria... se le pone, ¿no? Normalmente.
+20|Sí, en mi casa sí se la ponemos.
+21|Y también...
+22|La bardana... se le pone... ¿no? Normalmente.
+23|Mmm, yo creo que normalmente no.
+25|Creo que el nabo sí que lleva.
+26|Yo creo que el nabo va en los encurtidos que se ponen al lado...
+27|Y también...
+28|Pimiento
+29|Cebolla
+30|Calabaza
+31|Hay que ponerlo muy picadito, ¿no?
+32|Es que a mí el pimiento no me gusta mucho, así que no lo sé.
+33|Con esto ya está más o menos todo, ¿no?
+34|Sin esto, siempre parece que falta algo.
+35|¿Verdad que sí? Usted también lo cree, ¿verdad, Tomoya-san?
+37|Creo que, con el dulzor de la calabaza, quedará todavía más dulce...
+38|Mmm, puede que tampoco sea mala idea, Tomoya-san.
+40|Este... Tomoya-san...
+41|El curry, lo que es el curry, ¿lo compramos?
+42|No lo compramos...
+43|Un momento: no solo el curry, tampoco compramos la carne...
+44|Ahora que lo pienso, tampoco compramos la carne.
+45|¡¿Eeeh?! ¡Entonces no sirve de nada!
+46|Hay que ir a comprarlo enseguida.
+47|A toda prisa, compramos lo que faltaba.
+50|Con esto ya no se nos olvida nada, ¿no?
+51|Se lo pregunté a Minamo-chan mientras repasaba lo que había en la bolsa.
+52|No, creo que esta vez está todo.
+53|Muy bien, muy bien. No nos vamos a equivocar por hacer un simple curry.
+54|Bueno, volvamos a prepararlo.
+55|¡Sí!
+56|Terminamos las compras y volvimos.
+57|Cuando llegamos a casa de Ayaka, el pastel que habían comprado estaba sobre la mesa, y todo listo para cocinar.
+58|Ah, llegaron bastante rápido.
+59|Oigan, oigan, ¡vamos a cocinar yaaa!
+60|Espera. Primero, déjame sacar los ingredientes...
+61|Voy poniendo sobre la mesa lo que compramos.
+62|Papas, cebolla, zanahoria...
+63|Glup...
+64|Sí, está todo.
+65|Menos maaal... No sé qué habría hecho si nos hubiéramos equivocado.
+66|Sí. Y el curry es del dulce, dulce.
+67|Claro. Como lloraste para que fuera del dulce...
+68|¡¿Eeeh?! ¡Yo no lloréee!
+69|Pero ¿y si lo hubiéramos traído picante?
+70|Uh... Minamo-chan, qué mala eres...
+71|Papas...
+72|¿Tarooo?
+73|¿Camooote?
+74|Cebolla.
+75|¿Pimiento?
+76|¿C-calabaza?
+77|Zanahoria...
+78|¿Bardana...?
+79|¿Nabo...?
+80|Hay alguna cosa rara, pero... bueno, creo que servirá.
+81|Menos maaal... No sé qué habría hecho si no hubiéramos podido hacer el curry.
+82|Tranquila. Seguro que sale bien.
+83|Tenemos el curry, y del dulce, dulce.
+86|Oye, ¿y qué piensas hacer con todo esto?
+87|¿Cómo que qué...? Pues... ¿verdad?
+88|Creo que era curry.
+89|Contesta Minamo-chan, sin mucha seguridad.
+90|Ah... Bueno, da igual. Nos las arreglaremos con lo que hay.
+91|Ayaka-chan, lo siento...
+92|No, no pasa nada.
+93|Al ver la cara de Minamo-chan, sentí como si hubiera hecho algo muy malo.
+94|A ver, lo que hace falta para las croquetas...
+99|Pues claro. Sin papas no se pueden hacer.
+101|Esto, esto. Esta textura así, como babosita, queda perfecta con las croquetas...
+104|¡De todas las papas, esta es la mejor! ¡El camote!
+105|Van a quedar como un pastelito de camote...
+107|Pan rallado
+108|Harina
+109|Fécula
+110|Pan rallado... ¿no?
+111|Bueno, yo creo que es lo más normal.
+112|¿Harina... quizá?
+113|Ah, así yo creo que saldrían unas croquetas sin empanar.
+114|Qué original, ¿no?
+115|¿Fécula... quizá?
+116|Yo creo que no tiene nada que ver...
+117|Con esto, y la carne, la zanahoria y la cebolla, ya está más o menos todo, ¿no?
+118|Sí, Tomoya-san.
+119|¡Bien! Entonces, compremos lo que falta y volvamos ya.
+123|Croquetas ya hechas conozco un montón, pero es la primera vez que las hago yo.
+124|Mmm... Por más que lo repase, no me quedo tranquilo...
+127|No, creo que está todo.
+136|Papas, cebolla... Pan rallado...
+140|Bueno, con lo bien que lo repasé...
+141|¿Eh? ¿Lo repasaste tú, Tomo-chan?
+142|Pues claro. Por eso está todo bien.
+143|Oye, Tomo-chan, ¿sabes cómo se llama eso?
+144|¿¿Mm??
+145|Eso se llama milagro.
+149|Pan rallado.
+150|¿Harinaaa?
+151|¿¿¿Fécula???
+152|Hay alguna cosa rara, pero... bueno, creo que servirá.
+153|Menos maaal... No sé qué habría hecho si no hubiéramos podido hacer las croquetas.
+154|Tranquila, seguro que sale bien. Aya-chan se las arreglará.
+155|Eso es verdad.
+157|¿Cómo que qué...? ¿Verdad, Minamo-chan?
+158|Croquetas... ¿no?
+164|A ver, lo que hace falta para las hamburguesas...
+165|Ah, Tomoya-san, si son hamburguesas, déjemelo a mí.
+166|Me lo dijo cuando empezaba a elegir los ingredientes.
+167|Es verdad, dijo que sabía hacer hamburguesas...
+168|Entonces, no hace falta que yo eche mano de unos conocimientos que no tengo.
+169|Que los elija todos ella, y no habrá ningún problema.
+170|Bueno, pues te lo dejo a ti, Minamo-chan.
+171|¡Muy bieeen, voy a esforzarme!
+172|Empezamos las compras, y Minamo-chan va metiendo los ingredientes en la canasta con mucha soltura.
+173|...O eso parecía, porque la verdad era un poco distinta.
+174|Es un poco demasiado... ¿No pasará nada...?
+175|¿Alcanzará el dinero que nos dio Ayaka?
+176|Se me pasó por la cabeza esa duda.
+177|En el peor de los casos, voy a tener que echar mano de la mesada que me acaban de dar.
+178|¡Tomoya-saaan, lleve usted la canasta! ¡Es que ya pesaaa!
+179|No sé si se habrá dado cuenta de lo que me preocupa, pero Minamo-chan sigue eligiendo.
+180|¿Será mejor que le diga algo...?
+181|Decirle que es demasiado
+182|No decir nada
+183|Claro que sí. Entre cuatro no nos comemos esto ni en broma.
+184|Minamo-chan, ¿tienes un momento?
+185|¿Sí? ¿Qué pasa, Tomoya-san?
+186|Me da la impresión de que es muchísima cantidad...
+187|Ah, sí, ¿verdad? Es que no estaba muy segura y puse de más.
+188|Con la mitad de esto alcanza, ¿no?
+189|Sí, creo que con eso hay de sobra.
+190|Bien, entonces voy a devolver el resto.
+191|Dicho eso, Minamo-chan se volvió por el pasillo por el que habíamos venido.
+192|...Menos mal que se lo dije.
+193|No, Minamo-chan me pidió que se lo dejara a ella, y yo, que no sé cocinar, mejor no me meto.
+194|Bien, con esto ya están todos los ingredientes.
+195|Espérelas con ilusión, Tomoya-san. Le voy a hacer unas hamburguesas riquísimas.
+196|Sí, las espero con ganas. Bueno, ¿pagamos en la caja y volvemos?
+197|Sí, vamos.
+198|Pagamos en la caja y emprendimos el regreso.
+199|Por cierto, me sorprendió que alcanzara, por los pelos, con el dinero que nos dio Ayaka.
+200|Dejando aparte la cantidad, noté que Minamo-chan tiene un talento para las compras que no hay que subestimar.
+205|¡Ya estamos aquííí!
+213|Menos maaal... No sé qué habría hecho si no alcanzara.
+214|Sí... Aunque, como Yue come una barbaridad, no sé si alcanzará.
+215|¡Que yo no como tanto!
+216|¿Eh? ¿De verdad? Entonces, quizá no tendría que haber quitado nada...
+217|¡Que nooo, que yo no como tantooo!
+218|Jejeee, ya lo sééé.
+219|Oye... Tomoya...
+220|¿Q-qué?
+221|¿Esto no es un poco demasiado?
+222|Ayaka lo dijo señalando los ingredientes que había sobre la mesa.
+223|Ah, sí que era demasiado...
+224|Ayaka-chan, Tomoya-san no tiene la culpa.
+225|Los elegí yo.
+226|¿Tú, Minamo-chan?
+227|Sí. Es que pensé que Tomoya-san seguro que comería mucho.
+228|Así que esa cantidad era por eso...
+229|Me alegra el detalle de Minamo-chan, pero la verdad es que es demasiado.
+230|P-pero puede que esto sea un poco mucho...
+231|Tranquila. Seguro que Tomo-chan se lo come todo, ¿verdad?
+232|S-sí, claro...
+233|Contesté por puro reflejo, pero por dentro me arrepentí un poco.
+234|Minamo-chan debe de comer poquito.
+235|Yue sí que come, pero, comparada conmigo, no creo que coma tanto.
+236|Y, encima, con un pastel esperando, comerá todavía menos.
+237|Y luego está Ayaka...
+238|Come más de lo que parece.
+239|Aun así, es una chica, así que mejor no hacerse ilusiones.
+240|Bueno, ya lo pensaré cuando esté la comida en la mesa...
+241|Vamos, si no nos damos prisa, no nos va a dar tiempo.
+242|¿A qué viene tanta prisa? Si son poco más de las tres, ¿no?
+243|Yo diría que tenemos tiempo de sobra...
+244|Mira, Tomo-chan. Es que Minamo-chan no vive cerca de aquí.
+245|Me explicó Yue, al ver que yo no entendía nada.
+246|Ah, claro... Minamo-chan no puede volver tarde a su casa.
+247|Bien, ya entendí más o menos. ¿Y por dónde empezamos?
+248|Bueno, Yue-chan, tú saca los platos y luego encárgate de recoger.
+249|Sí, entendido.
+250|Y tú, Minamo-chan, cocina conmigo.
+251|¡Sí! ¡Voy a esforzarme!
+252|Bueno, ¡cada uno a lo suyo!
+253|¡Síii!
+254|¡Síii! ...Pero ¿yo qué tengo que hacer?
+255|A ver, Ayaka... ¿Y yo qué...?
+256|Ah, tú, Tomoya...
+257|No hagas nada.
+258|¿Eh?
+259|Basta con que esperes por ahí.
+260|¿Eh? Pero...
+261|Déjalo, Tomo-chan. Lo demás lo hacemos nosotras.
+262|Tomoya-san, espere con ilusión, ¿eh?
+263|Ah, hasta Minamo-chan...
+264|Bueno... Pues eso: déjanos el resto a nosotras.
+265|Dicho eso, Ayaka y las demás se fueron a la cocina.
+266|Al rato, desde la cocina se oyen sus risas alegres.
+267|Rayos, qué bien se lo pasan...
+268|Escuchándolas, decidí esperar a que estuviera la comida.
+271|Ya casi habíamos terminado de comer, y la fiesta llegaba a su fin.
+272|Ayaka, voy a cortar el pastel. ¿Me pasas el cuchillo?
+273|¿Eh? ¿Lo vas a cortar tú, Tomo-chan?
+274|¿Qué pasa? ¿No le gusta que lo corte yo?
+275|Ya veo, ya veo. Pues, si te pones así, yo también tengo mis recursos.
+276|¿Qué tiene de malo? Es lo mínimo que puedo hacer. Si te quejas, a ti te toca sin fresas, Yue.
+277|¿Eeeh? Nooo...
+278|Ya, ya. Toma, Tomoya, el cuchillo.
+279|Pero ¿qué te pasa? Tú, Tomoya, ofreciéndote a cortarlo...
+280|Es que, no sé, soy el único que no ha ayudado en nada, y me siento un poco mal.
+281|Hmm, para ser tú, Tomoya, es todo un detalle.
+282|¿No será que quieres quedar bien delante de Minamo-chan?
+283|Me dice Ayaka, burlona.
+284|La verdad, puede que sí quisiera quedar bien delante de ella.
+285|Hay que ver, Ayaka-chan. No nos tomes el pelo.
+286|Lo dice Minamo-chan, otra vez colorada como un tomate.
+287|Tomoya-san, hoy me divertí muchísimo.
+288|Yo... les tenía un poco de envidia.
+289|Ayaka-chan, Yue-chan y... usted, Tomoya-san... Amigos de la infancia que se llevan así de bien... Me encantaría tener algo así.
+290|Todos prestamos atención a Minamo-chan.
+291|Sentí que aquello... no había que escucharlo a la ligera.
+292|Yo no soy muy fuerte de salud, y falto mucho a la escuela...
+293|Por eso, en la primaria, casi no pude hacer amigos de verdad.
+294|Y cuando de vez en cuando me llamaba Ayaka-chan, me hablaba siempre de Yue-chan y de usted, Tomoya-san.
+295|Yo soy hija única... y a Ayaka-chan la siento como si fuera mi hermana mayor.
+296|Y tenía muchísimas ganas de conocerlos a los dos, a Yue-chan y a usted, Tomoya-san, los amigos que más quiere.
+297|Quería conocerlos y ser yo también su amiga...
+298|A Minamo-chan se le quebró la voz.
+299|Parecía que no se decidía a contar lo que venía después.
+301|Yue y Ayaka esperan calladas a que siga.
+302|¿Cuánto duraría aquel silencio?
+303|No debió de llegar ni a un minuto, pero se me hizo larguísimo.
+304|Y, por fin, Minamo-chan volvió a hablar.
+305|La verdad es que... Tomoya-san... mañana me hospitalizan.
+306|¿Eh? ¿Que a Minamo-chan la hospitalizan?
+307|¿Por qué? ¿Cómo es posible...?
+308|¿No está ahora mismo llena de vida?
+309|A Ayaka-chan ya se lo había contado... Puede que esta vez me quede mucho tiempo en el hospital.
+310|Por eso...
+311|Por eso...
+312|Por eso, qué bueno que hoy se me cumplieron todos los deseos...
+313|Si dejaba pasar el día de hoy, no sé cuándo habría podido conocerlo, Tomoya-san.
+314|Minamo-chan siguió hablando con una expresión alegre de principio a fin.
+315|No daba en absoluto la impresión de estar haciéndose la fuerte.
+316|Yue-chan, Ayaka-chan, gracias. ¿Las hice preocuparse mucho?
+317|No, para nada.
+318|Pero la voz de Yue no tenía la energía de siempre.
+319|Flota en el aire cierta melancolía.
+320|Seguro que a Minamo-chan tampoco le gusta nada esta situación.
+321|......¡Bien!
+322|Venga, Yue, pásame un plato. ¡Se acabaron las conversaciones tristes!
+323|¡Tomoya!
+324|Ayaka me mira como si estuviera enojada.
+325|Le susurré al oído:
+326|¿No se trataba de animar a Minamo-chan?
+327|Ah, s-sí, es verdad.
+328|Así que venga, Yue, dame un plato.
+329|Sí, toma.
+330|Tomé el plato de Yue y fui cortando el pastel.
+331|Este... Tomoya-san...
+332|Minamo-chan pone cara de querer decirme algo.
+333|Pero yo la interrumpí a propósito.
+334|Minamo-chan, cuando salgas del hospital, ven otra vez enseguida, ¿eh?
+335|Eso es: hoy no es ninguna despedida.
+336|Al oírme, Minamo-chan se quedó pensando un poco, y luego...
+337|¡Sí! ¡Es verdad!
+338|Basta con que salga pronto del hospital y vuelva enseguida a verlo a usted, Tomoya-san, y a Yue-chan y a Ayaka-chan, ¿no?
+339|Lo dijo como si se hubiera quitado de encima toda la inquietud.
+340|Supongo que Ayaka organizó esta fiesta para Minamo-chan, porque la iban a hospitalizar.
+341|Para Minamo-chan, que va a tener que pasar una temporada en el hospital...
+342|Precisamente por eso, creo que no debemos dejar que se sienta sola.
+343|¡Eso! Y yo también voy a ir a visitarte todos los... bueno, todos los días a lo mejor no, pero voy a ir, ¿eh?
+344|Bueno, vamos a comernos ya el pastel.
+345|Sí, vamos... Oye, ¿Tomo-chan?
+346|¿Qué pasa?
+347|Me da la impresión de que tu trozo es el único que tiene más fresas...
+348|¡Rayos, me descubrió! ¡No me queda otra!
+349|Me meto en la boca de un solo bocado el pastel de mi plato.
+350|¡Aaaaaah! ¡Mis fresaaas!
+351|Grita Yue.
+352|¡Kyajajajá! ¡Qué cara más rara tiene, Tomoya-saaan!
+353|Minamo-chan se ríe.
+354|¡Hay que ver! ¡Tomoya, eso no se haceee!
+355|Ayaka me regaña...
+356|Una escena de lo más normal.
+357|Los cuatro nos iremos volviendo irreemplazables los unos para los otros.
+358|Y así fueron pasando esos momentos alegres dedicados a Minamo-chan.
+361|Ayaka-chan, Yue-chan, Tomoya-san, de verdad, muchas gracias por lo de hoy.
+362|Cuando el sol empezaba a ponerse, nuestra fiesta llegó a su fin.
+363|A Minamo-chan se le había hecho la hora de volver.
+364|¡Bueno, Minamo-chan, hasta pronto!
+365|Ayaka se despide con el tono más ligero posible.
+366|Te voy a ir a visitar, seguro, ¿eh?
+367|Sí, te espero.
+368|Yue lleva un buen rato repitiendo lo mismo.
+369|Parece que lo del hospital la impresionó bastante.
+370|Y yo...
+371|Minamo-chan.
+372|¿Sí...?
+373|Te esperamos... Todos te vamos a esperar, ¿eh?
+375|Minamo-chan se quedó un rato en silencio, sin moverse.
+376|Solo se le iban llenando los ojos de lágrimas.
+377|¿Sabe, Tomoya-san? Yo... tenía miedo. Muchísimo miedo.
+378|Pero... ya estoy bien.
+379|Es que ustedes me contagiaron su energía, Tomoya-san.
+380|Minamo-chan se secó las lágrimas y lo dijo sonriendo.
+381|Tranquila, Minamo-chan. Si tú y yo somos iguales.
+382|¿Iguales? ¿Cómo que iguales?
+383|Me extrañaron las palabras de Ayaka.
+384|Pero Minamo-chan pareció entenderlas.
+386|Teniéndote a ti, Ayaka-chan, no tengo de qué preocuparme, ¿verdad?
+387|Bueno, me voy ya.
+388|Vamos, Tomoya, acompáñala, ¿no?
+389|A-ah, sí. ¿Vamos, Minamo-chan?
+390|No, no hace falta. Vuelvo yo sola.
+391|Pero... a cambio, Tomoya-san, quiero pedirle una cosa.
+392|¿Qué? Si está en mi mano, lo que sea.
+393|Este... Si salgo... del hospital...
+394|¡Este... quiero que tengamos... una cita!
+395|Ah... Es que, mire, yo nunca he tenido ninguna...
+396|...Y me gustaría saber cómo es... Me da curiosidad...
+397|...Una cita, ¿eh?
+398|Si te sirvo yo, claro que sí.
+399|Pero tú tampoco has tenido nunca una cita, ¿no, Tomo-chan?
+400|Bromea Yue.
+401|No importa.
+402|Entonces, prometido, ¿eh, Tomoya-san?
+404|Bueno, aquí nos despedimos por ahora.
+405|¡Sí! Bueno, ahora sí que me voy.
+406|Dicho eso, Minamo-chan se fue corriendo hacia la estación, diciéndonos adiós con la mano.
+407|El sol del atardecer alargaba su sombra hasta muy, muy lejos.
+408|Oye, Ayaka.
+409|¿Sí?
+410|¿Qué quisiste decir con que Minamo-chan y tú son iguales?
+411|A ver, que el tipo de Minamo-chan y el mío son compatibles.
+412|¿Y eso qué quiere decir?
+413|Se metió Yue en la conversación.
+414|O sea, que yo vengo a ser la medicina que puede curar a Minamo-chan.
+415|O sea, que...
+416|Sí. Minamo-chan va a volver, seguro.
+417|Es que tiene que tener una cita con Tomo-chan, ¿no?
+418|Claro... Minamo-chan va a volver, seguro...
+419|Y entonces empezarán a pasar otra vez los días de siempre, iguales que hoy, sencillos pero valiosos.
+421|%LC%FS...Y tres años después...%FE
+422|¡Tomo-chaaan!
+423|¡Gueeeh!
+424|La embestida de Yue me da de lleno.
+425|Vamos, ¿qué hacen? Si perdemos el tren, vamos a llegar tarde. ¡Que ya estamos en segundooo!
+426|Ayaka me cuida igual que siempre.
+427|Ah, por cierto, Minamo-chan empieza hoy en nuestra escuela, ¿no?
+428|Sí, por eso no podemos llegar tarde a la ceremonia de ingreso, ¿no?
+429|Ah, es verdad. ¡Rápido, Tomo-chan!
+430|D-de acuerdo, pero suéltame...
+431|Y así, nos habíamos hecho estudiantes de preparatoria...
+432|Un día a día tranquilo, siempre igual, sin que pasara nada.
+433|Nuestra relación no había cambiado.
+434|No sé si este era de verdad el buen camino.
+435|Pero, al menos, lo que es seguro es que no era un mal camino.
+436|No sé hasta cuándo durarán, pero son días muy valiosos.
+437|Yo sigo caminando por un camino corriente, en el que nada cambia.
+438|Sí...
+439|Con esto%T60 estaba bien, ¿no...?

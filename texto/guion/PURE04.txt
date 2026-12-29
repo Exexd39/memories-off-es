@@ -1,0 +1,320 @@
+0|Pío, pío...
+1|Los pajaritos me llaman con sus voces.
+2|¿Mm? ¿Qué hora es?
+3|Miro el despertador con los ojos todavía medio cerrados.
+4|Las siete cuarenta y cinco...
+5|Es domingo, así que, aunque siga durmiendo, nadie me va a decir nada.
+7|Pero, con tanto pajarito, no hay quien duerma tranquilo.
+8|Me decidí, salí de la cama y abrí la ventana. Y, a la vez, entró en el cuarto un aire que ya olía a verano.
+9|Me estiré todo lo que pude.
+10|Uaaaah...
+11|Hace un día tan bueno que da pena quedarse durmiendo.
+12|No está mal levantarse así de temprano de vez en cuando...
+13|En fin, le daré las gracias al pajarito que me despertó.
+14|Bueno...
+15|(Ya que madrugué, voy a invitar a Ayaka y a Yue a ir a alguna parte...)
+16|Lo decidí, y me dispuse a llamar a Ayaka.
+17|Tratándose de Ayaka, a esta hora ya estará levantada, seguro.
+18|¡Eeeh, Ayakaaa! ¡¿Estáááás?!
+19|Se abre la ventana de su cuarto y se asoma Ayaka.
+20|Como imaginaba, ya estaba levantada.
+21|¿Eh, Tomoya? ¿Qué te pasa, tan temprano?
+22|Si todavía es por la mañana.
+23|Es que, ya que hace tan buen día, pensé que podríamos ir a alguna parte.
+24|Ah, este...
+25|Ayaka titubea un poco.
+26|¿Mm? ¿Qué le pasa? ¿Le quedará poca mesada?
+27|Si es un karaoke o algo así, puedo invitarte algo.
+28|Perdona. Es que hoy tengo un compromiso...
+29|Ayaka lo dijo con cara de sentirlo mucho.
+30|Así que hoy no puedo...
+31|Ya veo... Bueno, qué se le va a hacer...
+33|Ah, pero otro día me vuelves a invitar, ¿eh?
+34|Está bien. Pero la próxima vez no te escapas.
+35|Ah, Tomoya...
+36|Ayaka abrió la boca como si quisiera decirme algo.
+37|¿Qué? ¿Qué pasa?
+38|Ah, este... No, mejor nada.
+39|¿Sí...? Bueno, otro día será.
+40|Sí. Bueno, perdona, ¿eh?
+41|Dicho eso, Ayaka volvió a meterse en su cuarto.
+42|Hoy Ayaka no hablaba tan claro como siempre...
+43|Pero, si no le viene bien, qué se le va a hacer.
+44|Entonces, voy a invitar al menos a Yue...
+45|Pi, po, pa...
+46|Tuuu, tuuu...
+47|Total, seguro que todavía está durmiendo...
+48|Clic.
+49|Sí. Casa de los Imasaka.
+50|¿Mm? Esa voz... ¿Será su mamá?
+51|Ah, soy Mikami. ¿Está Yu...?
+52|Ah, ¿Tomoya-kun? Ay, perdona, es que Yue ya salió.
+53|¿Eh? Yo creía que todavía estaría durmiendo.
+54|Salió hace nada, ¿sabes? Dijo que había quedado con una amiga y, cosa rara, se levantó temprano y se fue.
+55|Hay que ver... Con lo que le gusta que la llames, Tomoya-kun...
+56|Cuando se lo cuente, seguro que pone una cara de fin del mundo.
+57|A-ah...
+58|M-malo. Como entre en modo charla, no me suelta en una hora.
+59|Tengo que escaparme en cuanto haga una pausa...
+60|Es que, mira, esa niña, desde el jardín de niños...
+61|¡Ahora!
+62|Ah, bueno, dígale a Yue que la llamé, por favor.
+63|Ay, ¿ya?
+64|Sí. Hasta luego.
+65|Clic.
+66|Uf... Al final, Yue tampoco puede...
+67|Aun así, que Yue esté levantada a esta hora y encima ya haya salido... ¿Qué estará pasando?
+68|¿Mmmmm......?
+69|O sea, que al final las dos, Ayaka y Yue, me dejaron de lado.
+70|Rayos... Para una vez que madrugo...
+71|Bueno, qué remedio. Me iré solo a alguna parte...
+72|Un sitio donde uno se divierta aunque vaya solo...
+73|¿Los videojuegos?
+74|A ver... A estas horas habrá poca gente, y me vendrá muy bien para practicar con el juego nuevo que trajeron el otro día.
+75|Decidí ir a los videojuegos que hay delante de la estación.
+76|La calle comercial, por la mañana, todavía está medio vacía, y tiene una cara un poco distinta de la de siempre.
+77|Aunque, cerca de la estación, ya hay bastante gente y no se puede caminar en línea recta.
+78|Bueeeno, a los videojuegos, a los videojuegos...
+79|Avancé esquivando a la gente.
+80|Y entonces...
+81|¡Pam!
+82|¡Kya!
+83|¡Uah!
+84|¿Q-qué fue eso? Creo que choqué con alguien...
+85|Miro enseguida a mi alrededor.
+86|Y ahí, sentada en el suelo, había una chica.
+87|Oye, ¿estás bien? ¿Te hiciste daño?
+88|Ah, este... Estoy bien... creo.
+89|Le tendí la mano para ayudarla a levantarse.
+90|Toma, agárrate.
+91|S-sí.
+92|La chica me toma de la mano y se levanta despacio.
+93|Su mano era cálida y muy pequeña.
+94|E-este... Muchas gracias.
+95|No, si fui yo, que iba distraído y choqué contigo.
+97|A ver, ¿y tú? ¿No te hiciste daño?
+98|Se lo pregunté procurando parecer lo más amable posible.
+99|Yo estoy bien...
+100|Hmm, parece una buena chica, muy sincera... Nada que ver con Yue.
+101|¿Y si la invito?
+102|Me despido aquí
+103|Oye, ¿estás libre ahora? ¿Quieres...?
+104|Pero, cuando se lo empezaba a decir...
+105|¡Ah! ¡Qué tarde es!
+106|Lo siento. Es que tengo prisa.
+107|Dicho eso, la chica salió corriendo a toda velocidad hacia la estación.
+108|¿Será que desconfió de mí?
+112|Dicho eso, me dispuse a marcharme...
+113|pero noto como si algo me tirara de la ropa...
+114|¿Eh?
+115|La chica me está tirando de la manga.
+116|M-muchas gracias.
+117|No es nada.
+118|Este... Yo me llamo Ibuki Minamo.
+119|Minamo-chan, ¿eh...? Ah, yo soy Mikami Tomoya. Mucho gusto.
+120|¿Tomoya... san?
+121|Pone una cara un poco extrañada.
+122|Sí, soy Mikami Tomoya... ¿Qué pasa?
+123|No, no es nada. Es que me pareció haber oído ya ese nombre.
+124|Hmm, ¿tan corriente es mi nombre...?
+125|¡Kya! ¡Qué tarde es!
+126|Ah, ¿no me digas que quedaste con alguien?
+127|Sí, lo siento. Tengo que irme ya.
+128|Bueno, Tomoya-san, muchas gracias.
+129|De nada. ¡Bueno, ten cuidado!
+130|¡Sí!
+131|Dicho eso, Minamo-chan salió corriendo a toda velocidad hacia la estación.
+132|Al irse, Minamo-chan me dijo adiós con la mano.
+134|Era tan linda que, sin querer, yo también le dije adiós con la mano.
+135|¡Ah!
+136|...De pronto, vuelvo en mí.
+137|Miro a mi alrededor y compruebo que no me haya visto ningún conocido.
+138|Había hecho algo tan impropio de mí que me dio vergüenza.
+139|Pero...
+140|Minamo-chan, ¿eh...?
+141|Me quedé un buen rato mirando hacia donde se había ido corriendo...
+142|Un poco pasado el mediodía, volví a casa.
+143|Pasarse el día en los videojuegos cuesta dinero, y además ya tenía hambre, así que decidí volver.
+144|Y entonces...
+145|¡Tooomo-chan!
+146|De no sé dónde llegó Yue, corriendo y sin aliento, y me llamó.
+147|Ah, Yue. Te llamé esta mañana y no estabas. ¿Adónde fuiste?
+148|¿Eh? ¿Me llamaste...? Aaah, lo que me perdííí...
+149|Yue lo dice con una cara de muchísima pena.
+150|¿Cómo que lo que te perdiste?
+151|No, nada, nada.
+152|Yue niega con la cabeza una y otra vez y cambia de tema.
+153|¿Y adónde fuiste?
+154|Pues... por ahí.
+155|Ah, ya sé. Ya que estamos, te la voy a presentar también a ti, Tomo-chan.
+156|¿Presentarme? ¿A quién?
+157|Dicho eso, Yue toca el timbre de la casa de Ayaka.
+158|Ding, dong.
+159|¡Vooooy!
+160|Clac.
+161|Se oyó la voz de Ayaka y se abrió la puerta.
+162|Yue-chan, sí que tardaste.
+163|Jejeee, un poquito. Oye, ¿ya llegó Minamo-chan?
+164|¿¿Minamo-chan??
+165|Yue-chan, ¡cuánto tiempo!
+166|Por detrás de Ayaka asoma una chica.
+167|Lleva unas coletas cortas.
+168|Minamo-chan, ¿cómo has estado?
+169|Bien.
+170|¿Eh? Pero si esa chica es...
+171|Ah, Tomoya, ¿qué te pasa?
+172|Ayaka, ¿quién es ella?
+173|Ah, es mi prima, Minamo-chan. ¿No la conocías todavía, Tomoya?
+174|Ah, usted es el de antes...
+175|Minamo-chan me mira con cara de sorpresa.
+176|Sí, señor. Es la chica de la estación.
+177|¿Eh? Minamo-chan, Tomo-chan, ¿ustedes ya se conocían?
+178|No, es que...
+179|Cuando iba a explicarlo, Minamo-chan...
+180|A ver, es el que intentó ligar conmigo delante de la estación.
+181|¡Uh! ¡Pero qué cosas dice! Mi imagen se derrumba con gran estrépito.
+182|¿Ligar? ¿Tomoya? ¿Es verdad eso?
+183|N-no, es que la chica con la que choqué delante de la estación era tan linda...
+184|Mira, así, tan calladita, me pareció muy bien, y...
+185|Pero ¿qué estoy diciendo? Me da la impresión de que me estoy cavando mi propia tumba.
+186|Además, yo la ayudé. ¿Qué tiene de malo hablarle un poco?
+187|Es más, se podría decir que estaba en mi derecho...
+188|¡Aaaagh! ¡¿Pero qué tonterías estoy diciendo?!
+189|Hmm, así que esas tenemos... Pues yo ya no quiero saber nada.
+190|¿Y por qué se enoja Yue?
+191|Entonces, ese chico tan guap... del que hablabas antes, Minamo-chan...
+192|¡Uaaah! ¡A-Ayaka-chan!
+193|¿Qué? ¿Qué, qué?
+194|Pues resulta que...
+195|¡Ayaka-chaaan!
+196|Minamo-chan, colorada como un tomate, intenta taparle la boca a Ayaka.
+197|Pero sus esfuerzos fueron en vano, y Ayaka siguió contándoselo a Yue.
+198|Vaaaya, ¿síii?
+199|Yo casi no oigo nada de lo que dicen.
+200|P-pero ¿qué pasa aquí?
+201|Me esperaba una lluvia de reproches, pero esto va muy raro.
+202|¿Qué está pasando?
+203|Nos conocimos hace un rato, delante de la estación.
+204|Y les expliqué a Ayaka y a Yue, en pocas palabras, lo que había pasado.
+205|Hmm, ¿así que fue esooo?
+206|Entonces, sí que era usted, Tomoya-san, el amigo de la infancia de Ayaka-chan...
+207|Es que antes pensé que ese nombre me sonaba de algo.
+208|Muchísimas gracias por lo de antes.
+209|Minamo-chan lo dijo muy contenta.
+210|No es nada. Si yo también tuve la culpa.
+211|Me da un poco de vergüenza...
+212|Aparte de Yue y de Ayaka, no estoy acostumbrado a que una chica me diga estas cosas a la cara.
+213|¿Qué pasa? ¿Te da vergüenza, Tomoya? Pero ese chico tan guap... del que hablabas antes, Minamo-chan...
+214|¡Uaaah! ¡A-Ayaka-chan! ¡No se lo digaaas!
+217|Ajá, ajá...
+218|Tú no, Tomoya.
+219|Eso, eso, tú espera un poquitito, Tomo-chan, ¿eh?
+220|¿Qué? ¿Es un secreto y a mí no me lo dicen?
+221|Pues resulta que...
+225|Tomoya, ¿tienes un momento?
+226|Ayaka me llama haciéndome señas con la mano.
+227|¿Qué? ¿Y al final qué quieren que haga?
+228|Me dio mala espina y me puse un poco en guardia.
+229|¿Qué dices?
+230|Es que, ya que vino Minamo-chan a visitarnos, vamos a hacer una pequeña fiesta.
+231|Y nos gustaría que tú también ayudaras, Tomoya... Solo es eso.
+232|Oye, oye, qué repentino... Y, por cómo venía la conversación...
+233|¿Seguro que no hay gato encerrado?
+234|Q-qué va. Si hasta Minamo-chan está de acuerdo.
+235|Definitivamente, aquí pasa algo raro...
+236|Anda, díselo tú también, Minamo-chan.
+237|Ah, es que... Este...
+238|Minamo-chan tenía cara de apuro, pero, como si se armara de valor, dijo:
+239|Por favor. Usted también, Tomoya-san, con nosotras...
+240|El final no lo oí bien.
+241|Supongo que seguiría así:
+242|"...ayúdenos."
+243|Al ver así a Minamo-chan, me dio vergüenza andar con tantas sospechas.
+244|Decidí no defraudarla.
+245|De acuerdo. ¿Y ahora qué hacemos?
+246|Pensábamos cocinar algo...
+247|A ti, Tomoya, te toca ir a comprar los ingredientes.
+248|Si solo es ir a comprar, me las puedo arreglar...
+249|Sí, por mí, bien.
+250|¿Y qué ingredientes compro?
+251|Ah, ¡yo quiero curry! Del dulce.
+252|Yo pensaba hacer croquetas, ¿qué les parece?
+253|Yo sé hacer hamburguesas.
+254|...¿Cuál elijo?
+256|Croquetas
+257|Hamburguesas
+258|Entonces, ¿curry les parece bien?
+259|Sí, pero del dulce, ¿eh? ¡Del dulce!
+260|Yue insiste muchísimo en lo de "dulce".
+261|Muy bien, curry dulce...
+262|El curry es fácil, ¿no?
+263|Ah, Tomoya, del que viene ya preparado no vale, ¿eh?
+264|Ya lo sé.
+265|Entonces, ¿croquetas les parece bien?
+266|Sí, entonces voy preparando todo.
+267|Muy bien, croquetas...
+268|Ayaka también va a ayudar, así que saldrán bien, ¿no?
+269|Entonces, ¿hamburguesas les parece bien?
+270|¡Sí! Yo le ayudo.
+271|Muy bien, hamburguesas...
+272|Parece difícil, pero algo saldrá.
+273|Bueno, te encargo las compras, ¿eh?
+274|Dicho eso, Ayaka me dio el dinero.
+275|Aya-chan y yo vamos preparando el pastel.
+276|¿Eh? ¿Ni Yue ni Ayaka vienen conmigo?
+277|¿No me digan que tengo que ir yo solo?
+278|No.
+279|Dicho eso, Ayaka puso a Minamo-chan delante de mí.
+280|Minamo-chan se queda mirando con los ojos muy abiertos.
+281|Vas con Minamo-chan.
+282|¿Qué?
+283|¿Eh? Ah, o-oye, Ayaka-chan...
+284|Venga, no te cortes tanto. ¿Sí?
+285|P-pero... Tomoya-san...
+286|Minamo-chan baja la vista, avergonzada.
+287|Los dos solos, Minamo-chan y yo...
+288|No está nada mal...
+289|¿Vamos, Minamo-chan?
+290|Se lo dije para que se decidiera.
+291|S-sí, Tomoya-san.
+292|Minamo-chan.
+293|Ayaka la detiene con una expresión muy seria.
+294|¿Sí?
+295|Si intenta algo raro, sal corriendo, ¿eh?
+296|¡Oye, Ayaka! ¡¿Qué estás diciendo?!
+297|¿Eh? ¿Qué, qué? ¿Qué hago?
+298|Minamo-chan no entiende a qué se refiere, y Ayaka se ríe al verla.
+299|Oye, Aya-chan. ¿Es que alguien anda persiguiendo a Minamo-chan?
+300|No, no es eso...
+301|Ayaka lo murmuró con cara de resignación.
+302|Así que Yue tampoco lo entendió...
+303|En fin, hagan bien las compras, ¿eh?
+304|Sí. Bueno, nos vamos.
+305|Casi echados por Ayaka, salimos los dos a hacer las compras.
+306|En la calle comercial, por ser día festivo, no cabe un alfiler.
+307|No veo gran diferencia con lo que había esta mañana.
+308|Si hay algo que haya cambiado...
+309|es que ahora camina conmigo Minamo-chan.
+310|Lo que son las casualidades... Que la chica con la que choqué delante de la estación sea la prima de Ayaka...
+311|Oiga, Tomoya-san, ¿qué le pasa?
+312|Nada, que es una casualidad increíble que seas la prima de Ayaka, Minamo-chan.
+313|¿Verdad que sí? Parece cosa de manga, ¿no?
+314|De manga... Pues puede que sí.
+315|Y encima, haciendo las compras los dos juntos...
+316|De verdad, nos conocimos como en un manga.
+317|Sí.
+318|Aunque, la verdad, una forma así de conocerse casi no se ve ni en los mangas.
+319|En cierto modo, es demasiado típica...
+320|Ah, Tomoya-san, compramos en ese supermercado, ¿no?
+321|Habíamos llegado al supermercado de delante de la estación.
+322|Como es domingo, adentro hay bastante gente.
+323|Minamo-chan.
+324|¿Sí?
+325|Contesta, con voz nerviosa.
+326|No te me vayas a perder, ¿eh?
+327|Tranquilo. Lo voy a tener bien agarrado.
+328|Dicho eso, Minamo-chan me agarró con fuerza del borde de la ropa.
+329|Ese gesto era como si no quisiera soltar algo muy valioso para ella.
+330|A lo mejor le tiene más miedo a la soledad de lo que parece.
+331|Bueno, ¡empiezan las compras!
+332|¡Sí!

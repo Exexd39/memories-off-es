@@ -1,0 +1,582 @@
+1|Es como un espejo que refleja el día a día de un yo que es mentira.
+2|Pero el día a día de mi verdadero yo está empezando a cambiar, poco a poco.
+3|¿Mm? ¿Pasa algo?
+4|No, nada...
+5|La chica nueva que se sentó a mi lado.
+6|Ella ha cambiado un día a día que llevaba mucho tiempo igual.
+7|Me siento a gusto tratando con otra persona.
+8|Y eso era algo que hacía mucho que no me pasaba.
+9|¿Qué? ¿De qué te ríes tanto?
+10|Nooo, de nada.
+11|La última vez que de verdad disfruté tratando con alguien fue hace ya varios años.
+12|Antes de entrar aquí, en la secundaria.
+13|Todavía me acuerdo muy bien.
+14|Creía que allá, en la secundaria, había perdido esa alegría para siempre.
+15|Pero esa alegría está volviendo a mí.
+16|Y la que me la ha devuelto es, seguramente, ella.
+17|Hay que ver... Si no estudias en serio, vas a repetir curso, ¿eh?
+18|Si es contigo, Kaoru, a lo mejor no está tan mal.
+19|Qué lástima, a mí no me interesa. Repite tú solo.
+20|No, no, ¿y si repiten los dos juntitos, ya que estamos?
+21|El dueño de un vozarrón lo dijo, muy divertido, justo a nuestro lado.
+22|Ante la intervención de ese tercero, nos quedamos petrificados.
+23|El profesor de Japonés, que en algún momento se nos había acercado, nos miraba desde arriba con una sonrisa.
+24|Eh... Lo estudiaremos...
+25|Después de clases, ya con aire de pleno otoño.
+26|Todavía no es hora de que oscurezca, pero, con el invierno cerca, el sol se pone temprano.
+27|Aun así, hoy todavía había bastante luz.
+28|(¿Doy una vuelta por ahí antes de ir a casa...?)
+30|En la calle comercial todavía no hay mucha animación.
+31|Yo seguía el recorrido previsto.
+32|A la salida de la escuela, un estudiante no tiene más que el karaoke, los videojuegos, la comida rápida o una librería como esta.
+33|Pero, para mí, esta librería es también el lugar que me dejó un pasado doloroso.
+34|No quiero acordarme, pero resulta que ahí queda alguien que se empeña en recordármelo.
+35|Ahora mismo, sin ir más lejos, esa alumna de mi escuela que está ahí es igualita a Kaoru...
+36|...¡¡Pero si es Kaoru!!
+37|Un poco más adelante estaba ella, pasando el dedo por los libros como quien elige uno.
+38|¿Cómo es que me la encuentro tan a menudo en los sitios adonde voy?
+39|...Y a todo esto, ¿qué libro estará buscando?
+40|Me voy acercando sin que me note, muerto de curiosidad.
+41|Todavía no se ha dado cuenta de que estoy.
+42|Decidí observarla un ratito.
+43|Mmm...
+44|Tan pronto mira fijamente hacia arriba con cara de concentración como baja la vista hacia los estantes de abajo.
+45|Muy atareada, lleva un buen rato repitiendo lo mismo.
+46|¿De verdad no estará...?
+47|¿Pero qué busca?
+48|Si no lo encuentra, que le pregunte a un depend...
+49|¡Disculpeee!
+50|...Vaya, ya se puso en ello.
+51|Kaoru llama al dependiente que tiene más a mano y va corriendo hasta él.
+52|Y después vuelve a empezar con lo mismo.
+53|Mmm... No, no está...
+54|Se le escapa una voz desanimada que no es propia de ella.
+55|Era raro ver así a Kaoru.
+56|Aquí no sería nada raro que lo tuvieran...
+57|Cada vez habla más consigo misma.
+58|¿Será hora de aparecer?
+59|¿Pero qué estás buscando?
+60|El libro original...
+61|¿El libro original?
+62|Sí. Es una película que estrenaron hace poco, así que lo normal sería que tuvieran el libro orig...
+63|¡¿T-Tomoya?!
+64|¡Respuesta correcta!
+65|¡¿Q-qué haces tú aquí?!
+66|Nada, solo entré a mirar. Así que tú también venías por aquí, Kaoru...
+67|S-sí.
+68|Oye, ¿no me digas que tú...?
+69|Sí, estaba aquí desde hace rato.
+70|Me lo temía...
+71|Bueno, al final,%T30 ¿no encuentras lo que buscas?
+72|No... Pero ya da igual.
+73|¿Cómo que ya da igual...? ¿Por qué?
+74|Porque pensaba que, si no lo encontraba, no pasaba nada.
+75|¿Que lo pensaba...?
+76|Con lo mucho que buscaba hace un momento, ¿aparezco yo y ya se resigna?
+77|Pero llevas mucho rato buscándolo, ¿no? Te ayudo a buscar.
+78|No, de verdad, déjalo.
+79|¿Seguro?
+81|Pero su cara no es la de alguien que se haya resignado.
+82|Buscas el libro en que se basa la película que vimos aquel día, ¿no?
+83|...S-sí...
+84|Kaoru no reacciona como siempre.
+85|¿Tendrá algo que ver con cómo estaba aquel día?
+86|...Aquella expresión de asombro, imposible de ocultar, mientras pasaban los créditos.
+87|Fue la primera vez, desde que estoy con ella, que la vi cambiar tanto.
+88|Quería comprobar con mis propios ojos qué era lo que la había sorprendido hasta ese punto.
+89|A mí también me interesó un poco, desde que vimos esa película.
+90|Así que busquemos juntos: uno para ti y otro para mí.
+91|Pero...
+92|No me da una respuesta clara, como suele hacer.
+93|No pareces tú, Kaoru. Normalmente te apuntas enseguida, ¿no?
+94|...¡Perdona!
+95|¿Kaoru?
+96|De repente, sale de la tienda.
+97|Cuando miré desde la puerta, ya no se la veía por ninguna parte.
+98|¿Pero qué le pasa...?
+99|Definitivamente, desde que vio esa película, algo cambió en Kaoru.
+100|Por ahora no sé qué es, pero algún día quiero que me explique el motivo con claridad.
+101|De su propia boca,%T30 todo...
+103|Me quedé ahí plantado, en el sitio del que Kaoru se había ido.
+104|La mañana de siempre.
+105|Y la misma escena de siempre.
+106|El destino de todo estudiante es tener que ir a la escuela.
+107|Ah......
+108|Después de un suspiro pesado, salgo de la estación, que ya me sé de memoria, y...
+109|¿Quién sooooy?
+110|De buenas a primeras, me hacen esto.
+111|Unos dedos finos me tapan los ojos con suavidad.
+112|Por el tacto de los dedos y por esa voz, que me suena...
+113|Eres Yue, ¿no?
+114|¿Kaoru?
+115|¿Futami-san?
+116|Muy fácil: eres Yue, ¿no?
+117|Lo digo con total seguridad.
+118|Pero me había equivocado de lleno.
+119|¡Nooo! ♪
+120|¡La respuesta correcta era yooo!
+121|Qué raro... Creía que la única que haría algo así era Yue.
+122|Ahí está justo lo mejor de esta estrategia: por eso caen todos.
+123|Kaoru, feliz, canta victoria.
+124|Me da un poco de rabia.
+125|Y yo caí redondo.
+126|Así es.
+127|Pero...
+128|¿Mm?
+129|Nada, que me desilusiona un poquito que no supieras que era yo, Tomoya.
+130|Mmm... Es que no me imaginaba que tú fueras a hacer algo así, Kaoru.
+131|¿No te lo esperabas?
+132|No me lo esperaba, pero tampoco está nada mal.
+133|Entonces, ¿qué te gustaría más?
+134|Algo más tuyo: que te me echaras encima de un salto, por ejemplo.
+135|Esa es Imasaka-san, ¿no?
+136|Entonces, que aparecieras a mi lado sin que me diera cuenta.
+137|Esa... ¿no es Futami-san?
+138|Entonces...
+139|Ah... Tomoya, ¿es que normalmente no me miras para nada?
+140|No es verdad. Miro bien lo que hay que mirar.
+141|Bueno, mientras no mires cosas raras...
+142|¿Por qué será que, justo en estos casos, no me creen ni pizca?
+143|Hasta me doy un poco de pena.
+144|Oye, ¿no nos vamos ya?
+145|No, es que Yue todavía no llegó.
+146|Miro alrededor, pero no la veo.
+147|Es difícil creer que justo ella vaya a llegar tarde. ¿Qué le habrá pasado?
+148|Pero, si no salimos corriendo ya, no llegamos.
+149|Es verdad que las agujas del reloj que me señala están en una posición de lo más peligrosa.
+150|Es cierto... Qué remedio, vámonos nosotros solos.
+151|A lo mejor ya se fue.
+152|Si es así, le voy a tener que llamar la atención.
+153|Lo digo como si fuera su obligación esperarme, pero, bien pensado, no tiene por qué hacerlo.
+154|¡Tomoya, rápido!
+155|Kaoru me mete prisa.
+156|Y echamos a correr por el camino, donde ya casi no quedaban alumnos.
+157|Por el tacto de los dedos... ¡eres Kaoru!
+158|¿Eh?
+159|Al oírme tan convencido, las manos que me tapaban los ojos se apartan enseguida.
+160|Me doy la vuelta y, efectivamente, ahí estaba Kaoru en persona.
+161|Lo sabía.
+162|¡¿C-cómo lo sabes solo por el tacto de los dedos?!
+163|Quién sabe. No sé por qué, pero me di cuenta de que eras tú.
+164|Uuuy... Tomoya, eso es un poco sospechoso...
+165|Seré raro, ¿y qué?%T30 Mejor dime, ¿vienes sola?
+166|Sí, a Imasaka-san no la vi.
+167|Qué cosa más rara.
+168|Ya había pasado varias veces que Yue no apareciera.
+169|No es que tenga que estar, pero, si no veo la escena de siempre, me queda una sensación extraña.
+170|Qué remedio, vamos a esperarla.
+171|Pero, por lo visto, no estamos para eso.
+172|Kaoru señala el reloj y me avisa de que se nos echa la hora encima.
+173|Por mí, la esperamos, pero, si no salimos corriendo ya, no llegamos.
+174|Es verdad que las agujas del reloj estaban en una posición de lo más peligrosa.
+175|Mmm... Qué remedio, vámonos nosotros solos.
+176|No nos queda otra que dejar atrás a Yue.
+177|Aunque a lo mejor ya está en la escuela.
+178|¡Rápido, rápido!
+181|Pues, por decir algo... ¡apuesto por Futami-san!
+182|Enseguida me arrepentí: era una respuesta dicha de verdad por decir algo.
+183|Seguramente, en realidad...
+184|¿Lo dices en serio?
+185|Lo sabía.
+186|Las manos que me tapaban los ojos se apartan, y me vuelvo...
+187|Por más que lo pienso, no veo a Futami-san haciendo una cosa así.
+188|Kaoru parecía bastante pasmada con mi respuesta.
+189|Bueno, hasta yo me quedaría pasmado...
+190|Pero a lo mejor podía ser, ¿no? Me la jugué por ese lado.
+191|Aunque pudiera ser, ¿no es un problema que te salga el nombre de Futami-san?
+192|¿Por qué?
+193|Ah... Hay que ver, Tomoya...
+194|Dicho eso, echa a andar hacia la escuela.
+195|Ah, oye. ¿Y Yue?
+196|No la vi, así que ya se habrá ido, ¿no?
+197|Me lo suelta sin detenerse y sigue adelante.
+198|¿Habré dicho algo que le molestó?
+199|Acusado de un delito del que no sabía nada y sin entender qué pasaba, salí detrás de Kaoru.
+200|Por cierto... de verdad, perdona por lo de ayer.
+201|¿Por qué?
+202|Por lo de la librería...
+203|Ah, si no fue nad...
+204|...No es que no me hubiera importado.
+205|Pero ahora no me salía decirlo.
+206|Como me vio un conocido en esas, me dio un poco de vergüenza...
+207|No sé de qué se avergüenza; no me parece que en aquella escena hubiera nada vergonzoso.
+208|Era como una costumbre que hubiera tomado sin darse cuenta: en este asunto, Kaoru parecía estar ocultando algo.
+209|Ya veo...
+210|No pienso indagar en lo que oculta.
+212|Pero, si te enteras de que lo tienen en alguna parte, me gustaría que me lo dijeras.
+213|O sea, que sí lo quieres.
+214|Un poquito... sí. Cuesta más de lo que parece encontrarlo.
+215|Ayudarla a buscar
+216|Avisarle si lo veo
+217|...No, te ayudo a buscarlo.
+218|¡N-no hace falta!
+219|Si al final sí lo quieres, ¿no? Entonces, como te dije ayer, buscamos otro para mí y listo.
+220|S-sí...
+221|Igual que ayer, no me da una respuesta clara.
+222|De algún modo, me iba llegando que no quería que me metiera.
+223|Tranquila.%T30 Yo soy de los que encuentran las cosas enseguida.
+224|...Pero no, déjalo.
+225|Ya veré cómo encontrarlo por mi cuenta.
+226|¡¿Por qué no quieres apoyarte en los demás?!
+227|Te agradezco la intención, Tomoya. Pero esto, justamente esto, quiero encontrarlo yo, sea como sea.
+228|No... Si no lo busco yo misma, no tiene sentido.
+230|...Quiero encontrarlo yo, sea como sea...
+231|Seguramente, es algo muy preciado para ella.
+232|...Está bien...
+233|Gracias.
+234|Por fin terminaron las clases por hoy, y el salón se animó de golpe.
+235|Unos se van a sus clubes, como siempre.
+236|Otros se vuelven a casa sin más.
+237|Y otros, ni una cosa ni la otra...
+238|¿Qué? ¿Damos una vuelta por ahí antes de ir a casa?
+239|Está también quien te tienta con dar una vuelta.
+240|¿Mm?
+241|Lo dice Kaoru, como si nada.
+242|En otro momento aceptaría, pero...
+243|Hoy quiero averiguar la verdad: por qué quiere encontrar el libro ella sola.
+244|Y, como no quiere contármelo...
+245|Perdona, es que me tengo que quedar un rato por un asunto.
+246|Eso fue lo que se me escapó...
+247|Entonces, ¿me quedo yo también?
+248|No, es que parece que va para largo. No quiero molestarte.
+249|¿Y qué asunto es?
+250|E-este...
+251|...Cualquier cosa... Lo que sea...
+252|Ayudar en la biblioteca
+253|Ayudar en la enfermería
+254|En la...%T30 en la biblioteca me pidieron que ayudara a ordenar los libros.
+255|Vaya, otra vez te pidieron algo pesado.
+256|Bueno, cosas de tener buen corazón...
+257|Lo del buen corazón no lo sé, pero, bueno, mucho ánimo.
+258|Sí, me voy a esforzar.
+259|Entonces, te acompaño hasta la biblioteca.
+260|No hacía falta que se molestara tanto...
+261|...N-no, no hace falta.
+262|Pero qué dices. Tengo que encargarme de que cumplas.
+263|P-pero...%T30 si no...
+264|¡Venga, vamos!
+265|Como si no hubiera oído ni una palabra mía, sale del salón.
+266|No me quedó otra que salir detrás de ella.
+267|Caminamos el uno junto al otro hacia la biblioteca.
+268|Ahora que lo pienso, dije que me habían pedido ordenar los libros, pero no tengo preparado a nadie que me lo haya pedido.
+269|Si hay algún conocido mío, no me queda otra que pedirle que colabore.
+270|Pero, si solo hay desconocidos...
+271|O, en el peor de los casos, si no hay nadie...
+272|¿Qué te pasa?
+273|No, nada...
+274|En fin, solo me queda desear que en la biblioteca haya alguien que me conozca.
+275|A ser posible, alguien con quien sea fácil ponerse de acuerdo, como Shin...
+276|Con ese deseo, me planté delante de la biblioteca y abrí la puerta en silencio.
+277|El aire fresco me roza la piel; casi me da un escalofrío.
+278|Por lo que veo de un vistazo, no hay nadie que pueda echarme un cable.
+279|A este paso, Kaoru enseguida...
+280|Bueno, ¿y dónde está la persona que te pidió ayuda, Tomoya?
+281|P-pues, a ver...
+282|¿Tendrían la bondad de guardar silencio en la biblioteca?
+283|No puedo llamarlo de otra manera: ayuda caída del cielo.
+284|Ahí estaba, mi pequeña esperanza de que alguien me echara un cable.
+285|Ah, perdona...
+286|Perdona, se me hizo tarde.
+287|¿Eh?
+288|En fin, para salir de esta necesito la colaboración de Futami-san.
+289|Lo siento por ella, pero voy a seguir adelante con el farol.
+290|...¿A qué se refiere?
+291|Pero qué dices. Si viniste a pedirme que ordenara hoy los libros de la biblioteca...
+292|Sin que Kaoru lo note, le hago a Futami-san una seña con los ojos para que entienda la situación.
+294|¿Habrá entendido lo que quiero decirle?
+295|Se queda un poco pensativa y vuelve a mirarme.
+296|...Discúlpeme. Lo había olvidado.
+297|¿Así que fuiste tú quien se lo pidió, Futami-san?
+299|Es mucho trabajo para Futami-san sola. Se lo pidió a Shin, pero dijo que no podía, así que vine yo en su lugar...%T30 ¿no?
+300|...Parece ser que así es.
+301|¿Eh?
+302|¡En fin! ¡Que es eso!
+303|Ah, era eso.
+304|Entonces, Futami-san, hazlo trabajar a fondo, ¿eh?
+306|Ayúdala como es debido, Tomoya, ¿eh?
+307|Que sí, que sí.
+308|Bueno, yo me voy primero.
+309|Kaoru sale de la biblioteca.
+310|Conseguí engañarla, no sé ni cómo, pero...
+311|¿Qué significa esto?
+312|A Futami-san le debo una explicación.
+313|¿No me seguiste la corriente porque entendiste lo que pasaba?
+314|Me pareció que estaba usted en un apuro, Mikami-kun, así que, por de pronto, lo hice.
+315|Hay que ver, no sé qué habría hecho si no llegas a estar, Futami-san.
+316|Me alegro de haber sido útil.
+317|Pero ¿por qué te decidiste a seguirme la corriente?
+318|Fue un agradecimiento.
+319|¿Un agradecimiento?
+320|Por haber estudiado conmigo para los exámenes.
+321|Ya veo...
+322|Por lo visto, es su manera de darme las gracias por haber estudiado juntos para los parciales.
+323|No, en fin, me salvaste.%T30 Bueno, yo me voy...
+325|Algo me agarra del uniforme.
+326|...Lo sabía...
+327|E-este...
+328|¿No me ayudaría?
+329|¿Eh?
+330|A ordenar los libros... Ya que estamos, ¿no podría ayudarme de verdad?
+331|No, pero...
+332|A este paso, voy a perder de vista a Kaoru.
+333|Se lo ruego.
+334|Uuugh...
+335|...Está bien...
+337|Al final, no fui capaz de negarme a la petición de Futami-san.
+338|A nuestro alrededor ya se había impuesto del todo el atardecer.
+339|Futami-san me dejó libre como una hora después de que Kaoru se fuera.
+340|(¿Llegaré a tiempo...?)
+341|Quizá sea inútil buscar a Kaoru ahora, pero, si recorro las librerías que se me ocurren, a lo mejor la encuentro.
+342|Confiando en eso, salí tras ella.
+343|¿No está...?
+344|Llegué hasta la calle comercial, pero no la veo por ninguna parte.
+345|Decidí recorrer las librerías que quedaban cerca.
+346|La librería a la que voy siempre.
+347|Buscando a Kaoru, apunté primero a esta...
+348|¡Ahí está!
+349|La encontré a la primera.
+350|En el mismo sitio de la otra vez, sin escarmentar, buscaba el libro de la misma manera.
+351|Repasa los títulos con una mirada de lo más seria.
+352|(En fin, voy a observarla así un rato...)
+353|No puede verme bajo ningún concepto.
+354|No, no está...
+355|Igual que la otra vez, se le escapan las palabras entre suspiros.
+356|Qué remedio. Iré a mirar en otras.
+357|Esta vez se rinde enseguida y parece que va a otra tienda.
+358|La sigo en silencio, para no perderla de vista.
+359|...Después, Kaoru recorrió varias librerías.
+360|Llevaba todo ese rato observándola cuando, en una librería pequeña, por fin pasó algo.
+361|Ya veo...
+362|Solo la veía de espaldas, así que no sabía con qué cara se había desanimado.
+363|Es que esto ya es cosa de la imprenta...
+365|¿Tanto necesitas ese libro?
+366|¿Eh?
+367|Nada, es que se te ve buscándolo con muchísimo empeño...
+368|...Sí, tiene razón. A lo mejor, ahora mismo lo necesito...
+369|Vi la película y me dieron ganas de leer bien el libro...
+370|Por eso lo busco desde hace tiempo.
+371|......
+372|Pero no hay manera de encontrarlo.
+373|...¿Podrías volver mañana?
+374|¿Eh...?
+375|Si vuelves, a lo mejor puedo conseguírtelo.
+376|¡¿D-de verdad?!
+377|De verdad, pero solo "a lo mejor",%T30 ¿eh?
+378|Un conocido me compró varios ejemplares. Voy a llamarlo para que me devuelva uno.
+379|¡Sí! ¡Muchísimas gracias!
+380|Kaoru se inclinó con tanto ímpetu que, por detrás, pude ver con toda claridad medio cuerpo del dependiente.
+381|Quién iba a decir que fuera a conseguir así el libro que buscaba. Pero a mí me intrigaba más lo que había hablado con el dependiente.
+382|...Algo que Kaoru, ahora mismo, puede decir que necesita...
+383|Esas palabras lo dejaban claro: aquella película le importa mucho.
+384|¿Por qué estará tan pendiente de esa película?
+385|¿Qué tendrá...?
+386|Terminaron las clases, que en vísperas del fin de semana son solo por la mañana, y el salón bullía de gente haciendo planes para mañana.
+387|Aaah, por fin se acabó la semana.
+388|Hay que ver, siempre lo pienso: qué larga es una semana.
+389|Y que lo digas.
+390|Ah, bueno, me voy primero.
+391|Kaoru recoge sus cosas a toda prisa.
+392|Sé muy bien por qué, pero, por si acaso, le hablo.
+393|¿Hoy no vamos a ninguna parte?
+394|N-no. Es que tengo una cosa que hacer.
+395|Hmm...
+396|Bueno, nos vemos.
+397|Sí, que tengas un buen fin de semana.
+398|Al salir del salón, me dice adiós con la mano, sonriendo.
+399|Bueno, pues yo también saldré tras ella, como ayer.
+400|Eso pensaba, pero...
+401|¡Oye, Tomo-chan!
+402|Nada más empezar, me atrapa un enemigo de los fuertes.
+404|¿Sabes qué día es hoy?
+405|¿Que qué día es?
+406|Yo diría que no tiene nada de especial...
+407|¿Quién sabe?
+408|¡Es el último y divertidííísimo día de la semana! ♪
+410|Pero si de esos hay uno cada semana...
+411|...¿Y entonces...?
+412|Entonces, que vayamos a divertirnos a alguna parte. De eso se trata.
+414|Si le digo que no sin darle un motivo, esta es capaz de seguirme, sin duda.
+415|Hay que inventar algo que suene creíble...
+416|Eeeh... Perdona, es que tengo una cosa que hacer...
+417|¿Qué cosa?
+418|¿Quieres saberlo?
+419|¡Sí!
+420|Mmm... No sé si decírtelo...
+421|¡Dímelooo!
+422|Podría decírtelo, pero...
+423|Sí, sí...
+424|Es que también tiene que ver con Kaoru...
+425|¿Eh? ¿Sí?
+426|Sí, por mí te lo diría, pero...
+427|Mmm...
+428|Entonces, no te pregunto...
+429|Yue lo murmuró con tristeza.
+430|Perdona.%T30 Bueno, yo me voy.
+431|Sí... No molestes mucho a Otowa-san, ¿eh?
+432|Tranquila. Yo soy su más firme aliado.
+433|Lo siento por Yue, pero esto es cosa de Kaoru y mía.
+434|Salí del salón y dejé atrás a Yue, que me despedía algo preocupada.
+435|Kaoru ya me llevaba bastante ventaja, pero sabía adónde iba.
+436|Sin apurarme, voy hacia la librería.
+438|...¿?
+439|Otra vez...%T30 siento una mirada, no sé de dónde.
+440|No había duda: alguien me estaba mirando.
+442|Cuando me di cuenta, me alejaba de ahí a paso rápido.
+443|En la pequeña librería de ayer estaba Kaoru.
+444|¿Ya le habrán dado el libro?
+445|Decidí acercarme un poco más.
+446|Y entonces...
+447|...Ya veo...
+448|Hay que ver, ni un día después, y te tengo que decir esto... Lo siento mucho...
+449|Si él no se los hubiera dado ya a otras personas, seguro que te lo podría haber conseguido...
+450|...No, no se preocupe. Fui yo quien le pidió un imposible.
+451|Pero...
+452|Muchas gracias. Voy a mirar en otras partes.
+453|...Perdona, ¿eh...?
+454|Me apresuré a alejarme de ahí.
+456|Kaoru viene hacia mí, desanimada.
+457|Parece que todavía no me ha visto...
+458|¿Eh...? ¿No eres Kaoru?
+459|¿Tomoya...?
+460|Al verla así, no pude evitar hablarle.
+461|¿Qué haces por aquí?
+462|S-sí... Es que...
+463|¿Y lo que tenías que hacer?
+464|¿Eh...? Ah, ya terminé.
+465|Lo decía como para salir del paso.
+466|Pero decidí no preguntarle nada más.
+467|Entonces, qué bien. ¿Almorzamos algo por ahí?
+468|¿Invitas tú?
+469|Sí, hoy me cayó un dinerito. Déjamelo a mí.
+470|Entonces, me voy a hacer ilusiones, así que ¡prepárate!
+471|¡Eso!
+472|Se comporta como si se hubiera olvidado del desánimo de hace un momento.
+473|Pero yo sabía que eso era lo máximo que podía hacer ahora.
+474|...E-en la enfermería. A ayudar a la profesora Yukimura.
+475|Vaya, ¿sin ser del comité de salud?
+476|Ugh......
+477|E-es que siempre le estoy dando trabajo a la profesora, y en estos casos hay que devolver el favor...
+478|Ah... Esas mentiras se notan enseguida...
+479|Si no quieres volver a casa conmigo, dímelo claramente.
+480|No, no es eso...
+481|Entonces, ¿qué es?
+482|...La verdad...
+483|Se lo conté todo a Kaoru, con sinceridad.
+484|Que no entendía por qué no podía ayudarla a buscar el libro.
+485|Y que pensaba seguirla para averiguarlo.
+486|Hay que ver... Haberlo dicho desde el principio...
+487|Es que aquella vez pensé que te sentaría mal...
+488|Ah...
+489|Te agradezco la intención, Tomoya, pero yo también tengo uno o dos secretos.
+490|Y hay cosas que justo tú no quiero que sepas, Tomoya. Entiéndelo, ¿sí?
+491|...Es verdad...%T30 Perdona.
+492|Así me gusta.
+493|Bueno, vámonos a casa.
+495|Al final, por habérselo confesado todo, tuve que renunciar a saber lo del libro.
+496|...¿De verdad estaba bien así?
+497|Esa duda no me dejó hasta que salí del salón.
+499|...¿Qué estará ocultando Kaoru...?
+500|...No, no es solo ella la que oculta algo...
+501|Yo tampoco le he contado lo de Ayaka...
+502|Los recuerdos de Ayaka...%T30 Creía haber olvidado todo lo que pasó.
+504|Sí...%T30 Es imposible que lo olvide...
+509|Bueno, si lo veo, te aviso.
+510|Sí, cuento contigo.
+512|Kaoru asiente con una alegría que da a entender que no se hace muchas ilusiones.
+513|Pero, claro, yo no pensaba limitarme a hacer lo que le dije.
+514|Voy a encontrarlo yo antes, cueste lo que cueste, y se lo voy a dar.
+515|No es por nada raro, ni por lo que pasó ayer.
+516|Es, simple y sencillamente, por Kaoru...
+517|(Bueno... un poquito de gratitud no me vendría mal...)
+518|...En fin, me levanté, decidido a encontrar aquel "libro" antes que ella.
+519|Por fin terminaron las clases por hoy, y el salón se animó de golpe.
+520|¿Qué? ¿Damos una vuelta por ahí antes de ir a casa?
+521|No, perdona, es que hoy tengo un asuntillo.
+522|Ah, ¿sí?
+523|Sí. Perdona, con lo amable que eres al invitarme...
+524|No pasa nada, no te preocupes. Me voy con Yuka.
+525|Perdona. Bueno, hasta luego.
+526|Sí.
+527|Le hice un gesto con la cabeza y salí del salón a paso rápido.
+529|Nada más salir, me pego a la pared.
+530|Miro a escondidas, pero no parece que Kaoru vaya a seguirme.
+531|Bien, ya que conseguí librarme para buscarlo, manos a la obra.
+532|Decidido a conquistar una por una todas las librerías que conozco en la calle comercial, me fui de ahí.
+533|Bueno...
+534|Salí de la escuela, muy bien, pero ¿por qué librería empiezo?
+536|...De momento, probemos en la de siempre.
+537|A lo mejor llegaron libros nuevos.
+538|Después de pensarlo un poco, decidí empezar por la que me quedaba más cerca.
+539|Últimamente vengo cada vez más a esta librería.
+540|Desde que trato con Kaoru todavía más, así que ya soy cliente de la casa.
+541|Voy recorriendo las estanterías, muy bien ordenadas.
+542|...No, no está...
+543|El libro que busco no aparece por ninguna parte.
+544|Pero esta no es la única librería.
+545|A lo mejor lo tienen en otra.
+546|Sin más esperanza que esa, salgo de ahí.
+548|...Ah......
+549|Mi sombra, estirada por la luz del atardecer, se alarga hasta muy lejos.
+550|Recorrí varias librerías, pero el libro no aparecía.
+551|No, para ser exactos, habría que decir que estaba agotado.
+552|En una de ellas, se lo pregunté al dependiente.
+553|Busco el libro en que se basa una película que están dando ahora...
+554|Ah, ese libro se está vendiendo una barbaridad.
+555|Aquí también teníamos unos cuantos, pero volaron enseguida.
+556|¿Agotado...? Y-ya veo...
+557|Lo tenemos encargado, pero, por lo visto, la imprenta no da abasto.
+558|Vaya uno a saber cuándo nos llegarán más...
+559|Ya......
+561|Bien pensado, me da la sensación de haber perdido el tiempo miserablemente.
+562|Pero tampoco me conformo con dejarlo así.
+563|...Mañana iré a mirar en el centro.
+564|Creo que por ahí también había una librería grande.
+565|Ahí, a lo mejor, un ejemplar...%T30 Ojalá quede uno.
+566|Es que, por mucho que se venda, bien podría quedar al menos uno, digo yo...
+567|Hay que ver, qué librito fue a buscar.
+568|Sin nadie a quien quejarme y sin haber conseguido nada, se me acabó el día.
+569|Terminaron las clases, que en vísperas del fin de semana son solo por la mañana, y toda la clase bullía hablando del día libre.
+570|Al rato, todos ellos se fueron marchando de la escuela a toda prisa.
+571|A dar una vuelta por ahí antes de volver a casa, por supuesto.
+572|Aaah, por fin se acabó la semana.
+573|Hay que ver, siempre lo pienso: qué larga es una semana.
+574|Y que lo digas.
+575|...No es momento de dejarse llevar por este ambiente tan plácido.
+576|Que hoy tengo que llegarme hasta el centro.
+577|Si no salgo pronto, me voy a quedar sin tiempo para buscar el libro.
+578|Bueno, me voy primero.
+579|Me echo el maletín al hombro, listo para salir corriendo en cualquier momento...
+580|¿Eh? ¿Hoy también te vas antes?
+581|...pero Kaoru me frenó en seco.
+582|Sí, hoy sí que...
+583|...Logro morderme la lengua a tiempo.
+584|¿Hoy sí que... qué?
+585|Nada... Que hoy sí que...%T30 ¡Eso! ¡Hoy sí que me termino el juego de carreras que trajeron a los videojuegos!
+586|Los videojuegos... ¡Eso está muy bien!
+587|¿Eh...?
+588|¡Sí! Yo también voy a probar suerte con ese juego.
+589|¡Pero...!
+590|¿Tienes alguna queja?
+591|No es eso...
+592|...Si se viene conmigo, es como si yo mismo se lo descubriera todo.
+593|Es que últimamente casi no hemos tenido ocasión de volver a casa juntos, ¿no?
+594|Por eso, quería que tuviéramos una, aunque fuera chiquita...
+596|A su manera, Kaoru valora mucho estar conmigo.
+597|Y eso hizo que me arrepintiera de haberme puesto tan terco.
+598|...Ya... Entonces, ¿vamos juntos?
+599|...¡Sí!
+600|La cara de Kaoru, tan sincera, me hace pensar que todo lo demás da igual.
+601|Oculte lo que oculte, no me importa.
+602|Quizá pensar así también sea una forma de ser considerado con ella.
+603|(...Bueno, da igual...)
+604|Vamos, Tomoya.
+606|Kaoru, con el maletín en la mano, me llama.
+607|Quizá era mi manera de huir: dejarlo todo de lado y disfrutar del momento.
+609|...Sí,%T30 huir...
+613|Todavía no me había desprendido de lo que viví con Ayaka.
+614|Quizá por eso había perdido tan pronto el interés por el libro que buscaba Kaoru.
+615|Creía haber olvidado todos los recuerdos de Ayaka.
+616|Pero no era más que una creencia mía.
+617|Sí,%T30 nada más que una creencia...
+618|Por eso...%T30 olvidarlo es...
+619|(...impo...%T30sible...)

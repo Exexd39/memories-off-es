@@ -1,0 +1,105 @@
+0|...Bien pensado, esta ciudad está llena de recuerdos de Ayaka.
+1|Hasta los takoyaki de aquel puesto.
+2|Los vende el mismo señor, en el mismo sitio donde los comía con Ayaka.
+3|Y este camino, por el que iba con Ayaka hace tres años...%T30 no, desde mucho antes...
+4|...No he olvidado nada.
+5|La ciudad, que no ha cambiado desde entonces...
+6|El tiempo...%T30 que no ha cambiado desde entonces.
+7|...La lluvia cae sin piedad.
+8|Las gotas que me chorrean del pelo me bajan por el cuello.
+9|Sigo sentado en la banca, inmóvil, sin importarme que me esté empapando.
+10|"Siento que, si estoy aquí, podré ver a Ayaka..."
+11|Solo esa idea me retenía en este lugar.
+12|Los que pasan se me quedan mirando con extrañeza.
+13|Con el invierno tan cerca,%T30 claro, no hay nadie que haga algo así.
+14|...Con el frío, los párpados me van pesando...
+15|.........¿Ayaka...?
+16|...Viniste...
+18|......¿Mm...?
+19|Tomoya... Tomoya...
+20|Ah... ¿Ayaka?
+21|Oye, ¿qué pasaaa? ¿Cómo has estado?
+23|¿Sí? ¿Qué te pasa?
+24|...¿Sabes? Si no estás a mi lado, Ayaka, no sirvo para nada...
+25|Como estabas a mi lado, Ayaka, me había convencido de que podía con todo.
+26|No es verdad... Tú te las arreglas muy bien aunque yo no esté, Tomoya.
+27|Eso creía yo también.%T30 Que podía.%T30 ...Pero ¿sabes? No pude.
+28|Había una chica que me quería, y yo no supe corresponderle...
+29|Así que era eso...
+30|Por eso yo...
+32|Pero tú querías corresponderle, ¿no, Tomoya?
+33|¿Eh...?
+34|Solo que a esos sentimientos les faltaba un poquito, creo yo.
+35|Tomoya... ¿Sabes? Yo... no creo que tú... puedas olvidarte... de mí.
+36|No... Más bien, creo que yo ya me he convertido en una parte de ti, Tomoya.
+37|Pero eso... no quiere decir que vaya a tenerte atado para siempre. Mmm... ¿Cómo te lo explico...?
+38|O sea... ¿que tú y yo ya no existimos por separado?
+39|A lo mejor no es exactamente eso, pero, bueno, más o menos.
+40|¿Sabes, Tomoya? Yo quiero que empieces una nueva vida.
+41|Una nueva...%T30 vida...
+42|...Pero la rechacé yo mismo.%T30 Porque no quiero olvidarte, Ayaka...
+43|Sí, así es...
+44|¿Cómo que "así es"...?%T30 ¡¿Por qué me conoces tan bien, Ayaka?!
+45|Hay que ver... Te oigo perfectamente, no hace falta que grites.
+46|Ah... Perdona...
+47|Te lo dije antes, ¿no? Que yo ya soy una parte de ti, Tomoya.
+48|Lo que piensas tú es lo que pienso yo.
+49|Y lo que piensas tú, Ayaka, es lo que pienso yo...%T30 ¿no?
+50|Sí, eso es.
+51|Aunque pensemos lo contrario, en tu corazón, Tomoya, esas dos ideas luchan la una con la otra.
+52|Y ninguna de las dos está equivocada...
+53|Pero tampoco se puede decir cuál es la correcta... ¿Es eso?
+54|¿Lo entendiste?
+55|No, creo que no lo entendí.
+56|Je, je, je...
+57|¿Q-qué pasa? ¿De qué te ríes así, de repente?
+58|Perdona... Es que pensé que no has cambiado nada, Tomoya.
+59|¿Tú crees? A mí me parece que la que no ha cambiado nada eres tú, Ayaka.
+60|Pues claro.
+61|Yo, desde entonces, no voy a cambiar nunca jamás.
+62|Aunque tú te hagas viejito, Tomoya, yo voy a seguir igual que ahora.
+63|Jaja...%T30 Eso es verdad.
+64|Oye, Tomoya, ¿sabes qué? Creo que esta vez todavía era demasiado pronto.
+65|Al principio, tú creías que te habías desprendido de mí, que me habías olvidado, ¿no, Tomoya?
+66|Sí... Estaba convencido.%T30 Pero en realidad no era así, ¿no?
+67|Sí. Si ya entiendes eso, no te va a pasar nada. Creo...
+68|¿Cómo que%T30 "creo"...?
+69|Je, je, je... ¡Te estoy imitando! ♪
+70|Tch...
+71|Vamos, ya va siendo hora de que te despiertes.
+72|Tienes que despertarte y empezar una nueva vida.
+73|......Es verdad.
+74|Ayaka...
+75|Sí, ¿qué?
+76|Este...%T30 Gracias, ¿eh?
+77|Sí...
+79|La flojera hace que me pese el cuerpo.
+80|Cuando me di cuenta, estaba mirando un techo completamente blanco.
+81|Mis ojos se cruzan con los de una mujer que se asoma a mirarme.
+82|...¿Esto es%T30... un hospital?
+83|¿Ya despertaste?
+84|Mientras lo dice, la enfermera me saca un termómetro de debajo del brazo.
+85|¡Sí! Parece que te bajó bastante la fiebre.
+86|¿Qué...%T30 qué hago yo aquí...?
+87|Tú no lo sabrás, pero, cuando te trajeron, tenías cuarenta y un grados de fiebre. De verdad, me tenías preocupadísima.
+88|¿Eh...?
+89|Pensé que me ibas a romper el termómetro, con lo valioso que es.
+90|La enfermera esboza una sonrisa llena de intención.
+91|Vamos, duerme un poco más.
+92|Dicho eso, salió de la habitación.
+93|Ya veo... Me quedé en aquel parque, bajo la lluvia...
+94|Y por eso tuve ese sueño...
+95|......Un sueño...%T30 ¿eh...?
+96|Al día siguiente, salí del hospital.
+97|El lugar al que voy...
+98|Creo que voy a volver ahí una vez más.
+99|......A aquel parque...
+100|El aire de afuera, a diferencia de ayer, me pareció limpio y fresco.
+101|La lluvia ya paró del todo, y el sol brilla que deslumbra.
+102|Sopló el viento...
+103|...y trajo consigo un aroma a cítricos.
+104|Al levantar la vista al cielo, me da la sensación de que Ayaka está ahí.
+105|No te preocupes...%T60 Yo voy a esforzarme a mi manera.
+106|Porque, digan lo que digan, tú eres una parte de mí, Ayaka.
+107|Ya no voy a dudar.%T30 Si ya entendí eso...
+108|...¿Verdad,%T30 Ayaka...?

@@ -1,0 +1,370 @@
+0|¡Pam!%T01 ¡Pam!%T01 ¡Pam!
+1|Mm... Mmm...
+2|¡Pam!%T01 ¡Pam!%T01 ¡Pam!
+3|Hay que ver, qué escándalo...
+4|Envuelto en las suaves mantas, abrí los ojos despacio.
+5|El reloj de pared marcaba las ocho en punto.
+7|El ruido sigue sin parar.
+8|Alguien está golpeando la ventana de mi cuarto.
+9|¡Rayooos! ¡Ya me enojé!
+10|Aparto las mantas de golpe y me levanto de un salto sobre la cama.
+11|Descorro la cortina de un tirón y abro la ventana de par en par.
+12|¡Qué escándalooo! ¡¿Qué hora te crees que es?!
+13|Las ocho.
+14|Eso contestó, tan tranquila, la chica que estaba al otro lado de la ventana.
+15|¡E-eso! ¡Las ocho! ¡Las ocho de la mañana!
+16|¡Todo tiene un límite, Ayaka!
+17|...¿Eh?
+18|¡Al menos en las vacaciones de primavera, déjame dormir un poco más!
+19|Tomoya... ¿Qué estás diciendo?
+20|¿Qué está diciendo ella?
+21|¿?
+22|Hoy es ocho de abril.
+23|¿Ocho...%T30 de abril...?
+24|O sea, que hoy es la ceremonia de inicio de clases.
+25|...¿Q-qué?%T10 ¿Cómo?
+26|Oye, ¿todavía estás medio dormido?
+27|Medio dormido no...
+28|(Es verdad...)
+29|(Hoy empieza el nuevo curso...)
+30|Por lo visto, con las dos semanas de vacaciones de primavera, había perdido por completo la noción de los días.
+31|Qué vergüenza llegar tarde nada más pasar de curso. ¡Vamos, arriba, arriba!
+32|Ya voy
+33|No quiero
+34|Ah...%T30 Qué remedio. Ya voy.
+35|Le contesté entre suspiros.
+36|Yo creía que todavía me quedaban unos tres días de vacaciones, así que me sentí un poco estafado.
+37|Muy bien, muy bien. Así me gusta, obediente.
+38|Ayaka sonreía, radiante.
+39|...Oye... Ayaka...
+40|¿Mm?
+41|Hace tiempo que te lo quería preguntar...
+42|¿No te da miedo?
+43|¿Eh? ¿Qué cosa?
+44|Venir así, por los tejados, hasta mi cuarto...%T30 Mira, entre mi tejado y el tuyo hay como un metro, ¿no?
+45|¡Jajajá! ♪ Uy, a eso ya me acostumbré hace mucho. Si llevo viniendo a despertarte así, Tomoya, desde la primaria.
+46|Bueno, eso es verdad, pero...
+47|Es cierto que Ayaka, desde pequeña, con lluvia o con viento, y hasta con nieve, viene por los tejados a despertarme.
+48|(Los días que hay clases, por supuesto.)
+49|Por eso, el despertador de mi cuarto no ha hecho nunca de despertador.
+50|La amiga de la infancia que vive al lado...%T30 Ella era mi despertador.
+51|Si un día,%T30 por el motivo que fuera,%T30 Ayaka dejara de estar...
+52|...Sí...%T30 Si, por ejemplo, se mudara...
+53|a lo mejor yo no podría despertar nunca más.
+54|De pronto%T20 pensé algo así.
+55|La chica que estaba de pie al otro lado de la ventana sonreía con dulzura.
+56|¡Vamos, no te quedes ahí embobado y arréglate rápido!
+57|Que ya voy. No me metas tanta prisa.
+58|No quiero.
+59|¿Eh?
+60|Todavía tengo sueño.
+61|Ya lo dice el poema: "en primavera, dormido, no se entera uno del alba".
+62|Así que... buenas noches.
+63|Dicho esto, corrí la cortina de un tirón y volví a meterme en la cama.
+64|¡O-oye, Tomoyaaa!
+65|...¡Zas!
+66|De golpe me arrancaron las mantas.
+67|Y, al instante siguiente...
+68|¡¡Ay!!
+69|...sentí un dolor en el muslo.
+70|¡Eso duele!...%T30 ¡No hacía falta pellizcarme!
+71|Es que, si no hago eso, no te levantas, Tomoya.
+72|Para empezar, ¡no te metas en mi cuarto sin permiso! ¡Te voy a denunciar por allanamiento!
+73|No es allanamiento. Me lo pidió tu mamá.
+74|¿Mamá?
+76|"Gracias por venir siempre a despertar a Tomoya."
+77|"...Si no se levanta, entra en su cuarto... y ya puedes echarle agua o apretarle el cuello, ¿eh?" Eso me dijo.
+79|¡Bueno, eso ya da igual! ¡Rápido, rápido, a arreglarse!
+80|...Ya voy.
+81|Esto... ¿Cómo te lo digo...?
+82|¿Sí? ¿Qué pasa?
+83|Ayaka, ¿quieres ver cómo me cambio?
+84|Es que me gustaría cambiarme de una vez...
+85|¿Eh? Ah, n-no. No quiero, no quiero.
+86|Ayaka lo niega, colorada como un tomate.
+87|Entonces, te espero en la puerta.
+89|¡Ah, es verdad! Si no sales en tres minutos, me invitas algo, ¿eh?
+90|¡¿P-por qué tengo que...?!
+91|Es que siempre me haces esperar, Tomoya.
+92|Si no te digo eso, no te vas a dar prisa, ¿verdad?
+93|¡Pero eso no...!
+94|¡Ya está! ¡Nada de protestar!
+95|Ugh......
+96|Mmm......
+98|...¿Y el "sí"?
+99|...Sí.
+100|Entonces, en tres minutos, ¿eh?
+101|Preparados, listos... ¡ya!
+102|Dicho eso, Ayaka se dio media vuelta y se fue a su cuarto.
+103|Al volverse, su largo pelo se meció, y la brisa trajo su aroma hasta mi cuarto.
+104|Era un aroma dulce y fresco, a "cítricos".
+108|Bajo las escaleras a toda prisa y voy hacia la puerta mientras me pongo el uniforme.
+109|¡Mamá! ¡Me voooy!
+110|¡Clac!
+111|¡Aquí estoy!
+112|Salgo corriendo, todavía metiendo el brazo en la manga.
+113|Afuera me esperaba Ayaka, enfurruñada.
+114|Cinco minutos y medio... Llegas dos minutos y medio tarde, ¿eh?
+115|D-dos%T30 minutos y medio... Eso no es llegar tarde, ¿no?
+116|¡¡Nada de excusas!!
+117|¡Me tienes que invitar algo, tal como quedamos!
+118|...P-pero...
+119|A ver... ¿Qué hago que me invites...?
+120|Ayaka se lo piensa con una sonrisa traviesa.
+121|Pero yo no protesté.
+122|Total, cuando terminen las clases ya se le habrá olvidado.
+123|Eso creía yo, muy confiado.
+124|¡Ah, ya sé! ¡Que sean takoyaki!
+125|¿Takoyaki?
+126|Sí. En la calle comercial de la estación hay un puesto de takoyaki, ¿no?
+127|Ah... Ahora que lo dices, de pronto apareció ahí ese puesto de takoyaki...
+128|¿Sabes? Siempre he querido probar los takoyaki de ahí.
+129|Hmm...
+130|Entonces, decidido, ¿no? ¡Un día de estos me los tienes que invitar!
+131|Qué se le va a hacer. Está bien.
+132|Le contesté así, sin más.
+133|Con estos temas, lo mejor es salir del paso enseguida.
+134|Aunque sea con una mentira...
+135|Bueno, ¿vamos ya?
+136|Animado por Ayaka, echamos a andar hacia la escuela.
+137|Desde aquí hasta nuestra secundaria hay unos veinte minutos a pie.
+138|Por el largo camino que lleva hasta ella...
+139|Toma, Tomoya. Seguro que no desayunaste, ¿verdad?
+140|Ayaka sacó un sándwich envuelto en plástico.
+141|Oh, gracias. Siempre tan amable...
+142|Tomo el sándwich que me da y le doy un bocado.
+143|...Ñam, ñam, ñam...
+144|......
+147|Ayaka no me quitaba ojo mientras yo comía el sándwich en silencio.
+148|O-oye,%T30 Ayaka...%T10 Si me miras así, me cuesta un poco comer...
+149|Es que...
+151|¿No tienes... nada que decir?
+152|¿Eh?
+153|Qué te parece, por ejemplo...
+154|¿Qué me parece?%T30 ...A-ah... Muy rico, sí...
+155|Ah... No lo dices con nada de sentimiento...
+156|¿Y qué quiere que le diga...?
+157|No es la primera vez que, de camino a la escuela, me como el desayuno que me hizo Ayaka.
+158|Es más, casi todas las mañanas me como los sándwiches o los onigiri que prepara.
+159|Que a estas alturas me pida un comentario sobre un sabor que conozco tan bien me pone en un apuro.
+160|Le cambié un poquito el condimento. ¿No lo notas?
+161|¿Eh? ¿Sí?
+162|Examiné el interior del sándwich que tenía en la mano derecha.
+163|Jamón, queso y huevo... Yo diría que es el de siempre...
+164|Aaah... Con lo que madrugué para hacerlo... Para esto...
+166|La próxima vez le voy a poner lo que más te gusta, Tomoya...
+167|¿Lo que más me gusta?%T30 No me digas...
+168|¿Takuan?
+169|¿Anmitsu?
+170|¿Curry?
+171|No me digas... ¿que takuan?
+172|No me digas... ¿que anmitsu?
+173|No me digas... ¿que curry?
+174|¡¿Cómo le voy a poner eso?!
+175|Entonces...
+176|¡Ah, tranquilo! ¡No hace falta que me lo digas, ya lo sé!
+177|...¿?
+178|Tomoya, tú y yo nos conocemos desde hace más de trece años, ¿eh?
+179|¡Claro que sé cuál es tu comida favorita!
+180|Ya veo... Entonces, esperaré con ilusión.
+181|Le contesté eso, pero, de pronto, pensé una cosa.
+182|(Ayaka... ¿De verdad sabrá qué es lo que más me gusta?)
+183|Porque yo, en cambio, no tenía ni idea de cuál era su comida favorita.
+184|...Amigos de la infancia desde hace trece años.
+185|Se puede decir que nos conocemos casi desde que nacimos.
+186|Y ni siquiera sé qué es lo que más le gusta a Ayaka...
+187|Me quedó una sensación bastante extraña.
+188|Pensando en eso, llegamos los dos delante de una casa.
+189|Ayaka toca el timbre.
+190|Unos segundos después,%T30 la puerta se abrió con todas sus fuerzas.
+191|¡Me voooy!
+192|Atándose a toda prisa el lazo del pecho, apareció aquella chica.
+193|¡Buenos díaaas! ¡Aya-chan, Tomo-chan!
+194|Tiene el pelo un poquito despeinado de haber dormido.
+195|Y los párpados bien hinchados: se nota que acaba de levantarse.
+196|Ah, ¿otra vez se te pegaron las sábanas?
+197|S-sí... Un poquito...
+198|Yue saca la punta de la lengua y sonríe, avergonzada.
+199|Bueno, ¿vamos?
+200|Ah, un momento...
+201|Yue, que llevaba los zapatos a medio poner, da golpecitos con las puntas en el asfalto...
+202|Yo me voy primero, ¿sí?
+203|...y nos dice eso.
+204|¿Eh? ¿Te vas primero...? ¿Por qué?
+205|Es que quiero ver ya cómo quedaron las clases.
+206|¿¿¿???
+207|¿Cómo quedaron las clases?
+208|¡Este año también voy a batir el récord, seguro!
+209|¿El récord?
+210|¡Sí!
+211|...Así que nos vemos luego, ¿eh?
+212|Yue echa a correr, con el pelo despeinado al viento.
+213|A medio camino tropezó con una piedrecita, pero se fue sin volverse siquiera.
+214|¿Batir el récord...? ¿Qué récord será?
+215|Lo sé
+216|No lo sé
+217|Creo que es...
+218|el de las veces que le ha tocado en la misma clase que yo...%T30 Me parece.
+219|Creo que nos toca juntos desde el jardín de niños.
+220|En el jardín solo había una clase, así que ahí es normal, pero que en la escuela también nos haya tocado siempre juntos es increíble.
+221|Aaah... Es verdad, Yue-chan y tú han estado siempre en la misma clase desde el jardín, ¿no, Tomoya?
+222|Así es. Digamos que es una condena.
+223|Una condena, ¿eh...?
+224|Ayaka lo murmuró y bajó la cabeza.
+225|Qué envidia...
+226|Tenía, no sé por qué, los ojos tristes.
+227|¿Mm? ¿Qué te pasa?
+228|Ah, no, nada, nada. ¡Venga, vamos ya!
+229|Quién sabe...%T30 Pero, tratándose de Yue, será algo como "el récord de años seguidos con número de lista de una sola cifra", ¿no?
+230|Hmm... Bah, para eso no pregunto.
+231|Dicho eso, Ayaka echó a andar.
+232|Ayaka no era mi única amiga de la infancia desde hacía trece años.
+233|Imasaka Yue...
+234|Desde que tengo uso de razón, las dos estaban a mi lado.
+236|Vivíamos cerca, y nuestros padres se conocían: ese debe de ser el motivo principal.
+237|Dicen que, al nacer nosotros, las tres familias se unieron todavía más.
+238|Así vivíamos los tres, en un ambiente en que todo lo hacíamos juntos.
+240|Éramos casi como hermanos.
+241|...Y justo entonces...
+242|Ah...
+243|Ayaka soltó un murmullo y se detuvo.
+244|Miré, y estábamos ante el portón de una casa que parecía un castillo.
+245|En la placa pone "Daimonji", con letras de trazo antiguo.
+246|¿Qué pasa?
+247|Ayaka, sin decir nada, señaló hacia el interior del portón.
+248|Seguí la dirección de su dedo: en medio del enorme jardín había varios camiones de mudanza estacionados.
+249|Unos operarios de overol azul están cargando cómodas y sofás.
+250|¿Se irá a mudar el señor Daimonji...?
+251|Sí, eso parece.
+252|Da un poco de pena, ¿no?
+253|¿Eh?
+254|Es que este lugar... nos trae muchos recuerdos, ¿no?
+255|¿Eh?
+256|¿Eh? ¿No te acuerdas, Tomoya?
+257|¿De qué?
+258|¡¿Cómo que de qué?! ¡De cuando nos colamos en esta casa del señor Daimonji!
+259|Ayaka... No está bien andar haciendo cosas de ladrones, ¿eh?
+260|¡Si nos llevaste tú, Tomoya!
+261|¿Yo?
+263|Creo que fue... en segundo de primaria.
+264|Nos arrastraste a Yue-chan y a mí... para que nos coláramos en esta casa, Tomoya.
+266|Y tú, de repente, no sé qué se te pasó por la cabeza, te tiraste al enorme estanque del jardín y te pusiste a atrapar carpas de colores de millones de yenes.
+267|Y luego la que atrapaste la ataste, con un cordel o un alambre, a un palo de golf que había por ahí...
+268|Y te pusiste a darle vueltas gritando: "¡Yupi, yupi! ¡Un banderín de carpa de verdad! ♪", y a correr como loco por todo el barrio...
+269|Y al final una señora del vecindario te denunció y te detuvieron sin más...
+271|¿Te acordaste?
+272|Me acordé.
+273|Ahora que lo dice, sí que me suena que pasó algo así.
+274|Ayaka, Yue y yo... Desde pequeños, los tres no hacíamos más que esas cosas.
+275|Cuando se nos ocurría algo divertido, no nos quedábamos tranquilos hasta hacerlo.
+276|Por ejemplo, si en la tele un equipo de béisbol celebraba el título echándose cerveza, nosotros lo imitábamos en mi cuarto con jugo de naranja.
+277|Una vez nos subimos los tres a la caja de un camión parado en un semáforo y, cuando nos dimos cuenta, estábamos en el mar.
+278|Nuestra relación no ha cambiado nada, ni siquiera al entrar en la secundaria.
+279|Y seguro que, de aquí en adelante, tampoco va a cambiar nunca.
+280|Sí.
+281|Por siempre, por siempre... eternamente...
+282|Entre una cosa y otra, llegamos a la escuela a eso de las ocho y veinte.
+283|Desde la puerta se veía una multitud delante de la entrada del edificio.
+284|En el tablón de anuncios estaban puestas las listas de las clases.
+285|Oye, Tomoya, vamos a ver cómo quedaron las clases.
+286|Un momento.
+287|¿Qué?
+288|¿Quieres meterte en semejante gentío?
+289|Sí. Es que, si no nos damos prisa, vamos a llegar tarde.
+290|Bueno, eso también es verdad...
+291|En fin, vamos a verlo.
+292|Dicho eso, Ayaka me agarra de la muñeca y tira de mí hasta el tablón.
+293|No había tanta gente como parecía desde lejos.
+294|A ver, a ver, mi clase es...
+295|Ah,%T20 aquí está, aquí está.
+296|Hmm... La clase B, ¿eh...?%T30 Ayaka, ¿a ti cuál te tocó?
+297|A ver... La B.
+298|¡¿Eh?! ...¡¿La B?!
+299|¿Y tú, Tomoya? ¿Cuál te tocó?
+300|A mí...
+302|A mí también... la B.
+303|Mentiraaa...
+304|¿Para qué te voy a mentir?
+305|¿De verdaaad?
+306|¡Que sí! Si tanto lo dudas, ¿por qué no lo compruebas tú misma?
+307|Ayaka vuelve la vista a la lista y va repasando con el dedo los nombres, uno por uno, desde arriba...
+308|Al rato...
+309|¿Tomoya?
+311|¡¿Tomoya?!
+312|¿Qué pasa?
+313|Tomoya... ¡¿Estás en la B?!
+314|¡Si te lo llevo diciendo desde hace rato!
+315|Es que... no me lo puedo creer...
+317|Ya veo, ya veo. ♪ Así que tú también en la B, Tomoya. ♪
+318|No sé por qué, Ayaka está contentísima ella sola.
+319|Y en eso...
+320|¡¡Tooo-mooo-chaaan!!
+321|Llegó Yue, abriéndose paso entre la gente.
+322|...Se la ve bastante desanimada.
+323|Yue-chan, ¿qué te pasa? Te noto desanimada.
+324|Y entonces...
+325|Es que... no me tocó en la misma clase que Tomo-chan...
+326|¿En cuál te tocó, Yue-chan?
+327|A mí... a mí... ¡a mí me tocó la A!
+328|La A...
+329|¿Y a ti, Tomo-chan?
+331|La A
+332|La B
+333|...La A.
+334|¡Jooo, no me mientas! ¡En la A no estaba tu nombre, Tomo-chan!
+336|¿Cuál es la de verdad?
+338|Grupo sanguíneo B
+339|Géminis
+340|...Grupo sanguíneo B.
+341|El grupo B, ¿eh...? ¡¿Y a qué viene ahora el grupo sanguíneooo?!
+342|Pero creo que tú también eres del grupo B, ¿no, Yue?
+343|¿Eh? ...S-sí.
+344|Dicen que el B con el B es muy compatible, ¿sabes?
+345|...¿D-de verdad?
+347|Vaya... Así que somos... compatibles...
+348|Bueno, Yue, nos vemos luego.
+349|Dejamos a Yue, que asentía ella sola con cara muy seria, y Ayaka y yo nos fuimos enseguida al nuevo salón.
+350|...Géminis.
+351|¡¿Eeeh?! ¡O-oye! ¿A qué viene ahora el horóscopooo?
+352|Creo que tú eras Cáncer, ¿no, Yue?
+353|S-sí...
+354|Dicen que Cáncer y Géminis son lo menos compatible que hay.
+355|N-no puede seeer...
+356|...Oye, Tomo-chan, ¿tú eras Géminis?
+357|Sí, desde el año pasado.
+358|......
+360|¡Jooo, Tomo-chan!
+361|¡Ah, un monstruooo!
+362|Grité señalando a espaldas de Yue.
+363|¿Eeeh? ¿Un moztruo?
+364|Aprovechando que Yue se volvía, agarré a Ayaka de la mano y nos fuimos al nuevo salón.
+365|...La B.
+366|La B, ¿eh...? ¿Y a ti, Aya-chan?
+367|Yo también... estoy en la B... parece.
+368|Hmm...
+370|......
+371|¡¡¡¿Queeeeé?!!!
+372|O sea, ¡¿que Aya-chan y Tomo-chan están en la misma claseee?!
+373|Parece ser que así es.
+374|Aaah... Vaya... Qué suerte... Aya-chan...
+375|¿Eh?
+376|Y yo que creía que iba a batir el récord...
+377|¿Lo dices por las veces que te ha tocado en la misma clase que Tomoya?
+378|Sí...
+379|Dicho eso, Yue dejó caer los hombros.
+380|(¿Quién se desanima por una cosa así?)
+381|Aaah, con esto se me acabó una de las diversiones de las clases...
+382|¿Una diversión?
+383|Con lo que me alegraba la vida acusar con el profesor a Tomo-chan cada vez que se dormía en clase...
+384|Ya veo. Así que por eso era, la muy...
+385|Entonces, ¿este año no te tocó un número de lista de una sola cifra?
+386|¿Eh? ¿De lista?
+387|Es que el récord era el del número de lista, ¿no?
+388|Nooo, Aya-chan. Yo hablaba de las veces que me ha tocado en la misma clase que Tomo-chan.
+389|¿Eh?
+390|Es que Tomo-chan y yo hemos estado siempre en la misma clase, desde primero de primaria, ¿no?
+391|¿Ah, sí?
+392|¡Que sí! Y te acuerdas de sobra, ¿a que sí?
+394|Bueno, si ya está decidido, qué se le va a hacer...
+396|Bueno, Aya-chan, Tomo-chan, nos vemos luego, ¿eh?
+397|Yue nos dijo adiós con la mano y entró en el edificio.

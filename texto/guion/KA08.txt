@@ -1,0 +1,99 @@
+0|Hoy también había sido un día de lo más corriente.
+1|Voy con Kaoru por el camino de siempre, de vuelta a casa.
+2|Por cierto, ¿encontraste ese libro?
+3|¿Qué libro?
+4|Ya sabes, el que buscabas, el original de la película...
+5|Ah... Ese libro...
+6|¿Todavía no lo compraste?
+7|No... Es que todavía no lo tienen en ninguna parte...
+8|Ah...%T30 Ojalá puedas comprarlo pronto.
+10|Pasamos los torniquetes y nos pusimos en el andén, el uno junto al otro.
+11|Mezclados con los adultos que vuelven del trabajo, tampoco son pocos los estudiantes como nosotros.
+12|En días así, ya voy hecho a la idea de que habrá algo de gente.
+13|Fue cuando sonó el aviso de que ya llegaba el tren.
+14|¡¿...?!
+15|A mi lado, Kaoru se quedó mirando de pronto, asombrada.
+16|Hacia allá...%T30 hacia el andén de enfrente.
+17|¿Mm? ¿Qué pasa?
+18|Sin hacerme caso, Kaoru echó a andar a lo largo de la vía, tambaleándose.
+19|¡¡Es-espera... un momento!!
+20|El tren entra en el andén con un chirrido insoportable.
+21|Justo, exactamente justo cuando Kaoru se movía.
+22|Mis dedos agarraron apenas el uniforme de Kaoru,
+23|y acabé, por así decirlo, tirándola al suelo.
+24|El tren entró frenando de golpe, y a nuestro alrededor se armó un gran alboroto.
+25|¡Eh, Kaor...!
+26|(Ah...)
+27|Mezclado entre el gentío, vi, sin lugar a dudas, un rostro que me sonaba.
+28|Pero aquel hombre subió las escaleras en silencio y se fue.
+29|Enseguida acudieron los empleados de la estación, y, en medio de todo aquel revuelo, Kaoru...
+30|...Kaoru...
+31|...con las mejillas, no sé por qué, llenas de lágrimas, se dejaba caer contra mí.
+32|¿Pero qué había pasado?
+33|Miro a Kaoru con disimulo, y sigue con la misma cara de angustia.
+35|La llamo y no reacciona.
+36|Aun así, yo quería saber el motivo.
+37|Te pusiste a andar así, tambaleándote...%T30 ¿Pero qué te pasó?
+39|Menos mal que te alcancé, pero ¿no pensaste en qué habría pasado si no llego a tiempo?
+40|...Lo vi...
+41|¿Eh?
+42|Kaoru había murmurado algo, apenas.
+43|Él... estaba en el andén de enfrente...
+44|...¿Qué...?
+45|Él... ¿O sea, que Kaoru vio a su antiguo novio?
+46|Seguro que era él...
+47|No, es imposible que me confunda...
+48|Es imposible, completamente...
+50|Sigue soltando frases sueltas, como para convencerse a sí misma.
+51|Al verla así, no quedaba en ella ni rastro de la Kaoru de siempre.
+52|...Entonces, ¿de verdad lo viste?
+55|Tengo que pedirle perdón... Tengo que pedirle perdón como es debido...
+57|Viéndola así, creo que se puede dar por seguro que lo vio.
+58|Aquel día me lo contó todo, y yo creía que el "pasado" de Kaoru había quedado atrás; no pensé que fuera a volver de esta manera.
+59|Hoy Kaoru no se ha presentado en la escuela.
+60|Como el profesor no ha recibido ningún aviso, es una falta sin justificar, algo raro en ella.
+61|Claro, después de lo de ayer, qué se le va a hacer...
+62|No soy quién para opinar, pero, pensando en cómo estaba ayer, me parecía inevitable.
+63|El teléfono público que hay junto a la cooperativa.
+64|Sin prestar atención al gentío del almuerzo, yo llamaba a casa de Kaoru.
+65|El tono de llamada se me mete en el oído.
+66|Lo normal sería que estuviera en casa.
+67|Y, entonces, tendría que contestar.
+68|Pero, por más que suena, no contesta nadie.
+69|Si no recuerdo mal, me contó que de día sus padres no están...
+70|¡¿No me digas que...?!
+71|Colgué de un golpe y salí corriendo.
+72|Seguramente, Kaoru...
+73|Lo sabía...
+74|Kaoru, sentada en una banca del andén, inmóvil.
+75|Está convencida de que volverá a ver a su antiguo novio, y lo espera aquí.
+77|Tomoya... ¿Qué haces aquí?
+78|Llamé a tu casa, pero no contestaba nadie, así que...
+80|De momento, vámonos...%T30 Salgamos de la estación.
+81|Pero...
+82|Que lo esperes ahora no quiere decir que vaya a aparecer, ¿no?
+84|Entonces, por ahora, hazme caso a mí.
+86|¡Kaoru!
+87|Sí...
+88|De momento, decidimos tomarnos un respiro.
+89|Aquí podré hablar un poco con ella.
+90|...¿Qué pretendías?
+92|No es que no entienda lo que sientes, Kaoru. Pero ¿no te estás precipitando un poco?
+94|Puede que te confundieras. ¿No te parece raro darlo por hecho por haberlo visto una sola vez?
+95|¡¿Y tú qué...?! ¡¿Qué sabes tú, Tomoya?!
+96|Ni siquiera sabes cómo me he sentido todo este tiempo...
+97|¡Es que tú nunca has pasado por algo así...!
+98|Kaoru se calló y, con cara de haberse dado cuenta de algo, no encontró más palabras.
+99|P-perdona...
+100|¿Te calmaste?
+102|Yo también tuve la culpa. A ti también te duele, y no supe entender cómo te sentías.
+103|No digas eso...
+104|No pienso ser un estorbo para ti. Pero, si te equivocas, al menos quiero poder detenerte.
+105|Tomoya...
+106|Esta no es la única oportunidad. Aunque no sea así, seguro que lo vas a volver a ver.
+108|Yo, en cambio, no la voy a volver a ver en toda mi vida.
+109|...Es verdad...
+110|La expresión de Kaoru se había suavizado un poco.
+111|Bueno, no hacemos nada aquí.%T30 ¿Vamos...%T30 a la escuela?
+112|...¡Sí!
+113|Kaoru asintió, con firme voluntad.

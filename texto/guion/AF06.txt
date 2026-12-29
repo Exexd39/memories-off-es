@@ -1,0 +1,762 @@
+1|¡Buenas, a su servicio!
+2|B-buenas...
+3|Ante el enérgico saludo del árbol de Navidad que apareció en la sala, Yue levantó un poco la mano.
+5|¡Ah, ya sabía yo! ¡Viniste, Yue-chan! Entonces, ¿interrumpimos algo?
+6|N-no, no, para nada.
+7|Ay, Yue-chan, hay que ver...
+8|Al oír a Kaoru, fue Minamo quien, por alguna razón, se sonrojó.
+9|Buenas tardes. Qué temprano vino usted.
+10|Shion, en cambio, saludó con toda normalidad, sin la menor malicia.
+11|Ya, ya, déjenlos, son cosas de dos jóvenes. Aunque yo también soy todavía muy joven.
+12|Koyomi asomó la cara por detrás de Minamo y Shion.
+13|El árbol lo pongo por aquí, ¿eh?
+14|Shin plantó el árbol en un rincón de la sala.
+16|Shin-kun, ¿lo vamos a adornar?
+17|¡Pues claro! Sin él, esto no empieza. Me lo consiguió de verdad una conocida. ¡Qué suerte la mía!
+18|Shin asintió, riendo. Dejó en el suelo la mochila que traía a la espalda y la abrió: estaba repleta de adornos, bolas y luces para el árbol.
+20|¡Bueno, que empiece la fiesta! Ah, no, primero hay que preparar todo... Ayúdame, Yue-chan.
+21|Sí, asintió Yue.
+23|¿Qué están haciendo?
+24|Tomoya volvió a la sala intentando poner en orden qué estaba pasando, y se quedó sin habla al ver a Minamo y a Shin adornando no solo el árbol, sino toda la habitación. No hacía falta llegar a tanto.
+26|¡Tomo-chan, oye, ayúdame con esto!
+27|En un rincón, enredada en las luces y a punto de convertirse en un árbol de Navidad humano, Yue pedía auxilio.
+28|Ya, ya.
+29|¿Qué pasaría si las enchufara ahora?, pensó Tomoya, y le contestó con vaguedad.
+30|¡Mikami-san, mejor venga a ayudarme aquí, por favor!
+31|Resonó la voz de Shion desde la cocina.
+33|Así que me voy a ayudar allá.
+34|¡Uaaah! ¡Tomo-chan, desalmado!
+35|Cuanto más se retorcía Yue, más se le enredaban los cables.
+36|¡Yue-chan, quédate quieta, que te enredas más! ¡Ya voy a ayudarte!
+37|Le gritó Shin, que adornaba el techo subido a una silla.
+39|Cuando Tomoya llegó a la cocina, Kaoru manejaba el cuchillo con torpeza, bajo la vigilancia de Koyomi; a su lado, Shion gemía intentando abrir una botella de plástico.
+40|A Tomoya le pareció una novedad ver a Shion, siempre tan tranquila, roja y retorciendo el brazo.
+42|¿Qué pasa?
+43|Disculpe, es que está muy dura...
+44|Shion le pasó la botella. Debía de haber hecho mucha fuerza, porque resopló y agitó la mano.
+45|En la etiqueta había algo escrito en otro idioma. Parecía agua mineral.
+47|La traje para preparar el té de Navidad. Hoy es una mezcla de Uva y un poco de Ratnapura, de Ceilán... Su dulce fragancia y su toque astringente realzan el sabor.
+48|A eso se le añaden rosa, caléndula, aciano y cáscara de naranja, y queda una mezcla especial, vistosa y muy aromática. Pero el agua, que es lo fundamental, no hay... manera... de..."
+50|Tomoya no entendió ni una palabra. Solo pudo asentir por compromiso.
+51|Si es agua, basta con la de la llave...
+52|Con un poco de fuerza, la tapa se abrió sin problema.
+54|Ten. ¿Eh? ¿Q-qué...?
+55|Cuando Tomoya iba a devolverle la botella, se encontró con que Shion lo fulminaba con los ojos encendidos.
+57|¿P-pasa algo?
+58|¿Qué acaba de decir?
+59|"Ten"... Ah, ya, tenía que decir "ten, por favor".
+60|¡No, lo de antes!
+62|Por su ímpetu, parecía que su larga melena se le iba a poner de punta.
+63|Algo no andaba bien.
+64|¿Habré tocado un botón raro?, pensó Tomoya, y miró alrededor: Kaoru y Koyomi, que habían detectado antes la anomalía, observaban escondidas en un rincón de la cocina.
+65|Con gestos, Koyomi parecía decirle: "Adelante, adelante, atiéndela tú".
+67|E-este... ¿Lo de "basta con la de la llave"? ¿Qué tiene?
+68|Sí, justamente eso.
+69|Shion asintió con énfasis.
+71|Ante su ímpetu, Tomoya retrocedió un poco. Le daban ganas de huir a la sala, pero ya era tarde.
+72|Siguiendo sus movimientos, Shion se le acercaba poco a poco sin dejar de fulminarlo.
+73|¿Que "basta con la de la llave"? ¡Ni pensarlo! ¡Esta agua nace en Lombardía, en el norte de Italia, y es un agua blanda, ligeramente alcalina, de dureza 22 y pH 7,3!
+74|A-ajá...
+75|Si fuera Yue, le bastaría con decir "¡¿y a mí qué?! ¡Sirve el té de una vez!"; pero con Shion era otra cosa.
+76|Tomoya retrocedió con las manos por delante, como para calmarla.
+77|Como poseída, Shion hablaba sin respirar, y Tomoya no entendía de qué.
+79|¡Escúcheme! El té contiene componentes delicados, como el ácido glutámico y la teanina, y, para disfrutar de su fino aroma, ¡es indispensable un agua mineral blanda, de dureza inferior a 50!
+80|Es cierto que hay casos en que sale mejor con agua de la llave. Pero hoy es un día especial, y si no es esta, no tiene sentido. El agua también está viva. No sabe cuánto han esperado estas criaturas este día..."
+82|A-ah, ya. Shio... digo, Futami-san, cálmate.
+83|Agitó las manos como si se le fueran a desprender, pero no hallaba qué responder. Intentó salir del paso con una sonrisa tensa, aun sabiendo de sobra que era inútil resistirse.
+84|¡¿Cómo quiere que me calme?! ¡¿Y usted, Mikami-san, dice que use agua de la llave?! ¡Esta... esta agua es...!
+85|Como si fuera a soltar de golpe algo que guardaba dentro, Shion alzó la barbilla. ¿No irá a lanzar un rayo por la boca? No, qué va. Pero, por si acaso, Tomoya se cubrió con los brazos.
+86|De Italia...
+87|Justo cuando parecía a punto de disparar, Shion se detuvo y agachó la cabeza.
+88|¿F-Futami...?
+89|Con temor, Tomoya levantó la cara.
+90|...¡Oh! Qué vergüenza, me dejé llevar por la emoción... ¡Mikami-san, le ruego que me disculpe!
+91|Como si la hubiera abandonado un espíritu, Shion alzó la cara y enseguida le hizo una reverencia.
+92|N-no, si no pasa nada...
+93|Parecía haber vuelto en sí, pero Tomoya, en su interior, todavía no bajaba la guardia.
+95|E-enseguida lo preparo... Ay, qué cosas tengo...
+96|Cabizbaja, Shion volvió a ocuparse del té.
+97|Esta vez parecía sonrojada de vergüenza.
+98|Habría sido mejor que encontrara una araña y armara un escándalo, pensó Tomoya, y salió de la cocina casi huyendo.
+100|Oye... ¿ya terminó?
+101|Le preguntaron Koyomi y Kaoru a Shion desde el rincón.
+102|Al oírlas, Shion se avergonzó de haber perdido la cabeza y se puso todavía más roja.
+104|En la sala había tanto alboroto que parecía que la fiesta ya había empezado.
+105|O, más bien, que se les había ido la mano.
+106|En la habitación, llena de luces parpadeantes, colgaban del techo guirnaldas doradas y plateadas, muñecos de Santa Claus y calcetines.
+107|Bien puestos, no habría nada que decir; pero estaban de cualquier manera y, más que en la Navidad, hacían pensar en una casa embrujada mal hecha, con farolillos rotos y fuegos fatuos.
+109|Oigan...
+110|Con un suspiro, Tomoya miró alrededor.
+111|Bajo las luces parpadeantes, Shin iba y venía sin parar, con unas tijeras y pegamento; Minamo, con un spray especial y unas plantillas, pintaba renos y Santas en el cristal de la ventana.
+113|¿No se estarán confundiendo? Hoy es Navidad.
+114|Debimos salir en cuanto llegó Yue, pensó Tomoya, algo arrepentido.
+115|¿Qué tal, Tomo-chan? ¿Qué te parece mi árbol?
+116|Con una mano en la cintura y la otra en el árbol, Yue rebosaba seguridad.
+118|¿Cómo que qué me parece? Si solo enrollaste las luces y las enchufaste. Y no te apoyes tanto, que se cae.
+119|Ay, qué malo, ¿por qué lo dices así? Me esforcé mucho.
+120|Ya, ya, claro, muchas gracias.
+121|Mirándolo bien, entre las luces, las guirnaldas y las estrellas del árbol colgaban unas tiras de papel de colores.
+123|Oye...
+124|Eso es de otra época del año, pensó Tomoya. Tomó una de las tiras: en grandes letras de marcador decía "Que todos sigamos siendo felices".
+125|Por la letra, enseguida supo que era de Yue.
+127|¿Por qué papelitos de deseos? ¡Eso es del Tanabata!
+128|Es que hoy es una fiesta de una sola vez al año. ¡Hay que disfrutarla a tope!
+129|Ante aquella sonrisa sin sombra de duda, a Tomoya se le quitaron las ganas de replicar.
+131|Oye, Tomoya. ¿Esto dónde lo pongo?
+132|Shin le habló por detrás. Al volverse, Tomoya vio que, por algún motivo, traía una torre de tres pisos de mochi de Año Nuevo.
+133|Eso va... ¡Oye, que es muy pronto! O mejor dicho, ¿cómo se te ocurre traer eso?
+134|Total, dentro de una semana hará falta. Así me ahorro traerlo para la fiesta de Año Nuevo.
+135|Dicho esto, Shin plantó el mochi en el suelo.
+137|¿Fiesta de Año Nuevo...? ¿No pensarán hacerla aquí?
+138|A Tomoya se le tensó la boca.
+139|Sí, claro. No hay otro lugar así de grande.
+140|¿Mi casa es un salón de fiestas con reserva o qué? ¿Y ese mochi se va a quedar ahí hasta Año Nuevo?
+141|Sí, ¿por? Si quieres, pido prestadas también las muñecas del Día de las Niñas... Y, ya puestos, el samurái del Día de los Niños.
+142|Shin lo dijo como si fuera lo más natural del mundo.
+144|¡No hacen falta! ¡Por gente como tú se van perdiendo las tradiciones de cada estación!
+145|¿Eeeh? ¿No se puede?
+146|Detrás, Yue puso cara de desilusión.
+148|¡¿Tú también pensabas lo mismo?! ¡No! ¡La Navidad es la Navidad, y el Tanabata es el Tanabata! Si lo hacemos todo junto, ¡no queda nada para el resto del año!
+149|Qué rígido eres.
+150|¡Tú, que eres demasiado blando!
+152|Mirándolo bien, del techo colgaban banderines de carpas, uno de "hielo raspado" como los de la playa y hasta, a saber de dónde los sacaron, otros de "Ya hay fideos fríos" y "¡Hoy, día de ofertas!", de un salón de pachinko.
+153|La sala de los Mikami era ya un caos en el que no había forma de saber ni en qué época ni en qué día estaban.
+155|Muy bien...
+156|Mientras Tomoya, más allá del enojo y la resignación, los miraba atónito, Shin y Yue empezaron a colgar entre los dos una enorme esfera en el centro de la habitación.
+157|El objeto brillaba con las luces de la sala.
+159|Oye, Tomoya, ¿la bola de espejos queda bien aquí?
+160|Los dos estaban totalmente decididos.
+161|...Ah, hagan lo que quieran...
+162|Era inútil negarse. Tomoya contestó cualquier cosa, se hundió en el sofá y volvió a suspirar.
+164|Que lo hagan. Que hagan todo lo que quieran, y que después recoja Shin. Eso es. Ahora, calma; solo hay que esperar a que pase este día de locos, se dijo a sí mismo.
+165|Distraído, Tomoya miró hacia la ventana. El dibujo de Minamo estaba casi terminado.
+166|Era un Santa Claus en su trineo, volando sobre una ciudad nevada.
+168|Se nota que es tuyo, Minamo-chan. Qué bonito.
+169|En aquella habitación disparatada, era lo único que daba cierta paz.
+170|¿Eh? ¿Usted cree? No es para tanto...
+171|Minamo, que rociaba el cristal totalmente concentrada, levantó la cara, un poco contenta.
+172|No, en serio. Con todo esto alrededor...
+173|Tomoya miró de reojo la habitación.
+175|Subido a un taburete que había traído de la cocina, Shin, a punto de perder el equilibrio por el peso, intentaba colgar la bola de espejos.
+176|Yue, que en teoría lo sujetaba, lo miraba muerta de risa.
+178|¡Sujeta, sujeta bien, Yue-chan!
+179|¡Si ya sujeto! ¡Vamos, Shin-kun, a bailar, a bailar!
+180|Encima del taburete, Shin luchaba con la bola en una especie de danza estrafalaria.
+183|En fin, es solo por hoy. Haré la vista gorda. Tomoya volvió a mirar hacia la ventana.
+184|Minamo daba los últimos retoques. El dibujo por fin estaba listo.
+185|Con un suspiro, se secó el sudor de la frente con el brazo.
+187|¿Qué le parece?
+188|Está buenísimo, Minamo-chan. Es una lástima que solo vaya a estar aquí en Navidad.
+189|No exagere... Ah.
+190|Minamo miró por casualidad la lata del spray y abrió mucho los ojos.
+193|No, no es nada, nada...
+194|Minamo escondió rápidamente la lata a su espalda.
+195|Eso daba todavía más curiosidad.
+197|¿Qué pasa? ¿Tiene algo el spray?
+198|Tomoya se inclinó hacia adelante. En ese momento lo asaltó un mal presentimiento.
+199|No me digas que...
+200|Minamo asintió apenas y le entregó la lata.
+201|...Perdón.
+202|Murmuró con un hilo de voz.
+204|A ver, a ver... "Spray al aceite, de máxima resistencia"...
+206|...Me equivoqué...
+207|La lata se le cayó de la mano a Tomoya y rodó por el suelo.
+208|¡Perdón, perdón!
+209|Minamo agachó la cabeza una y otra vez.
+211|...No, está bien. Es una lástima borrar tan pronto una obra así. Mejor, mira...
+212|Sin fuerzas, Tomoya clavó la vista en el techo.
+213|¿De verdad?
+215|A Minamo, que estaba a punto de llorar, se le iluminó la cara.
+216|Sin verla siquiera, Tomoya siguió mirando fijamente aquel techo de adornos chabacanos.
+217|La fiesta no había hecho más que empezar, y él ya estaba agotado.
+219|¡Uooh! ¡Uoooooh!
+220|En el centro de la habitación, Shin había logrado colgar la bola, pero al fin perdió el equilibrio y estaba a punto de caer de espaldas al suelo.
+221|Ay, te dije que no ibas a poder...
+222|Temiendo que la arrastrara, Yue se había agachado detrás del sofá.
+224|¡Atrápenme, atrápenme, que alguien me atrape! Uy, uy, uy...
+225|Entre gritos, Shin se dio la vuelta en el aire justo antes de tocar el suelo y cayó de pie, impecable.
+226|¿Vieron? ¡Qué cuerpo tan prodigioso el mío!
+227|Muy ufano, Shin pisó la lata de spray de Minamo, que había rodado hasta sus pies, y al final terminó de espaldas en el suelo.
+229|¡¿Quién dejó rodando esto?!
+230|Frotándose la espalda dolorida, Shin gritó con la lata en la mano.
+231|Yo no sé nada, pareció decir Tomoya, y miró para otro lado. Minamo hizo lo mismo.
+233|Arruinarme un aterrizaje así de magnífico...
+234|Al sentir la mirada fulminante de Shin, Tomoya silbó, haciéndose el tonto.
+236|¡Aaaaah!
+238|Esta vez, de la cocina llegaron un grito y un ¡bum!
+240|Aquí no hay un minuto de paz. Tomoya se levantó, y Koyomi entró corriendo en la sala y se puso a abrir todas las ventanas.
+241|¿Qué pasó?
+243|Nada, no pasó nada. ¡Hay que ventilar!
+244|Viendo su sonrisa tensa, era imposible que no hubiera pasado nada.
+245|Tomoya fue hacia la cocina y se cruzó con Shion, que entraba en la sala a pasitos rápidos, como huyendo de algo, con la bandeja del té bien protegida entre las manos.
+247|Este, Mikami-san, yo que usted no iría...
+248|Shion se había vuelto a decírselo; pero, si a uno le dicen que no vaya, más ganas le dan. Además, estaba en su propia casa.
+249|¿Qué hicieron...?
+250|Seguro que se les había estropeado la comida. Pero ¿y esa explosión? Mientras lo pensaba, un olor a quemado le hizo cosquillas en la nariz.
+252|El extractor rugía a máxima potencia. Tomoya entró en la cocina, envuelta en humo, y al fondo vio a Kaoru de pie, con la cara llena de hollín y un plato con un bulto negro en las manos.
+254|¿Qué hiciste?
+255|Jejé, creo que nos salió un poquito mal...
+256|Kaoru sacó la lengua, coqueta, pero tenía manchas negras por toda la cara.
+258|De un poquito, nada. ¿Qué es eso?
+259|Tomoya señaló el bulto negro.
+260|¿Esto? Este... Parece que asamos el pavo un poco más de la cuenta...
+261|Kaoru se rio, con la cara negra.
+263|¿Pavo? ¿Asaron un pavo?
+264|Aquella cosa negra estaba casi del todo carbonizada; no quedaba ni rastro del pavo que había sido.
+265|Es que, verás... Koyomi-san... Jejé.
+266|Con aire culpable, Kaoru se rascó la cabeza.
+267|Parece un cabaret barato de un programa cómico, pensó Tomoya mirando la habitación, donde parpadeaban las luces y la bola de espejos: de tan recargada, resultaba chabacana.
+268|Todo estaba más o menos listo, y era hora de comer; pero el plato principal se había quemado y no había quien lo comiera.
+269|En la mesa solo había, tristemente, un pastel decorado que habían comprado frente a la estación y el té que había servido Shion.
+270|El té, pase; el problema era el pastel. Quizá por ahorrar, habían comprado el más pequeño y, encima, al repartirlo entre todos, los trozos eran tan finos que se caerían de un soplido.
+272|Qué fino...
+273|Esto me lo acabo en tres bocados, murmuró Tomoya.
+274|¡Oye, oye! ¡En la pastelería se había agotado casi todo, y me costó un montón conseguirlo!
+275|Shin protestó con tanto ardor que enseguida quedó claro quién lo había comprado.
+276|¿Adónde había ido la energía de los preparativos? Ante un menú tan triste, todos estaban alicaídos.
+278|¡Bueno, que aproveche a todos!
+279|Quizá porque percibió el ambiente, Shion se esforzó por sonar alegre.
+280|¡Eso, eso! ¿A qué vienen esas caras largas? ¡No todo en la vida es pavo!
+281|También Shin, el promotor de la fiesta, quiso animarlos; pero ya era inútil, y el ambiente no se recuperaba.
+283|A comer...
+284|Apenas lo dijo, Tomoya empezó a masticar su pastel. Yue tomó un sorbo de té y también empezó con el suyo.
+285|Este... pueden repetir cuanto quieran. ...De té, quiero decir.
+286|Dijo Shion, apenada.
+287|Comían en silencio, como en un velorio, y las luces chillonas parecían deprimirlos todavía más.
+289|...Gracias por la comida.
+290|Tomoya terminó el pastel en dos bocados y medio y se llevó el té a los labios.
+291|Como siempre, el té de Shion era exquisito. ¿Sería por esas hojas de no sé qué y esa agua de no sé cuánto?, pensó, distraído.
+292|Entonces, con los brazos cruzados, Koyomi se levantó.
+294|Jujuju, qué bajos de ánimo están todos, chicos y chicas... ¿Y qué importa el plato principal? ¡Hoy es Navidad!
+295|En rigor, es Nochebuena... Si al menos hubiera pavo...
+296|Ante el comentario de Tomoya, Kaoru hizo un mohín.
+298|Qué le vamos a hacer, se nos pasó. Koyomi-san no paraba de decir "todavía no, todavía no", y yo lo dejé ahí...
+299|Es que me quedé medio dormida... No supe cuándo apagar el fuego... Y creo que también le puse demasiado aceite...
+300|Koyomi sonrió, incómoda.
+302|Yo pensaba que un poco tostado quedaría mejor, y entonces se prendió fuego...
+303|La voz de Kaoru se fue apagando.
+304|"¡Ay, qué desastre!", pensé, y Koyomi-san dormida ahí detrás...
+305|Las miradas de todos se clavaron en Koyomi.
+307|¡Vamos, vamos, no se depriman! ¡Por si pasaba algo así, su hermana mayor vino bien preparada!
+308|Para salir del paso, Koyomi sacó una bolsa de papel de entre sus cosas y desparramó el contenido sobre la mesa.
+309|¡Tachán! ¡Un regalo de Navidad para todos! ¡El gran festival de panes especiales!
+310|Panes de todos los tamaños y clases rodaron por la mesa. Los había conocidos, de la cooperativa, y también creaciones nuevas.
+311|¡Adelante! ¡Los hice por si pasaba algo así! Y no se preocupen, ¿eh?, que se pueden comer.
+313|O sea, ¿que desde el principio contaba con que el pavo saliera mal?
+314|Habría querido decirlo solo para sus adentros, pero a Tomoya se le escapó en voz alta:
+316|O mejor dicho, que se puedan comer es lo mínimo...
+317|¿Decías algo?
+318|Koyomi fulminó a Tomoya, que se preguntaba, inquieto, si dentro de esos panes no habría algo más temible que la pólvora.
+320|No, nada. Anda, come.
+321|Tomoya le dio un codazo a Yue, que estaba a su lado.
+322|Come tú primero, Tomo-chan.
+323|Yo ya comí pastel y estoy lleno. Tú siempre tienes otro estómago para lo dulce, ¿no?
+324|Hablar de catar venenos sería una grosería con Koyomi, pero quería que Yue se encargara de eso. Por desgracia, le habían adivinado la intención.
+326|¡Ay, ya! ¡Menos hablar y a comer!
+327|Harta de esperar, Koyomi se sentó de golpe.
+328|¿Justo ahora toca lo de "las damas primero"? Entonces, si me permiten...
+329|Shion abrió la marcha: tomó un pan y se lo llevó a la boca.
+330|Tomoya la observó conteniendo la respiración.
+332|Ñam, ñam... Ah...
+333|Ante esa reacción, todos menos Koyomi se quedaron helados.
+335|¡Qué rico! Es de crema pastelera, ¿verdad?
+336|Koyomi asintió, satisfecha.
+337|Eso, eso, ¿ven? ¡Con los panes, por lo menos, no fallo! ¡Vamos, coman!
+339|A Tomoya le chocó un poco ese "con los panes, por lo menos", pero también tomó uno.
+340|A su lado, Yue, y después Minamo, se llevaron un pan a la boca y abrieron mucho los ojos.
+341|¡Edtá bueníchimo!
+342|Traga antes de hablar. A ver...
+343|Tomoya iba a dar el primer bocado cuando...
+345|¡Espera, ese es mío!
+346|Dicho y hecho, Shin, que estaba enfrente, se lo arrebató y se lo metió en la boca.
+347|¡Aaah! ¡Qué angurriento eres!
+348|Calla, edte undo ed la ley del ma fuedte.
+349|Dijo Shin, masticando a dos carrillos.
+350|Quería decir "calla, este mundo es la ley del más fuerte", pero no sonaba a eso.
+352|¡Ay, chicos, no se peleen por mis panes! ¡No me pongan en este aprieto!
+353|Con tan buena acogida, Koyomi estaba de un humor excelente y casi se retorcía de gusto.
+354|Qué remedio, yo entonces...
+355|Tomoya iba a tomar otro pan, cuando...
+357|...¡Ugh!
+358|Shin se tapó la boca y dejó de moverse.
+360|¿Qué te pasa? Ñam.
+361|Seguro que quería hacerse el gracioso exagerando un "¡qué rico!". Sin hacerle caso, Tomoya se metió un pan en la boca.
+363|Oye, a Shi-kun le bada algo rado.
+364|Con la boca llena de pan, Yue señaló a Shin, que no se movía.
+365|Tú, dabla debués de comer.
+366|Aunque Tomoya también masticaba.
+367|¿Qué le ocurre?
+368|Al oír a Shion, Shin puso cara de haberse salvado, y los ojos se le llenaron de lágrimas.
+369|Hasta Tomoya notó en su cara que aquello no era normal.
+370|Oye... ¡Mmm!
+371|De pronto, a Tomoya se le llenó la boca de algo blando y, a la vez, pegajoso.
+372|El sabor era imposible de describir en una palabra: el dulzor de una fruta mezclado con algo salado, como salsa de soya. De "rico" no tenía nada.
+374|M-mmmf, mmmf...
+375|Tomoya miró de reojo a Koyomi.
+377|Ah, ese debe de ser el de plátano con natto. O, mejor dicho, la versión mejorada. Le mezclé al natto cebollín, salsa de soya y mostaza. Está rico, ¿no?
+378|Muy a su pesar, Tomoya asintió.
+379|Si lo escupía ahí mismo, a saber qué le haría Koyomi; y, además, estaban todos delante.
+380|Tomoya masticó aquella textura indescriptible, con ganas de tragárselo todo cuanto antes.
+382|Y el de Shin-kun, a ver... ¿el de erizo de mar? También es una versión mejorada, claro.
+383|Como si hubiera estado esperando esas palabras, Shin ya no aguantó más y apartó la mano de la boca.
+384|¡Puaj, Shin-kun, qué cochino!
+385|Sin hacer caso a Yue, Shin dejó sobre la mesa el objeto redondo que tenía en la palma.
+387|A-a-aaah, aaah...
+388|Llevándose las manos a la garganta, Shin se bebió el té de un trago, y Shion frunció el ceño al verlo.
+390|Vaya manera de beberlo... Que conste que ese té es una mezcla de Uva de Ceilán y...
+391|Mmmf. "Está hecho con buenas hojas, mmmf, y con buena agua, así que bébelo como es debido", ¿no?
+392|No quería volver a oír aquella larga lección.
+393|Sin dejar de masticar, Tomoya resumió lo que Shion sentía, y ella asintió, conforme.
+395|Ah, ah... Koyomi-san, esto...
+396|Shin, por fin recuperado, señaló la esfera que había dejado en la mesa.
+397|Estaba completamente erizada de púas.
+399|¿Viste que hay panes de "tal cosa entera"? Pues, siguiendo la idea, quise hacer uno de "erizo de mar entero". Pero, como no tenía, le puse una castaña con su cáscara de púas. Se parecen, ¿no? Mmm, pero las púas duelen, claro...
+400|¡Claro que duelen!
+401|Aulló Shin, con lágrimas en los ojos y sangre en la boca.
+403|Se lo había metido en la boca como si nada, sin la menor sospecha. Entre lágrimas, Shin empezó a sacarse las púas que tenía clavadas.
+404|Kaoru, que lo estaba mirando, le ofreció un pañuelo de papel.
+405|Toma, todavía tienes sangre.
+406|Gracias... Ay, ay, ay.
+407|Se sacaba las púas una por una, y daba dolor hasta mirarlo.
+409|¿Y si lo hiciera de castañas, sin más? Sin las púas...
+410|Opinó Kaoru, tímidamente.
+411|Ah, claro, tienes razón. Gracias, la próxima vez lo haré así, Kaoru-chan. ¡Tomoya-kun, un punto para Kaoru-chan!
+412|...Pero eso ya no tiene nada de erizo.
+413|Por fin, Tomoya se terminó el pan de plátano con natto y alzó la cara, liberado de su tormento.
+414|Por suerte o por desgracia, los panes estrambóticos de Koyomi solo les habían tocado a Shin y a Tomoya; las chicas habían salido ilesas.
+416|Eso sí: con todo aquel lío, la sala, hasta entonces en silencio, se había animado un poquito.
+417|Bueno, pues todavía hay más. Espérenme un momento, ¿eh?
+418|Esas palabras de Koyomi hicieron que un escalofrío recorriera la habitación, entre el parpadeo de las luces de mal gusto.
+419|Shin y Tomoya, sobre todo, se miraron: "¿Todavía hay más...?".
+420|Tras ver a Koyomi irse a pasitos rápidos hacia la entrada, Tomoya se levantó.
+422|Oye...
+424|No pensaba dejar que le dieran de comer nada más raro. Shin también se levantó.
+426|Un momento, ¿adónde van ustedes dos?
+427|Yue tiró de la manga de Tomoya para impedírselo.
+428|¿Adónde...? Al baño.
+429|Qué casualidad, Tomoya. Yo también iba al baño.
+430|Dijo Shin, sonriendo, todavía con lágrimas en los ojos. No era nada creíble.
+432|¡Mentira! ¡No te escapes, Tomo-chan!
+433|Sin soltarlo, Yue se levantó y lo sujetó por detrás con los dos brazos.
+434|¡¿Qué haces?!
+435|Tomoya se retorció, pero Yue no lo soltaba.
+436|Al verlo, Kaoru también se sumó, y Tomoya, inmovilizado, solo podía patalear.
+438|¡Suéltame, suéltame, oye!
+439|¡Nooo!
+440|¡Para, par...! ¡¿Quién me hace cosquillas?!
+441|Vaya, esto se pone animado. ¡Perdón por la espera!
+443|Al levantar la cara, Tomoya vio a Koyomi, de vuelta de la entrada, con un largo palo en las manos.
+444|Mediría un metro y medio, más o menos.
+445|Muy sonriente, Koyomi lo empuñó como una jabalina y se acercó a Tomoya.
+447|No me diga que ese palo...
+448|Sin dejar de sonreír, Koyomi asintió.
+450|A la señal, Yue le tapó la nariz a Tomoya.
+451|¡Allá va! ¡Buen provecho!
+452|Sin poder respirar, Tomoya no aguantó más y abrió la boca. El palo de Koyomi entró hasta la garganta.
+455|¡¿Por qué tengo que morir ensartado en un lugar así?!
+456|¿Qué tal? Es mi pan francés extralargo, edición especial con pollo de Navidad.
+457|¡Mmmf, mmmf! ¿Mmmf?
+459|Al oír que era pan, Tomoya empezó a masticar. Era duro, pero sí: era pan, pan francés.
+460|Lo hice largo para que lo pudiéramos comer entre todos.
+461|Con la garganta dolorida y lágrimas en los ojos, Tomoya siguió masticando. Llevaba pollo tandoori en el centro y, largo aparte, estaba rico y era normal.
+463|Sí, sí...
+464|Todos observaban fijamente cómo Tomoya se comía el pan.
+465|Este parece rico... ¡Déjenme probarlo a mí también!
+466|¿Cómo que "este"?
+467|Koyomi fulminó a Shin.
+469|Así es un poco incómodo. ¿Lo cortamos en trozos, uno para cada uno?
+470|No era plan de comérselo ensartado, y Shion trajo un cuchillo de la cocina.
+472|¡No!
+473|Koyomi la detuvo con tanto ímpetu que casi le hace soltar el cuchillo.
+474|¡Con lo que me costó hacerlo así de largo, hay que comerlo así! Si se corta, no tiene gracia, ¿no?
+476|Ya, pero...
+477|Shion y Minamo se miraron.
+479|Es verdad que de uno en uno se tarda mucho...
+480|Entonces... ¡Ya sé!
+481|Como si se le hubiera ocurrido algo, Yue dio una palmada.
+483|Shin-kun, ¿listo?
+484|¡Lisssto!
+485|A la señal de Koyomi, Shin hizo estallar petardos de fiesta y descorchó, una tras otra, varias botellas de champán sin alcohol.
+486|En el centro de la sala, a ambos lados de la mesa, Minamo y Kaoru, muertas de vergüenza, se comían cada una por un extremo aquel pan larguísimo.
+488|...Qué escena tan rara.
+489|Se le escapó a Tomoya.
+491|¡Muy bien, las dos!
+492|Sonriente, Yue las animaba.
+493|Claro, así lo pueden comer dos a la vez. ¡Bien pensado, Yue-chan!
+494|Elogiada por Koyomi, Yue no parecía nada disgustada.
+496|¿Y por qué no lo cortan y ya...?
+497|Volvió a murmurar Tomoya, mirándolas masticar como si cumplieran un castigo.
+498|Alrededor, con un entusiasmo algo forzado, Shin daba saltos con el gorro de Santa Claus puesto.
+499|Y Shion, por su parte, se bebía en silencio el té que ella misma había preparado.
+501|Sí, sí, esto ya se va pareciendo a la Navidad.
+502|¿En qué?, pensó Tomoya, pero se aguantó las ganas de decirlo.
+503|Ay, Shin-kun se bebió el champán de un trago y le está saliendo por la nariz.
+504|Ah, sí, ya veo...
+505|Yue le tironeaba de la manga, pero Tomoya solo le contestaba con vaguedad.
+506|Ahora lo estaban pasando bien así, pero ¿qué haría después? Al oír a Yue, se había puesto a pensar en eso.
+508|¡Bueno, y esto es de mi parte para todos! ¡Aquí tienen!
+509|De la bolsa de papel que había traído, Shin sacó un oso de peluche. Lo mostró con mucho orgullo, pero nadie reaccionó.
+511|¿No es ese el peluche que sacaron ayer en los videojuegos? Yo ya tengo uno.
+512|¿Eh? ¿Ah, sí...?
+513|¿Otra vez ese? ¿No tienes otra cosa?
+514|Mmmf.
+516|Ante las pullas de Shion, de Koyomi y de Minamo, que tenía la boca llena de pan, Shin sonrió, avergonzado, y guardó el peluche.
+517|¿Se lo das a todo el mundo? Yo ya tengo dos.
+518|Harta, Yue se cruzó de brazos.
+520|¡Es que esa máquina es la que más suelta!
+521|Tras empezar con mal pie, Shin sacó ahora un gran pañuelo.
+523|B-bueno, pues ahora, el espectáculo de magia navideño. Miren bien...
+524|Dándose importancia, agitó despacio el pañuelo, y Yue se puso a aplaudir antes de tiempo.
+525|¡Genial, genial! ¿Va a salir una paloma? ¿Una palomita?
+526|No, no pude atrapar ninguna. ...¡Ajá!
+528|Shin levantó el pañuelo de golpe, y un bulto blanco cayó pesadamente al suelo.
+529|¡...P-pero ¿qué es esto?!
+530|Casi escupiendo el té, Shion retrocedió.
+531|Más o menos... ¿salió bien?
+532|En el suelo, un gallo, que seguramente había estado encerrado hasta entonces en un lugar muy estrecho, miraba a su alrededor, nervioso y de mal humor.
+534|¡Shin-kun! ¿Por qué no lo ofreciste para la cena? ¡El plato principal estaba aquí!
+535|¿Cooo?
+536|Quizá con miedo y con rabia por lo que había dicho Koyomi, el gallo soltó un grito de guerra, saltó a la mesa, la fulminó con la mirada y volvió a cantar.
+537|¡Aaah!
+539|Minamo y Kaoru soltaron el pan y saltaron a un rincón, donde Shion ya estaba acurrucada detrás de un cojín.
+540|V-vaya, qué bien sobreviviste al día de hoy, ¿eh? ¡Pues te haré para la comida de Año Nuevo, la semana que viene!
+541|Le gritó Koyomi al gallo de la mesa.
+542|El gallo, que no iba a ser menos, cantó con voz aguda. Visto de cerca, parecía una pelea verbal entre una persona y un gallo.
+544|¡Shin-kun, atrápalo por detrás! Y tú, gallo, como me hagas un solo rasguño en la cara...
+545|S-sí, seño...
+546|Quizá porque notó que Shin se acercaba despacio por detrás, el gallo se volvió, le plantó una patada en plena cara y echó a correr por la habitación batiendo las alas.
+548|¡Ugh! ¡Mi cara, mi cara...!
+549|Tapándose la cara, Shin salió tras él con Koyomi. Yue, subida al sofá, aplaudía encantada.
+550|Tomoya, en cambio, no podía mirar aquello.
+551|Asentía por compromiso a lo que decía Yue, con la cabeza gacha.
+553|¡Por ahí, por ahí! Uy, a Shin-kun le cayó caca. Oye, Tomo-chan, si Aya-chan estuviera aquí, ¿qué cara pondría?
+554|Al oír ese nombre en boca de Yue, Tomoya levantó la cara sin pensarlo.
+555|¿A-Ayaka?
+556|No se parecían en nada y, sin embargo, como en aquel sueño, vio el rostro de Ayaka superpuesto al de Yue.
+557|Sí. Seguro que correría por ahí dando gritos.
+559|Tomoya se lo imaginó: Ayaka cubierta de plumas blancas, corriendo con lágrimas en los ojos...
+560|Debería haber sido triste, pero, por alguna razón, al imaginárselo soltó una carcajada.
+562|...Seguramente.
+563|¿Verdad? Pues entonces, diviértete más tú también, Tomo-chan. Si pones esa cara tan triste, también le fallas a Aya-chan.
+564|Ante la sonrisa franca de Yue, algo se soltó dentro de Tomoya.
+566|Tienes razón. ...¡Pero bueno, Shin! ¿Qué haces? ¡¿Qué es ese pajarraco?!
+567|Tomoya asintió con una sonrisa de oreja a oreja, saltó del sofá y, detrás de Shin, salió a perseguir al gallo.
+568|¡Tú por delante y yo por detrás! ¡Vamos!
+569|Se separaron para acorralarlo entre los dos, pero el gallo se les escabulló y saltó a la cabeza de Koyomi.
+571|¡Nooo! ¡Mi cabeza, mi cabeza! ¡Quítenmelo! ¡Y tú, no le picotees la cabeza a una universitaria!
+572|Koyomi chillaba y se sacudía de un lado a otro, pero el gallo ni se inmutaba.
+573|¡Ya voy!
+574|Shin se lanzó, pero el gallo saltó en el último momento, y quien terminó en el suelo, derribada por él, fue Koyomi.
+576|¡Uaaah!
+577|¡Oye, levántate de una vez!
+578|Es que me dijo que atrapara al gallo...
+580|Aunque ella le daba palmadas en la cabeza, Shin, caído encima, no daba señales de levantarse.
+581|Kaoru, por algún motivo, le tiró un cojín desde el rincón, pero Shin siguió como si nada.
+582|¡Shin-kun, quítate de ahí ahora mismo!
+583|Uaaah...
+585|¡Ya... está... BIEN!
+586|¡¿Gyaaah?!
+588|Mientras Koyomi y Kaoru hundían a Shin con un ataque conjunto, el gallo, ajeno a todo, empezó a picotear el larguísimo pan de la mesa.
+589|Oye, tú... Creo que eso es canibalismo.
+591|¡Ahora, Tomo-chan!
+592|A la voz de Yue, Tomoya saltó por los aires.
+593|¡Sí!
+595|Iba a lanzarse sobre la mesa y atrapar al gallo, pero tropezó con una botella de champán y dio con la cara en el suelo.
+596|¡Ayayay!
+597|Mientras Tomoya se encogía, tapándose la cara, la botella daba vueltas a su lado, soltando espuma.
+599|Ay, ¿qué hacen? ¡Qué par de torpes!
+600|Es que...
+601|Tomoya seguía en el suelo, tapándose la cara. Le dolía, pero, por alguna razón, se divertía.
+602|El gallo seguía picoteando el pan sin descanso, y a Shin, por algún motivo, Kaoru lo apartó de Koyomi con dos o tres buenas patadas.
+603|Bajo las luces chillonas, Yue se moría de risa, y se notaba que disfrutaba de corazón de la fiesta.
+605|Pasó un buen rato.
+606|La sala parecía haber sufrido el paso de una tormenta.
+607|Sobre la mesa parpadeaba, medio rota, la bola de espejos, que el gallo había tirado de un salto, y que había arruinado aquella cena casi simbólica.
+608|Había charcos de champán aquí y allá, y plumas de gallo por todas partes.
+609|Seguro que también había caca en algún rincón.
+611|Vaya, qué desastre armaron.
+612|Murmuró Shin, hundido en el sofá, como si no tuviera nada que ver con él.
+613|¡Oye, ayuda tú también!
+614|Tomoya, que fregaba el suelo con un trapo, levantó la cara.
+615|Los dos tenían la cara llena de arañazos.
+617|Después de aquello, entre tres, contando a Yue, habían sujetado al furioso gallo y lo habían metido en un saco. El alboroto se acabó, pero el precio había sido alto.
+618|Ay, con lo bonito que quedó el árbol...
+619|Yue recogió un adorno del suelo y suspiró. También ella tenía en la frente un rasguño del gallo.
+620|Del alboroto de antes no quedaba nada; todos menos Shin recogían y limpiaban en silencio.
+622|Pero ¿por qué tengo que limpiar en un día así...?
+623|No te quejes, no te quejes. Así te ahorras la limpieza de fin de año.
+624|Le dijo Kaoru, con una pluma en la cabeza, mientras barría.
+626|A ver, a ver. Allá ya está listo. Y aquí... también falta poco, ¿no?
+627|Dejé un poco de té, por si...
+628|Koyomi y Shion, que habían terminado de fregar los platos en la cocina, se asomaron y echaron un vistazo a la sala.
+629|Bueno, ya va siendo hora de que todos...
+630|Al oír a Koyomi, Minamo y Kaoru terminaron lo que estaban haciendo y empezaron a prepararse para volver a casa.
+632|¿Eh? ¿Ya se van? Si la fiesta todavía...
+633|El lío del gallo lo había puesto todo patas arriba, pero todavía era temprano. Tomoya se levantó para retenerlos.
+634|Tonto. No entiendes nada, ¿eh?
+636|Shin, que apenas había limpiado, ya estaba listo para irse y, con el saco del gallo en la mano, puso cara de hastío.
+637|¿Que no entiendo...? ¿Qué cosa?
+638|Que ahora les toca a los dos tortolitos.
+639|Riendo, Koyomi agitó la mano y se fue hacia la entrada.
+641|Este... Otro día vengo a limpiarle la ventana, así que hoy...
+642|Con una reverencia, Minamo salió de la sala junto con Shin y Kaoru.
+644|En ese momento, con la mano extendida, Tomoya lo comprendió todo.
+645|Así que era eso. Desde el principio, esta fiesta era... Miró a su lado: Yue, que se había dado cuenta antes que él, tenía cara de vergüenza y, a la vez, de alegría.
+647|¡Nos vemos! ¡Feliz Año Nuevo!
+648|Tras la voz de Shin, el ruido de la puerta al cerrarse resonó en el pasillo.
+650|Se fueron...
+652|Estaban a solas. Después del jolgorio de la fiesta, Tomoya, con cara de apuro, se sentó en el sofá, y Yue hizo lo mismo.
+654|¿Cuánto tiempo habría pasado? Los dos seguían ahí, sin hablar.
+655|Por la ventana, donde destacaba el dibujo hecho con spray al aceite, se veía que ya había oscurecido.
+656|Al rato, afuera se oyó caer la lluvia, y luego el gotear del agua.
+658|Llueve...
+659|El sonido de la lluvia llenó la silenciosa sala.
+660|A juzgar por él, debía de ser una llovizna. A Tomoya se le cruzaban y se le borraban mil pensamientos.
+661|También llovía el día en que perdió a Ayaka, y el día en que se le declaró a Yue.
+663|B-bueno, creo que yo también me voy...
+664|Quizá porque no soportaba el silencio, o porque había notado cómo estaba Tomoya, Yue se levantó.
+665|E-espera.
+666|Tomoya alzó la cara y le tiró de la manga.
+669|Sorprendida, Yue volvió a sentarse.
+670|Este...
+671|La había detenido, pero no le salían las palabras.
+672|Tras un rato de silencio, volvió a oírse la lluvia.
+674|¿Eeeh?
+675|Lo que rompió el silencio fue un gritito de Yue.
+676|¿Q-qué pasa?
+677|¡Uri y Momo no están!
+678|Yue se había levantado y señalaba la jaula, bajo el árbol de Navidad. La puerta estaba abierta.
+680|Ah, era eso... Los gatos.
+681|¡Los Nekopyon! ¡Qué desastre!
+682|Muy alterada, Yue miró por todas partes y empezó a levantar los cojines del sofá.
+684|Si los dejas, ya volverán.
+685|¡No! Todavía son chiquititos. ¿Y si salieron a la calle...? Llueve, está oscuro... Si los atropella un auto...
+686|A la calle no pudieron salir. No saben abrir la puerta, y las ventanas estaban cerradas. Tienen que estar en la casa.
+687|Yue estaba a punto de llorar, y Tomoya se levantó, resignado.
+688|Se habrían escapado durante el lío del gallo. Koyomi había abierto las ventanas mientras preparaban la fiesta, pero entonces la jaula todavía estaba cerrada.
+690|Entonces, tú busca aquí, Tomo-chan. Yo miro en las otras habitaciones.
+691|Dicho esto, Yue salió deprisa de la sala, llamando a los gatos por su nombre.
+693|Eeeh, gatos, gatos, ¿dónde están?
+694|Los llamó Tomoya, sin muchas ganas, pero no hubo respuesta.
+695|Si ya van a volver...
+696|Echó un vistazo al suelo y, por si acaso, miró dentro del árbol. No había ni rastro de los gatitos.
+698|¿Y si se los comió el gallo...? No, qué va.
+699|Si por casualidad llegaba a pisarlos, sería terrible. Buscó con cuidado, pero no aparecían.
+700|¡Oye, Tomo-chan, ven, ven!
+701|Lo llamó Yue a gritos desde el pasillo.
+702|¿Qué? ¿Ya aparecieron?
+703|Tomoya salió deprisa al pasillo. Yue señalaba la pared.
+704|Mira, no se había borrado.
+705|¿Eh? ¿No eran los gatos?
+706|En la pared blanca quedaban restos muy tenues de un dibujo hecho con marcador.
+707|Esto lo dibujamos tú y yo, ¿no, Tomo-chan? ¿Qué era? ¿Un tren?
+708|Ah, era eso. Es que era un marcador al aceite, y no había forma de que saliera.
+709|Qué recuerdos... Hasta ahora no me había fijado. ¿No nos regañó Aya-chan antes que tu mamá?
+711|Cuando estaban en los primeros años de primaria, Yue y él habían rayado la pared, y Ayaka los detuvo y, de paso, los sermoneó.
+712|Ya me acordé. Tú ese día dijiste algo como "me lo mandó Tomo-chan", ¿no?
+713|¿Ah, sí?
+714|Yue se hizo la tonta con todo descaro.
+716|Claro que sí. Ayaka me regañó solo a mí.
+717|Tomoya se agachó y siguió con el dedo el rastro del marcador.
+718|Un poco más y nos poníamos a colorearlo, ¿te acuerdas?
+719|Menos mal que no. No nos habríamos librado con un sermón. Aya-chan daba miedo cuando se enojaba. Si hubiera estado hoy, la que se habría armado...
+720|Tomoya asintió con la cabeza.
+721|Curiosamente, se dio cuenta de que hablar de Ayaka ya no lo hundía.
+723|Después subieron a buscar a la segunda planta.
+724|¿Adónde se habrán ido...?
+725|En la habitación de Tomoya, Yue ladeó la cabeza. Habían mirado debajo de la cama, encima y, de paso, hasta en los cajones del escritorio, pero nada.
+726|Mmm, si después de buscar tanto no aparecen, ¿dónde estarán? No habrán salido a la ca...
+728|Tomoya se mordió la lengua a media frase.
+729|Yue volvería a ponerse triste; tenía que medir sus palabras. Pero, cuando la miró, ella estaba con la espalda pegada a la puerta.
+730|¿Qué haces?
+731|Pues mira, aquí. Y aquí también.
+733|Yue dio unos golpecitos en la puerta.
+734|Tenía un montón de pequeñas marcas y, junto a cada una, un nombre: el de Yue, el de Tomoya o el de Ayaka.
+735|Ah, eso... Es verdad, nos medíamos un montón.
+736|Dicho esto, Tomoya se sentó en la cama.
+738|Cada primavera, los tres comparaban su estatura; y una vez, como nunca lograba pasar a Tomoya, Yue terminó llorando de verdad.
+739|Una vez se abrió la puerta mientras nos medíamos, y alguien cayó de espaldas. ¿No fuiste tú, Yue?
+740|No, fue Aya-chan. En sexto de primaria.
+741|¿Ayaka? Qué va, esas cosas solo te pasan a ti.
+742|¡Que no! ¡Te digo que fue Aya-chan!
+744|Olvidados ya de los gatos, los dos se entregaron a los recuerdos.
+745|...Si Aya-chan estuviera aquí, ¿cuánto mediría? A lo mejor te habría pasado, Tomo-chan.
+746|No creo.
+747|Lo había dicho con voz alegre, pero, por un instante, la cara de Yue pareció ensombrecerse.
+749|Ah, ¿aquí ya buscaste?
+750|Dicho esto, Yue se metió rápidamente debajo del escritorio.
+752|Ahí no van a estar.
+753|No se sabeee. ¡Ah!
+754|Al oírla, Tomoya también se asomó debajo del escritorio.
+755|Los gatitos no estaban, pero Yue tenía en la mano un Santa Claus de fieltro.
+756|Esto es de Aya-chan...
+757|Era el mismo que había aparecido en su sueño.
+759|Sí. Es el de Ayaka.
+760|Qué increíble, ¿no? Hacer algo así en primaria. ¿Y qué pasó con el regalo que te hice yo ese día?
+761|Yue asomó la cara por debajo del escritorio.
+762|Ah, ¿ese? Pues... se perdió por ahí, creo.
+763|Ay, qué malo. Con lo que me costó hacerlo.
+764|Refunfuñando, Yue salió de debajo del escritorio y se sentó en la cama, jugueteando con el Santa Claus.
+766|Ah, ya. ¿Ese día no te cayó el árbol encima?
+767|Sí. Ay, no tengo ni un buen recuerdo de eso.
+768|No digas eso. Fue divertido, a su manera.
+769|Riendo, Tomoya se sentó junto a Yue.
+771|Estuviste a punto de electrocutarte, ¿no?
+772|Sí, sí, me salvó tu papá, Tomo-chan... Me había enredado con el cable de las luces.
+773|O sea, igualito que hoy. No has avanzado nada.
+774|Pues después al que regañaron fue a ti.
+775|Dicho esto, Yue hizo un mohín.
+777|Es verdad. Y eso que yo no tenía nada que ver. "¡Tienes que cuidarla!", me regañó Ayaka.
+778|Parece que Aya-chan siempre te estaba regañando.
+779|Sí...
+780|Tenía que haber otros recuerdos, pero, por alguna razón, solo le venían esos.
+781|Y, sin embargo, no se ponía triste: con cada uno se le escapaba casi una sonrisa.
+783|Ah, cierto. Espérame aquí un momento. Vuelvo enseguida.
+784|Como si se acordara de algo, Yue levantó la cara y salió de la habitación.
+786|¡Perdona la espera! Mm, cómo pesa...
+787|Al poco rato, Yue volvió con su maletín en la mano.
+788|¡Arriba! Lo abrió, y de adentro salieron dos bolas de pelo.
+790|¿Eh? ¡Uri y Momo! ¿Qué hacen aquí?
+791|Habrás dejado abierto el maletín.
+792|Ah, ya. Pero qué alivio, con lo que los buscamos...
+793|Yue les acarició la cabeza por turnos; los gatitos levantaron la cara, molestos, se hicieron un ovillo y volvieron a dormirse.
+795|¿Estos no se pasan la vida durmiendo?
+796|Qué vaaa. ¡Ah, eso, eso, esto!
+797|Yue sacó del maletín un paquete verde y se lo entregó a Tomoya.
+798|Ten. Feliz Navidad. Un regalo de Yue Claus.
+799|Iba envuelto en papel verde, con un lazo dorado; por los pliegues descuidados y la cinta adhesiva que se salía, estaba claro que lo había envuelto Yue.
+801|Esto lo envolviste tú, ¿no?
+802|La expresión de Tomoya se suavizó un poco.
+803|¡Ay, eso da igual! ¡Ábrelo ya!
+805|Tomoya lo abrió como le decía, y apareció un álbum de tapas blancas.
+806|En la tapa, de puño y letra de Yue, decía "Recuerdos".
+808|¿Qué es esto...?
+809|Increíble, ¿no? ¿A que sí, a que sí?
+810|Yue estaba de lo más satisfecha con el resultado.
+811|Al pasar la tapa, vio una foto de Tomoya, Yue y Ayaka en primaria. Los tres, con la mochila a la espalda, sobre un prado verde.
+812|Debajo había pegado un papel de color, también con la letra de Yue: "La excursión a la que fuimos los tres".
+814|Esto es...
+815|Asombrado, Tomoya pasó la página.
+816|Había una foto en cada una. Y en todas salían los tres juntos: Tomoya, Yue y Ayaka.
+817|Cada una llevaba un título escrito a mano por Yue.
+819|¿Te acuerdas de esta? Te dio un calambre en la pierna, Tomo-chan...
+820|Yue señaló la foto de la primera vez que fueron a la playa.
+821|Asintiendo en silencio, Tomoya fue pasando despacio las páginas.
+822|En todas las fotos estaban los tres.
+823|Y en todas sonreían felices: Yue, Tomoya y también Ayaka.
+825|¿Cómo hiciste...?
+826|Uf, qué trabajo me dio. Tuve que sacar copias de las fotos.
+827|Respondió Yue, orgullosa.
+828|Entonces, la mano de Tomoya se detuvo.
+829|Los tres en fila, delante de un gran árbol de Navidad. Debajo decía: "Navidad de primero de secundaria".
+830|La Navidad de aquel día en que Yue quemó el pastel; la del sueño que había tenido.
+832|No había quien se comiera ese pastel...
+833|¡Compramos otro y nos lo comimos!
+834|Es verdad...
+835|Saboreando el recuerdo, Tomoya asintió varias veces.
+837|Ay, te quedaste perdido en los recuerdos... ¿Te hizo llorar?
+838|¡No! Pero, mira que hacer un álbum así...
+839|Pues eso, lo pone ahí: "Recuerdos". Antes y ahora, los tres seguimos juntos. Pero lo hice en un álbum para que la Aya-chan que llevamos tú y yo adentro no cambie nunca.
+840|Ya veo...
+842|Creía que era solo él, pero Yue tampoco había podido olvidar a Ayaka.
+843|Sin saberlo siquiera, había sido frío con ella, y Tomoya se avergonzó.
+844|La Ayaka que sonreía en las fotos ya no estaba en ninguna parte, por más que la buscara.
+845|Y, aun así, en algún rincón del corazón no quería creerlo. Y no solo él: a Yue le pasaba lo mismo.
+847|Ayaka parece contenta. Hoy también...
+848|La mano de Tomoya seguía detenida en la página de Navidad.
+849|Hoy también estaba.
+850|Sorprendido, Tomoya miró a Yue.
+851|En su cara, muy seria, no había nada de broma.
+853|O mejor dicho... está. Aya-chan está en mi corazón, y también en el tuyo, Tomo-chan...
+854|Yue sonrió y se puso la mano en el pecho.
+856|La imagen de Ayaka, mezclada en el alboroto de hoy, se superpuso a la de las fotos del álbum.
+858|Gracias...
+859|¿Eh?
+860|Sin darse cuenta, a Tomoya se le habían llenado los ojos de lágrimas por la bondad de Yue.
+862|Ay, al final sí te hizo llorar... Tranquilo, siempre vamos a estar juntos.
+863|Perdón...
+865|Extrañada, Yue le dio un pañuelo de papel.
+867|Es que últimamente parecía que te esquivaba... No, te esquivaba, y... perdón.
+868|Que si gracias, que si perdón... Qué ajetreado estás, Tomo-chan.
+869|Ante aquella disculpa tan repentina, Yue no salía de su asombro.
+871|No es que ya no me gustaras, de verdad, es que... es que...
+872|Ya, ya está. Así que no llores, ¿sí?
+873|Sorbiendo por la nariz, Tomoya le mostró una sonrisa.
+875|¿Habrá parado de llover?
+876|Mientras volvía a mirar el álbum con Yue, Tomoya notó que ya no se oía la lluvia.
+877|Por la ventana vio que, en efecto, había parado, y que en la oscuridad revoloteaba algo blanco.
+879|¡Ah, nieve!
+880|Entusiasmada, Yue corrió a la ventana. Tomoya la siguió.
+881|La abrieron sin importarles el frío que entraba. La nieve bajaba danzando del cielo nocturno, suave como plumas de ángel.
+883|La lluvia se hizo nieve...
+884|Los dos alzaban la vista, y la nieve seguía cayendo despacio ante ellos.
+886|Tomo-chan...
+888|Dicho esto, Yue se arrimó a Tomoya.
+890|No hace falta que te esfuerces por portarte como un novio. A mí me basta con esto... Si podemos seguir así, soy feliz...
+893|En silencio, con toda naturalidad, Tomoya la atrajo hacia sí.
+894|Ante los dos, la nieve seguía cayendo, sin intención de parar.
+895|Era un regalo de nieve, como si Ayaka la hiciera caer para ellos dos.
+897|Mañana... ¿estará todo nevado?
+899|Murmuró Tomoya, abrazándola con ternura.
+900|Sin que se dieran cuenta, los dos gatitos habían venido a juguetear a sus pies.
+902|La nieve caía danzando, como si les diera su bendición.
+904|Sintiendo el calor de Yue, Tomoya pensó en llamar a Shin antes de Año Nuevo, para que viniera a recoger aquella habitación todavía llena de adornos de mal gusto.
+906|%LC%FS～Equipo de After Story～%FE
+908|%LC%FSJefes de producto%FE
+910|%LC%FS関根⑳克治%FE
+911|%LC%FS照山⑳茂行%FE
+913|%LC%FSProgramación%FE
+915|%LC%FS有安⑳正樹%FE
+916|%LC%FS蒲池⑳雅也%FE
+917|%LC%FSJang Minyoung%FE
+918|%LC%FSKim Rocke%FE
+919|%LC%FSKim Wonseok%FE
+921|%LC%FSDiseño%FE
+923|%LC%FS寺田⑳光恵%FE
+924|%LC%FS菊地⑳祐也%FE
+925|%LC%FSMaeng Jinyong%FE
+926|%LC%FSChoi Nayoung%FE
+927|%LC%FSHwangbo Hun%FE
+930|%LC%FSDibujos de los eventos de After Story%FE
+932|%LC%FS川上⑳修司（有限会社アーガイル）%FE
+933|%LC%FS眞玉⑳亜矢子（有限会社アーガイル）%FE
+936|%LC%FSLimpieza de los dibujos de After Story%FE
+938|%LC%FS菊池⑳優香（有限会社アーガイル）%FE
+941|%LC%FSColor de los eventos de After Story%FE
+943|%LC%FSみっちょん%FE
+944|%LC%FS勝亦⑳綾子（Zodiac）%FE
+945|%LC%FS堀内⑳高央（株式会社エイプリル）%FE
+948|%LC%FSCoordinación gráfica de After Story%FE
+950|%LC%FS藤田⑳由紀（株式会社エイプリル）%FE
+953|%LC%FSGuion de After Story%FE
+955|%LC%FS馬場⑳卓也%FE
+958|%LC%FSSupervisión del guion de After Story%FE
+960|%LC%FS株式会社ランアンドガン%FE
+963|%LC%FSScript y depuración%FE
+965|%LC%FS松山⑳寛%FE
+966|%LC%FS片柳⑳直樹%FE
+968|%LC%FSAgradecimientos especiales%FE
+970|%LC%FS村井⑳清次%FE
+971|%LC%FS若林⑳健%FE
+972|%LC%FS藤井⑳秀男（有限会社アーガイル）%FE
+973|%LC%FS栃谷⑳誠（Zodiac）%FE
+974|%LC%FS濱田⑳功志（株式会社エイプリル）%FE
+975|%LC%FS株式会社ランアンドガン%FE
+976|%LC%FS株式会社エッチ・アイ・シー%FE
+977|%LC%FS株式会社サイバーフロント%FE
+980|%LC%FSVentas%FE
+982|%LC%FS梅本⑳昭仁%FE
+983|%LC%FS飯田⑳征弘%FE
+986|%LC%FSPromoción de ventas%FE
+988|%LC%FS高橋⑳克典%FE
+989|%LC%FS外崎⑳剛%FE
+990|%LC%FS藤本⑳徹%FE
+993|%LC%FSProducción%FE
+995|%LC%FS柴田⑳太郎%FE
+997|%LC%FSDirección%FE
+999|%LC%FS松本⑳裕介%FE
+1002|%LC%FSProducción general%FE
+1004|%LC%FS市川⑳和弘%FE
+1007|%LC%FSProducción ejecutiva%FE
+1009|%LC%FS志倉⑳千代丸%FE
+1012|%LC%FS⑱2008 5pb. / CYBERFRONT%FE

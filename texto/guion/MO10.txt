@@ -1,0 +1,419 @@
+0|...Envuelto en la luz blanca que entraba por la ventana, me desperté de forma natural.
+1|No fue el despertar forzoso y violento de siempre, ni mucho menos, sino uno ideal y placentero, como si saliera flotando a la superficie, despacio y en silencio.
+2|Rebosante de una sensación refrescante, salté de la cama con brío y bajé corriendo la escalera.
+3|Bajé corriendo la escalera... y muy bien, pero la verdad es que no tengo nada en especial que hacer.
+4|Sin saber en qué ocuparme, encendí la tele, más que nada por costumbre.
+5|¿Será una conexión en directo de algún noticiero del mediodía?
+6|La reportera de la pantalla habla a gritos, con un entusiasmo que ya molesta, para aprovechar al máximo su poco tiempo en antena.
+7|En este refrescante y despejado Día del Deporte de otoño, por todo el país se celebran numerosos eventos deportivos...
+8|Hmm, el Día del Deporte, ¿eh...?
+9|Mientras pensaba en eso y miraba la tele distraído... de repente sonó el teléfono.
+10|¿Diga?
+11|Ah, ¿Tomoya? Soy yo, soy yo.
+12|¿Qué quieres? Hoy es feriado.
+13|¿Estás libre ahora?
+14|No, estoy ocupadísimo... Así que nada, ¡adiós!
+15|Me dispuse a colgar.
+16|Por supuesto que no estoy ocupado, pero para mí se cumple la ecuación "llamada de Shin = problemas", así que le contesté eso.
+17|¡Ah, e-espera, espera! Tomoya, ¿verdad que no has pagado el castigo de la apuesta del otro día?
+18|¿Qué otro día...?
+19|No me suena...
+20|Hace dos semanas perdiste en la batalla de palabras encadenadas, ¿no?
+21|Ah, eso. Ya prescribió, ya prescribió. No quiero saber nada de algo de hace casi medio mes.
+22|El que pierde, pierde.
+23|Bueno, eso sí...%T30 Entendido. Era invitarte a almorzar en la cafetería, ¿no?
+24|Así me gusta, obediente. Entonces, a la una frente a la estación Sumisora. No llegues tarde.
+25|Okey.
+26|Hasta luego.
+27|Colgué el auricular.
+28|Miro el reloj y ya pasan de las doce.
+29|Pero si casi no queda tiempo...
+30|Salí de casa a toda prisa.
+31|Parece que Shin todavía no ha llegado.
+32|Es la una y dos minutos.
+33|...Hay que ver, el que llega tarde es él.
+34|No hacía falta salir tan apurado.
+35|Unos diez minutos después de la una apareció Shin.
+36|Oh, Tomoya, qué temprano.
+37|¡Nada de "qué temprano"! Mira que decirme a mí que no llegue tarde...
+38|Vamos, vamos, diez minutos entran en el margen de error, ¿no?
+39|Bueno, también es verdad... Bien, vamos.
+40|Es que el café gratis está más rico.
+41|Shin y yo terminamos de almorzar y ahora tomamos el café.
+42|Como el café va incluido en el menú del almuerzo, por supuesto también corría por mi cuenta.
+43|...Pero dicen que no hay nada más caro que lo gratis, ¿eh?
+44|Lo bueno es que es gratis.
+45|Qué interesado es.
+46|Hay que ver con qué gusto se toma el café.
+47|¡Ah!
+48|¿Y ahora qué? Así de repente.
+49|Se me había olvidado. Hoy salía el manga.
+50|Perdona, Tomoya, ¿me prestas unos 500 yenes? Es que, como hoy invitabas tú, no traje dinero.
+51|Anda, te lo ruego, por favor. Si no, esta noche no podré dormir.
+52|Qué remedio.
+53|Pensé "pues no duermas", pero ya estaba buscando la billetera en el bolsillo.
+54|En momentos así, uno no puede enojarse con Shin.
+55|Toma, solo 500 yenes, ¿eh?
+56|Te lo agradezco. Gracias.
+57|No es nada. Pero me los devuelves.
+58|Shin ya se ha levantado de la mesa.
+59|Qué buen tiempo hace.
+60|Tiene la cabeza en otra parte.
+61|Yo voy ahora a la librería, ¿te vienes?
+62|Sí, voy también
+63|Paso. Leo manga aquí
+64|Sí... Me paso yo también.%T30 Total, no tengo nada que hacer.
+65|Tenía ganas de leer algo para matar el tiempo.
+66|Entonces, encárgate de la cuenta. Yo voy yendo.
+67|Dicho esto, Shin se va sin más.
+68|Qué remedio...
+69|Yo también me levanté enseguida, pagué y salí del local.
+70|Para ser la tarde de un feriado, había pocos clientes.
+71|La música es tranquila y el local tiene buen ambiente.
+72|En la sección de cómics encontré enseguida a Shin.
+73|Parece que ya compró el manga que buscaba. Lo lleva bajo el brazo.
+74|Eh, cuánto tardaste. Creí que te habías ido a casa.
+75|E-este tipo...
+76|De verdad que siempre va a lo suyo.
+77|Entonces...
+78|Está aquí Minamo-chan.
+79|...me anuncia Shin sin venir a cuento.
+80|¿Eh? ¿Minamo-chan?
+81|Bueno, tampoco es para sorprenderse tanto...
+82|Que alguien de nuestra escuela venga a esta librería de siempre es de lo más natural.
+83|Debe de andar por ahí. Es que me saludó. Pensé en decirle que tú venías enseguida, pero como contigo no se puede contar...
+84|Perdona por ser alguien con quien no se puede contar.
+85|Estás libre, ¿no? Pues mira qué bien.
+86|"Mira qué bien"... No tengo ni idea de qué es lo que está tan bien, pero bueno.
+87|Bueno, ¿qué hago...?
+88|Buscar a Minamo-chan
+89|Dar una vuelta por la tienda
+90|Ya que estamos en la misma tienda, voy a buscar a Minamo-chan.
+91|...Revistas... Libros de bolsillo... Negocios... Libros de consulta... Cómics... Esto es bastante grande.
+92|En un rincón de la tienda había una sección de libros ilustrados. Los niños pequeños se amontonan alborotando.
+93|No creo que esté en un sitio así.
+94|Más allá de los libros ilustrados están los de arte y fotografía.
+95|Ahora que lo pienso, Minamo-chan dibuja...
+96|...Y justo cuando lo pensaba...
+97|...ahí estaba Minamo-chan, tal como suponía.
+98|Parece que busca algún libro frente al estante de arte.
+99|¿Qué estará buscando?
+100|Minamo-chan no se ha dado cuenta en absoluto de que estoy aquí.
+101|Sentí que no debía hablarle.
+102|En momentos así, encontrarte con un conocido resulta incómodo.
+103|Y, además, yo quería seguir mirándola un poquito más.
+104|No sé por qué... me late el corazón.
+105|Minamo-chan tomó un libro.
+106|Un libro grande y que parecía pesado.
+107|De hecho, como estaba en un estante algo alto, tuvo que ponerse de puntitas para sacarlo y casi se le cae.
+108|Minamo-chan pasa las páginas una por una y las mira como si quisiera devorarlas.
+109|Era como si intentara absorber todo lo que había en ellas.
+110|De pronto, en su cara apareció un gesto de asombro.
+111|Soltó un suspiro tan hondo que pude oírlo claramente desde donde estaba.
+112|Un suspiro de gozo, de los que suben desde el fondo del pecho cuando se tropieza con algo conmovedor.
+113|A lo mejor Minamo-chan es admiradora del pintor de ese libro... Eso pensé.
+114|Yo ya no sabía en qué momento hablarle.
+115|Sentía que una sola palabra mía rompería aquel ambiente, casi sagrado.
+116|Al rato, Minamo-chan cerró el libro y miró la contraportada.
+117|Qué aplicada es. Normalmente nadie mira ni la contra... Y entonces caí en la cuenta.
+118|Está mirando el precio.
+119|Y Minamo-chan vuelve a suspirar.
+120|Pero esta vez el suspiro no era como el de antes: era un suspiro desanimado, como si se desinflara.
+121|Con ese suspiro lo dio por terminado y devolvió el libro al estante.
+122|"¡Bien, otra vez será!"...%T30 Esa era más o menos su expresión.
+123|Una expresión compleja, mezcla de desilusión y de determinación...
+124|...Y entonces Minamo-chan se alejó con paso rápido en dirección contraria a donde yo estaba.
+125|Al final no pude hablarle en ningún momento.
+126|Busqué el libro que había estado mirando.
+127|Estaba lejos, pero al menos me acuerdo de la portada.
+128|Aquí está.%T20 Lo tomo.%T10 Pesa de verdad.
+129|El nombre del pintor que aparece en el título ya lo había oído alguna vez.
+130|Le doy la vuelta y compruebo el precio.
+131|¡Pero qué...! ¡Trece mil yenes! ¡¿No le sobra un cero?!
+132|Qué caros son los libros de arte...
+133|Mi voz de bobo resonó en toda la planta y, sin querer, miré alrededor.
+134|Uf... Menos mal que no hay nadie.
+135|Yo no entiendo del valor de la pintura.
+136|Pero Minamo-chan estuvo mirando este libro todo el rato. Como si quisiera grabárselo...
+137|No es que vaya a hacer nada, pero decidí recordarlo.
+138|El libro.%T30 El nombre y el precio.%T30 ...Ah, sí, y la editorial.
+139|Minamo-chan, ¿eh...?
+140|Con Shin aquí delante, irme a buscarla se vería demasiado evidente, y no me gusta...
+141|Voy a dar una vuelta cualquiera por la tienda.
+143|En un rincón de la tienda había una sección de libros infantiles.
+144|Los niños pequeños se amontonan ahí.
+145|Entonces, en una esquina de esa sección, encontré un libro que me llamó muchísimo la atención.
+146|Me acerco con paso decidido y lo tomo.
+147|"Enciclopedia de insectos en 3D".
+148|¡Uuuh! ¡Qué título, cómo me pica la curiosidad!
+149|¿Será uno de esos "estereogramas" que estuvieron de moda hace tiempo?
+150|Dejándome llevar por el impulso, abrí el libro de inmediato.
+151|¡¡Uuuuuuh!!
+152|Lo abro ¡y me llevo la segunda sorpresa!
+153|Resulta que no era más que un libro desplegable.
+154|A cada página que pasas, las moscas, las hormigas y los ciervos volantes que estaban plegados salen, literalmente, de un salto.
+155|Es algo primitivo y, sin embargo, esta "Enciclopedia de insectos en 3D" da no sé por qué una sensación de novedad.
+156|En un instante caí rendido ante esta enciclopedia.
+157|Lo más fabuloso es la escena de la mantis cazando, con unos movimientos que parecen de verdad...
+158|¿Qué haces?
+159|Es Shin. Me está mirando.
+160|¿Desde cuándo tienes esas aficiones?
+161|No es nada. Solo le echaba un vistazo.
+162|Tomoya, ¿viste a la chica?
+163|Sí... Digo, no, no la vi.
+164|Me hago el desentendido.
+165|¿La chica? ...Ah, Minamo-chan.
+166|No, no la he visto.
+167|Ah, bueno.
+168|Si no tienes nada que hacer, vámonos. Y oye, préstame otros 500 yenes.
+169|¿Eeeh? ¿Por qué?
+170|Es que había otro tomo. Te lo ruego, por favor. Si no, yo...
+171|Si no vas a poder dormir, qué remedio.
+172|Se los presté con generosidad. No sé por qué, me sentía espléndido.
+173|Tomoya, eres el mejor. Gracias, perdona.
+174|Shin vuelve muy contento hacia la sección de cómics.
+175|Devolví al estante el libro de arte que aún tenía en las manos.
+176|Que me viera devorando esa enciclopedia me parecía algo vergonzoso, así que le di los 500 yenes a modo de soborno por su silencio.
+179|¿Me la compro yo también? La enciclopedia de insectos en 3D...
+180|Conteniendo el deseo que me invadía, salí de la tienda con Shin.
+181|No, paso. Me quedo aquí leyendo un manga.
+182|Ah, bueno. Qué desocupado estás, tú.
+183|Mira quién habla.
+184|Entonces me voy. Ah, encárgate de la cuenta.
+185|Dicho esto, Shin sale del local sin más. Parece que va dando saltitos.
+186|Bueno, a pasar con calma la tarde del feriado.
+187|Tomé un manga cualquiera del estante del rincón y me puse a leer...
+190|......Y al cabo de un rato...
+191|Disculpe, ¿le traigo otro café?
+192|Me lo dijo, algo nervioso, el mesero que se había acercado a mi mesa.
+193|No hace falta decir que esto es una cafetería. Aquí, a diferencia de un restaurante familiar, "otro café" significa pagar otra taza.
+194|Miro alrededor y, sin que me diera cuenta, todos los clientes habían cambiado.
+195|Parece que me quedé más de la cuenta.
+196|Si no pido nada, quedo mal...
+197|Mejor me voy ya
+198|Si no pido nada, quedo mal...
+199|Ah, sí, por favor.
+200|El mesero dijo "enseguida" y se retiró al fondo.
+201|Me pareció que se quedaba aliviado. A lo mejor el encargado le había dicho algo.
+202|...El segundo café llegó en un abrir y cerrar de ojos. Tan rápido que parecía que lo tuvieran listo de antemano.
+203|Mientras sorbía el café, que estaba más bien tibio, miré por la ventana.
+204|¿Eh?
+205|La figura que pasó por un instante era, sin duda, alguien a quien yo conocía.
+206|¿Minamo-chan...?
+207|Sin tiempo ni para pagar, le dije solo unas palabras al mesero y salí corriendo del local.
+208|Ah, perdone. Ya me voy.
+209|El mesero inclina un poco la cabeza y se retira.
+211|Fui hacia el rincón del local para devolver el manga que tenía en las manos.
+213|¿Eh?
+214|La figura que pasó por un instante tras la ventana... era, sin duda, alguien a quien yo conocía.
+217|¡Minamo-chan!
+218|Se dio la vuelta... Efectivamente, era Minamo-chan.
+219|¡Ah, Tomoya-san! ¿Qué hace aquí?
+220|Estaba ahí tomando un café y te vi pasar.
+221|Se lo dije señalando hacia atrás, en dirección a la cafetería.
+222|Minamo-chan... Hoy no llevas el uniforme, ¿eh?
+223|Uah, ¿pero qué obviedad le estoy preguntando?
+224|No. Como es feriado...
+225|Minamo-chan sonríe con timidez.
+226|Me veo muy infantil. No me mire mucho, por favor. No tengo tan buen gusto como Yue-chan...
+227|Qué va. Creo que te queda bien. Estás muy linda.
+228|¡Ay, no me diga esas cosas! Me da vergüenza. ¡Ay!
+229|Se puso tan colorada que me sorprendió.
+230|Ay, siempre con sus bromas...
+231|Pensé en decirle que no era broma, pero la vi tan avergonzada que lo dejé.
+232|Eh, oiga, disculpe.
+233|Es el mesero de antes. Parece enojado.
+234|Si va a salir, ¿podría pagar?
+235|Hay que ver.%T30 ¡Pero si por eso le avisé! ¿Es que no me oyó?
+236|Son 1900 yenes.
+237|Me suelta la cantidad sin dejarme protestar. Minamo-chan también parece incómoda.
+238|De mala gana, saco la billetera y miro adentro.
+239|Un billete de mil y seis monedas de cien...%T60 ¡Uh! Me faltan 300 yenes...
+240|¿Eh? Pero, si "dos almuerzos de 800" son 1600...
+241|...¡Ah, claro! Es que yo pedí otro café.
+242|Son los 300 yenes de eso...
+243|Tomoya-san, ¿no le alcanza?
+244|Al fin llegó esa frase, y me atravesó.
+245|El mesero pone cara de "¿podría darse prisa?".
+246|Yo tengo un poco, ¿eh?
+247|¡Perdona, Minamo-chan! ¡Te lo devuelvo, te lo juro!
+248|Tome. Cuando le venga bien.
+249|Recibí respetuosamente las monedas de Minamo-chan y se lo entregué todo al mesero.
+250|Muchas gracias. Esperamos verlo de nuevo.
+251|Con cara de pocos amigos, el mesero recitó las palabras del manual y volvió a entrar en el local.
+252|...Bueno, ahora toca recuperar el honor perdido.
+253|Oye, Minamo-chan, ¿por qué no vamos a algún lado?
+254|Seguro que ahora los árboles están preciosos, con los colores del otoño. ¿Vamos al parque?
+255|Ah, pues sí. Ir con usted, Tomoya-san... Qué bonito. Ojalá hubiera traído el cuaderno de dibujo.
+256|No parece disgustarle la idea.
+257|Pero la hora... Ay, no. Se me olvidaba el tren.
+258|¿Llevabas prisa?
+259|Sí. Tengo que llegar a tiempo sin falta. Este, perdóneme. Me despido aquí.
+260|Entonces vayamos juntos a la estación.
+261|Ah, sí.
+262|Echamos a andar juntos, a paso rápido, hacia la estación.
+263|A las pocas decenas de metros, me doy cuenta.
+264|...Me olvidé el maletín en el local.
+265|Ay, eso no puede ser. Tiene que ir a buscarlo.
+266|Voy a buscarlo.%T30 Minamo-chan, no te preocupes, adelántate.
+267|Pero... Está bien.
+268|Perdona, te compensaré sin falta. Bueno, nos vemos en la escuela.
+269|Sí. No se preocupe mucho por eso. Bueno, adiós.
+270|Minamo-chan se va con una carrerita hacia la estación.
+271|Qué remedio. Hay días así.
+272|Como para quitármelo de la cabeza, corrí hacia la cafetería.
+273|Es verdad. Nos veremos otra vez en la escuela. Y entonces podremos contar lo de hoy como una anécdota graciosa.
+274|Pero a ese local no podré volver en una temporada, qué vergüenza.
+275|Corrí refunfuñando.
+276|Las tardes de otoño ya son un poco frías...
+277|Son 1600 yenes.
+280|Un billete de mil y seis monedas de cien...%T60 ¡Uh! Justo lo exacto.
+281|Bueno, menos mal que me alcanzó. Ese mesero casi me convence de pedir otro café.
+282|Saqué el dinero de la billetera y se lo di todo al mesero.
+285|...Bueno, ¿y ahora qué hago? Ya que me encontré por casualidad con Minamo-chan...
+287|Me armé de valor y se lo pregunté.
+290|No parece disgustarle la idea.
+294|Entonces vayamos juntos a la estación.
+296|Echamos a andar juntos, a paso rápido, hacia la estación.
+297|Bueno, Minamo-chan...
+298|Ah, y perdona por pararte cuando no tenías tiempo... Bueno, nos vemos en la escuela.
+300|Minamo-chan pasó por los torniquetes con una carrerita.
+301|Bueno... Daré una vuelta por la calle comercial antes de volver.
+302|No me queda ni un yen, pero total, en casa tampoco tengo nada que hacer...
+303|Con las manos en los bolsillos, regresé por donde había venido.
+304|Las tardes de otoño ya son un poco frías...
+305|Ah, e-espera, espera. ¿Qué vas a hacer con los exámenes de la semana que viene?
+306|¿Cómo que qué voy a hacer? Presentarme tal cual.
+307|¿Tal cual...? Eres increíble, como siempre.
+308|Es que a estas alturas estudiar no sirve de nada.
+309|Mmm, no lo entiendes. En los parciales, lo que preguntan ya está decidido. Basta con aprenderse solo eso.
+310|Eso sí, pero... yo no sé qué es lo que preguntan.
+311|Jejejé. Yo tampoco.
+312|...¡Pues entonces no sirve de nada!
+313|¡Por eso mismo! ¿Qué tal si formamos un frente común en la biblioteca?
+314|Si juntas a dos tontos, creo que te salen unos 2,5 tontos como mucho.
+315|¿Qué es eso de 2,5 tontos?
+316|Es una unidad nueva que la ISO aprobó hace poco. Un tonto equivale a tu nivel académico.
+317|¿La ISO? ¿Qué es eso?
+318|Un trío de música tecno. Antes eran increíbles.
+319|Vaya. Cuánto sabes.
+320|Bueno, es algo que no tendrá que ver contigo en toda tu vida, así que no hace falta ni decirlo.
+321|Ya, ya. ¿Y qué, vamos a la biblioteca o no?
+322|Estudiar con él es perder el tiempo...
+323|...Bueno, está bien, te acompaño.
+324|Entonces, a la una frente a la estación Sumisora. No llegues tarde.
+330|Metí a toda prisa las cosas de estudiar en el maletín y salí de casa.
+333|...Hay que ver, el que llega tarde es él.
+340|Nos dirigimos a la biblioteca de la escuela.
+341|La biblioteca de la escuela abre también los feriados.
+342|Adentro, otros estudiantes que habrán pensado lo mismo que nosotros estudian en silencio.
+343|Oye, sentémonos ahí.
+344|Nos instalamos en una mesa vacía junto a la ventana, donde daba el sol.
+345|"Si no estudias en casa ni en el salón, estudias en la biblioteca".%T30 Es una regla que existe desde siempre, pero ¿a qué se deberá?
+346|Si lo que se busca es silencio, tiene que haber otros lugares así.
+347|Voy a pensar en las ventajas de la biblioteca.
+348|Primero, la climatización. Los libros son más delicados de lo que parece y, para que duren, no puede haber ni demasiada humedad ni demasiado poca.
+349|Con la temperatura pasa algo parecido: además de dañar los libros, la gente que trabaja adentro estaría incómoda.
+350|O sea que, en cuanto a climatización, se mantiene en un estado de lo más agradable.
+351|Y, por lo demás, quizá que uno puede esperar nuevos encuentros.
+352|La biblioteca es de la escuela, pero los feriados también puede usarla el público en general.
+353|O sea que no solo la usan los estudiantes de nuestra escuela.
+354|Una chica hermosa que estudia callada, sin levantar la vista.
+355|La goma que yo tenía sobre la mesa sale rodando hasta sus pies.
+356|"Ah, perdona", diría yo, metiéndome bajo la mesa; pero ella también se agacharía a recoger la goma y ahí abajo nos encontraríamos cara a cara, "hola", y todo eso.
+357|Oye, ¿qué haces ahí en las nubes?
+358|El que tenía al lado era este. A partir de ahora vendré solo.
+359|Empezamos sin mucho entusiasmo algo parecido a estudiar.
+360|Shin sacó de una carpeta de anillas las hojas que nos habían dado en la escuela.
+361|¿...Mm? ¿Una carpeta de anillas?
+362|¿Cómo las sujeta ahí? Si a esas hojas les faltan casi todos los agujeros.
+363|¿Cómo les hiciste los agujeros?
+364|Mm, ¿a esto? Pues mira, existe un prodigio de la civilización que convierte el papel normal en hojas de carpeta.
+365|Dicho esto, Shin sacó del maletín algo parecido a una regla larga y una perforadora pequeña.
+366|La regla tiene muescas en varios puntos, y la perforadora, unos salientes que encajan en ellas.
+367|La regla parece ser varias veces más larga que la perforadora.
+368|A ver, préstamela.
+369|Le quité la perforadora de la mano y la probé en mi cuaderno.
+370|Clac.
+371|En el borde del cuaderno aparecieron seis agujeros.
+372|Ya veo: si haces coincidir los salientes y perforas varias veces, salen agujeros de arriba abajo, y todos a la misma distancia.
+373|Me sentí ligeramente conmovido.
+374|Es genial, ¿no? Con esto puedes archivar cualquier cosa.
+375|Sí que es genial. ¿Dónde la venden?
+376|¿Mm? La encontré en la papelería de la calle comercial.
+377|...Luego iré a comprarla.
+381|Bueno, yo ya me voy yendo. ¿Tú qué haces?
+382|Entonces yo también me voy.
+383|Salimos de la biblioteca.
+384|Bueno, yo me quedo aquí. Tú vas a comprar eso, ¿no?
+385|Uh... ¡¿Cómo lo supiste?!
+386|No, es que tenías cara de quererla.
+387|¿Tenía esa cara?
+388|Sí, clarísima.
+389|...Mmm, tendré que ir con más cuidado.
+390|Bueno, yo me voy. Hasta luego.
+391|Sí. Hasta mañana.
+393|Después de despedir a Shin, volví a la calle comercial.
+394|¿Dónde estará la papelería?
+395|Me arrepentí de no haberle preguntado dónde estaba, pero como la calle comercial no es tan grande, la encontré tras andar unos diez minutos.
+396|Así que es aquí...
+397|Ahora que lo pienso, nunca había entrado en esta tienda.
+398|Es que, para comprar papelería, normalmente basta con ir a la tienda 24 horas.
+402|Ya con lo que buscaba en mi poder, y ya que estaba ahí, decidí curiosear por la calle comercial.
+403|...Oh, un videojuego nuevo.
+404|Estas zapatillas las quería yo...%T30 Pero, si están casi agotadas, ¿por qué las venden aquí y a este precio?%T30 ¿...Serán piratas?
+405|Malo...
+406|Si me quedo aquí, me voy a dejar la billetera vacía.
+407|Mejor voy a la tienda de mascotas, que alegra el corazón.
+408|La tienda de mascotas de esta calle tiene de todo: peces tropicales, animalitos, reptiles... Todo menos mascotas grandes, perros y gatos.
+409|Aunque lo que más venden son cosas de uso diario para ellas, como comida y rascadores.
+410|Vaya, si es Tomoya-kun.
+411|...Es Koyomi-san...
+412|¿Qué haces por estos lados...? Bueno, "por estos lados" tampoco, la escuela está aquí cerca.
+413|Hola.
+414|Hola. ¿Y qué haces aquí?
+415|Hoy fui a la biblioteca a estudiar.
+416|Vaya, así que estudias. Qué bien.
+417|¿Y usted, Koyomi-san?
+418|...Al decirlo, me fijé en la bolsa de papel que llevaba en brazos.
+419|Ah, ¿esto? Son semillas de girasol para Kakuteki.
+420|¿Kakuteki?
+421|Mi hámster. Tengo un hámster ruso que se llama Kakuteki-kun.
+422|Vaya, así que tiene una mascota.
+423|También está Namul-chan. Esa es una hámster roborovski. Un día te los enseño.
+424|Kakuteki y Namul... Son todo nombres de comida coreana...
+425|¿Los va a llevar a la escuela?
+426|Bueno, bueno, ya veremos. Por cierto, Tomoya-kun, ¿tú qué viniste a comprar?
+427|Es que un amigo tenía esta perforadora y me dieron ganas de tener una.%T30 Y, además, la cena.
+428|Vaya, ¿cocinas tú mismo, Tomoya-kun?
+429|...Para nada. Compro platos preparados, comida para llevar...
+430|¿Eeeh? ¿Cómo es eso? Es malo para la salud.
+431|Es que no sé cocinar, y este mes mis padres no están...
+432|Ah, ya...
+433|Le expliqué a Koyomi-san que mi padre trabaja lejos de casa y que este mes mi madre también se quedó a vivir con él.
+434|Este mes tengo que conseguirme la comida yo solo, todos los días.
+435|Koyomi-san se quedó pensando un momento y volvió a mirarme.
+436|Oye, ¿quieres que un día te prepare la comida? Hoy no puedo porque luego tengo algo que hacer, pero de mañana en adelante, sí.
+437|¡...!
+438|Me sorprendió el repentino ofrecimiento de Koyomi-san.
+439|¿Qué hago? ¿Estará bien aprovecharme de su amabilidad...?
+440|Mmm...
+441|...Ah, ¿me estoy entrometiendo? Entonces, otro día...
+442|¡Ah, no, no, para nada! Al contrario, me alegra mucho. Este, entonces, otro día...
+443|¡Qué bien! Entonces, otro día, ¿eh? Me voy a esforzar.
+444|Koyomi-san echó un vistazo a su reloj de pulsera y puso cara de apuro.
+445|Ay, no, qué tarde es. Me voy. Otro día, ¿eh? ¡Adiós!
+446|Adiós.
+447|Koyomi-san se fue calle abajo a toda prisa.
+448|...Es una persona bastante agitada...
+449|...Pero la comida, ¿eh...?
+450|Intenté imaginarme a Koyomi-san en la cocina.
+451|...Pero siempre se me mezcla con la imagen de mi madre y no hay manera.
+452|Qué lamentable es mi falta de imaginación.
+453|Apenas son las seis, pero ya está todo oscuro.
+454|A partir de ahora los días se irán acortando poco a poco.
+455|Da un poco de tristeza, pero también me alegra poder sentir el paso de las estaciones.
+456|...Jejé.
+457|Hoy conseguí lo que quería. Me sentía de buen humor.
+458|Subí al tren que acababa de entrar en el andén y me fui a casa.
+459|Quizá porque hoy conseguí un objeto nuevo, o quizá gracias a Koyomi-san, me sentía de buen humor.

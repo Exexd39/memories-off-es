@@ -1,0 +1,499 @@
+0|Terminan todas las clases, la tutoría... y el tiempo pasa como siempre.
+1|Y yo me encamino a la biblioteca, donde está Shion. Últimamente ya es como una costumbre diaria.
+2|¿Desde cuándo será...? Cómo empezó, ya no lo tengo claro.
+3|Bueno, eso es lo de menos.
+4|Basta con que ahora estemos ella y yo. No sirve de nada mirar atrás.
+5|Pero yo me daba cuenta de que esa idea me la había fabricado a la fuerza.
+6|...¿El pasado no es más que pasado?
+7|...¿Ayaka es ya parte del pasado?
+8|......
+9|...
+13|A-ah, sí. Buenas tardes.
+14|Por lo visto, sin darme cuenta, había abierto la pesada puerta de la biblioteca.
+15|¿Le ocurre algo?
+16|...Ah, no. Solo estaba pensando un poco. Estoy bien.
+18|Shion vuelve a concentrarse en su lectura.
+19|Yo también quería estar un rato solo...
+20|Me alejé sin hacer ruido, para no molestarla.
+21|Me senté al fondo de la biblioteca, como siempre, y me quedé mirando distraído por la ventana.
+22|Las hojas de los árboles del patio bailan con el viento y empiezan a caer, una tras otra.
+23|(...Ya casi llega el frío.)
+24|Me quedé así un buen rato, con la mente en blanco.
+25|Sin pensar en nada...%K No, sin querer pensar...
+26|¿Qué le ocurre?
+27|Cuando me di cuenta, Shion estaba delante de mí, mirándome con ojos serenos.
+28|Ah, ¿ya terminaste?
+30|Bueno, vámonos a casa.
+32|Como siempre, dejamos atrás, uno al lado del otro, la biblioteca vacía.
+33|¿Como siempre...?
+34|¿Y eso desde cuándo?
+35|¿Es algo que vaya a durar?
+36|...No, hoy le estoy dando demasiadas vueltas a todo.
+37|¿De verdad se encuentra bien?
+38|Sí, solo pensaba que está haciendo frío.
+39|...Ayer dijo lo mismo.
+40|Shion me mira con recelo.
+41|Lo único que tengo claro ahora es...
+42|No me pongas esa cara.
+43|¿Eh? ¿Qué cara...?
+44|Sí: no debo permitir que ponga esa cara.
+45|Algo dentro de mí me lo gritaba con fuerza, con muchísima fuerza.
+46|Bien, ¿pasamos por aquella cafetería?
+47|...Pero se nos hará tarde.
+48|Si hace falta, te acompaño a casa. No hay problema.
+49|Ya veo... De acuerdo.
+50|Shion y yo fuimos a la cafetería de la otra vez, aquella en la que trabaja la hermana de Shin.
+51|Como era de esperar a esas horas de la tarde, estaba bastante animada.
+52|¡Bienvenidos! ¿Mesa para dos?
+54|Por aquí, por favor.
+55|Por lo visto, hoy tampoco tendremos que esperar.
+56|Me dio pena por los cuatro que ya estaban esperando, pero nos sentamos en la mesa que nos indicaron.
+57|Entonces, un Orange Pekoe.
+58|Lo mismo para mí.
+59|Muy bien. Un momentito, por favor.
+60|Al rato nos trajeron el té, bien caliente... Y entonces...
+61|¡Ah!
+62|La camarera, que ya había llegado hasta nosotros, tropezó con algo, perdió el equilibrio y...
+63|Proteger a Shion
+64|Avisar a Shion
+65|¡Cuidado!
+66|¡Ay!
+67|Al oírme, Shion se echó atrás de inmediato.
+68|El té hirviendo cae justo donde estaba ella hasta hacía un momento.
+69|¡P-perdonen! ¡¡Les traigo otro ahora mismo!!
+70|Tras limpiarlo todo, la camarera se fue corriendo a buscar otro.
+71|¿Estás bien?
+72|Sí. Gracias a usted, parece que estoy ilesa.
+73|Uf, menos mal. Si a la señorita la tengo por ahí hasta estas horas y, encima, se me quema, tu papá me regaña.
+75|Je, je, je.
+76|Ji, ji, ji.
+77|Shion y yo nos reímos por lo bajo.
+78|Aunque... la cara que puso Shion al esquivar el té...
+79|Nunca la había visto con una cara tan desesperada.
+80|Al pensarlo, se me escapa una sonrisa.
+83|Al final, nos quedamos en la cafetería hasta que oscureció.
+84|Al salir, Shion, no sé por qué, dejó de hablar.
+85|No había más que un silencio incómodo...
+86|Oye, ya es tarde. ¿Te acompaño a casa?
+87|......
+88|¿Qué te pasa? Llevas un rato callada... ¿Dije algo malo?
+89|No... No es eso... Solo que...
+90|¿Solo que...?
+91|...Solo que... es usted demasiado bueno, Tomoya-san... Por eso, yo...
+92|En sus ojos veo brillar unas lágrimas.
+93|¿Eh? ¿Q-qué te pasa?
+94|...Perdóneme... Que tenga un... buen...
+95|Y Shion se fue corriendo.
+96|Todo fue tan repentino que no pude hacer más que quedarme mirando.
+97|Ya no quedaba nada de la cordialidad de hacía un momento.
+98|Era como si aquel instante hubiera sido una mentira...
+99|Y así, sin más, volví a casa.
+101|Sin pensar en nada, saqué el brazo para intentar proteger a Shion.
+102|¡Ah!
+103|¡Ay! ¡Ayayayay! ¡¡Quema, quema!!
+104|La taza que se cayó de la bandeja me dio de lleno en el brazo.
+105|Y, claro, también me cayó encima el té recién hecho, hirviendo.
+106|¡P-perdone!
+107|La camarera, apurada, me limpia el brazo con una toalla fría.%K Ay, qué susto...
+110|...
+112|No sé por qué, Shion me mira con cara de enojada.
+113|¿Qué pasa? ¿Por qué pones esa cara?
+114|...¿Por qué...?
+116|¡¿Por qué haces todo eso?! ¡Es peligroso!
+117|Al oírla, unas estudiantes de la mesa de enfrente se volvieron. Era una voz demasiado fuerte para Shion.
+118|Porque la que estaba en peligro eras tú, Shion.
+119|Si el que está en peligro es usted, es lo mismo.
+120|Lo mío da igual, con tal de que tú estés bien.
+121|...Por eso... Es usted demasiado bueno, Tomoya-san... Por eso, yo...
+125|Sin decir nada más, Shion se levantó y salió de la cafetería.
+129|¿Qué? ¿Qué fue lo que pasó?
+130|¿Acaso no la ayudé...?
+131|No lo entiendo...
+132|Todos me miraban como a un bicho raro; no lo pude aguantar y me fui de ahí.
+133|Pero... sigo sin entenderlo...
+134|No me quedó más que volver a casa solo.
+135|Mañana... se lo preguntaré...
+136|Hacía muchísimo que un día no se me hacía tan largo.
+137|Así de largo, y así de duro por dentro, fue el día que pasé.
+138|En clase no me entraba nada. Ni siquiera me llegaban las voces de mis compañeros.
+139|Yo... no hacía otra cosa que pensar en ella...
+140|Y sonó por toda la escuela la campana del final de las clases.
+141|Decidí esperar a que no quedara nadie en la biblioteca para ir a verla.
+142|Subo las escaleras de siempre y abro la puerta de siempre.
+143|Dentro de la biblioteca no se ve a nadie más que a ella.
+144|...Como siempre, estaba sentada tras el mostrador.
+145|Sí, como siempre...
+147|...Buenas tardes... Ha venido usted...
+148|Sí. Si me quedaba como ayer, no me iba a poder quedar tranquilo.
+149|Perdóneme...
+150|No hace falta que me lo digas
+151|Así no puedo entenderte
+152|Le hablé con dulzura, porque, al fondo del mostrador, volvía a estar a punto de llorar.
+153|Tranquila, Shion. Si te hace daño, no tienes por qué contármelo.
+155|De pronto, tras el mostrador, Shion rompió a llorar.
+156|Perdóname... Yo... no puedo... No puedo...
+157|("No puedo...")
+158|Esas palabras se me repiten por dentro una y otra vez.
+159|A lo mejor... yo tampoco puedo.
+160|Sin que yo lo decidiera, los pies me llevaban hacia la puerta por la que acababa de entrar.
+161|Ahora no podía hacer otra cosa.
+162|Yo no soy capaz de protegerla... Será eso.
+163|Parece que... volví a perder...
+164|Algo valioso. Algo insustituible.%K ¿Será que eso no vuelve a tenerse nunca?
+165|¿Qué es lo que no puedes?
+166|Sea como sea, si no la escucho, no voy a entender nada.
+167|Oye, si solo lloras, no puedo entenderte. Así no se arregla nada.
+169|Vamos... hacia adelante. Yo estoy contigo.
+170|...Perdóneme... de verdad...
+171|Shion solloza, y aun así intenta sonreír a la fuerza.
+172|Sé que no era el momento, pero, al verla así, sentí una ternura que no me cabía en el pecho.
+173|Vamos, pon la cara de siempre.
+174|...¿La mía de siempre... la que no expresa nada?
+176|Las palabras que se le escaparon me sorprendieron.
+177|...No expreso nada. No me intereso por nada, me digan lo que me digan. ...Soy fría... Siendo yo así, ¿por qué? ¿Por qué lo hace?
+178|Dudé un instante. Es verdad que dentro de mí había algo que no me dejaba contestar enseguida.
+179|Pero me sacudí esos pensamientos y le dije:
+180|Porque... te quiero, Shion.%K A ti, tal como eres.
+181|...Al fin se lo dije.%K Pero... es la verdad.
+182|Es, sin ninguna duda, lo que siento ahora.
+183|...¿A mí? ¿Siendo como soy?
+184|Sí. A ti... así como eres.
+185|¿Para qué tienes que fingir así? Si tú, Shion... como mejor estás es siendo tú misma...
+186|Me acordé de las distintas expresiones que le había visto a Shion en estos últimos días.
+187|La tristeza,%T60 el enojo,%T60 la alegría...%T60 Aquella sonrisa.
+188|Perdóname... Yo... tenía miedo...
+189|Dándose cuenta o no, Shion también había cambiado su manera de hablar.
+190|¿Miedo...? ¿De qué...?
+191|Es que...
+192|Shion vuelve a callarse. En la biblioteca, ya vacía, reina el silencio de los dos.
+195|Al final, como si se hubiera decidido, Shion empezó a hablar.
+196|De su... pasado...
+199|Yo... he ido con mi padre de un país a otro.
+200|Países cálidos, países fríos. Países en lo alto, países junto al mar.
+201|Es verdad que despedirme de cada uno de ellos era muy triste...
+202|Pero también era el principio de nuevos encuentros.
+203|Mi padre me lo enseñó así, y a mí me parecía lo más natural.
+204|Por eso, todavía hoy sigo en contacto, por carta o por teléfono, con mis amigos de casi todos esos países...
+205|Todos... son tan buenas personas... Como tú...
+206|Shion vuelve a ahogarse en sollozos.%K Yo esperé en silencio a que se calmara.
+209|Perdona. Solo hablo yo.
+210|Qué va. Que me lo cuentes... me alegra.
+211|...Sigo, entonces... Llevé esa vida desde que era pequeña.
+212|Desde los tiempos en que todavía estaba mi madre...
+213|Ah, aún no te lo había contado: mi madre era mestiza.
+214|Mi abuelo era del norte de Europa, y mi abuela, japonesa.
+215|...O sea que yo tengo una cuarta parte de sangre extranjera.
+216|Mira, el color de mis ojos... es un poco distinto, ¿ves?... Solo un poquito...
+217|Pero ese poquito fue el problema.
+218|Ya te conté que había estado antes en Japón, ¿verdad?
+219|...Fue en el Japón de hace unos diez años...
+220|Por deseo de mi padre, en cualquier país iba, en principio, a las escuelas de ahí.
+221|...Esta vez, como ya sabía que vendría a Japón, iba también a una escuela japonesa...
+222|Pero aquella otra vez todo fue muy repentino.
+223|Por eso, yo... no sabía hablar bien japonés.
+224|Claro que mi padre me hablaba siempre en japonés, pero pasaba mucho más tiempo con otra gente, hablando otros idiomas...
+225|...Y mis compañeros de Japón me llamaban "extranjera" y se metían conmigo.
+226|Es verdad que en otros países también lo pasé mal alguna vez por ser asiática, pero no me esperaba que en mi propio país...
+227|Y no eran solo los compañeros: también sus padres, y hasta los profesores, me llamaban "extranjera".
+228|Fue muy, muy triste...
+229|¿Por qué? Si tengo la misma piel, el mismo pelo, la misma sangre...
+230|¿Porque el color de mis ojos es un poco distinto? ¿Porque hablo un poco raro?
+231|Un poco, un poco, un poco...
+232|Pero, por lo visto, para ellos era un abismo enorme y muy hondo.
+233|Cuando me di cuenta, decidí ponerme una máscara.
+234|Una máscara ridícula, que solo me pongo cuando vengo a mi propio país.
+235|"Yo no los miro a ustedes. Así que no me miren ustedes a mí..."
+236|"Déjenme en paz."
+237|También esta vez, al venir a Japón, pensaba así...
+238|Y, de hecho, me puse la máscara y rechacé el trato con todos.
+239|...Pero estabas tú...
+240|Cuando te vi por primera vez, no pensé nada en especial.
+241|Pero, de tanto encontrarnos... ¿Qué clase de persona será? ¿En qué estará pensando?
+242|No podía negar que empezaba a sentir curiosidad.
+243|Al final... parece que... delante de ti, me quité la máscara.
+244|Pero... eso... da mucho miedo. ¡Me da miedo!
+245|Quiero seguir mirándote... ¡pero me sigue dando miedo!
+246|Sin secarse siquiera los lagrimones, Shion me abrió su corazón.
+247|...Pero si ya estás yendo hacia adelante.
+248|...¿Eh?
+249|En cuanto te quitaste esa máscara, ya diste un paso adelante, Shion.
+250|Lo demás, poco a poco, sin forzarte.%K Si te da miedo... yo estoy contigo.
+251|Tomoya...-san...
+252|Además, hoy en día nadie se va a meter contigo por una cosa así.
+253|Creo que la misma profesora de Inglés solo se enojó porque estabas leyendo en su clase.
+254|Y en nuestro salón, sobre todo, no hay más que bobos. No va a haber ningún problema.
+255|Al contrario, seguro que te haces popular.
+257|Así que, si sola te cuesta, basta con que caminemos todos juntos.
+258|Yo, al menos, te acompaño hasta el final.
+259|...Mu... chas... gracias...
+260|¡Pero qué dices! Si somos amigos.
+261|Ami... gos...
+262|Claro. Todos somos amigos.%K Bueno, tú eres una amiga especialmente importante para mí, Shion.
+263|...¿De verdad?
+264|¡Por supuesto!
+265|Hice el gesto de sacar pecho.
+266|...Ja, jajajajá.
+267|Oh, te reíste.%T60 Eso, esa cara está muy bien. Creo que lo mejor es ser uno mismo.
+268|¡Jajajajajajá!
+269|Y ahí, en la biblioteca vacía, nos miramos a la cara y nos reímos con toda el alma.
+270|Solo nuestras voces resuenan por la sala silenciosa.
+271|Hacía mucho que yo tampoco me reía tanto...
+274|Decidimos pasar un rato en la cafetería, hasta que a Shion se le borraran las huellas de las lágrimas.
+275|...¿Todavía tengo... los ojos rojos?
+276|Sí. Pareces un conejito de verdad.
+277|Ay, no... Qué vergüenza...
+278|Y que lo digas. Hasta parece que el malo soy yo.
+279|Es que... ¿acaso no lo es?
+280|¿Eh? ¡¿Yo qué hice?!
+281|...Es una broma. Creo que usted es una persona estupenda, Tomoya-san.
+282|Lo dijo mirándome de frente, con los ojos todavía rojos.
+283|B-bueno... Si me lo dices así, a la cara, me da vergüenza. Aunque, claro, es la pura verdad.
+284|Ji, jijijí.
+285|Eso, eso, así, riéndote.
+286|...Este es su poder, ¿verdad, Tomoya-san?
+287|¿Eh? ¿Mi poder?
+288|Sí. El libro que leía yo la otra vez... Su protagonista vive en un mundo donde todos pueden usar un poder misterioso, menos él.
+289|Y sale de viaje a buscar su propio poder...
+290|No es solo ahora: cuando habla de libros, Shion se llena de vida.%K Pero esa historia... Recuerdo que ella también...
+291|Su poder era la "suerte". Ese poder lo protegió durante todo el viaje... Aunque él, claro, no se daba cuenta.
+292|En el fondo, creo que los poderes son eso. Puede que uno mismo no se dé cuenta. Pero, cuando te das cuenta, puedes ser todavía más feliz...
+293|...¿Quieres decir que yo tampoco me he dado cuenta?
+294|Mmm... Quién sabe.
+295|Que me duermo enseguida... Que me como cualquier cosa...%K ¿O eso son habilidades?
+296|...
+297|¿O que en realidad puedo volar a 120 kilómetros por hora? ¿O que echo fuego por la boca y, con los rayos que me salen de los ojos, puedo ayudar a la gente que pasa frío?
+298|Jajajá. No creo que sea nada de eso.
+299|Entonces, ¿tú qué crees que es, Shion?
+300|...¿Un déjà vu...?
+301|...Yo... creo que su poder, Tomoya-san, es su propia existencia. A su lado me siento tranquila, puedo ser sincera... Ese es su poder.
+302|A ver, ¿y cuál es mi poder?
+303|Mmm, a ver... Con que estés, Tomoya, basta. Basta con que estés conmigo. Eres divertidísimo, y siento que yo también soy yo...
+304|¿Qué es eso...? No lo entiendo muy bien.
+305|Jijijí.
+306|No era ningún déjà vu.%K Ahora, años después, ella me decía las mismas palabras que ella.
+310|...¿no cree?
+311|Mm, ah... ¿Eh?
+312|¿Se encuentra bien? Se quedó callado de repente... ¿He dicho algo que lo molestara?
+313|No, solo me acordaba de algo de antes.%K Es que alguien me dijo una vez algo parecido.
+314|Ya veo... Creo que esa persona y yo nos llevaríamos bien.
+315|...Sí...%T30 Es verdad.
+316|Preséntemela algún día.
+318|Una media hora después, tras comprobar cómo tenía los ojos, cada uno se fue a su casa.
+319|...Y hoy, al despedirnos, Shion...
+320|¡Bien! ¡¡Que tenga un buen día!!
+321|Parecía haberse recuperado del todo.
+322|Contármelo le había quitado, por lo visto, todo el peso de encima.
+323|Ahora... el que falta soy yo...
+324|Sí, falta lo de ella...
+325|Aquella noche, tumbado en la cama, miré por casualidad la estantería.
+326|...Y, al hacerlo, me saltó a la vista la portada de aquel libro...
+327|Y, sin pensarlo, empecé a pasar las páginas.
+328|Sí, sin pensarlo.%T60 Con toda naturalidad.
+329|(Es verdad... Si es buenísimo.)
+330|Cuando me di cuenta, ya era más de la una de la madrugada.%K Rayos, a dormir ya...
+331|......
+332|...
+333|¿Mm?
+334|Ya arropado, caí en la cuenta de una cosa.
+335|...Aquel libro...%T60 lo pude leer...
+336|Yo... ¿pude leer aquel libro...?
+337|Y, al mismo tiempo, nació en mí una decisión.
+338|Ya solo falto yo.%K Sí, solo yo.
+341|Y caí en un sueño profundo.
+342|...En el sueño de aquella noche... apareció Shion, sonriendo a la luz del atardecer...
+343|Me despertó el bullicio del salón.%K Vaya, ya es la hora del almuerzo.
+344|Qué bien se duerme cuando no hay exámenes.
+345|Bueno, voy a conseguir un pan, como siempre.
+346|¡Señora, deme ese, ese y ese!
+347|Marchando. ...Vaya, cuánto tiempo sin verte.
+348|La señora de la cooperativa me sonrió con toda la cara llena de arrugas.
+349|Sí. Es que un tiempo me traje el almuerzo de casa... Viviendo solo, la plata no alcanza.
+350|No, no, si eso es lo mejor. Es cien veces mejor prepararse el almuerzo que comprar pan.
+351|Pero entonces sale perdiendo usted, señora.
+352|¡Ah, también es verdad! Me ganaste. ¡Jajajajá!
+353|Tras charlar un rato con la señora de la cooperativa, a la que hacía tiempo que no veía, me fui yo solo al patio.
+354|El viento que sopla afuera es más frío cada día.
+355|Bueno, ya casi es noviembre, así que es normal...
+356|Y, tal como esperaba, ella estaba en aquel lugar.
+357|En el lugar donde hablamos por primera vez.
+358|Exactamente igual que entonces, picoteaba de su pequeña caja de almuerzo.
+361|...¿Puedo comer contigo?
+362|...Adelante.
+363|Si no recuerdo mal... aquella vez, después de esto, se levantó y se fue.
+364|Quizá hoy también...%K Sin querer, me asomé a mirarle la cara.
+366|Por lo visto, me preocupaba por nada.
+367|No da señales de levantarse y sigue comiendo como si tal cosa.
+368|No, es que me acordé de que también fue aquí donde hablamos en serio por primera vez, Shion...
+369|Es cierto... Aquella vez fui muy descortés con usted.
+370|Y esa... manera de hablar, ¿no la vas a cambiar?
+371|Es que... ya se me ha hecho costumbre...
+372|Sí, pensándolo bien, todo empezó aquí.
+373|Si aquel día yo no hubiera venido aquí...
+374|Si yo... no hubiera venido aquí...
+376|Me sorprendió muchísimo: fue como si me leyera el pensamiento.
+377|no nos habríamos conocido.
+378|Sí. Es verdad.
+379|Sí, fue una extraña casualidad del destino.
+380|Parece que ella piensa lo mismo.
+381|...¿Es ahora o nunca? Contarle... aquello...
+382|Desde el fondo del corazón me llega una voz oscura.
+383|(Quiero que me escuches.)
+384|...Pero ¿qué gano con contárselo?
+385|¿No será, al final, cargarla también a ella con mi culpa?
+386|¿No será que quiero escapar así de esa culpa?
+387|¿Le ocurre algo...?
+388|Shion me mira con cara de preocupación.
+389|Esa expresión me hizo decidirme.
+390|Eso es, no debo permitir que ponga esa cara...
+391|No, no es nada. Solo estoy un poco cansado.
+392|...Miente...
+393|Al decirlo, Shion me miró con una expresión de enojo que parecía también resignación.
+394|...Cuéntemelo... todo, por favor. ¿O es que conmigo no le basta...?
+395|¡Claro que no es eso! Yo a ti, Shion...
+396|...Usted me oculta algo, ¿verdad? Dígamelo. Ayer, yo se lo dije todo.
+397|Ni siquiera hacía falta que me atravesara con esa mirada: ya no tenía cómo resistirme.
+398|...Tienes razón... ¿Por dónde empiezo...?
+399|Por el principio, por favor.
+400|Lo dice con toda firmeza. Pero no pude ver su expresión, oculta tras el largo pelo.
+401|Sí... Yo tenía una amiga de la infancia...
+402|¿Es... Ayaka-san?
+403|Sí, ella...
+404|Ahora que lo pienso, varias veces confundí a Shion con ella.%K Qué feo de mi parte.
+405|Y, tras asentir sin fuerzas, empecé a contarle, en voz baja, lo que habíamos sido Ayaka y yo.
+406|Que yo la había querido de verdad...
+407|y que la había perdido para siempre...
+409|Fue lo único que dijo al escucharme. Con la cabeza baja, no quiso levantar la cara.
+412|Pasa un silencio pesado.
+415|La campana.
+417|Y volvimos al salón sin decir una palabra.
+418|¡Hola! ¿Qué hacen los dos juntitos?
+419|Shin, que no se pierde una, se acercó al vernos. Pero no me quedaban fuerzas ni para hacerle caso.
+420|¿Qué pasa? Qué poco simpático estás...
+421|Dejé a Shin quejándose solo y me senté en mi sitio.
+422|.........
+423|......
+424|...
+425|...Toc, toc.
+426|Alguien me toca la espalda con el dedo.
+427|Hay que ver, la clase ya va a empezar. Sí que es pesado este Shin.
+428|...Tenga...
+429|Pero, contra lo que esperaba, detrás de mí estaba Shion.
+430|Mirándome con ojos tristes, me entregó un papel y volvió a su sitio.
+431|(¿Qué será...?)
+432|En el papel, una sola frase:
+434|%C0000%LC%FSYo soy yo%FE
+435|No decía nada más.
+436|...Es natural.%K Ella no es otra que ella. No es Ayaka.%K Y yo, sin embargo...
+437|Pasé toda la clase atormentado por un remordimiento indescriptible.
+438|Un tiempo larguísimo...
+439|El mismo pensamiento me da vueltas y vueltas en la cabeza.
+440|Ya no sé ni qué hacen ni de qué hablan los que me rodean.
+441|Eso me da igual.%K Que alguien me ayude.%K Alguien...
+442|¿Me sirve cualquiera?
+443|Con tal de que me salve...
+444|¿Quien sea?
+445|¿De verdad?
+446|...No, no me sirve cualquiera.
+447|En alguna parte dentro de mí, algo se oponía con todas sus fuerzas.
+448|En medio de aquella confusión, comprendí que al menos en eso no me equivocaba.
+449|No me sirve cualquiera.
+450|Pero ella...
+451|No, tiene que ser ella...
+452|Sí, quiero que me ayude ella.
+453|Para poder cortar con este sentimiento.
+454|Para librarme de las ataduras del pasado, necesito su ayuda.
+455|...Ella ya no está.%K Es decir, es el pasado.
+456|El pasado no es más que una suma de puntos de paso...%K Sí, yo tengo un futuro.
+457|Lo que necesito es el presente...%K y a ella, que es mi futuro...%K Al llegar a esa idea, sentí que todo se iluminaba de golpe ante mí...
+458|Cuando miré a mi alrededor, la tutoría ya había terminado.
+459|Esto no puede quedar así. Tengo que buscarla...
+460|¡Shion!
+461|Al oírme llamarla de pronto por su nombre, algunos compañeros se volvieron; pero no estaba como para preocuparme por eso.
+462|...¿Qué desea...?
+463|Tal como me temía, la cara de Shion había recuperado la inexpresiva máscara de antes.
+464|...Tengo... que hablar contigo.
+465|...De acuerdo. Lo esperaré en la biblioteca.
+466|Dejó dicho eso, y se fue del salón...
+467|En aquel lugar lleno de recuerdos, volví a tener una sensación extraña.
+468|Al abrir la pesada puerta, lo primero que salta a la vista es un cuadro occidental bastante siniestro.
+469|En la mesa del fondo, unas alumnas que estudian.
+470|Y, por supuesto, tras el mostrador...
+473|Como la primera vez que nos vimos en este lugar, nos saludamos igual que dos desconocidos.
+474|Ahora que lo pienso, aquella vez tropecé con este escalón y me caí...
+475|Todo, absolutamente todo, me despierta recuerdos.
+476|Al darme cuenta, a estas alturas, de lo mucho que habían crecido dentro de mí estos pocos días, me quedé un rato aturdido.
+478|N-no. Estoy bien.
+479|El pasado se repite... ¿Está bien que sea así?
+480|¿Voy a perderla así...?
+481|Shion...
+483|Al oírme, se volvió y me miró de frente.
+484|Quiero... que hablemos.
+485|Sí... Pero le ruego que guarde silencio en la biblioteca.
+486|...Ya lo sé. Cuando te vayas a ir, avísame.
+487|Dicho esto, me fui al fondo de la biblioteca...%K a la mesa donde una vez estudiamos juntos para los exámenes.
+488|Ahora... solo queda esperar.
+489|No voy a poner más excusas.
+490|Lo único que puedo hacer... es creer en ella.
+495|...Es hora de cerrar.
+496|A-ah, sí. Perdona.
+497|Por lo visto, me había quedado dormido.
+498|Pero hoy ni siquiera tuve ánimos para soñar.
+499|Ante mí, Shion seguía de pie, inexpresiva.
+500|...¿Hablamos?
+501|Sí. Pero ¿ya puedes dejar la biblioteca?
+502|...Ya no queda nadie... Solo estamos nosotros dos.
+503|Como para darle la razón, la biblioteca está sumida en el silencio.
+504|Tanto, que me pregunto si le llegarán los latidos de mi corazón, que está a punto de estallar.
+505|Ya veo... Entonces, hablemos aquí.
+507|Vuelve a mirarme, con firmeza.
+508|En el fondo de sus ojos se adivina una voluntad de hierro.
+509|Aunque no sé en qué consiste...
+510|Es la continuación de lo que hablamos al mediodía.
+512|Yo... quería mucho a alguien...
+514|Éramos amigos de la infancia; era alegre,%T30 era dulce,%T30 de verdad...
+518|Cuando por fin quedé libre y salí del edificio, unas gotas frías, cada vez más seguidas, me rozaron la mejilla.
+520|Pero entonces yo...
+521|.........
+538|......
+545|............
+546|...............
+557|...estaba tirado%T30 ...un paraguas blanco, abierto,%T30 meciéndose bajo las gotas...
+561|Por eso...%T30 todo...
+562|..................
+563|Ella... murió.%K Sí, fue un accidente.%K Un accidente desgraciado... Me dejó solo...
+565|Puede que yo... haya estado buscando a alguien que la reemplazara.
+567|Pero me di cuenta de una cosa. Ella solo puede ser ella.
+569|...Sí. Y tú solo puedes ser tú, Shion.
+570|...Yo no...
+571|No. Es a ti a quien quiero a mi lado.
+572|Lo dije interrumpiendo a Shion, que iba a añadir algo.
+573|No podía permitir que pronunciara más palabras dolorosas.
+575|Sé que lo digo porque me conviene.%K Pero... ya solo te tengo a ti, Shion.%K ¡No quiero perder a nadie más!
+577|Con una voz que casi no se oye, murmuró algo.
+578|De los ojos le corría por las mejillas una lágrima hermosa y brillante.
+579|Perdona... No digo más que egoísmos.
+580|No...
+581|No, de verdad, perdóname.
+582|Incliné la cabeza ante ella, todo lo que pude.
+583|No se me ocurría otra cosa que hacer.
+584|...El domingo... lo estaré esperando.
+586|Este fin de semana, lo esperaré delante de aquel parque de diversiones que usted decía.
+587|Shion...
+588|Mi respuesta... se la daré entonces...
+589|Con una voz arrancada a la fuerza del fondo de la garganta, no dijo más que eso.
+590|Está bien... ¿A qué hora...? ¿Te parece al mediodía?
+592|Bien, entonces hoy me voy yo primero. Si volvemos juntos... voy a acabar pensando otra vez en cosas que no debo.
+593|...Sí. Entonces... que tenga un buen día.
+594|Y, dejando ahí a Shion, tomé solo el camino a casa.
+595|...Hacía tiempo que no volvía así, solo...
+596|Pensando en eso, por el corto camino hasta la estación, de pronto se me nubló la vista.
+597|...Está bien... así, ¿verdad?
+598|No me equivoqué al elegir.
+599|No la elegí a ella: la elegí a ella.
+600|Y... todavía no sé cuál será el resultado.
+601|Pero, antes de conocer la respuesta, ya me llenaba una extraña satisfacción.
+602|Librarme de aquella culpa que me atormentaba desde hacía años...
+603|Eso me aligeraba el corazón.
+605|Sin querer, pronuncié su nombre, pero ya no me pesaba tanto como antes.
+606|...La elegí a ella...
+607|Y, pisando las hojas caídas, por las calles en las que caía la tarde, regresé a mi casa vacía.

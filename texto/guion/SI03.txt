@@ -1,0 +1,446 @@
+0|Las clases del sábado, ya de por sí cortas, se me pasaron en un suspiro.
+1|Me sentía en paz, como si todo lo que me había atormentado hasta ahora hubiera sido mentira.
+2|Con una sola excepción: Shion...
+3|Hoy todavía no nos hemos visto cara a cara.
+4|Parece que ella también me evita a propósito.
+7|Al final, en todo el día no crucé ni una palabra con Shion.
+8|Para ser exactos, ni siquiera la vi bien.
+9|O más bien debería decir que no pude mirarla...
+10|Y llega el día que decidirá mi destino.
+11|¿Vendrá ella de verdad?
+12|A estos sentimientos míos, tan egoístas, ella...
+13|No, a estas alturas ya no sirve de nada darle más vueltas.
+14|Decidí convencerme de eso y me metí en la cama.
+15|Por desgracia, afuera llueve. El rumor de la lluvia sobre el tejado resuena en el cuarto en penumbra.
+16|(Ojalá mañana... esté despejado...)
+17|Pensando vagamente en esas cosas, fui cayendo en un sueño profundo...
+18|A la mañana siguiente, por desgracia, también llovía.
+19|No era un diluvio como el de ayer, pero no dejaba de ser lluvia.
+20|Con el ánimo un poco sombrío, desayuné rápido y empecé a prepararme para salir.
+21|Todavía son las diez.%K Hasta la cita del mediodía hay tiempo de sobra.
+22|Primero, una ducha bien caliente.
+23|No es que haya dormido poco, pero para despejar una cabeza llena de niebla no hay nada mejor.
+24|Luego, elijo ropa cómoda para un parque de diversiones y empiezo a peinarme...
+25|...¿Cuántos años hará que no me preparaba así para una cita?
+26|La última vez, si no recuerdo mal...%K ...A punto de volver a mirar al pasado, sacudí la cabeza con fuerza para echar fuera esa idea.
+27|Falta como una hora para la cita, pero...
+28|desde aquí hasta el parque de diversiones hay una media hora en tren.
+29|Y con la lluvia de hoy, a lo mejor va con retraso...
+30|Se me hacía insoportable estar en casa sin hacer nada, y, aun sabiendo que llegaría antes de la hora, salí a la lluvia.
+33|El tren se mece.%K Es fin de semana, pero, quizá por la lluvia, este vagón no va muy lleno.
+34|Sentado en el frío asiento, pensaba en los planes de hoy.
+35|¿A qué nos subiremos primero?%K ...No, lo primero será almorzar.%K Y después...
+36|Pensando en esas cosas, el tren llegó a mi estación en un abrir y cerrar de ojos.
+37|Por supuesto, todavía faltaba bastante para la hora.
+38|Bueno, mejor así.
+39|Lo murmuré solo, y eché a andar hacia la entrada principal del parque.
+42|El parque está en lo alto de una colina, y delante de su entrada, aunque era un día libre, no había casi nadie.
+43|(Así, en cuanto llegue Shion, la veré enseguida...)
+44|Con esa idea, entré en una cafetería que hay justo al lado de la entrada, a pasar el rato.
+45|Falta una hora.%K ...Sí que llegué temprano.
+46|Pedí un Darjeeling y me quedé mirando la entrada desierta.
+47|(Qué malo...)
+48|Esa fue mi sincera impresión al probarlo.
+49|No tenía nada que ver con el Darjeeling que tomé con Shion en aquel local.
+50|Por fin empiezo a entender de té...%K Sonreí para mis adentros y volví a mirar hacia la entrada.
+51|Falta media hora.%K ...Ella no llega todavía.
+52|Bueno, es natural.%K Lo raro sería venir tan temprano con esta lluvia.
+53|Sin nada mejor que hacer, seguí con los ojos clavados en la entrada, escuchando el jazz que sonaba en el local.
+57|...Cuando me di cuenta, el reloj marcaba las doce en punto.%K Por lo visto, con el calorcito del local y el jazz, me había quedado dormido.
+58|...Tranquilo. Todavía no se ha pasado la hora.
+59|La prueba es que... ella todavía no ha llegado.
+60|Bueno, con esta lluvia, puede que se haya retrasado en alguna parte.
+61|Como para ocultar mi inquietud, pedí otra taza de aquel Darjeeling tan malo.
+62|Pero... ¿vendrá de verdad...?
+63|Volver a la estación
+64|Seguir esperando aquí
+65|Sí. Me sentiré mejor moviéndome que quedándome aquí quieto.
+66|Total, no hay más que una estación, así que da lo mismo esperarla allá.
+67|Con esa idea, pagué aquel té tan malo y volví a la estación bajo la lluvia.
+70|Las doce y cuarenta...
+71|Murmuré, sentado solo en una banca mojada de la estación.
+72|Por mucho retraso que lleve, es demasiado.
+73|Espero diez minutos más y, si no viene, me rindo y me voy a casa.
+76|La una...%K Ella no viene.
+77|Espero diez minutos más y, si no viene, me rindo y me voy a casa.
+80|Cuando volví a mirar el reloj, ya iban a ser las tres.
+81|Tenía toda la ropa empapada, de arriba abajo.
+82|Así, es como si estuviera pidiendo a gritos un resfriado.
+83|...No va a venir, ¿verdad?
+84|Y así... solo, tomé el frío camino a casa...
+85|No pude corresponder a sus sentimientos.
+86|Conozco muy bien la razón...
+87|...Ayaka.
+88|Porque no he conseguido desprenderme de mis recuerdos de Ayaka.
+89|Aquellos recuerdos...%T45 Lo que pasó aquel día...%T45 ...Creía haberlo olvidado.
+90|Pero solo me lo había hecho creer a mí mismo.
+91|Sí... Es imposible que lo olvide...
+92|Decir que puedo olvidarlo es mentira...
+93|Hace un momento fui a visitar la tumba de Ayaka.
+94|Un sitio al que ni me había acercado en este último año.
+95|Y me di cuenta... de todo esto...
+98|El reloj ya marca las doce y media. Por mucho que se haya retrasado, ya debería estar por llegar...
+99|Pagué a toda prisa y salí corriendo a la lluvia.
+100|¿No estará esperándome en algún sitio donde no la veo?
+101|Salí con esa débil esperanza, pero, al final, no la encontré por ninguna parte.
+102|Y solo el tiempo sigue pasando, cruel...
+103|(¿Y si la llamo por teléfono...?)
+104|Caminando sin rumbo delante de la entrada, me detuve ante una cabina telefónica.
+105|Pero... yo no sabía su número.
+106|No, si ni siquiera sé su número de teléfono...%K ...¿qué es lo que sé... yo de ella...?
+107|Otra vez con el ánimo por los suelos, compré un café negro bien caliente en una máquina y me lo tomé de un trago.
+108|¿Y si le pregunto... a Shin...?
+109|Aferrado a esa pequeña esperanza, llamé a Shin.
+112|¿Diga?
+113|...Ah, Shin. Perdona, ¿me puedes hacer un favor?
+114|Fingiendo la mayor calma posible, se lo pedí a mi gran amigo.
+115|¿Qué pasa, así de repente? ¿No querrás que te dé el teléfono de ella...?
+116|...Pues justamente eso...
+117|¿Eh? ¿De verdad que no te lo sabes?
+118|No. Es que quedamos y no ha venido.
+119|Mmm, espera un momento...
+120|No hay caso. Como llegó hace poco, no sale en la lista de teléfonos de la clase.
+121|Y tampoco parece que se junte con las chicas, así que solo quedaría preguntarle al profesor.
+122|...No, tampoco hace falta llegar a eso. Perdona la molestia.
+123|Qué va. Bueno, espero buenas noticias.
+124|............
+125|En aquel lugar, de nuevo en silencio, me crucé de brazos y traté de pensar...%T60 pero... al final...
+126|Llamar a casa
+127|Seguir esperando
+128|Ya sé: a lo mejor me dejó un mensaje en el contestador de casa.
+129|Diciendo por qué se retrasa, o algo... Si lo llego a saber, le hago caso a Shin y me compro un celular...
+130|"...¡Piii! Tiene un mensaje. Marque la opción deseada."
+131|Con la mano temblorosa, marco para escucharlo.
+132|"...¡Piii! Reproduciendo el mensaje..."
+133|Pero la voz que oí no hizo más que desanimarme.
+134|¡Hola! ¿Cómo estás? Yo, muy bien. Y tu mamá también. Bueno, solo llamaba por saludar de vez en cuando... Hasta luego...
+135|Rayos... ¿Por qué justo en un momento así...?
+138|El reloj ya marca la una.
+139|Los dedos con los que sostengo el paraguas, helados, ya ni los siento.
+140|Pero ella sigue sin aparecer.
+141|De pronto me vino a la mente un "¿no va a venir...?".
+142|¿No va a venir...? ¿De verdad que no...?%K No, voy a esperar. No quiero perder nada más.
+143|Y para eso... no queda más que esperar.
+146|Pasó una hora más.
+147|Ya estaba empapado de pies a cabeza, hecho una sopa, con una pinta de lo más lamentable.
+148|Pero... aun así... ella no vino.
+149|Detrás de aquella entrada se asoma, a ratos, su largo pelo.
+150|...Eso me parecía. ...Pero la realidad, junto con la lluvia, parecía empeñada en hundirme por completo.
+153|Pasadas las tres, los pies me llevaron solos hacia la estación.%K Quizá... quizá...
+154|Sin darme cuenta, había perdido hasta el paraguas.
+155|La gente que se cruza conmigo se vuelve al ver mi cara de moribundo.
+156|...Pero tampoco estaba en la estación.
+157|En el silencio del vestíbulo no había más que un paraguas de plástico que alguien había olvidado.
+158|Tomé aquel paraguas, compré el boleto de vuelta y subí al tren...
+161|De lo que vino después no me acuerdo bien. Cuando me di cuenta, estaba tirado en el sofá de la sala, con la ropa empapada todavía puesta.
+162|Las agujas del reloj marcaban las diez.
+163|Por reflejo, miré la luz de los mensajes del contestador, pero solo brillaba el verde pálido de siempre.
+164|(Se acabó...)
+165|Lo pensé con toda el alma.
+166|(En realidad, la culpa es mía...)
+167|Sí, el que la lastimó fui yo.
+168|Si lo pienso, me tengo merecido lo que me pasó.
+169|Sería un descaro decir que con esto expío mi culpa.
+170|Pero... sentí que me ardían los ojos, y hundí la cara en un cojín que tenía al lado.
+173|Cuando volví a abrir los ojos... era de mañana.
+174|Ya había dejado de llover, y una agradable luz entraba en la sala.
+175|Pero me duele la cabeza como si se me fuera a partir...
+176|Creo que también tengo fiebre. Y escalofríos.
+177|Me habré resfriado por lo de ayer...
+178|Y, al acordarme de lo que había pasado, volví a hundirme en lo más hondo.
+179|Sin que yo me entere, el mundo sigue girando...%T30 Una vuelta...%T30 Dos vueltas...
+182|...Y me llegó la segunda mañana.
+183|El timbre del teléfono, irritante, me obligó a levantarme.
+184|...¿Diga? Sí, casa de los Mikami...
+185|Era el profesor, que llamaba para saber por qué llevaba dos días faltando sin avisar.
+186|Le expliqué que tenía un resfriado terrible, que no me podía mover y que no había nadie en casa, y pareció quedarse conforme.
+187|Ah, pues cuídate mucho. Luego te mando a Inaho o a alguien, así que quédate bien quietecito en la cama.
+188|Cof, cof... Sí, perdone...
+189|Al colgar, la casa volvió a quedarse en completo silencio.
+190|Lo que necesito ahora es este silencio.%K ...Pensando en eso, me cambié de ropa y me metí en mi cama.
+193|El timbre de la puerta, que alguien aporreaba, me despertó otra vez de mal humor.%K ¿Qué demonios pasa...?
+194|Arrastrando el cuerpo, que me pesaba, llegué hasta la entrada, miré por la mirilla...%K ...y ahí estaba Shin.
+195|Le abrí sin poner peros.
+196|¡Hola! Vine a ver cómo estabas.
+197|Este, por lo visto, está tan animado como siempre.
+198|Sí, gracias.
+202|Pero qué tonto eres...
+203|Dijo Shin, después de que se lo contara todo de principio a fin.
+204|Y tanto. Soy un tonto de remate.
+205|No se me puede llamar otra cosa.
+206|No hacía falta que me lo dijera Shin: yo lo sentía en carne propia.
+207|...¿Y...? ¿Y ella...?
+208|B-bueno, yo tampoco es que sepa mucho...
+209|No sé por qué, Shin se pone nervioso. Este me oculta algo...
+210|Después de tantos años, le conozco de sobra todas las reacciones.
+211|Oye, Shin. A estas alturas, nada de secretos.
+212|S-sí... La verdad es que ni ayer ni hoy vino Futami-san a la escuela.
+213|No, no, espera. Es que no es por un resfriado, como tú.
+214|Ahí, Shin se interrumpió, como si le costara decirlo.
+215|...No sé por qué, pero... tengo un mal presentimiento...
+216|...¿Y entonces?
+217|Al fin, como si se rindiera, Shin empezó a hablar.
+218|...Ella... Futami-san... se cambia de escuela.
+219|¿Q-qué...?%T60 ¿D-de verdad...?
+220|Sí. Ni yo sería capaz de bromear con una cosa así.
+221|¿Y cuándo?
+222|Sin querer, había agarrado a Shin por la ropa.
+223|E-espera un momento. Mira esto.
+224|Dicho esto, Shin sacó un paquete que llevaba detrás.
+225|Yo había pensado que era un regalito para el enfermo...
+226|¿Qué se supone que es esto?
+227|Agarré el paquete y rompí el papel sin miramientos... pero...
+228|...Esto es...
+229|Dentro del envoltorio sonreía un osito naranja.%K Este es... el de aquella vez...
+230|Yo no sé qué es. Solo me pidieron que te lo entregara.
+231|...¿Quién te lo pidió?
+232|Casi al final de las clases, vino ella a despedirse de todos y a dar las gracias. Y entonces me lo dio.
+233|Ah, es verdad. También hay una carta...
+234|Antes de que terminara la frase, ya le había quitado de la mano el sobre que sacó del maletín.
+235|...La abro, ¿eh?
+236|Claro. Es solo para ti.
+237|Con la mano temblorosa, abrí el sobre y empecé a leer...
+239|%LC%FSEstimado Mikami Tomoya-san:%FE
+241|%LC%FSAnte todo, le ruego que me perdone%Npor escribirle tan de repente.%FE
+243|%LC%FSY lamento de todo corazón no haber%Npodido cumplir mi promesa del otro día.%FE
+245|%LC%FSPensé en llamarlo por teléfono, pero%Nhabía olvidado anotar su número.%FE
+247|%LC%FSEl domingo no pude ir adonde quedamos%Nporque, por la mañana, mientras me arreglaba,%Nmi padre me anunció que nos íbamos.%FE
+249|%LC%FSNunca habíamos tenido tan poco tiempo:%Nsolo podíamos quedarnos tres días más%Nen Japón.%FE
+251|%LC%FSDudé mucho... Pero no puedo cambiar%Nlos asuntos de mi padre.%FE
+253|%LC%FSAdemás, mi padre, que perdió a mi madre,%Nnecesita que alguien esté a su lado.%FE
+255|%LC%FSUsted tiene cerca a muchas personas%Nmaravillosas. Shin-san, Kaoru-san%Ny Yue-san...%FE
+257|%LC%FSTodos son muy divertidos,%Nunas personas magníficas.%FE
+259|%LC%FSPero mi padre... solo me tiene a mí.%FE
+261|%LC%FSPor eso acepté marcharme.%FE
+263|%LC%FSSi el lunes y el martes no fui a la escuela,%Nfue porque tenía que hacer el equipaje.%FE
+265|%LC%FSY también... porque me daba miedo%Ndecirle adiós...%FE
+267|%LC%FSEl día 30, en el vuelo del mediodía,%Nparto hacia Finlandia.%FE
+269|%LC%FSFue poco tiempo,%Npero fui muy feliz.%FE
+271|%LC%FSMuchas gracias. Que tenga un buen día.%FE
+272|%LC%FS⑳⑳⑳⑳⑳⑳⑳⑳⑳⑳Atentamente,%FE
+273|%LC%FS⑳⑳⑳⑳⑳⑳⑳⑳⑳⑳Futami Shion%FE
+274|Al terminar de leer la carta, sin querer, apreté el puño.
+275|¿Vas a ir?
+277|Shin soltó un gran suspiro.
+278|Él sabe muy bien que, cuando me pongo así, no le hago caso a nadie.
+279|Te acompaño parte del camino.
+280|No, estoy bien. Déjame ir solo.
+281|Y, tal como estaba, salí corriendo a la calle.
+282|Si es ahora, todavía debería llegar...
+283|Mientras corría, la cabeza se me llenaba de cosas.
+284|Shion... no se había olvidado de nuestra cita...
+285|Shion... no se había olvidado de mí...
+286|Y Shion... se va a marchar...
+287|No. No. No.
+288|No puedo perderla ahora, de esta manera.
+289|Corrí y corrí.
+290|El resultado, fuera cual fuera, era lo de menos. Lo primero era verla y hablar con ella.
+291|Eso era lo único que quería...
+292|¡Ay!
+293|Había salido corriendo con las sandalias que había en la entrada, y me lastimé un pie con algo.
+294|Pero ¿eso qué importaba?
+295|Seguí corriendo sin hacer caso.
+296|La estación del monorriel que va al aeropuerto está al fondo de la calle comercial, cerca de la escuela.
+297|Seguro que ella sale de ahí hacia el aeropuerto.%K ...No sé por qué, sentía que esa corazonada era cierta.
+298|Tenía esa extraña seguridad.
+299|No me queda más que confiar en mí.
+300|Tomo el mismo tren que para ir a clases y me dirijo a la estación de la escuela.
+301|Ahora que lo pienso... una vez me la encontré en el tren.
+302|Ni siquiera sabía lo que era un acosador...
+303|Sumido en esos recuerdos, sin darme cuenta, ya había llegado a mi destino.
+304|Sin tiempo para seguir recordando, corrí hacia la estación del monorriel.
+305|Por el camino, paso por delante de la gran librería en la que estuvo ella.
+306|Aquel día llevaba tantos libros que casi no podía con ellos...
+307|¡Sí, y al doblar aquella esquina, aparece la cafetería...!
+308|Y ahí me pareció ver algo que no podía creer.
+309|Aquel largo pelo tan querido.
+310|Ella...%T60 Shion estaba ahí, junto a su padre, con un gran bolso de viaje en los brazos...
+311|Espera...
+312|Pero mi voz se perdió en el bullicio de la calle y no llegó hasta ella.
+313|Y ella, entre el gentío...
+314|Al final, no volví a verla nunca más.
+315|Aquella última imagen suya... ¿habrá sido una ilusión que yo mismo me fabriqué a mi conveniencia...?
+316|Al mes siguiente, llegó una carta suya para toda la clase.
+317|Por lo visto, en Finlandia le va muy bien.
+318|Pero en la carta no decía ni una palabra de mí.
+321|No pude corresponder a sus sentimientos.
+322|Conozco muy bien la razón...
+323|...Ayaka.
+324|Porque no he conseguido desprenderme de mis recuerdos de Ayaka.
+325|Creía haber olvidado aquellos recuerdos... y lo que pasó aquel día...
+326|Pero solo me lo había hecho creer a mí mismo.
+327|Sí... Es imposible que lo olvide...
+328|Decir que puedo olvidarlo es mentira...
+329|Hace un momento fui a visitar la tumba de Ayaka.
+330|Un sitio al que ni me había acercado en este último año.
+331|Y me di cuenta... de todo esto...
+332|...¿Tomoya...-san?
+333|Shion se volvió de repente y, al reconocerme, vino corriendo hacia mí.
+334|Es ella...%T60 Es ella de verdad...%K No parece... un sueño.
+335|¿Qué haces aquí?
+336|Hola. Vine a traerte una cosa que olvidaste.
+337|Me esforcé por mostrarme alegre.
+338|¿Algo que olvidé?
+339|Esto. Es tuyo, ¿no?
+340|Dicho esto, le tendí el osito naranja que llevaba escondido a la espalda.
+341|Gracias... Pero... esto es...
+342|Nada, no tiene importancia.
+343|Perdóname... Yo no te dije nada...
+344|No dijo más que eso, y rompió a llorar...
+345|Yo, como ya había cumplido mi objetivo, me dejé caer sentado ahí mismo.
+346|Hay que ver... Te estuve esperando, ¿sabes?
+347|Perdóname, perdóname...
+348|Vamos, levanta la cara.
+349|...Sí...
+350|Hacía tanto que no le veía la cara, que me pareció como nueva.
+351|Al fin y al cabo, ella es ella... Lo pienso ahora, a estas alturas.
+352|...¿Eh...? ¿Qué pasa...? ¿Me ves rara?
+353|...No... No es nada.
+354|La cara de Shion, toda empapada de lágrimas.
+355|A mí, sinceramente, me pareció preciosa.
+356|La quiero...
+357|Quiero abrazarla...
+358|Pero ella se va.
+359|A un lugar al que yo no alcanzo.
+360|Una vez más, voy a perder a alguien importante.
+361|Al pensarlo, no sé por qué, me entró la risa.
+362|Ja, jajajá... Jajajajajá...
+363|Pero, al final, la risa no terminó en otra cosa que en sollozos.
+365|Que tengas un buen día.
+366|Me obligué a sonreírle.
+368|Que tengas un buen día. Hasta que nos volvamos a ver.%K ...No es que no nos vayamos a ver nunca más, ¿verdad?
+370|Con los ojos llenos de lágrimas, Shion me mira y asiente.
+371|Anda, ya tienes que irte...
+373|Tras asentir sin fuerzas, Shion caminó tambaleándose hacia su equipaje.
+374|¿Está bien así...? ¿Así...?
+375|¿Y yo... me conformo con esto...?
+376|Qué remedio. Es el destino
+377|¡No, ya no lo soporto más!
+378|Sí, todo era cosa del destino.
+379|Que yo, que causé la muerte de Ayaka, quisiera ser feliz como los demás... era de risa.
+380|Y ella también desapareció de mi vida.
+381|Para siempre...
+382|¿Será que yo no puedo tener más que a Ayaka?
+383|Otra vez solo, estaba a punto de llegar a esa conclusión.
+384|(Es verdad...)
+385|Uno no puede librarse de una culpa con la que ya cargó.
+386|Viviré toda la vida abrazado a mis recuerdos de Ayaka. También será una forma de honrar su memoria.
+387|...¿De verdad?
+388|...¿De verdad es así?
+389|No, ya no voy a pensar más.
+390|Porque me cansé de pensar.
+391|Voy a aceptar las cosas tal como son...
+392|Yo soy yo. No soy ninguna otra cosa.
+393|Ayaka...
+394|.........
+395|............
+396|En algún lugar, a lo lejos, oí la voz de Ayaka.
+397|Yo sonreí, sin fuerzas...
+409|¡No! ¡No puedo dejar que se vaya así!
+410|Porque ya... solo la tengo a ella.
+411|La elegí a ella.
+412|Mentiría si dijera que ya no siento nada por Ayaka.
+413|Pero he aprendido a aceptar la realidad.
+414|Lo que se pierde no se vuelve a recuperar.
+415|Eso no tiene vuelta de hoja.
+416|Y precisamente por eso... no quiero perderla.%T60 No puedo perderla.
+417|¡Shion!
+418|...Sí.
+419|¡No te vayas!
+421|¿Eh...?%K ¿Qué fue... lo que dijo...?
+422|Al volverse, Shion añadió:
+423|¡Yo tampoco... quiero irme! ¡¡Porque quiero estar contigo!!
+424|...Shion...
+425|Al instante siguiente, el cuerpo delicado de Shion voló hacia mí.
+426|¡Yo tampoco... yo no quiero separarme de ti! ¡¡Quiero estar aquí!!
+427|Su grito desgarrador resonó por toda la calle comercial.
+428|Y, en medio de todo aquello, estuvimos mucho rato sintiendo el calor el uno del otro.
+429|Exactamente como si nos despidiéramos para toda la vida...
+432|...Shion... El tiempo...
+433|...No importa...
+435|Riiing... Riiing...
+436|En ese momento, sonó un celular dentro del bolso de Shion.
+437|...Creo que está sonando...
+438|Después de unos diez timbrazos, se cortó, y empezó a chillar otra vez.
+439|Shion, como resignada, se separó de mí y contestó.
+440|...¿Diga...? ¡¿Papá?! ¿Eh? Pero ¿dónde estás ahora...?
+441|A Shion le cambia el color de la cara. ¿Mm...? Si el papá de Shion estaba con ella hasta hace un momento...
+442|Ahora que lo pienso, desapareció sin que nos diéramos cuenta.
+443|¿Eh...? ¡¿De verdad?! ¿Y tú qué vas a hacer, papá? Sí... ¿Seguro que no pasa nada? ¿Eh? ¡P-pero eso es muy cruel! Nunca me lo dijiste... Quedo como una tonta...
+444|Al otro lado del teléfono parecía tratarse algo muy serio.
+445|A Shion se le va endureciendo la expresión por momentos.
+446|Y luego... se le transformó en una sonrisa.
+448|Hasta mí llegó el ruido del otro teléfono al colgar.
+449|...jaron aquí...
+451|Me... dejaron aquí...
+452|¡¿De verdad?!
+453|Sin poder ocultar la alegría, la abracé.
+454|Ella tiembla un poquito.
+455|...No puedo respirar...
+456|P-perdona.%T30 Es que me puse tan contento...
+457|¡...Ahora me toca a mí!
+458|¡Aaapa!%T60 Shion me devuelve el abrazo con todas sus fuerzas.
+459|A-ay...%T30 n-no%T30 puedo respirar...%T30 ¡Jajajá!
+460|¡Ji, jijijí!
+461|¡Jajajajajá!
+462|Sentados en medio de la calle, abrazados, Shion y yo seguimos riéndonos como locos.
+463|Qué bueno... Me da pena por su papá, pero lo pienso con toda el alma.
+464|Sí, esta vez por fin lo conseguí.
+465|Algo muy valioso...
+466|Para protegerla, yo sería capaz de cualquier cosa.
+467|Y no la voy a soltar jamás.
+468|Al mirarla fijamente, sus ojos me devolvieron la misma mirada.
+469|Yo%T30 la amo...
+470|Y, sin que se supiera quién había empezado, nos besamos... con mucha suavidad...
+471|...Qué cálido... De verdad...
+472|Al final, resultó que el padre de Shion vive en Finlandia con una mujer de su mismo grupo de investigación.
+473|Y encima llevan juntos más de un año. Vaya con él, por ocultarlo, y vaya con ella, por no haberse dado cuenta...
+474|...Bueno, es que es Shion.
+475|Ah, ¿y la próxima vez que vuelva su padre, vendrá también su nueva mamá...?%K Me parece que ahí va a haber otro lío...
+476|Y Shion se quedó en casa de unos parientes, en Tokio.
+477|La escuela le queda un poco más lejos, y ahora toma el tren en sentido contrario, pero, según me dijo con una sonrisa, está más cerca que Finlandia.
+478|Ahora ya se lleva muy bien con todos los de la clase.
+479|La vida diaria que paso con ella...
+480|Días de lo más corrientes... y felices.
+483|¿Eeeh? ¿Todavía vas a comprar más?
+484|Sí. Todavía me faltan muchísimos.
+485|Hay que ver... Si sigues comprando tantos libros, un día te vas a quedar enterrada en ellos y no vas a poder salir.
+486|...Eso... tampoco estaría mal...
+487|Pero serás...
+490|¡Muy bien, ahora vamos a subirnos a la Dinámica Hidromontaña Rusa!
+491|¿Q-qué?
+492|Tú ven, tú ven.
+493|¡P-pero... pe... NOOOOOOOOOOO!
+494|Puaj... La verdad es que esa fue demasiado...
+497|Esta estudiante... ¿Qué quiere decir "na' que ver"?
+498|Mmm, esa sí que es difícil...
+499|No se haga de rogar y explíquemelo.
+500|Eh... Pues... O sea... Este...
+501|¿No será... que no lo sabe?
+502|¡Claro que lo sé! Es solo que...
+503|Es solo que... ¿qué?
+504|...Tú ya lo sabes y te estás burlando de mí, ¿no?
+505|Ji, ji, ji.
+509|Una vida tranquila.
+510|Lo que conseguí fue apenas algo así de pequeño.
+511|Eso sí, para mí no hay nada que lo pueda reemplazar.
+512|Si me preguntan si olvidé a Ayaka, por supuesto que no.
+513|Todos los años, en el aniversario de su muerte, voy a su tumba a llevarle las flores que le gustaban. Ya es una costumbre.
+514|Pero seguro que, si Ayaka me viera ahora, sonreiría.
+515|Porque nadie deseó mi felicidad tanto como ella...
+516|Puede que lo piense así porque me conviene.
+517|Pero tengo que seguir caminando por la vida que me queda por delante.
+518|El pasado... no es más que pasado.
+519|La leña que echamos arde con un alegre chisporroteo.
+520|¿Qué le pasa? Se quedó en las nubes.
+521|Ah, no, no es nada.
+522|En la sala de la casa de Shion, donde hay una gran chimenea, iba recordando los sucesos de los últimos tiempos, mientras tomaba a sorbitos el té que ella me había preparado.
+523|En poco tiempo pasaron muchas cosas, y no se pueden resumir en una sola frase.
+524|Me libré de las ataduras del pasado y cambié muchísimo.%K Y Shion también...
+525|Con esa cara... no me diga que no es nada.
+526|Sí. Pensaba que han pasado muchas cosas.
+527|Ji, ji. Es verdad. Han pasado muchas cosas... Pero...
+528|¿Pero...?
+529|¡De ahora en adelante van a pasar muchas más!
+531|%LCSí, de ahora en adelante yo también...%Nseguiré caminando siempre hacia adelante%T60%N...junto a ella.
+533|⑳⑳⑳⑳⑳⑳⑳⑳⑳⑳...Siempre,%T60 siempre...

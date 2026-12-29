@@ -1,0 +1,825 @@
+0|Oye, oye, Tomo-chan.
+1|¿Mm?
+2|¿Te acuerdas de que me hablaste de los siete misterios?
+3|"Sí, ¿y qué?"
+4|Hacerse el loco: "No"
+5|Sí, ¿y qué?
+6|No.
+7|Como me daba pereza, probé a hacerme el loco.
+8|¿Cómo que no? Seguro que sí.
+9|Seguro que no.
+10|¡Pero si me acuerdo! ¡Dijiste "un gotelé hipersensual que hace gárgaras con cualquier espátula de púdico"!
+11|Yo no dije eso. ¡Dije "un cotilleo hipersensacional que deja en catástrofe a cualquier espectáculo de pánico"!
+12|¿Ves? Sí que lo dijiste.
+14|Oye, cuéntame qué era.
+15|...Pero si aquella vez dijiste que ya no hacía falta.
+16|Es que al final me quedé con la curiosidad.
+17|¿Y por qué justo ahora...?
+18|¡Quiero saber, quiero saber, quiero saber, quiero saber!
+19|¡Ya entendí, pero no hagas berrinche delante de la gente!
+20|Hay que ver, qué remedio con ella.
+21|Pero de eso hace ya cuatro días.
+22|Bueno, saldré del paso con cualquier invento...
+23|Ya veo. Si tantas ganas tienes de saberlo, te lo contaré.
+25|Los siete misterios de la preparatoria Sumisora. Misterio número uno. Se titula... "¡Terror! ¡Vi moverse a medianoche el esqueleto del laboratorio de Biología!".
+26|...Oye... Con el título ya lo entendí todo...
+27|No seas tonta. No es que solo se mueva.
+28|¿Eeeh? ¿Se mueve y qué hace?
+29|Come arroz con té.
+31|Es que siempre está ahí colgado, y parece que le da un hambre tremenda.
+32|Así que se lo zampa a una velocidad de miedo.
+33|Pero si, aunque coma, se le va a caer todo.
+34|Ahí está el detalle. Junta lo que se le cayó y se lo come otra vez al día siguiente.
+35|¿Eeeh?
+36|Yue está totalmente horrorizada.
+37|Sin que eso me importe en absoluto, sigo adelante con la historia.
+38|¡Y el misterio número dos es...!
+39|Mientras yo alzaba la voz, Yue miraba para otro lado con cara de "qué decepción".
+40|Se titula... "¡Impactante! ¡Hacia las 0:15 vi sollozar al esqueleto del laboratorio de Biología!".
+41|Otra vez el esqueleto...
+42|¡Yo qué sé! ¡Cuando pienso en los siete misterios, no se me ocurre otra cosa!
+43|...estuve a punto de decir, pero me contuve.
+44|Al terminar el arroz con té, ese sabor le recuerda su tierra natal y rompe a llorar. "Ay, ¿cómo estará mi mamacita allá en el pueblo?". Algo así.
+45|Ah...
+46|Entonces corre al teléfono público de la cooperativa y le hace una llamada internacional a su madre.
+47|¿Qué? ¿Internacional?
+48|Exacto.
+49|¿Y por qué un extranjero se va a acordar de su tierra comiendo arroz con té?
+50|P-pues...
+51|¿Pues?
+52|¡Bien, pasemos al misterio número cuatro!
+53|¡No cambies de tema! Y además, ¿no tocaba el número tres?
+54|Jejeje. Bien visto. Así es. Lo lógico sería que tocara el tres, ¿no?
+55|¿...?
+56|¿Por qué será? Oye, Yue, ¿no te parece un misterio?
+57|Sí. Un miste...
+58|¿Verdad que sí? Claro que sí. Pues ahí lo tienes. Que no haya número tres es justamente el misterio número tres.
+59|¡Uah, qué tramposooo...!
+60|¡Y ahora, el misterio número cuatro! Se titula... "¡En California vi a una mujer con 160 cm de busto!".
+61|...Oye... ¿No te estás yendo por otro lado?
+62|Y así, cuando terminé de contar el séptimo misterio, Yue ya había sacado el libro de Inglés y estaba preparando la clase de hoy.
+63|Por lo visto me había dejado hablando solo.
+64|...Because she had to ride on his...
+65|¿Qué tal? ¡Ya te conté los siete! ¡Desde mañana serás un hombre! ¡Jajajaja!
+66|Hmm...
+67|Ya no le interesa ni lo más mínimo.
+68|Es que tus mentiras ya se notan muchísimo, Tomo-chan.
+69|¿Se notan? ¡¿Cómo que se notan?!
+70|A ti te podría engañar en cualquier momento, si quisiera.
+71|¿Por qué tengo que aguantar que me lo diga una ingenua como tú?
+72|¡Maldición!
+73|¡Pues ahora sí que te voy a engañar, cueste lo que cueste!
+74|¡Ya verás!
+75|Bueno, es verdad que casi todo me lo inventé.
+76|¿Casi...?
+77|Sí. La mayor parte es invento mío.
+78|¿La mayor parte...?
+79|Mmm.
+80|¿O sea que también hay algo de verdad?
+81|Bueno... digamos que sí.
+82|Otra vez... Siempre haces lo mismo... A ver, ¿qué hay de verdad en esas tonterías?
+83|Pues... solo el principio. Que a medianoche el esqueleto se mueve. Nada más.
+84|Mentira. Seguro que es mentira.
+85|Es la verdad, qué quieres que haga. Es que lo vi con mis propios ojos.
+86|¡Eso es lo más sospechoso de todo!
+87|Bueno, tú verás si me crees o no.
+88|...¿En serio?
+89|A Yue se le va poniendo la cara tensa.
+90|La voy llevando justo adonde quiero.
+91|Sí. Claro que no come arroz con té ni llora. No hace nada tan exagerado. No mueve las piernas. Tampoco las manos. Pero...
+92|¿Pero?
+93|La mandíbula... Mueve la mandíbula. Clac, clac, clac, clac, clac, clac... Así.
+94|Se lo dije exagerando un poco el tono de ultratumba.
+96|Yue se queda muda, tal como yo quería.
+97|Al verla, siento un placer casi embriagador.
+98|Pero así la historia no da miedo, ¿no? Tampoco es que te vaya a caer una maldición.
+99|Es un simple hecho: ocurrió ese fenómeno. Digamos que no pasa de ser un informe.
+100|Por eso la exageré un poco. Para que diera algo de miedo.
+102|¿Mm?
+103|Sin exagerar da muchísimo más miedo...
+104|Yue me lo dice con una mirada muy seria.
+105|Al sentir sus ojos, no sé por qué, me puse nerviosísimo.
+106|Es que suena... como a verdad.
+107|Más que sonar a verdad, es verdad.
+108|Al oírlo, Yue se queda pensando un poco.
+109|¡¿De verdad de la buena?!
+110|Lo pregunta con una insistencia que impone.
+111|S-sí.
+112|Abrumado, tartamudeo un poco.
+113|¿No es mentira?
+114|No.
+115|¿Lo prometes?
+116|Lo prometo.
+117|¿Y si no lo cumples?
+119|Si no lo cumplo... ¿qué hago?
+120|¡Bailaré el yasukibushi en calzones!
+121|No, un momento...
+122|No, espera, espera.
+123|Antes de pensar qué hago, esto es una mentira.
+124|O sea, que ya no lo estoy cumpliendo.
+125|¡Qué promesa ni qué nada!
+126|Antes de que me haga firmar un pacto peligroso... será mejor confesarlo todo de una vez.
+127|En la próxima reunión de toda la escuela, me subiré al estrado en calzones y bailaré el yasukibushi.
+128|¡¡¡...Pero qué!!!
+129|¡¿Qué locura acabo de decir?!
+130|¡Tonto de mí!%T10 ¡Tonto de mí!%T10 ¡Tonto de mí!
+131|¡Agh! ¡En la próxima reunión de toda la escuela, bailaré el yasukibushi en calzones!
+132|Sí, entendido. Si lo dices con tanta seguridad, te creo.
+133|Uh...
+134|Malo...
+135|Muy malo.
+136|En qué lío me he metido...
+138|A ver, la siguiente clase es... Inglés.
+139|No es por presumir, pero el inglés no es lo mío.
+140|Y como no he estudiado ni repasado, por supuesto no voy a entender nada.
+141|Bueno, con estudiar un poquito antes del examen me las arreglaré.
+142|Así que tengo decidido que esta hora sea la del sueño elegante.
+143|Buenas noches... Zzzzzz...
+145|...kun... Mikami-kun...
+146|...¿Quién... me llama...? Déjame... Quiero descansar...
+147|Fluf.
+148|Algo suave me rozó...%T30 o eso me pareció.
+149|¿Qué es esto? Esta sensación... la conozco... Un largo... y suave... pelo...
+150|Al recordar con claridad esa sensación, desperté de golpe.
+151|¡Toc!
+152|¡Ay!
+153|¡¿Q-qué pasó?!
+154|Ay, ay, ay... Mikami-kun, pero ¿qué haces?
+155|Sobre mi cabeza vi la cara enojada de la profesora de Inglés, una mujer madura que se frotaba la barbilla con los ojos llorosos.
+156|Al parecer había intentado despertarme y se llevó un golpe inesperado.
+157|Necesité unos diez segundos para comprender la situación.
+158|...Por Dios... ¿En qué estarás pensando? Ya, déjalo. ¡Next! ¡Inaho-kun, contesta!
+159|E-este...
+160|Shin titubea sin saber qué decir.
+161|Es lógico. Él sabe tanto inglés como yo.
+162|Ay, los chicos de esta clase... ¡Next!
+164|Ah, tú venías del extranjero, ¿no...?
+165|Sí.
+166|Entonces esto será easy para ti. Contesta rápido, por favor.
+167|Lo siento. ¿Qué es lo que debo contestar?
+168|...Ah. Traduce la línea 12 de la página 68.
+169|..."Ella escribió una historia de ensueño, con dos príncipes y una bailarina como protagonistas"... Eso dice.
+170|Futami-san traduce el libro con total fluidez.
+171|¡Oh! Cómo se nota que eres extranjera. A ver si aprenden todos.
+172|...Profesora...
+173|Futami-san, que seguía de pie, habló con una expresión de enojo muy rara en ella.
+174|Yo no soy extranjera... Solo he vuelto del extranjero.
+175|¡Sorry! Es verdad. Futami-san no era una de esos "extranjeros".
+176|...¿Esos? ¿Quiere decir que para usted los extranjeros son otra clase de personas?
+177|¿Mm? Hoy está muy combativa. Nunca la había oído hablar tanto...
+178|¿What? ¿La gente de otros países no es extranjera?
+179|...Entendido. Tiene usted razón.
+180|Dicho eso, Futami-san se sentó y se puso a leer un libro que no tenía nada que ver con la clase.
+181|Quizá porque la profesora siempre nos trata como tontos, nadie mostró desagrado por su actitud.
+182|Pero a ella no debió de gustarle.
+183|De mal humor como una niña, la profesora terminó la clase antes de tiempo y se fue del salón.
+184|Bueno, para nosotros es una suerte...
+185|La propia Futami-san ya está sumergida en la lectura, como si nada hubiera pasado.
+186|Pero ¿por qué se habrá puesto tan combativa hace un momento?
+187|Con ojos de sueño, probé a observar su expresión.
+188|...Pero su rostro, oculto bajo el largo pelo, no decía nada.
+189|...Un largo... pelo...
+190|Por cierto, ¿qué sería lo de Futami-san ayer...?
+191|Y volví a quedarme dormido.
+193|En sueños, por fin la encontré.
+194|Me espera en lo alto de la colina.
+195|...Tengo que correr...
+196|Pero, con la prisa, se me enredaban los pies y no lograba correr tan rápido como quería.
+197|Y de repente sopló una ráfaga.
+198|Me tapé los ojos sin querer. Cuando los abrí, la colina se había alejado muchísimo.
+199|Pero no me queda más que correr.
+200|Eternamente...
+202|¡Eeeh!
+204|¡Ya, despierta! Ahora toca Educación Física.
+205|Levanto la cara frotándome los ojos, y ahí está Shin con gesto de "qué le vamos a hacer".
+206|Mm... Sí. Entendido.
+207|Oh, mira qué hora es. Tengo que cambiarme rápido.
+209|¡Eeeh! ¡Defensas! ¡Vuelvan rápido! ¡¡Que se nos meten!!
+210|Y así, dos clases juntas jugamos un partido de fútbol.
+211|Atravesé corriendo la cancha azotada por el viento.
+212|"Cuando atacamos, atacamos todos" era la política de nuestro equipo.
+213|La defensa rival todavía no ha vuelto del todo.%T20 ¡Es la ocasión!
+214|Shin recibe un pase largo y se mete él solo hasta el fondo del campo enemigo.
+215|Como siempre, se exige de más.
+216|Me detuve a respirar hondo con la excusa de estudiar la jugada, aunque en realidad estaba cansado.
+217|Shin regatea bastante bien, pero solo no puede con todos y las pasa moradas.
+218|De pronto miré al cielo.
+219|El sudor de la frente me baja por la sien.
+220|Aquí abajo sudamos a mares y, sin embargo, el cielo entero estaba teñido de otoño.
+221|¡¡Tomoya!!
+222|¿Eh?
+223|El balón viene volando directo hacia mí.
+224|No hay ningún rival a mi alrededor. Me habían dejado sin marca.
+225|...¡Es mía!
+226|Shin, gracias por pasármela...
+227|Es una estampa demasiado perfecta. El ángulo, la velocidad y el momento son ideales. Y encima tengo la portería a tiro. ¡Impecable!
+228|Con un movimiento fluido, levanté bien alto la pierna derecha.
+229|Y en ese instante...
+230|¡¡Ánimo!!
+231|¿Eh?%T10 ¿Qué?%T10 ¿Quién?
+232|Sin querer miro hacia donde sonó la voz.
+233|Aunque miraba, no detuve la pierna y golpeé el balón con todas mis fuerzas...%T30 o eso creí.
+234|Pero el balón no estaba donde debía estar.
+235|Al parecer, mientras miraba a otro lado, un rival me lo había quitado.
+236|Le pegué al aire de manera espectacular y, con el impulso, me fui al suelo.
+237|¡Eh, Mikami! ¡¿Qué haces mirando para otro lado?!
+238|Se oyen risas por todas partes.
+239|Rayos... Qué papelón...
+240|¿Pero qué haces?
+241|No, es que...
+242|Me levanto sacudiéndome la arena.
+243|Una chica me gritó algo en el momento más inoportuno.
+244|¿La conoces?
+245|Ni idea.
+246|Llevaba un lazo. Pensé que era amiga tuya.
+247|A la hora de la verdad, Shin se fija bien en todo.
+248|Mmm, un lazo...
+249|Un lazo, ¿eh...?
+250|Pero no es momento de pensar en eso. ¡Hay que cambiar el chip!
+251|...Después de eso, para recuperar el honor perdido, corrí por toda la cancha mucho más en serio que de costumbre...
+253|Termina la tutoría y el profesor desaparece del salón en un instante, como siempre.
+254|Lo normal sería que yo también me preparara para irme, como mis compañeros...
+255|Pero...
+256|Me duele la cabeza... ¿Será por tanto cabecear en el partido?
+257|¿Qué hago...?
+258|Ir a la enfermería sin más
+259|Irme a casa, no será nada
+260|Disculpeee...
+261|Llamé y abrí la puerta.
+262|¿Eh? La profesora Yukimura no está.
+263|Es más, ¿se supone que las enfermeras tienen que estar siempre en la enfermería?
+264|Hoy es sábado, quizá se fue temprano...
+265|Este, me duele la cabeza...
+266|Este, las pastillas para el dolor de cabeza están en el estante del fondo, arriba del todo...
+267|¡...!
+268|Qué susto... No pensaba que hubiera alguien.
+269|Volteo, y una chica que asoma solo la cabeza desde la cama me está mirando.
+270|Entonces se levantó despacito y se acercó a mí.
+271|Un lazo grande... Es bastante... no, es lindísima... ¡Pero si es Minamo-chan!
+272|Ah, Minamo-chan.
+273|Buenas tardes, Tomoya-san.
+274|Encontrarnos en un sitio así, qué casualidad.
+275|Ah, ¿le parece? Ah, las pastillas están en el estante del fondo, arriba del todo.
+276|Qué amable, gracias... Pero ¿las puedo tomar así sin más?
+277|Yo se lo digo a la profesora Yukimura.
+278|¿O sea que en la enfermería hasta la profesora se escapa del trabajo?
+279|La profesora salió a comer. Después de clases viene mucha gente que se lastima en los clubes, así que aprovecha ahora.
+280|Ah, ya veo. Perdón.
+281|Parece que la molesté un poco.
+282|Por lo bien que conoce la enfermería, debe de venir muy seguido.
+283|En el termo hay agua caliente. Úsela para tomarse la pastilla.
+284|Ah, es verdad. Yo venía por una pastilla. Una pastilla, ¿eh...?
+285|¡Tomármela!
+286|Mejor no, hacen daño
+287|¿Será esta? "Dajalín: se disuelve bien y no daña el estómago".
+288|Si no deja enfriar un poco el agua, quema.
+289|Sí que sabe de esto.
+290|Como antes parecía haberse molestado, le hice caso: dejé enfriar un poco el agua y me tomé la pastilla.
+291|No, dicen que las medicinas hacen daño...... Quizá mejor no.
+292|No lo dije con mala intención. Solo dije lo que pensaba, pero al instante me di cuenta de que había metido la pata.
+293|Me dice dónde están las pastillas y hasta el agua caliente, y yo voy y lo desprecio.
+294|¿Verdad que sí? Las medicinas no hacen más que daño.
+295|¿Eh? Al contrario de lo que esperaba, en cuanto dije que no la tomaría, Minamo-chan se puso de buen humor.
+296|Además, le dolerá por cabecear demasiado, ¿no? Eso se cura solo.
+297|Sí, exacto. Por cabecear dema...%T30 ¿Eh? ¿Y tú cómo sabes eso?
+298|Me fijo bien en Minamo-chan y... ¿un lazo en la cabeza...?
+299|¡Eso es! Los cabezazos y el lazo.
+300|Minamo-chan, ¿no serás tú quien me gritó en ese momento...?
+301|Ah... Perdóneme...
+302|¿Mm? ¿Por qué se disculpa? ¿A quién le va a molestar que lo anime una chica tan linda?
+303|¿Perdón por qué?
+304|Ah, es que... le pegó al aire...
+305|Es verdad...
+306|Minamo-chan me animó, y yo le pegué al aire y me caí de la forma más ridícula...
+307|Qué... qué vergüenza tan grande, la mayor de mi vida...
+308|A-ajajajaja... Normalmente lo hago mejor, con más estilo, quedo genial...
+309|¡Sí! ¡Se lo veía genial, así que lo estaba dibujando, y como parecía una buena ocasión, me salió el grito solo!
+310|¿Me estabas dibujando?
+311|Ah... Es que yo en Educación Física solo miro, y entonces... dibujaba... Perdón por hacerlo sin permiso...
+312|No, para nada, me emociona. Hasta te daría las gracias.
+313|Pero qué bien se está en la enfermería. Desde ahora, cuando me salte clases, vendré aquí.
+314|No tiene nada de bueno. Se le queda a uno el olor a desinfectante...
+315|Pero así también te veo a ti, Minamo-chan...
+316|¡Sí, desde ahora me saltaré las clases en la enfermería!
+317|¡Ay, qué cosas! Jejeje.
+318|Jajaja...
+319|Y entonces...
+320|¡Ras!
+321|¡Eh! ¡Si están tan llenos de energía, vuelvan a su casa a estudiar!
+322|Ah, profesora. Bienvenida. Es que me dolía la cabeza...
+323|¿Eh? Se me quitó por completo...
+324|Pero ya se me pasó. Sí, ya me voy. Perdón por la molestia.
+325|Bueno, Minamo-chan, hasta la próxima.
+327|Cuídate.
+328|De ahora en adelante vendré a la enfermería aunque sea por un dedo torcido.
+329|Fui al salón por mi maletín, tarareando una canción.
+330|Bueno, no es para tanto. Me iré a casa y ya.
+331|Saqué los zapatos del casillero y los tiré al suelo sin cuidado.
+332|Pero tuve la mala suerte de que los dos cayeran bocabajo.
+333|Tch.
+334|Chasqueo la lengua.
+335|Con pereza, me agacho a darles la vuelta.
+336|Entonces, de repente, sentí que alguien se me acercaba por la espalda a toda velocidad.
+337|El chirrido de unas zapatillas se hacía cada vez más fuerte.
+338|No era lo que se dice una buena señal.
+339|Tuve un mal presentimiento.
+340|¿Huyo...?
+341|No, veamos qué pasa
+342|¿Y si salgo corriendo antes de que me hablen?
+343|...tramé.
+344|¡Tooomo-chaaan!
+345|Pero era tarde...
+346|No me queda más remedio que voltear.
+347|Será mejor ver qué pasa...
+348|Decidí esperar a que Yue me alcanzara.
+349|Hah, hah, hah...
+350|¿Desde dónde vendrá corriendo? Le falta muchísimo el aire.
+351|¿Tendrá algo importante que decirme?%T30 Sí, seguro.
+352|Vino persiguiéndome con todas sus fuerzas. No puede ser por una tontería.
+353|Bueno, me lo imagino... Seguramente...
+354|Fuuuuf, haaaah...
+355|Yue recupera el aliento.
+356|Oye, Tomo-chan. ¿Te acuerdas de lo que me contaste esta mañana?
+357|Lo que yo imaginaba.
+358|A-ah, sí... Eso. Lo de la mujer de California con 160 cm de busto, ¿no?
+359|¡Que nooo! ¡Lo del esqueleto! ¿Y si lo investigamos?
+360|¿Investigar? ¿Investigar? Si quieres investigar, es que... ¿estás dudando de mí?
+361|No es que dude, pero cabe la posibilidad de que fuera una ilusión óptica, ¿no?
+362|No. Imposible que fuera una ilusión. Lo vi bien claro con estos ojos.
+363|El esqueleto se movió. Sin duda. Fiabilidad del 100 %. Por lo tanto, no hay ninguna necesidad de investigar.
+364|No es por lo de la fiabilidad ni por investigar... ¿Cómo decirlo? Es que da miedo, pero quiero verlo... Simple curiosidad, también...
+365|Vaya, vaya. No esperaba oír algo así de una miedosa como tú.
+366|Justamente porque soy miedosa. A los cobardes suelen gustarles bastante esas historias, ¿no?
+367|Mmm. Sí, puede que tengas razón.
+368|¿Verdad?
+369|Hmm. Así que vas a ir a verlo. Pues ánimo. De noche refresca, no te vayas a resfriar. ¡Bueno, adiós!
+370|Corto la charla cuanto antes y doy media vuelta.
+371|¡E-e-e-e-espera un momento!
+372|Por supuesto, Yue me agarra del hombro y me detiene.
+373|Escúchame bien, ¿quieres? Yo no dije "voy a investigarlo" ni "¡lo investigaré, desgraciado!", ¿verdad?
+374|Dije "¿y si lo investigamos?". Estoy pidiendo tu aprobación.
+375|Ajá, ya veo. Mi aprobación. O sea, en pocas palabras: que quieres que vaya contigo. ¿Es eso?
+376|Mmm... Hablando claro, supongo que sí.
+377|Lo que quieres decir es "me da miedo ir sola, me haría muy feliz que me acompañaras", ¿no?
+379|¡Entonces te contestaré con claridad!
+380|¿?
+381|No quiero.
+382|¡¿Pero por quéeee?!
+383|Parece que activó su técnica especial: el "ataque del berrinche".
+384|Hay tres razones.
+385|Una: qué fastidio.
+386|Dos: qué pereza.
+387|Tres: qué flojera.
+388|¡Eeeeh, no, no, no, no, nooo!
+389|Además, no quiero volver a pasar tanto miedo.
+390|Pero yo quiero verlo... Quiero verlo, quiero verlo, quiero verlo, quiero verlo...
+391|...Ajá.
+392|¡Grrr!
+393|Si tantas ganas tienes, pídeselo a otro. Yo por ahora paso...
+394|Hum. Está bien. Pues invitaré a otra persona.
+395|Sí, haz eso.
+396|Quizá invite a Shin-kun...
+397|Oh, ¿no es una idea excelente?
+398|Hmpf...
+399|Un momento... ¿De verdad está bien dejar que vaya con Shin?
+400|No, el problema no es Shin, sino otra razón...
+401|¡Ya no te hablo, Tomo-chan! ¡Bleee!
+402|¡Tiempo, tiempo!
+403|Logré detener a Yue por los pelos cuando ya salía corriendo.
+404|¿Qué quieres?
+405|Calma, calma, tranquilízate un poco.
+406|La apaciguo y gano tiempo para pensar.
+407|Mientras tanto, lo medité más a fondo.
+408|Supongamos que va con Shin.
+409|Como es de noche, claro, no podrán entrar al edificio.
+410|Tendrán que mirar el laboratorio desde el patio.
+411|Llegan al laboratorio... miran adentro... ven el esqueleto... por supuesto, no se mueve... "Vaya, así que sí era mentira"... O sea...
+412|...¡¡el yasukibushi en calzones!!
+413|¡E-%T10e-%T10e-%T10eso sí que no!
+414|¿Qué pasa?
+415|Tranquila, tranquila. ¡Espera solo un poquito más!
+416|¿Y qué hago?
+417|No queda más que acompañarla
+418|Aun así, ni loco
+419|Dejar que vaya con otro es peligroso.
+420|Tendré que ir yo con ella y hacerle creer que el esqueleto se mueve.
+421|...Suena fácil, pero ¿de verdad se puede hacer?
+422|A ver si se me ocurre alguna buena idea...
+424|......¡¿Mm?! ¡Se me ocurrió! ¡Bien, esto es! ¡Usaré este plan!
+425|Se titula: "Operación Atar un Hilo Negro a la Cola del Ratón del Laboratorio (el de mascota, no el de disección) y el Otro Extremo a la Mandíbula del Esqueleto".
+426|Abreviado: "¡Operación RAT!" ("RAT" de "ratón", y "Operación" de "operación").
+427|Si lo dejo preparado de antemano, cuando el ratón se mueva por su jaula, la mandíbula del esqueleto castañeteará por fuerza.
+428|Al tirar del hilo se abre, y al aflojarse se cierra gracias al resorte de la articulación.
+429|¡Oooh! ¡Qué idea tan maravillosamente simple!
+430|...¿O más bien es simple y cutre?
+431|Por cierto, el nombre "RAT" tiene doble sentido: en el horario antiguo, la medianoche es la hora de la Rata.
+432|¿Oye, Tomo-chan? Es que tengo un poco de prisa.
+433|Ah, perdona, perdona. ¿Algo urgente?
+434|Sí. El profesor me dijo que pasara por la sala de profesores después de clases, no sé para qué.
+435|Hmm. Ya veo, ya veo. Entonces te lo digo rápido.
+437|Al final sí voy a ir contigo.
+438|¿Eh?
+439|Shin también anda muy ocupado... Y a mí también me gustaría comprobarlo otra vez.
+440|¡¿Uah, de verdad?!
+441|¿Y cuándo pensabas ir?
+442|Hoy.
+443|¡¿H-hoy?!
+444|Esta noche. Es que mañana no hay clases.
+445|Esta noche...
+446|O sea que yo tampoco puedo quedarme de brazos cruzados.
+447|Tengo que hacer los preparativos de la "Operación RAT".
+448|Sí. Así que... a ver... ¿a eso de las once? Voy a tu casa a las once de la noche.
+449|¿Qué? Es peligroso que una chica ande sola de noche. Yo paso por ti. Espérame delante de tu casa.
+450|S-sí. Entendido.
+451|Entonces... a ver...
+452|A las once.
+453|Las once. A las once, ¿no?
+455|Pues quedamos en eso.
+456|Entendido. Bueno, ya tengo que ir a la sala de profesores.
+457|Sí.
+458|Nos vemos luego.
+459|Dicho eso, Yue se fue corriendo.
+460|Yo la miro alejarse en silencio.
+461|A medio camino casi choca con otro estudiante y tropieza.
+462|Recupera el equilibrio, me mira con una sonrisa avergonzada y se rasca la cabeza.
+463|Hay que ver, siempre igual...
+464|Yue me saludó exageradamente con la mano dos o tres veces y se fue por el pasillo dando saltitos.
+465|Bien... Vamos con los preparativos.
+466|Me agaché a recoger los zapatos y los volví a meter en el casillero.
+467|A ver... ¿Qué hora es? Las 10:45 de la noche...
+468|Ya va siendo hora de salir.
+469|En el laboratorio está todo listo...
+470|Bueno, tampoco es que la preparación fuera gran cosa.
+471|Solo se trataba de atar con hilo negro la cola del ratón y la mandíbula del esqueleto.
+472|Ese ratón... ¿Cómo se llamaba?
+473|Creo que...
+474|Ah, sí, ya me acordé.
+475|"Teniente Machida".
+476|En la placa de plástico de la jaula decía "Teniente Machida" escrito con marcador.
+477|Y el teniente Machida se movía lleno de energía...
+478|La mandíbula se abría y se cerraba como loca, así que no debería haber problema.
+479|El plan es perfecto. No hay nada de que preocuparse.
+480|Pero qué nombre le pusieron al pobre ratón.
+481|Eso de "teniente" puedo entenderlo, por los bigotes, pero ¿"Machida" de dónde sale...?
+482|Bueno, qué más da.
+483|Más vale que me vaya ya. Tampoco quiero hacer esperar mucho a Yue.
+484|Llegué cinco minutos antes de la hora.
+485|Yue ya estaba esperando delante del portón.
+486|Llegaste temprano.
+487|Cuando lo dijo, noté algo distinto en ella.
+488|¿La ropa?
+489|No, serán ideas mías
+490|Ah, claro, es la ropa...
+491|Casi siempre la veo de uniforme, por eso me dio esa sensación.
+492|Bueno, vamos.
+493|Dicho eso, eché a andar delante.
+494|Yue me sigue con una carrerita.
+495|Miro hacia arriba: un cielo cuajado de estrellas. Lejos, al oeste, una luz pálida... la luna creciente.
+496|¿Serán ideas mías...?
+497|¿......?
+498|Bueno, da igual...
+501|Al otro lado del portón se ve el edificio, desteñido como si hubiera perdido la vida.
+502|Por una ventanita de vidrio esmerilado, junto al descanso de la escalera, se filtraba borrosa la luz verde de la salida de emergencia.
+503|Un silencio tenso me zumba en el fondo de los oídos.
+504|Ahí no había más que una calma absoluta.
+505|Miro a Yue, que se esconde detrás de mí.
+506|Quizá por la tensión, ya no le salen las palabras.
+507|Pero ya no hay vuelta atrás.
+508|Me armé de valor y eché a andar.
+509|¡Vamos!
+510|Yue me lo pidió bajito, casi en un susurro:
+511|Sí. No me dejes atrás por nada del mundo, ¿eh?
+512|Del portón al laboratorio yo iba delante, casi animado, y Yue me seguía justo detrás, muerta de miedo.
+513|Oigo sus pasos arrastrados justo a mis espaldas.
+514|A veces se aceleran, a veces se frenan; no son nada regulares.
+515|Sin necesidad de voltear, podía imaginármela esforzándose por seguir mi zancada, más larga que la suya.
+516|Tras caminar un rato, sentí una leve fuerza que me tiraba hacia atrás.
+517|¿Mm...?
+518|Volteo, y Yue me agarra con dos dedos el borde de la chaqueta.
+519|...Ay, ay, ay.
+520|Hacer que me suelte
+521|Fingir que no lo vi
+522|Oye, Yue, ya no somos niños...
+523|Diciendo eso, le tiré suavemente de la mano.
+524|Pero Yue apretó los dedos con fuerza y no quiso soltarme.
+525|En la oscuridad se dibujaba vagamente su silueta, negando con la cabeza sin parar.
+526|Hay que ver, qué remedio con ella...
+527|Me rendí, volví a mirar al frente y seguí caminando en silencio.
+528|Decidí hacer como que no lo veía y seguí caminando en silencio.
+529|Cuanto más avanzamos, más profunda me parece la oscuridad.
+530|Ahora ya no me veo ni los pies.
+531|Avanzamos paso a paso por unas tinieblas donde no se distingue nada.
+532|¿Faltarán unos metros para el laboratorio?
+533|Quizá al pensar eso me confié.
+534|Al instante siguiente, el pie se me enganchó en algún escalón y di un ligero traspié.
+535|Al mismo tiempo, la mano de Yue se soltó de mi chaqueta.
+536|Recupero el equilibrio enseguida.
+538|Respiro.
+539|Entonces, de repente, como presa del pánico, Yue enroscó en mi brazo la mano que se había soltado.
+540|Uuuuuh...
+541|Con un gemido lastimero, Yue se aferra con fuerza a mi brazo derecho.
+542|Lo hacía con tanta desesperación como si hubiera recuperado una cuerda de salvamento perdida.
+543|Y quizá porque ni así se tranquilizaba, se arrimó todavía más.
+544|Siento caliente el brazo que me aprieta.
+545|Yo estaba desconcertado.
+546|Pero, aun desconcertado, no fui capaz de apartarla.
+547|No me quedó más que seguir caminando así.
+548|Siempre ha sido así...
+549|Sigue siendo una niña
+550|...Ahora que lo pienso, siempre ha sido así...
+551|Sin dejar de caminar, me vienen a la memoria aquellos tiempos.
+552|Aprensiva, miedosa... y mimosa...
+553|Siempre se escondía detrás de Ayaka y de mí...
+554|Cuando se nos hacía tarde y el sol teñía el cielo de rojo, empezaba a ponerse inquieta poco a poco.
+555|Y cuando ya había anochecido del todo, no se separaba ni un paso de nosotros.
+556|Nos agarraba fuerte, a mí del brazo derecho y a Ayaka del izquierdo, y volvíamos los tres hechos una piña.
+557|Sí, justo como ahora...
+558|Al ver aparecer su casa, se soltaba de nuestros brazos y corría hasta el portón.
+559|Ahí se daba la vuelta y nos decía "¡adioooós! ♪", agitando la mano con una gran sonrisa.
+560|Como si hubiera olvidado por completo que un momento antes temblaba de miedo...
+561|Ayaka y yo nos mirábamos aguantando la risa.
+562|Y Yue, delante del portón, ladeaba la cabeza sin entender.
+563|Siempre era así...
+564|Siempre terminaba así nuestro día.
+565|...Y ahora, la Yue que está aquí parece no haber cambiado nada desde aquellos días.
+566|De verdad, sigue siendo una niña.
+567|Sí... No ha cambiado desde entonces...
+568|...La Yue que está aquí ahora sigue igual que cuando era niña, no ha cambiado nada.
+569|En el brazo derecho sentía su mejilla, apretada con fuerza contra mí.
+570|Por fin llegamos al laboratorio de Biología.
+571|Del salón salía una luz violácea.
+572|Era la iluminación de la pecera de los peces tropicales; no era muy intensa, pero bastaba para ver lo que nos rodeaba.
+573|Al notar la claridad, Yue se aparta a toda prisa.
+575|...dije, y ella desvió la mirada con una sonrisa avergonzada.
+576|Miro mi reloj.
+577|Las 11:57. Tal como lo planeamos.
+578|Yue asintió y tragó saliva.
+579|Decidimos acercarnos a la ventana de inmediato.
+580|Yo, mirando hacia delante...
+581|Yue, mirando hacia atrás...
+582|Así, yo pegué la frente al vidrio, y Yue, en cambio, la nuca.
+583|Miro adentro.
+584|El salón está teñido de violeta de punta a punta, y no puede ser más siniestro.
+585|En los estantes del lado del pasillo había matraces y vasos de laboratorio bien alineados.
+586|En el centro hay un gran frasco de vidrio lleno de formol donde flota algo blando, amorfo e indescifrable.
+587|Aparté la vista de eso y la llevé al rincón del salón...
+588|...Y ahí estaba él, esperándome muy firme y formal.
+589|Por supuesto, él también brillaba entero de color violeta.
+590|Solo en sus cuencas hundidas se escondía una oscuridad profunda, sin fondo.
+591|Hasta parece que nos estuviera mirando con rencor.
+592|"Je, je, je, je, je..."
+593|Daba la impresión de que en cualquier momento se echaría a reír castañeteando la mandíbula.
+594|¿Q-q-q-qué tal? ¿Tomo-chan?
+595|Yue me lo pregunta mirando al patio.
+596|¿Qué tal...? Pues no veo nada fuera de lo nor...
+597|...¿Mm? ......¿Mmm? .........¿¿Mmmm??
+598|...¡¡Pero si es verdad!!
+599|¡Si no se ríe, estoy en problemas!
+600|"A medianoche se mueve la mandíbula del esqueleto"... ¡El objetivo era que Yue se creyera semejante disparate!
+601|Al acordarme, compruebo enseguida la mandíbula.
+602|La observo aguzando la vista, pero no se movía ni un milímetro.
+603|Ni siquiera daba señales de ir a moverse.
+604|Al contrario que antes, ahora esos ojos negros parecían decirme "yo no sé nada", haciéndose los locos.
+605|Era yo quien lo fulminaba a él con la mirada.
+606|¡Pero qué pasa, qué pasa, por qué no te mueves! ¡Oye, oye...!
+607|Un poco irritado, bajo la mirada hacia sus pies.
+608|Sobre el piso liso hay una jaula barata que parece hecha de alambre.
+609|Y dentro...
+610|...¡el teniente Machida, hecho una bolita de pelusa, duerme a pierna suelta!
+611|Agh...
+612|Un terrible error de cálculo.
+613|Me maldigo por ser tan rematadamente tonto.
+614|Cualquier ser vivo normal que lleve tantas horas moviéndose se cansa y se duerme, claro.
+615|¿Cómo no me di cuenta de algo tan obvio? Pero de nada sirve lamentarse ahora.
+616|¡Lo primero es despertar como sea al teniente Machida...!
+617|Si no se despierta, esta operación será un fracaso total.
+618|¡Despierta, teniente Machida!%T20 ¡Despierta!%T10 ¡Despierta!
+619|Se lo ordenaba mentalmente, rechinando los dientes.
+620|¿O-oye? ¿Se movió? ¿Se movió?
+621|Esas palabras me impacientan todavía más.
+622|¿Entonces... no se mueve?
+623|Preguntándolo, Yue volteó con mucho miedo.
+624|De lado a la ventana, lista para huir al instante, Yue clava los ojos de reojo en un punto del salón.
+625|Y al rato...
+626|Uf...
+627|Suelta todo el aire y relaja los hombros.
+628|Aaah, vaya. Entonces sí era...
+629|Espera un poco.
+630|La interrumpí.
+631|Fingía toda la calma posible, pero por dentro me aterraba oír lo que vendría a continuación.
+632|"Aaah, vaya. Entonces sí era... mentira. ¡Embustero! ¡Farsante! ¡Basura! ¡Desgraciado! ¡Eres lo peor!".
+633|"¡Pero la promesa la cumples! ¡El yasukibushi en calzones delante de toda la escuela! ¿Entendido?".
+634|...Mi angustia se duplicaba.
+635|¡Rayos...! Qué hago... qué hago... qué hago... qué hago... qué hago... qué hago... qué hago...
+636|Fingir un dolor de barriga
+637|Despertar al teniente Machida como sea
+638|No se mueve, ¿eh...?
+639|Murmura Yue.
+640|Y silencio...
+641|Algo estalló dentro de mí...
+642|¡Uooh! ¡Uooh! ¡Uooh!
+643|Con las palmas abiertas, me puse a aporrear el vidrio como un salvaje.
+644|¡Por favor, por favor, despierta...!
+645|¿T-Tomo-chan?
+646|Yue retrocede ante mi repentino ataque de locura.
+647|¡Aaah! ¡Aaah!
+648|De tanto gritar, se me escapa hasta la baba.
+649|¡¿Eeeh?! ¡E-e-e-espera, para ya! ¡Nos van a descubrir!
+650|Diciendo eso, Yue me agarra de un brazo para detenerme.
+651|¿Mm?
+652|Me limpio la baba y me hago el desentendido.
+653|¿E-estás bien, Tomo-chan? ¿Qué te pasó?
+654|Con el ceño fruncido, Yue me observaba desde abajo.
+658|¿Ya... se te pasó...?
+659|¡¡¡Deees-pieeer-taaaa!!!
+660|¡O-oye, que no grites! ¡¿Y a quién le estás diciendo que despierte?!
+665|¡¡¡Tenienteee Machidaaaaa!!!
+666|¡Aaay! ¡¿Pero quién es eseeee?! ¡¡¡Ya no entiendo nadaaaa!!!
+670|Algo estalló dentro de mí...
+671|¡Uuuh! ¡Uuuh! ¡Uooh!
+672|Me revolqué por el suelo agarrándome la barriga con las dos manos.
+675|¡L-la%T10 barrigaaa! ¡La barrigaaaa!
+676|Una actuación tan convincente que me sorprende a mí mismo...
+678|Yo estaba hecho un ovillo, y Yue, con la mano en mi hombro, me miraba preocupada.
+679|¡No puedo más! ¡Me va a estallar la barriga! ¡Siento que va a salir algooo!
+680|...De pronto, una luz intensa me atravesó los ojos hasta quemarme el fondo.
+681|Agacharme
+682|Huir
+683|Por instinto, tiro de la mano de Yue y me agacho bajo la ventana.
+684|¡¿Quién anda ahí?!
+685|Una voz grave y amenazante retumbó en el vidrio sobre nuestras cabezas.
+686|Tanto la luz como la voz vienen del interior del laboratorio.
+687|No sé quién será, pero lo que está claro es que nos encontramos en una situación pésima.
+688|Con la espalda contra la pared, nos mantuvimos lo más agachados posible.
+689|La luz que pasa rozando nuestras cabezas dibuja una elipse en el patio oscuro.
+690|El destello de antes, grabado en mis ojos, me hacía ver un círculo verde y borroso justo donde enfocaba.
+691|Volteo a un lado: Yue, agachada junto a mí, está rígida, con ojos de animalito acorralado.
+692|Ante semejante imprevisto, hasta yo estaba nervioso y terriblemente confundido.
+693|...¡Tengo que pensar qué hacer ahora, cuál es la mejor solución!
+694|Mientras tanto, la elipse de luz empezó a oscilar en todas direcciones, y desde adentro llegaban unos pasos secos: toc... toc...
+695|M-malo...
+696|Los pasos se acercan poco a poco...
+697|La luz del patio se va volviendo un círculo perfecto y avanza lentamente hacia nosotros...
+699|La llamé en un susurro.
+701|Pero Yue, muerta de miedo, no reaccionaba.
+702|¡Yue...!
+703|La llamo otra vez, alzando apenas la voz.
+704|Entonces volvió la cara hacia mí muy despacio, como en cámara lenta.
+707|Nos vamos corriendo.
+708|Apenas lo dije, la agarré rápido de la muñeca y salimos disparados.
+709|¡Oigan! ¡Eh! ¡Alto ahí!
+710|A nuestra espalda retumba un grito tremendo que rasga la noche.
+711|Pero no nos acobardamos y seguimos corriendo sin pensar en nada.
+712|Las piernas se movían tan ligeras que parecía mentira.
+713|La sangre me hervía por todo el cuerpo. Bailaba.
+714|Hacía esfuerzos por contener las palabras que me subían desde el estómago.
+715|Lo que fuera; solo quería gritar algo.
+716|Era una sensación que echaba mucho de menos.
+717|El placer del que huye por un pelo...
+718|Una euforia tal que parecía que me iba a estallar el pecho.
+719|Sentía que podríamos seguir corriendo hasta donde fuera, para siempre.
+720|Hah, hah, hah...
+721|Hah, hah, hah...
+722|Uf... Lo logramos.
+723|Yue me dedicó una sonrisa radiante.
+725|Yo también tomé aire...
+727|...y contesté.
+728|Por si acaso miro atrás, pero no hay señales de que nos sigan.
+729|Corrimos a ciegas, sin pensar, y sin darnos cuenta habíamos llegado hasta aquí.
+730|Pero... fue divertidísimo, ¿no?
+731|Le brillan los ojos.
+732|Ahora que lo pienso, quizá hacía mucho que no la veía pasárselo tan bien.
+733|Antes hacíamos muchas travesuras y nos perseguían juntos...
+734|¡Ah! ¡Es verdad!
+735|Parece que se acordó de algo.
+736|Al final no se movió, ¿no? El esqueleto...
+737|Tenía que decirlo...
+738|La promesa...
+739|¡No, no, no, no, no! ¡Si hubiéramos esperado un poco más, se habría movido!
+740|No pude evitar ponerme nervioso...
+741|Hmm... Pero está bien. Te lo perdono.
+742|¿...?
+743|Es que fue divertidísimo.
+744|¿Divertido...?
+745|En pago por lo bien que me lo hiciste pasar, estamos en paz, ¿sí?
+746|Divertido... ¿eh?
+747|...Bueno, qué más da.
+748|Al final parece que me libré del castigo.
+749|Quizá haya sido para bien.
+750|...Bueno.
+751|Ya es hora de volver
+752|Pasear por el parque
+753|Bueno... ¿Volvemos ya?
+754|Entonces Yue dijo, con una sonrisa que parecía esconder algo:
+755|Bueno... Ya que estamos, ¿paseamos por el parque antes de volver?
+756|S-sí.
+757|Me pareció que de pronto Yue bajaba la cabeza.
+758|¿Qué pasa?
+759|E-es que se me durmió la mano...
+760|¡¿La mano?! ¿Estás bien?
+761|Sí. Es la izquierda... Creo que ya casi no la siento...
+762|¿Eh? Oye, eso es grave, ¿no? ¿Vamos... al hospital?
+763|No creo que sea cosa de hospitales.
+764|¿Entonces de qué es?
+765|...¿De verdad no te das cuenta?
+766|Diciendo eso, Yue levantó muy alto la mano izquierda.
+767|Y no sé por qué, mi mano derecha también se elevó sola.
+768|Observé con atención su mano izquierda y mi mano derecha.
+769|Hay algo que no cuadra...
+770|¡¿Por qué me agarras de la muñeca?!
+771|¿Desde cuándo te tengo agarrada?
+772|...¡Ay! ¡¿Por qué me tienes agarrada la muñeca?!
+773|Creo que lo estás viendo completamente al revés...
+775|Vuelvo a observar con calma.
+776|...¡Uah!
+777|Di un salto y le solté la mano.
+778|¿D-desde cuándo te tenía agarrada de la muñeca?
+781|Desde que escapamos del laboratorio.
+782|¿Y te la estuve agarrando todo este tiempo?
+783|Yue asiente.
+784|Tomo-chan... Creo que el que debería ir al hospital enseguida eres tú...
+785|Yue bajó por fin el brazo izquierdo, sacudiéndolo.
+786|A la luz de la farola, en la muñeca tenía bien marcada la huella de mi mano, y de ahí a los dedos se le había puesto morada, la pobre.
+787|P-perdón.
+788|Creo que es la primera vez que me disculpo.
+789|No, no. Estoy bien.
+790|¿Sí...?
+791|Es que la verdad... un poquito...
+792|¿Un poquito?
+793|...Nada.
+794|¿Qué?
+795|Antes de que yo contestara, Yue ya había echado a andar hacia la salida.
+797|Murmuré otra vez lo mismo.
+798|Y entonces Yue se dio la vuelta...
+799|Ah, y tengo que decirte otra cosa.
+801|Verás, Tomo-chan...
+803|Ya...
+804|Ya... ¿qué?
+805|Ya... no hay trenes.
+807|¡Agh! Rayos...
+808|Bien pensado, era lo más normal del mundo.
+809|Cuando llegamos al laboratorio, a las doce, ya hacía rato que se había ido el último tren.
+810|¡¿Cómo puedo ser tan poco previsor...?!
+811|¡¿Y cómo volvemos?!
+812|No me lo preguntes a mí... Pero no queda más que volver caminando, ¿no?
+813|¿En serio? Caminando se tarda por lo menos una hora.
+814|Desde aquí, más. Creo que mínimo dos horas.
+815|¡¿P-por qué no me lo dijiste antes?!
+816|Es que...
+817|Me quedo a dormir en casa de Shin
+818|Entendido, vuelvo contigo
+819|Ah... Bueno, da igual. Yo me quedo a dormir en casa de Shin.
+820|¡¿Eeeeh?!
+821|Tú toma un taxi y vuélvete.
+822|¡E-eso es demasiado cruel!
+823|La culpa es tuya por no avisarme. Échatela a ti misma.
+824|Uuuuh...
+826|Yue deja caer los hombros.
+827|...Pero ¿no es demasiado cruel? Me perdonó lo de la promesa... Qué remedio.
+828|Está bien. Vuelvo contigo.
+830|Bueno, me perdonó lo de la promesa.
+831|Pero a cambio...
+832|¿A cambio...?
+833|¡No te me pegues tanto!
+834|¡Sí, entendido! ♪
+835|Y así hicimos el largo camino de vuelta, paso a pasito.
+836|Mañana no hay clases. No hay ninguna prisa.
+837|La luna ya se había puesto por el oeste.
+838|Por eso las estrellas del cielo parecían brillar todavía más.
+839|Al aspirar hondo aquel aire limpio, me escoció la punta de la nariz.
+840|...Ni falta hace decir que Yue se me pegó enseguida.
+841|¿Tomo-chan? ¿Quién era ese al que gritabas?
+842|...Verás, ese esqueleto sirvió en el antiguo Ejército Imperial...
+843|Las tonterías siguieron sin fin...
+844|Ir me da mucha pereza...
+845|A ver si se me ocurre alguna buena idea...
+848|......¡¿Mm?!
+849|Pero, pensándolo con calma, si yo no voy, ¿no será que Yue tampoco puede ir?
+850|No creo que se atreva a ir sola con Shin a la escuela de noche.
+851|Además, aunque fuera conmigo, si el esqueleto no se mueve, da lo mismo...
+852|¿Oye, Tomo-chan? Es que tengo un poco de prisa.
+853|Ah, perdona, perdona. ¿Algo urgente?
+854|Sí. El profesor me dijo que pasara por la sala de profesores después de clases, no sé para qué.
+855|Hmm. Ya veo, ya veo. Entonces te lo digo rápido.
+857|Como ya te dije, yo sigo sin querer ir...
+858|¿Eh?
+859|Pero, si quieres, puedo pedirle a Shin que te acompañe...%T30 ¿Qué dices?
+860|Eeeh...
+861|Tal como esperaba, no tiene ganas de ir con Shin.
+862|Pero no hace falta poner esa cara...
+863|Lo siento, Shin. Parece que no tienes esperanzas...
+864|¿Entonces no vas? Si de verdad no se mueve, podrás verme bailar el yasukibushi.
+865|No... Si tú no quieres ir de ninguna manera, me rindo.
+866|Ya veo, ya veo. Pues quedamos en eso.
+867|Entendido. Bueno, ya tengo que ir a la sala de profesores.
+868|Sí.
+869|Hasta luego.
+870|Dicho eso, Yue se fue corriendo.
+871|Yo la miro alejarse en silencio.
+872|A medio camino casi choca con otro estudiante y tropieza.
+873|Recupera el equilibrio, me mira con una sonrisa avergonzada y se rasca la cabeza.
+874|Hay que ver, siempre igual...
+875|Yue me saludó exageradamente con la mano dos o tres veces y se fue por el pasillo dando saltitos.
+876|Bueno...
+877|Me daré una vuelta por la calle comercial antes de volver...
+878|...Al final, ese día estuve paseando por la calle comercial hasta la tarde y volví a casa.

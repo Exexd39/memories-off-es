@@ -1,0 +1,427 @@
+0|Era como un ruido de fondo que se me iba deshaciendo dentro del cuerpo.
+1|El rumor de las gotas que golpean la tierra sin descanso se extiende, tenue, por todas partes.
+2|La ciudad, a lo lejos, se veía blanca y borrosa.
+3|Con un cielo tan oscuro y encapotado, cuesta hasta distinguir si es de día o de noche.
+4|...La lluvia.
+5|Afuera llovía a cántaros.
+6|Sin hacer nada en particular, miraba distraído la lluvia que golpeaba las ventanas.
+7|Por lo visto, las clases habían terminado sin que me diera cuenta.
+8|Alrededor, claro, no había nadie.
+9|Un aire pesado, estancado, llena todo el salón y me ahoga.
+10|Los pupitres, bien alineados, estaban húmedos, cubiertos de rocío.
+11|En fin...%T30 A casa...
+12|Lo murmuro solo y me levanto en silencio.
+13|...Y entonces, una sombra desconocida me cruzó por el rabillo del ojo.
+14|El sitio de Yue...
+15|Un pupitre abatido, como un cascarón que se ha quedado sin dueño.
+16|Dentro de ese pupitre descubrí un trozo de papel que brillaba con un blanco tenue.
+17|¿Un trozo de papel...?
+18|...No.
+19|Por su superficie satinada, estaba claro que no era "papel".
+20|(¿No será......%T30 eso......?)
+21|Con una inquietud sin fondo, como si algo me guiara, caminé despacio hacia el sitio de Yue.
+22|Me agacho, pongo los ojos a la altura del pupitre y miro adentro.
+23|Aquello que brillaba, blanco, como flotando en medio de la oscuridad total, parecía un pétalo que se hubiera colado de quién sabe dónde.
+24|Sin querer, trago saliva...
+25|Estaba dentro del pupitre de Yue, callado, boca abajo.
+26|Todavía hoy recuerdo claramente aquel brillo liso y satinado.
+27|No hay duda.
+28|Era, sin ninguna duda, la de aquella vez...
+29|...La "fotografía".
+30|Aquel día, después de clases...
+31|En aquel espacio teñido por el sol poniente, cabizbaja, como si la hubieran dejado ahí sola, Yue lloraba en silencio...
+32|La razón de aquellas lágrimas tenía que estar encerrada en esta foto.
+33|El pasado que no se puede olvidar... Un retazo de aquellos días tranquilos, seguramente, aquí dentro...
+34|En la mano, fuertemente cerrada, sentía un sudor tibio.
+35|Con la vista fija en el reverso blanco, dudo un momento.
+36|¿De verdad debo mirarla o no...?
+37|Pero la agitación que sentía borró enseguida aquella duda.
+38|Alargo la mano con cuidado y saco la foto del pupitre.
+39|Tras soltar todo el aire,%T30 le di la vuelta despacio...
+40|Esto es...
+41|En ese instante, me atravesó un dolor que me oprimía con violencia.
+42|...Esta misma foto%T30 ...la tengo yo también.
+43|Más que resultarme conocida, era una imagen grabada en lo más hondo de mi memoria.
+44|El pasado que no se puede olvidar...
+45|Un retazo de aquellos días tranquilos...
+46|Encerraba un significado mucho mayor que ese.
+47|Aquella tarde de lluvia en que perdí a Ayaka...
+48|Desde entonces, no oía nada,%T30 no veía nada%T30 y no podía decir nada.%T30
+49|Mi corazón vacío quedó aplastado, y deseaba que desapareciera el mundo entero.
+50|Durante unos meses...
+51|Yo, que estuve tirado en un rincón del cuarto como un muñeco al que le han quitado el alma, no recuerdo muy bien aquel tiempo.
+52|Pero, al final de esos recuerdos confusos, surgió, borrosa, la figura de una chica con los ojos nublados de tristeza.
+53|...Yue...
+54|Yo sabía, aunque fuera vagamente, que durante aquellos meses Yue había venido casi todos los días.
+55|Según me contó después mi papá, Yue me hablaba día tras día, de la mañana a la noche, sin parar.
+56|Pero, por desgracia, no puedo recordar ni una sola de las palabras que me dijo entonces.
+57|Ni siquiera supe cuándo venía ni cuándo se iba.
+58|Lo único que recordaba era el color de los ojos de Yue, hundida en la tristeza, como si se lamentaran.
+59|Hasta que...%T30 llegó el día en que lo recuperé todo.
+60|Fue también el día en que yo, que me había cerrado a cal y canto, decidí volver a mirar hacia el mundo.
+61|Aquel día, como siempre, Yue se presentó ante mí, que estaba sentado en la cama con la mirada perdida...
+62|Oye... Tomo-chan...
+64|¿Sabes? La verdad es que yo, hasta cuando estoy contigo así, Tomo-chan, estoy todo el tiempo pensando... en Aya-chan.
+66|Me vuelven, uno tras otro, los recuerdos de cuando estábamos con Aya-chan, y no los puedo borrar...
+67|Como cuando volvíamos de noche los tres bien pegaditos, y yo iba en medio, entre Aya-chan y tú...
+68|Siempre andábamos haciendo travesuras, pero al final siempre nos descubrían... Y yo, que era la más lenta para escapar, siempre iba corriendo detrás de Aya-chan y de ti...
+70|Dentro de mí, Aya-chan todavía está.
+71|Yo voy a estar siempre con Aya-chan.
+73|...Ahora... dentro de ti, Tomo-chan...
+74|...¿está... Aya-chan?
+75|Me sentí como si Yue contemplara fijamente la larga sombra que se extendía detrás de mí.
+76|Aunque la había creado yo mismo, por propia voluntad, no conocía en absoluto la forma de aquella sombra.
+77|En el instante en que oí esas palabras... levanté la cara por primera vez.
+78|Esto... tú también la tienes, ¿verdad, Tomo-chan?
+79|Era una fotografía.
+80|El paisaje de la foto... A lo lejos se extiende un mar azul intenso y resplandeciente.
+81|Con ese fondo, a la izquierda, una niña con un vestido rosa pálido; a la derecha, una niña de pelo largo, y, en medio, un niño que agarraba un robot de juguete.
+82|Tres niños pequeños, cada uno con su mejor sonrisa.
+83|Esas sonrisas daban un color radiante a todo lo que los rodeaba, y parecía que de un momento a otro se fueran a oír sus risas cristalinas.
+84|Yo, cada vez que miro esta foto, me acuerdo... de lo que dijo Aya-chan aquella vez...
+85|¿Tú te acuerdas, Tomo-chan?
+87|"¿Con cuál de las dos te casarías, con Yue-chan o conmigo?"... Eso te preguntó, ¿verdad?
+88|Pero tú, Tomo-chan, te quedaste callado y no quisiste contestar...
+89|Y, cuando ya nos íbamos, al final, Aya-chan dijo esto, ¿te acuerdas?
+90|"Aunque todos nos hagamos grandes y nos separemos... en el corazón vamos a estar siempre juntos, ¿sí?"
+91|"Los tres, siempre... juntos, ¿eh?"
+92|¿Dentro de ti no está Aya-chan, Tomo-chan?
+94|¿Aya-chan desapareció?
+96|No. ¡Claro que no!
+97|¡Eso no puede ser, de ninguna manera!
+98|¡¡Dentro de ti y dentro de mí, Aya-chan sigue viva, siempre!!
+99|Las palabras de Yue me agarraron el corazón con una fuerza tremenda.
+100|Pero, a pesar de esa fuerza, tenían una calidez que parecía envolverlo todo con ternura.
+101|Dentro de mí...
+102|Dentro de mí... Ayaka, siempre...
+103|Cuando me di cuenta, me envolvía el calor de Yue.
+104|Fueron las primeras lágrimas que derramé desde que perdí a Ayaka.
+105|No sé por qué lloré.
+106|No era que estuviera contento, ni tampoco que estuviera triste.
+107|Tenía el corazón sereno, como si flotara sobre un mar en calma.
+108|Y sin embargo,%T60 las lágrimas no paran.
+109|Con la cara hundida en el pecho de Yue, seguí llorando, ahogando la voz.
+110|Tranquilo...
+111|Tranquilo, ya está. No llores, ¿sí...?
+112|Yue me consuela con dulzura...
+113|Un calor que me resultaba, de algún modo, familiar...
+114|Quería quedarme así para siempre.
+115|Quería fundirme en aquel abrazo.
+116|Los latidos de Yue sonaban como una canción de cuna que no se acaba nunca...
+117|...La foto.
+118|No exagero si digo que fue esta foto que tengo ahora en la mano la que me salvó cuando estaba acurrucado en el fondo de una oscuridad profunda.
+119|Solo que en la foto había una cosa distinta de entonces.
+120|Unas marcas de gotas secas, arrugadas, como ablandadas por el agua...
+121|Eran las huellas de las lágrimas de Yue.
+122|Las recorro suavemente con la punta del dedo.
+123|Es como si el dolor de Yue me calara directamente.
+124|Los niños de la foto preguntaban, sonrientes:
+125|"Los tres,%T30 siempre...%T30 juntos, ¿eh?"
+126|Esa era la razón de aquellas lágrimas...
+127|"Yo no estoy dentro de él"... Eso fue lo que pensó Yue...
+128|"Solo está... Aya-chan, ¿verdad?"
+129|Recorro otra vez con el dedo las marcas de las gotas secas.
+130|Algo ardiente me subió por el pecho, y la vista se me nubló y me dio vueltas.
+132|Di una patada en el suelo y salí de un salto al pasillo.
+133|Ya no podía quedarme quieto.
+134|Hay un lugar al que tengo que ir.
+135|Había algo que tenía que decir ahora mismo.
+136|¿Cómo no me di cuenta hasta ahora...?
+137|Algo tan evidente... ¿Cómo no me di cuenta?
+138|...¡No, no es eso!
+139|¡En realidad, lo supe desde siempre!
+140|Lo sabía, y fingía no saberlo...
+141|Me mentía a mí mismo...
+142|Porque me parecía que, si no lo hacía, perdería a Ayaka para siempre...
+143|Pero no era así.
+144|Eso no era más que la excusa de un cobarde.
+145|Lo había entendido todo mal desde el principio.
+146|Guardaba los recuerdos al otro lado de un muro... y así solo pensaba en huir de la realidad.
+147|Siempre estaba temblando de miedo, e intentaba tapar todo lo que no quería ver.
+148|Y ese muro no había hecho falta nunca...
+149|No había ninguna necesidad de ocultarlo...
+150|¡Ayaka no va a desaparecer jamás!
+151|¡Pase lo que pase, Ayaka va a estar siempre, siempre, dentro de mí!
+152|¡No la voy a volver a perder!
+153|Por eso, tengo que decirlo ahora.
+154|Tengo que decir la verdad.
+155|¡¡Tengo que decirle a Yue lo que siento de verdad!!
+156|Abro la puerta de aquel salón con tanta fuerza que casi la rompo.
+157|Las decenas de personas del comité me miraron todas a la vez.
+158|En un instante, sus ojos pasan de la sorpresa al fastidio.
+159|Pero, sin hacerles el menor caso, jadeando, recorrí el salón con la mirada de punta a punta.
+160|Yue... ¿Dónde está Yue...?
+161|¿Y-Yue...?
+162|Una chica me contesta, cohibida.
+163|...A-ah, si buscas a Imasaka-san, fue a hacer unas compras...
+164|¿Compras?
+165|S-sí... Unas cosas de papelería...
+166|La verdad es que ya debería haber vuelto hace rato...
+167|En cuanto oí eso, salí corriendo del salón sin decir nada.
+168|Aunque a ratos estuve a punto de resbalar en el piso mojado, bajé las escaleras como una exhalación, sin frenar ni un momento.
+169|Bajo sin cambiarme los zapatos y corro hacia la puerta cerrada de la entrada.
+170|Limpio con la manga del uniforme el cristal empañado y miro a lo lejos.
+171|La lluvia arreciaba.
+172|Aquel estruendo, como si quebrara la tierra, me hizo temblar hasta la médula.
+173|Ven pronto, por favor...%T30 Yue...
+174|El agua caía de los canalones como una catarata.
+175|El aire está frío y húmedo, pero a mí me ardía el fondo del estómago.
+176|Con la vista fija en el aguacero, sigo pensando intensamente en Yue.
+177|En Yue, que sonreía divertida mientras le colgaba el anillo en el collar a la gata...
+178|En el parque, al anochecer,%T30 y también delante de aquel carrusel,%T30 en la valiente Yue, que intentaba aguantarse las lágrimas con todas sus fuerzas...
+179|Aunque estire la mano, no toco nada.
+180|Incluso en este momento, sentía que la presencia de Yue se alejaba más y más, sin fin.
+181|La lluvia cae sin piedad, cruel...
+182|Yue todavía no llega.
+183|"Ya debería haber vuelto hace rato..."
+184|De pronto me vienen a la mente las palabras de aquella chica.
+185|La niebla, blanca y espesa, parecía a punto de tragarse algo.
+186|Sentí que otra cosa muy valiosa para mí iba a desaparecer en esa niebla.
+187|Un escalofrío se me extendió como una ola por todo el cuerpo.
+188|Un sudor frío me corrió por las sienes.
+189|La sangre se me agolpa...
+190|La misma inquietud de aquella vez...
+191|Sí...%T30 Eso es...
+192|Aquella vez también estaba esperando así.
+193|De pie en la entrada...%K mirando la lluvia que no paraba...%K ¡no hacía más que esperar!
+194|...¿No me digas que...?
+195|Corrí.
+196|Corrí a ciegas, sin importarme nada.
+197|Calado hasta los huesos... pisando los charcos... corrí bajo una lluvia que golpeaba enloquecida.
+198|Hay algo que tengo que decir.
+199|Ahora mismo, tengo que decirle...
+200|Lo que siento de verdad......
+201|¡¡Que "la quiero"!!%T60 ¡¡Eso es lo que le tengo que decir!!
+202|En realidad, la quiero desde siempre.
+203|...El día que nos sacaron aquella foto, Ayaka me preguntó:%K "¿Con cuál de las dos te casarías?".
+204|Pero no contesté.
+205|No, no pude contestar.
+206|Porque a Ayaka%T30 y a Yue%T30 las quería a las dos por igual...
+207|Por eso... no podía elegir a una de las dos.
+208|...Cuando Shin invitó a salir a Yue, tampoco corrí a aquel parque solo por deber ni por responsabilidad.
+209|Simplemente no podía permitir que Shin se le declarara.
+210|No lo soportaba, de ninguna manera.
+211|Al pensar que me la iban a quitar,%T30 me ahogaba de pena,%T30 me daba una rabia tremenda,%T30 me irritaba,%T30 y ya no sabía qué hacer.
+212|Esa fue la única razón por la que quise impedir aquella declaración.
+213|Celos...
+214|Ahora, si soy sincero, no eran otra cosa que celos...
+215|...Aquellas dos semanas... Si intentaba proteger a Yue, también era por una razón así de simple.
+216|Porque la quería...
+217|Precisamente porque la quería, no deseaba ponerla triste.
+218|Y sin embargo...
+219|Y sin embargo, lo que hice fue exactamente lo contrario.
+220|Le hice daño a Yue, sin miramientos, hasta la crueldad.
+221|Quien había jugado con los sentimientos no era otro que yo mismo.
+223|%LC%FSSolo está... Aya-chan, ¿verdad?%FE
+224|...¡No es así, Yue!
+225|¿Por qué no se lo dije?
+226|Dentro de mí también está Yue.
+227|Igual que Ayaka, está Yue.
+228|Siempre,%T30 eternamente,%T30 los tres estamos juntos.
+230|%LC%FSNo puedo ser el reemplazo de Aya-chan, ¿verdad?%FE
+231|No tiene por qué ser el reemplazo de nadie.
+232|Yue está bien siendo Yue.
+233|¡Yue tiene cosas que solo tiene ella!
+234|Para mí, Yue era alguien insustituible.
+235|Como el aire, creía que lo natural era que estuviera ahí. Y me di cuenta de que eso tan natural era tan importante que no podía faltarme.
+236|Ahora descubrí en Yue su verdadero valor, en el auténtico sentido de la palabra.
+237|Igual que cuando descubrí el verdadero brillo que escondía aquel anillo...
+238|Yue, que siempre venía detrás de Ayaka y de mí con sus pasitos...
+239|Yue, torpe y atolondrada, que, aunque se diera un porrazo, corría desesperada detrás de nosotros con una sonrisa avergonzada...
+240|Hacía el payaso a la menor ocasión, siempre nos hacía reír a los dos, y eso que era tan miedosa que siempre se escondía detrás de nosotros...
+241|...Y aquella vez...
+242|Me abrazó con fuerza cuando estaba hundido en la desesperación...%T30 y me dijo aquellas palabras...
+244|%LC%FSTranquilo...%FE
+246|%LC%FSTranquilo, ya está. No llores, ¿sí...?%FE
+247|...Por eso... corrí.
+248|Seguí corriendo sin mirar a los lados.
+249|Para recuperar lo que más me importa...
+250|Para estrechar a Yue entre mis brazos...
+251|Seguía corriendo como una flecha...
+252|...Pero en ese momento......
+253|La escena que apareció de repente ante mí...
+254|No podía creer lo que veía.
+255|Sobre el asfalto inundado, como un río...
+256|un paraguas blanco, abierto... se mece bajo la lluvia.
+257|La respiración%T30 y el corazón%T30 se me pararon por completo.
+258|Dejé de sentir, perdí toda sensación de realidad.
+259|Era como vagar en medio de un sueño confuso.
+260|Obligo a avanzar a mis pies, rígidos como el hielo.
+261|Caminé como arrastrando el agua que se me pegaba.
+262|...No...
+263|No... puede ser...
+264|Tiene que ser un error...
+265|Es un error... Es mentira...
+266|Seguro que esto... es todo mentira...
+267|...Yue...
+268|Poco a poco, el paraguas se acerca.
+269|Un paraguas blanco, abandonado, solo, bajo la lluvia violenta...
+270|Perdido en la niebla espesa, se veía pálido y borroso, como un espejismo.
+271|Y entonces...
+272|Mii, mii, mii...
+273|...¿?
+275|Se oye, no hay duda.
+276|Aquella vocecita me llegó colándose entre el estruendo de la lluvia que lo llenaba todo.
+277|Mii, mii, mii, mii, mii...
+278|¿El paraguas...?
+279|Aquellos maullidos salen de debajo del paraguas.
+280|Cuando me di cuenta, ya corría sobre el pavimento mojado.
+281|¡Yue...!
+282|Se me quebró la voz.
+283|Tenía mil cosas que decirle, pero algo ardiente me subió por el pecho y no pude decir nada más.
+284|Tomo... chan...
+285|Yue levanta la vista hacia mí, sin saber qué hacer.
+286|Sus ojos parecían pedirme algo desesperadamente.
+287|Tomo-chan...
+288|Tras decir mi nombre otra vez, Yue bajó la mirada.
+289|Lo que había ahí...
+290|eran cuatro gatitos que forcejeaban sin descanso para trepar por las paredes de una caja de cartón empapada y deshecha.
+291|A simple vista se notaba que hacía poco que habían nacido.
+292|Sus movimientos, torpes e inseguros, daban muchísima pena.
+293|¿Qué hago...? Tomo-chan...
+294|Los cuatro gatitos, asustados y presas del pánico, se revuelven sin ton ni son.
+295|Era imposible, por donde se mirara, cargar con los cuatro a la vez.
+296|Con los puños apretados contra el pecho, sin poder hacer nada, Yue no sabía a quién acudir.
+297|Mii, mii... Mii, mii, mii...
+298|¿Desde cuándo llevarían maullando así?
+299|Tenían la voz tan ronca que partía el alma.
+300|Con el cuerpecito empapado y temblando, sacaban la voz con todas sus fuerzas.
+301|Eran unos chillidos agudos que se clavaban.
+302|A este paso... los pobrecitos...
+303|Yue, que lo murmura con la voz ronca, parecía un quinto gatito.
+304|...Piden, con toda su alma,
+305|un calor como el de un rincón al sol...
+306|una paz como la del primer sueño...
+307|No hacía falta ni pensarlo.
+308|Lo que tengo que hacer ahora es una sola cosa.
+309|...Recuperar lo que más me importa.
+310|En silencio, levanté con cuidado a dos de los gatitos.
+311|Uno en cada brazo, los aprieto bien contra mí para que no se caigan.
+312|¡Yue, vamos!
+313|Ante mi repentina reacción, Yue se queda desconcertada un momento.
+314|Con la boca entreabierta, intentaba decir algo, pero, de los nervios, no le salían las palabras.
+315|¡¿Qué haces ahí parada?! ¡Hay que llevarlos ya...!
+316|...¿Llevarlos...? ¿Adónde?
+317|Lo más cerca de aquí es la escuela, ¿no?
+318|¿La escuela?
+319|Sí, la escuela. ¡Así que no te quedes ahí pasmada y vamos de una vez!
+320|Cuando lo dije, mi pie derecho ya había dado el primer paso, y bien largo.
+321|¡T-Tomo-chaaan! ¡Espérameee!
+322|Al volverme mientras subía corriendo la cuesta, vi que Yue había tirado el paraguas blanco y corría detrás de mí con los otros dos gatitos bajo los brazos.
+323|La figura de Yue, que corre como si apartara la niebla espesa.
+324|Las gotas que estallaban contra su cuerpo la envolvían entera en una cinta de luz brillante.
+325|En mis manos siento, cálidos, los latidos menudos de los gatitos.
+326|Era un latido demasiado frágil y débil, y aun así no pude dejar de sentir en él la fuerza de una vida que brotaba, ardiente.
+327|No se me ocurría otro sitio que este que tuviera agua caliente y fuera limpio y, sobre todo, cálido.
+328|Lavamos con cuidado a los gatitos en agua tibia y los secamos con unas toallas limpias y esponjosas.
+329|Ahora, los gatitos duermen plácidamente en la cama, acurrucados unos contra otros.
+330|Si la profesora Yukimura nos descubre así, puede que nos caiga una buena.
+331|Pero, por más minutos que pasaran, no daba señales de aparecer.
+332|Por un buen rato, podremos dejarlos así.
+333|...El alboroto, de momento, se había calmado.
+334|Pero, por su culpa, se me pasó el momento de decir lo que tenía que decir.
+335|Yue y yo, callados, de pie junto a la cama, mirábamos en silencio las caritas felices de los gatitos dormidos.
+336|Y entonces...
+338|De improviso, Yue abrió la boca.
+339|Tengo... que volver...
+340|¿Volver?
+341|Al comité... Creo que me están esperando todos...
+342|Yue sacó del bolsillo una bolsita de papel con el dibujo de la papelería.
+343|Tengo que... llevarles esto...
+344|De la punta de la bolsita caen gotas de agua.
+345|Cuando me di cuenta, tanto Yue como yo estábamos empapados, como si hubiéramos pasado por debajo de una catarata.
+346|Bueno... me voy, ¿sí?
+348|Al instante detengo a Yue.
+350|...
+351|Un silencio incómodo...
+352|Aquel ambiente tenso, tan pesado, me ahogaba.
+353|N-no te preocupes...
+354|Lo dijo como para salir del paso.
+355|Vuelvo enseguida...
+356|Porque a estos pobrecitos... no los podemos dejar así, ¿verdad?
+357|Dicho esto, Yue se volvió hacia la puerta.
+358|El pelo mojado se mece, y unas gotas transparentes vuelan por el aire.
+359|Tomé aire y busqué las palabras.
+360|...Un paso.%K ...Yue avanza el pie.
+361|Alguien insustituible para mí...
+362|Un montoncito de arena dorada se me va escurriendo, grano a grano, de la palma de la mano...
+363|Si no lo agarro ahora, lo perderé para siempre.
+364|...Dos pasos.
+365|La arena cae, se me desliza entre los dedos...
+366|Se va escurriendo más y más...
+367|Si no lo digo ahora...
+368|Si no lo digo ahora, no va a empezar nada...
+369|...Tres pasos.
+370|Ya queda muy poca.
+371|Ya no queda más que la punta del meñique.
+372|Va a desaparecer todo.
+373|...Se cae...%T30 el último grano...%T30 se cae...
+374|A Yue, para siempre...%T30 ¡¡¿la voy a perder?!!
+375|...Cuatro pasos...
+376|...Justo cuando iba a dar ese cuarto paso, tiré con fuerza del brazo de Yue.
+377|La abracé.
+378|Envolviéndola con dulzura...
+379|Con un ruidito, la bolsa de papel cae al piso.
+381|Mi voz, levemente enfebrecida, se pierde entre su pelo mojado.
+382|T-Tomo-chan...
+383|Yue, con los brazos en el aire sin saber dónde ponerlos, parecía terriblemente turbada.
+384|Te quiero...
+385|Esas palabras me brotaron solas, como si fluyeran.
+386|Te quiero... desde siempre... todo este tiempo...
+388|Dentro de mí... estás tú, Yue...
+389|Hasta ahora...
+390|y de ahora en adelante...
+391|Para siempre... para siempre...
+392|Siempre, siempre...
+393|vamos a estar juntos... ¿sí?
+394|Paralizada, Yue no se mueve ni un milímetro.
+395|Unos latidos que resuenan con fuerza...
+396|¿Son los míos...?
+397|¿O son los de Yue...?
+398|Para los dos, calados hasta los huesos, ya no existía ninguna frontera.
+400|Dijo Yue, como en un susurro.
+401|Tomo-chan, eres...
+402|Tomo-chan, eres...... un tonto...
+403|Yue me rodea la espalda con los brazos y me devuelve el abrazo, muy, muy fuerte.
+404|Hundió su suave mejilla en mi pecho y se apretó contra mí, como aferrándose.
+405|Era un calor muy familiar.
+406|Quería quedarme así para siempre.
+407|Quería fundirme en él con dulzura.
+408|Tonto...
+409|...Pero...
+410|...te quiero mucho...
+411|El aroma de Yue, que me llegó a la nariz...
+412|era un aroma dulce, como el de la brisa de primavera que cruza un prado después de la lluvia...
+413|...El atardecer.
+414|Camino con una caja de cartón, que recogí delante de la secretaría, entre los brazos.
+415|Dentro iban, por supuesto, los gatitos.
+416|Dos juguetean, tropezando y rodando una y otra vez con el vaivén de la caja.
+417|Otro me miraba extrañado, con cara de despistado, como preguntándose: "¿Quién será este?".
+418|Las caritas de estos tres me resultan conocidas.
+419|...La gata que desapareció.
+420|Me vino a la mente, con toda nitidez, la cara de quien seguramente los había abandonado.
+421|(¡Esa vieja...! ¡Ya verá...!)
+422|Y, por cierto, el que falta...
+423|...iba, tan campante, en brazos de Yue.
+424|Con el gatito sujeto en un brazo, Yue, con la otra mano...
+425|Pui, pui... Pui, pui...
+426|...se entrega al juego de siempre.
+427|Yue está en la gloria...
+428|Aquella sonrisa radiante me enternecía hasta derretirme.
+429|Oye, Tomo-chan.
+431|¿Qué piensas hacer... con estos gatitos?
+432|¿Cómo que qué pienso hacer...? ¡Pues quedármelos, por supuesto!
+433|¿Estás seguro, Tomo-chan?
+434|Seguro, seguro. No te preocupes. ¿No te dije ya que tengo un talento extraordinario para cuidar animales?
+435|Mmm...
+436|Una mirada de clarísima desconfianza...
+437|Les vas a dar de comer como es debido, ¿no?
+438|Claro. Por eso no hay ningún problema. Por suerte, en casa tengo una enorme reserva de chicles de globo.
+441|......
+442|¿......?
+443|¡¡Tomo-chan!!
+444|Al oír aquel grito, que hacía tiempo que no oía, sentí una vergüenza feliz, como si me hicieran cosquillas en la nuca.
+445|El tiempo empezó a moverse despacio.
+446|Nació una nueva vida cotidiana, como no la había visto nunca.
+447|Al levantar la vista, el cielo, recién lavado, estaba teñido de un rojo milagroso.
+449|⑳⑳⑳⑳⑳⑳⑳⑳La lluvia...%T30 por fin...%T30 ha cesado.

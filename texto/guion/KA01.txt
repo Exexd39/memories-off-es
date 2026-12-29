@@ -1,0 +1,505 @@
+0|Fin de semana, después de clases...
+1|Normalmente habría salido volando del salón, pero justo hoy no me levanté del asiento.
+2|No, para ser exactos, se me habían ido las fuerzas para levantarme.
+3|Un trozo de papel, puesto sobre mi pupitre.
+4|Eso es lo que me tiene hundido en lo más profundo de la desesperación.
+5|No es que no me lo esperara para nada, pero, a la hora de la verdad, es un problema tremendo.
+6|La realidad que me trajo ese trozo de papel...
+7|No quería aceptarla así como así.
+8|No te amargues tanto y vámonos a casa, ¿sí?
+9|Aaaaaah...
+10|Sí: reprobé Matemáticas, esas que yo daba por seguras.
+11|En pocas palabras, me toca examen de recuperación.
+12|Y encima, el lunes que viene.
+13|Es como si todos esos días que estudié con ella no hubieran servido para nada.
+14|Y, claro, me siento muy mal por ella.
+15|Tanto, que ni siquiera puedo mirarla a la cara.
+16|Shin, al ver el resultado, me soltó de todo y se fue del salón riéndose.
+17|Hay que ver...%T30 ¿No se supone que es ahora cuando un buen amigo tendría que ayudarme?
+18|El día que a él le pase lo mismo, no pienso ayudarlo ni loco.
+19|Entonces sí, que pruebe en carne propia una pizca de lo que estoy sufriendo yo.
+20|...Pero todas estas maldiciones no me sirven de nada para la recuperación.
+21|Ah...%T30 De verdad, ¿qué hago...?
+22|......
+23|Mikami-kun, es muy pronto para rendirse.
+24|¿Eh?
+25|Al oírla, levanto la cabeza que acababa de agachar.
+26|Tú me prestaste los libros y me has ayudado un montón, así que esta vez te voy a echar una mano yo.
+27|¿Eh...? ¿Tú, Otowa-san?
+28|¿Mm? ¿Tienes alguna queja?
+29|Cómo voy a tener quejas...%T30 Pero, con lo que costó terminar los exámenes...
+30|Ah, tranquilo, tranquilo. Yo al final aprobé Matemáticas, así que tú también, si te esfuerzas otra vez, seguro que puedes.
+31|Aaah...%T30 Las palabras de Otowa-san me suenan a voz de ángel.
+32|Tanta bondad... Entre ella y Shin hay un abismo.
+33|Eres como una diosa que me tiende la mano para salvarme...
+34|N-no hace falta que lo digas así. Me da vergüenza...
+35|Ver a Otowa-san avergonzada, pendiente de si alguien nos oía, era de lo más tierno.
+36|¡Bieeen, a dar guerraaa!
+37|¡Eso! ¡Ánimo!
+38|Me di ánimos con cierto fervor.
+39|Y Otowa-san me siguió la corriente.
+40|Lleno de decisión, juré ponerme a estudiar para la recuperación.
+41|Terminadas las clases, nos quedamos en el salón preparándolo todo para estudiar.
+42|Bueno, en realidad solo estoy metiendo libros en el maletín...
+43|Había pensado que hoy también podríamos ir a la calle comercial, como el otro día, y estudiar mientras almorzamos... ¿Te parece?
+44|Sí.
+45|Ah, bien. ¿Vamos otra vez al mismo local, entonces?
+46|Tú eres mi única esperanza, Otowa-san, así que me da igual dónde sea.
+47|Jaja... Me alegra que lo veas así...
+48|Bueno, pues a ayudar a Mikami-kun se ha dicho.
+49|Profesora Otowa, estoy en sus manos.
+50|Sí, muy bien contestado. ¡Pues en marcha!
+51|Con esas palabras empezó mi estudio para la recuperación.
+53|En el local, muy tranquilo, solo se oye el ruido de los lápices.
+54|Y, mientras yo resuelvo ejercicios en silencio, Otowa-san me va diciendo en voz baja qué es lo que hay que ver en cada uno.
+55|Así, nos entregamos de lleno al estudio.
+57|A nuestro alrededor, el ambiente es puro fin de semana. No como la otra vez: ahora los de nuestra escuela pasan el rato charlando.
+58|En medio de todo eso, yo, estudiando, llamaba bastante la atención.
+59|Me daba algo de vergüenza, pero no le di mayor importancia.
+60|Ah, Mikami-kun, ahí te equivocaste.
+61|¿Eh...? Ah, ¿aquí?
+62|Sí, ahí, ahí.
+63|Era casi como tener una profesora particular, y así seguimos, repitiendo lo mismo una y otra vez.
+64|Muy agradecido de tenerla ahí, me concentraba en lo que me decía.
+65|Terminamos por el momento, y por fin salimos de aquel local, donde habíamos estado muchísimo rato.
+66|De verdad, gracias por lo de hoy, Otowa-san.
+67|Mi vecino de pupitre está en un apuro. Algo tendré que ayudarlo, ¿no?
+68|Hay que ver...%T30 Ojalá Shin me dijera algo así, aunque solo fuera un poquito.
+69|Y que lo digas.
+70|Sin querer, me puse a desear que aquel rato no se acabara nunca.
+71|Pero justo en estos casos el camino siempre parece más corto.
+72|Gracias a ti, siento que la recuperación me va a salir bastante bien.
+73|Me alegra oír eso, pero todavía no te confíes.
+74|El problema es mañana...%T30 Si me pongo a perder el tiempo, estoy acabado.
+75|Eso. Mañana también tienes que estudiar en serio. Ya casi no queda tiempo.
+76|Mmm... Lo sé muy bien, pero no confío mucho en que mañana estudie tanto como hoy...
+77|Bien mirado, es exactamente lo mismo que pasó con los parciales.
+78|Aquella vez, si el día antes hubiera repasado Matemáticas como es debido, a lo mejor...
+79|Hay que ver, no tienes remedio. En ese caso, me ocupo de ti hasta el final.
+80|¿Eh?
+81|Es que, si no, mañana no vas a estudiar, ¿verdad?
+82|Bueno... supongo que no...
+83|Pues entonces mañana también te ayudo. ¿De acuerdo?
+84|De la alegría, me ardían los ojos.
+85|Así de feliz me hacían ahora las palabras de Otowa-san.
+86|Bueno, ¿y dónde? ¿En la biblioteca, por ejemplo?
+87|¿Y e-en tu casa, Mikami-kun?
+88|¿Eh? ¿En mi casa?
+89|Otowa-san asiente con la cabeza.
+90|Pero, si no me equivoco, la otra vez...
+91|me parece que te negaste en redondo...
+92|Si no se puede, pensamos en otro sitio...
+93|¿Pensar en otro sitio...?
+94|Bueno, a fin de cuentas, la otra vez fui yo quien la invitó...
+95|No, está bien.
+96|¿De verdad?
+97|Si yo ya te había invitado antes. Por mí, ningún problema.
+98|Sí, entonces voy.
+99|¿Me vas a buscar mañana a la estación? Es que no sé dónde vives.
+100|Sí. Llámame y voy a buscarte.
+101|Sí.
+102|Vaya, vives en un sitio bastante bueno, ¿eh?
+103|Eso fue lo primero que dijo al ver mi casa.
+104|Muchas gracias.
+105|Como no era plan de quedarse en la puerta, abrí el portón y la hice pasar.
+106|¡Con permisooo!
+107|Mientras ella acomoda sus zapatos, yo me adelanto hasta la sala.
+108|Vaya...
+109|Mi cuarto estaba bastante más ordenado que ayer.
+110|Porque anoche estuve limpiándolo hasta tarde.
+111|Aunque... normalmente tampoco es que esté tan sucio, así que era más bien por quedarme tranquilo...
+112|Hmm, así que este es tu cuarto, Mikami-kun. Lo tienes bastante ordenado, ¿eh?
+113|Es que limpié. Bueno, siéntate por ahí. Voy a traer algo de tomar.
+115|Dicho eso, salí del cuarto.
+116|Bajo las escaleras a toda prisa, cruzo la sala y me meto en la cocina.
+117|Primero saco el té en bolsitas de la alacena y pongo dos tazas en la bandeja.
+118|Lleno de agua caliente la tetera que hace juego con las tazas, y saco también unos dulces que vayan bien con el té.
+119|No tardé mucho en ponerlo todo en la bandeja.
+120|Esta vez subo las escaleras despacio y abro con cuidado la puerta del cuarto.
+121|Cuando volví, Otowa-san estaba de pie junto a la ventana, mirando afuera fijamente.
+122|Mientras dejaba la bandeja en la mesita, se lo pregunté en voz baja.
+123|¿Se ve algo desde ahí?
+124|La casa de al lado...
+125|La casa de al lado, la que se ve desde mi ventana...
+126|En ella vivía, hace tiempo, una amiga de la infancia muy importante para mí.
+127|Está muy cerca de este cuarto, ¿no?
+128|Era como si, en voz baja, me estuviera pidiendo que le hablara de esa casa.
+129|Otowa-san no tenía por qué saber nada, pero, no sé por qué, a mí me pareció eso.
+130|...Ese cuarto era antes el de una amiga mía de la infancia.
+131|¿Eh?
+132|¿Amiga de la infancia? ¿Imasaka-san?
+133|No, había otra más. Por aquel entonces, Yue ya jugaba con nosotros.
+134|Vaya, no lo sabía. Así que tenías otra amiga de la infancia, además de Imasaka-san. Es la primera noticia que tengo.
+135|Bueno, ahora ya no está.
+136|Hmm, se fue a alguna parte...
+137|Mm...%T30 Sí...
+138|Se fue a alguna parte...
+139|Otowa-san no se equivocaba al entenderlo así.
+140|Mm, bueno, ¿empezamos a estudiar?
+141|Sí.
+142|Dejamos ahí la charla y empezamos el último repaso para la recuperación.
+144|En pleno estudio, de repente, sonó el teléfono en el cuarto.
+145|Me levanté con pereza a contestar.
+146|¿Diga? Casa de los Mikami.
+147|Ah, ¿Tomo-chan? ¡Soy Yueee! ♪
+148|Del teléfono salió la voz llena de energía de Yue.
+149|Tanta, que tuve que apartarme el auricular del oído.
+150|¿Qué quieres, un domingo a mediodía?
+151|Jejeee... Seguro que todavía estabas durmiendo, ¿verdad, Tomo-chan?
+152|¿Qué quieres decir con eso?
+153|¿Eh? ¿Ya estás levantado?
+154|¿Hay algo de malo en estarlo?
+155|No es eso, pero qué cosa más rara.
+156|¿Pero qué imagen tendrá esta de mí?
+157|Bueno, es verdad que los domingos casi siempre duermo a pierna suelta hasta la tarde...
+158|Eso a ti no te importa. Mejor dime qué quieres. Estoy ocupado estudiando para la recuperación.
+159|Ah, era eso. Estudiar en un día libre... Eso también es rarísimo.
+160|No sé si se está burlando de mí con disimulo, pero, mientras hablamos, el tiempo de estudio se me va.
+161|Si no quieres nada, cuelgo.
+162|¡Ah, esperaaa!
+163|¿Hay algo más?
+164|Si vas a estudiar, Tomo-chan, yo te enseño.
+165|¿Queeé?
+166|Aunque no lo parezca, en Matemáticas saqué la nota media sin problemas. Déjamelo a mí.
+167|E-espera un momento. ¿Cómo sabes tú de qué es mi recuperación?
+168|¿Eh? A mí me lo contó todo Inaho-kun. Se lo contó a todo el mundo.
+169|...Otra vez Shin.
+170|...Ya veo. Tratándose de Shin, me lo explico todo.
+171|Se lo dije al auricular con voz cansada.
+172|Así que, ¿puedo ir para allá ahora?
+173|¡¿Qué?!
+174|Miré de reojo a Otowa-san.
+175|Recorría mi cuarto con la mirada, esperando a que yo terminara de hablar.
+176|Si Yue viene ahora, seguro que va a decir algo.
+177|Y, aunque no dijera nada, me sentiría mal por Otowa-san, que se tomó la molestia de venir a ayudarme.
+178|En ese caso, solo hay una cosa que hacer.
+179|Me pego al auricular y sigo hablando en voz baja, para que Otowa-san no me oiga.
+180|No, no hace falta. No tienes que venir, yo solo me basto y me sobro.
+181|No seas tímido. Si ya sé que se te dan fatal las Matemáticas, Tomo-chan. Yo te enseño bien.
+182|No es timidez, para nada...
+183|Esas ganas de meterse podría gastarlas en otra parte.
+184|No, de verdad, yo no...
+185|Mikami-kun, ¿pasa algo?
+186|¡No, no, no es nada! ¡Sí, de verdad!
+187|Bueno, si no es nada...
+188|Dicho eso, vuelve a bajar la vista al libro.
+189|Logré esquivar a Otowa-san, pero duró bien poco: Yue también nos había oído.
+190|¿Qué? ¿Hay alguien contigo?
+191|No hay nadie. A ver, ¿de qué estábamos hablando?
+192|De que voy a enseñarte Matemáticas.
+193|Eso, eso, de eso. Bueno, pues al final...
+194|Al final quedamos en que voy para allá, ¿no?
+195|Ah, sí, es verdad...%T30 ¡Que nooo!
+196|¿Eeeh? ¿Por quééé?
+197|Por poco caigo en su trampa.
+198|Te digo que no hace falta que vengas.
+199|Es que hoy pensaba jugar contigo, Tomo-chan...
+200|¿Cómo que jugar? ¡Si eso ya no es lo que decías al principio!
+201|Ah... Uuuh... ¡Ya está, decidido! ¡Voy para allá!
+202|Dicho esto, Yue colgó sin dejarme contestar.
+203|Esto no es ninguna broma. Si hace eso, al final estamos en las mismas.
+204|Al colgar, Otowa-san me mira y me pregunta qué pasó.
+205|¿Terminaste de hablar?
+206|Terminé, pero ahora ya no estamos como para quedarnos.
+207|¿Cómo que no?
+208|Vámonos a estudiar a otra parte. ¡Ahora mismo!
+209|Dicho esto, empiezo a cerrar y a juntar los libros y los cuadernos que había en la mesa.
+210|Otowa-san, de momento, hace lo mismo.
+211|Cuando ya había metido los libros en el maletín y me disponía a salir, Otowa-san, claro, no pudo más y me preguntó.
+212|Oye, ¿qué está pasando?
+213|Te lo cuento cuando estemos tranquilos.
+214|...Está bien.
+215|No parece muy convencida, pero, de momento, me sigue.
+216|Si te sueltan algo así de repente, cualquiera se queda intrigado.
+217|Pensando en lo mal que me estaba portando con ella, corrimos hacia la estación.
+218|H-hasta aquí... c-creo que ya está bien...
+219|Habíamos corrido a toda velocidad hasta la estación.
+220|Otowa-san había logrado seguirme, pero estaría agotada.
+221|Otowa-san, ¿estás bien?
+222|Me vuelvo a mirarla: con la cabeza gacha y las manos en las rodillas, trata de recuperar el aliento.
+223|Por lo que veo, tardará un poco en reponerse.
+224|Bueno, ¿descansamos en algún sitio?
+225|Otowa-san levantó la mano sin fuerzas, como diciendo que sí.
+226|Decidimos descansar en una cafetería cercana.
+227|Cuando la camarera se fue con nuestro pedido, por fin pudimos respirar.
+228|Uf... Al fin un respiro.
+229|Bueno, ¿qué es lo que pasa?
+230|¿Cómo que qué pasa?
+231|No te hagas el tonto. Ya que te seguí hasta aquí, al menos dime el motivo.
+232|Tiene razón.
+233|Después de lo que le dije, sería feo no contárselo.
+234|¿Quieres saberlo?
+235|Quiero saberlo.
+236|¿Será mejor decírselo sin más?
+237|¿O evitar que me siga preguntando?
+238|Decírselo sin más
+239|Disimular con maña
+240|Definitivamente, lo mejor es ser sincero.
+241|Ante todo, quería evitar mentirle a Otowa-san.
+242|...La verdad es que la que llamó antes era Yue.
+243|¿Imasaka-san?
+244|Asiento con la cabeza.
+245|Me dijo que venía para mi casa, y entonces...
+246|Ah... era eso. Pero no veo que sea para apurarse tanto...
+247|Niego con la cabeza, sin decir nada.
+248|Dijo que me iba a enseñar Matemáticas. Aunque vaya uno a saber qué pretendía en realidad.
+249|Si te va a enseñar, mejor que mejor, ¿no?
+250|Pero pensé que estaría mal contigo, después de haber venido hasta mi casa...
+251|¿Eh...?
+252|N-no hacía falta... que te preocuparas por eso...
+253|No, es que creo que prefiero que me enseñes tú, antes que Yue.
+254|¿P-por qué...?
+255|Para los parciales estudiamos juntos, ¿no?
+256|S-sí...
+257|Pues entonces es mejor que me enseñe alguien a quien entienda, aunque sea un poco mejor.
+258|Ah... Era por eso...
+259|Le di una razón de lo más lógica.
+260|Al oírla, Otowa-san bajó la cabeza despacio.
+261|Eso... también es verdad...
+262|Aquella frase me sonó muy triste.
+263|Pero ella...
+264|Jajajá... Claro que sí. Para ti es mejor así, por supuesto.
+265|Más tranquilo, sigo hablando.
+266|Pues eso es todo. ¿Con eso te conformas?
+267|Sí, me conformo.
+268|Bueno, aclarado eso, me gustaría estudiar... ¿Cómo hacemos?
+269|¿Por qué no aquí mismo?
+270|Bueno, no tengo nada en contra...
+271|Bien, de acuerdo.
+272|Saqué del maletín los libros y lo demás.
+273|La verdad es que...
+274|¿Es que...?
+275|No he pagado la luz...
+276|¿Queeé?
+277|Al oírlo, a Otowa-san casi se le resbala el codo que apoyaba en la mesa.
+278|Es que una tía mía se encarga de cobrar la luz, y claro...
+279|¿No la puedes pagar?
+280|Es que ahora en mi casa estoy yo solo...
+281|Ya veo...
+282|No sé de dónde saco semejante mentira.
+283|Y, para colmo, una que cualquiera descubriría enseguida.
+284|Ah, ¿por qué tendré tan poca imaginación?
+285|......
+286|No sé por qué, Otowa-san se queda pensativa.
+287|Si se supone que vives solo, sería raro que estuviera yo ahí, ¿no?
+288|Claro, claro...%T60 ¿Qué?
+289|Hay algo que no encaja...
+290|Mi razonamiento debería ser este:
+291|Mi tía imaginaria viene a cobrar la luz.
+292|→Pero no tengo plata para pagarle.
+293|→Si finjo que no hay nadie, me descubre: huyo antes.
+294|→Y me salvo.
+295|Pero me parece que Otowa-san se está imaginando algo muy distinto.
+296|E-este...
+297|Visto así, no había más remedio, ¿no?
+298|N-no... No es que no hubiera más remedio, es que...
+299|Pero que se confundan también habría tenido su gracia, ¿no crees?
+300|No... ¿Gracia? ¿Qué gracia puede tener...?
+301|...¿Otowa-san?
+302|Ah, pero esas cosas a lo mejor luego traen líos, ¿no?
+303|......
+304|B-bueno, en fin, que era eso... ¿Te conformas?
+305|A ver... El motivo es flojito, pero no te voy a preguntar los detalles.
+306|Le agradezco mucho que me lo diga así.
+307|Suspiré aliviado y...
+309|Un momento... ¡¿Cómo, cómo, cómo?!
+310|¿Q-qué quieres decir?
+311|Es que eres malísimo mintiendo, Mikami-kun. Se te nota enseguida.
+312|Ayayay...
+313|Ya me lo temía yo...
+314|Pero, si no quieres decírmelo hasta ese punto, no voy a obligarte.
+315|¿Eh?
+316|Así te viene mejor a ti, ¿no?
+317|Ah...
+318|No supe qué contestarle.
+319|¿Por qué le habré dicho a Otowa-san una mentira tan tonta?
+320|Seguramente, porque así podía conservar el lazo con ella.
+321|Esa era la única razón.
+322|......
+323|Creo que no quiero perderlo.
+324|No quiero soltar la relación que he construido con ella.
+325|Pero, si ahora le dijera la verdad, echaría por tierra toda la consideración que ha tenido conmigo.
+326|Por eso yo...
+327|Jaja... P-perdona...
+328|No pude más que darle esa torpe respuesta.
+329|Porque me pareció que, por ahora, era lo mejor para los dos.
+330|Vamos, que mientras hablamos de esto se nos va el tiempo. Ya que estamos, a estudiar.
+331|Otowa-san agarra mi maletín y saca los libros.
+332|S-sí. Es verdad.
+333|Le hice caso sin más.
+334|Aun sabiendo que molestábamos, empezamos a estudiar.
+335|Serían apenas una o dos horas, pero a mí me pareció que había estudiado muchísimo.
+336|...¿Cuántas veces van ya?
+337|¿De qué?
+338|Las veces que he venido contigo a un sitio de estos.
+339|Ahora que lo dice, estos últimos días no he hecho más que estudiar con ella en algún local.
+340|Pero no me acordaba de cuántas veces iban.
+341|A ver... ¿Unas dos o tres?
+342|Ah, casi. La respuesta correcta es cuatro. ¿No te acordabas?
+343|¿Tantas veces, en estos pocos días?
+344|Son bastantes, ¿verdad?
+345|¿Bastantes? No hay nadie con quien haya ido cuatro veces en tan poco tiempo.
+346|Ah, ¿no?
+347|No, ni siquiera con Yue.
+348|¡Sí! ¡No sé por qué, pero ya quedé satisfecha!
+349|Otowa-san saborea su satisfacción con una sonrisa. De verdad se la ve contenta.
+350|Por cierto...
+351|¿Mm?
+352|¿Imasaka-san y tú son novios?
+353|¡Plaf!
+354|Me di de cara contra la mesa.
+355|......
+356|...¿Q-qué te pasa?
+357|N-no...%T30 Es que mira que soltar eso de repente...
+358|Es que son amigos de la infancia, siempre hablan muy a gusto, y también vienen juntos por las mañanas.
+359|Mmm... Lo de amigos de la infancia es cierto, pero lo demás...
+360|¿A los demás les parece que nos llevamos tan bien?
+361|Bueno, ¿y entonces? ¿Lo son o no?
+362|Pues...
+363|La verdad es que sí...
+364|Eso es imposible
+365|La verdad es que... sí... Ja, jajá...
+366|Lo digo intentando que parezca creíble, con una risa seca incluida.
+367|Tenía cierta ilusión por ver qué cara ponía Otowa-san, pero...
+368|¿Sí?
+369|...Reacciona de una manera que no me esperaba para nada.
+370|S-sí...
+371|El cambio es tal que me echo un poco atrás.
+372|No creí que fuera a reaccionar así.
+373|Vaya... Con lo que me interesabas un poco, Mikami-kun...
+374|...¿Un poco?%T30 ...Eso sí que me hizo tambalear.
+375|Pero hay que aguantar...
+376|...¿A-ah, sí?
+377|Sí, digamos que es una lástima...
+378|...A... Aguanta, aguanta...
+379|............%T30 ¡¿Quién podría aguantar?!
+380|No, la verdad es que...
+381|Tengo delante a una chica que se interesa por mí. ¡No voy a dejar escapar esta ocasión por culpa de una mentira!
+382|Estaba dispuesto a confesárselo todo, pero...
+383|Bueno, tampoco es asunto mío con quién salgas. No me interesan los amoríos de los demás.
+384|Ah...%T30 ¿N-no...?
+385|Me lo suelta así, tan tranquila.
+386|Muy propio de ella.
+387|Eso sí, si se tratara de mí...
+388|¿Si se tratara de ti...?
+389|Mmm, ¿quién sabe?
+390|Y con eso se me escurre.
+391|Eso también es muy de Otowa-san.
+392|Si... si de verdad se interesara por mí...
+393|......
+394|...pues me alegraría.
+395|Supongo que me alegraría, sinceramente.
+396|Pero ¿cuál será la verdad?
+397|¿O serán palabras dichas por decir?
+398|Estaba pensando en eso cuando...
+399|Eh, Mikami-kun, que dejaste de escribir.
+400|A-ah, sí...
+401|Me llama la atención como si ya se hubiera olvidado de lo de antes.
+402|Mmm... Definitivamente, a Otowa-san no hay quien la descifre...
+403|Entre Yue y yo, eso es imposible.
+404|Lo negaba, pero me pesaba el corazón.
+405|¿Que no me fijo en Yue...?
+406|No, sí me importa. O sea, que sí me fijo en ella.
+407|Pero en mí, al menos ahora, había unas ganas de negarlo.
+408|Ah, ¿no? Yo juraba que...
+409|Eso da igual. Mejor, ¿me explicas esto?
+410|Interrumpí a Otowa-san y se lo solté, tajante.
+411|Ah... Sí, claro. A ver...
+412|¿Le habrá llamado algo la atención en mi actitud?
+413|No me preguntó más, y se puso a resolver el ejercicio que le señalé.
+414|...No es que ella tenga la culpa por haberme preguntado eso.
+415|La culpa es toda mía, por no saber negarlo con cara de póquer.
+416|Aunque de verdad me fije en Yue...
+417|Mikami-kun, ¿me escuchas?
+418|Sí, te escucho.
+419|Pues esta fórmula...
+420|De pronto, mientras resolvía aquel ejercicio, estuve a punto de recordar lo de aquella vez...
+421|Después terminamos de estudiar y salimos de la cafetería, donde habíamos estado muchísimo rato.
+422|Solo agregaré que, al pagar, como era de esperar, nos miraron con mala cara.
+423|Decidimos caminar con calma el corto trecho hasta la estación.
+424|Pero ese rato no se me hizo largo como el del estudio, sino tan corto que se acabó enseguida.
+425|Pero con esto tiene que salirte. Lo demás depende de ti, ¿eh?
+426|Asiento a las palabras de Otowa-san.
+427|A estas alturas, en lo único que pienso es en dar todo lo que tengo.
+428|¡Eso, eso, así me gusta! ¡Ánimo!
+429|Con la recuperación al día siguiente, yo estaba lleno de ganas.
+430|En otras circunstancias estaría muerto de preocupación, pero ahora no sentía nada de eso.
+431|Y seguramente era...
+432|¿Mm?
+433|...por ella.
+434|...Creo que era gracias a Otowa-san.
+435|Esta vez no me lo habría podido ni plantear sin su ayuda.
+436|Ni siquiera cuando me tocó ir a recuperación me dejó tirado: me ayudó.
+437|¿No será que yo...?
+438|¿Qué te pasa?
+439|Al oírla, dejo de pensar en eso.
+440|Ahora no pasa nada si me dejo llevar por este ambiente.
+441|Sí, por ahora...
+442|¿Mm? No, no es nada.
+443|Dicho eso, volví a echar a andar hacia la estación.
+444|Una mañana como todas...
+445|Cuando quise darme cuenta, ya estaba delante de la estación.
+446|Hoy es el día de poner en juego todo lo que hice ayer.
+447|Con esa idea en el pecho, derecho a la escuela.
+448|¡Tomo-chaaan, buenos díaaas!
+449|Hoy también aparece Yue, llena de energía.
+450|Pero, ahora mismo, su presencia no me inquieta lo más mínimo.
+451|Es más, estoy de tan buen humor que hasta puedo mirarla con serenidad.
+452|Ah, es verdad. Qué malo fuiste ayer, Tomo-chan.
+454|Con lo amable que fui al decirte que te enseñaba Matemáticas...
+456|Jooo... Si te va mal hoy en la recuperación, a mí no me digas nada.
+457|...No te preocupes, Yue...
+458|Lo digo en tono sereno, como si hubiera estado esperando justo esa frase.
+460|Hoy no soy el mismo que era hasta ayer.
+461|¿Por qué?
+462|Je, je... Bueno, ya lo contará todo el resultado del examen...
+463|Dejo caer esas palabras llenas de misterio y sigo mi camino a la escuela.
+465|Yue viene corriendo detrás de mí, con sus pasitos.
+466|Quizá esté fanfarroneando, pero no lo digo en broma, ni mucho menos.
+467|Así de lleno de confianza estoy ahora.
+468|Entro en el salón y me siento en mi sitio.
+469|Y enseguida me llega un saludo desde al lado.
+470|Buenos días. ¿Qué tal? ¿Listo para la recuperación?
+471|Sí, listísimo. No sé por qué, pero me sobran las ganas.
+472|Bien. Entonces, demuéstrame lo que hicimos ayer, ¿eh?
+473|Otowa-san, que todos estos días ha sido mi diosa, me anima con una sonrisa.
+474|¡Bien, voy a mantener estos ánimos y a pasar la recuperación como si nada!
+475|Cuando empezaba a apagarse el bullicio de la mañana, el profesor ya había aparecido en el salón.
+476|Aaah... Qué dolor de cabeza...
+477|Al llegar a los casilleros, sacudí un poco la cabeza.
+478|De tanto usarla en el examen de hoy, tenía un dolor de cabeza que normalmente ni conozco.
+479|Iba a sacar los zapatos del casillero, cuando una mano se me adelantó y me los puso en el suelo.
+480|Vaya, me estabas esperando...
+481|Bueno... sí.
+482|A ver, ¿qué tal te fue?
+483|En mi escuela, las recuperaciones se corrigen en cuanto terminan y te dicen ahí mismo si pasaste.
+484|Así que ya me han dado el resultado.
+485|¿Tú qué crees?
+486|No pretendía hacerme el interesante, pero me salió así.
+487|¡Creo que pasaste!
+488|Me lo dice Otowa-san, muy segura.
+489|¿Y por qué lo crees?
+490|Porque te ayudé muchísimo. Quiero que hayas pasado.
+491|Y, además, tratándose de ti, lo deseo de manera especial, Mikami-kun.
+492|Vaya, gracias.
+493|¿Y? ¿Qué tal?
+494|......
+495|¿Mm?
+496|...%T60¡¡Claro que paséee!!
+497|Sin comprobar siquiera si había alguien, se me escapó un rugido.
+498|De tan contento, hasta el gesto de victoria me quedaba bien.
+499|¡Lo lograste!
+500|Al verme tan loco de alegría, a Otowa-san también se le escapa un grito de júbilo.
+501|Me tendió la mano, yo le di la mía, y nos las estrechamos con fuerza.
+502|A mí también me hacía feliz verla alegrarse como si fuera cosa suya.
+503|Todo esto es gracias a ti, Otowa-san.
+504|No, es el resultado de tu esfuerzo, Mikami-kun.
+505|Sí, sí...
+506|Bien, hoy celebramos que pasé la recuperación. Te invito a lo que quieras.
+507|¡Sí!
+508|De verdad, no puedo decir otra cosa: todo se lo debo a Otowa-san.
+509|Y comprendí hasta qué punto influye ella en mí.
+510|¿Quiere decir eso que siento que la necesito?
+511|Ni yo mismo lo sé...
+512|"...Pero, por ahora, quiero alegrarme con ella."
+513|Y ahí estaba mi pequeño momento de felicidad.

@@ -1,0 +1,57 @@
+0|¡A correeeer!%K ¡¡Bien!!%T30 Por los pelos, logré colarme por la puerta del tren justo cuando iba a arrancar.
+1|Si pierdo este, llego tarde seguro...
+2|Ah,%T10 ah,%T10 ah...
+3|¡Ay, no! ¡¿Un acosador?!
+4|¡Que no!%K ¿Cómo va a ser un acosador un estudiante tan joven y lozano como yo?
+5|Aun pensando eso, ya me estaba pasando al vagón de al lado.
+6|No me conviene que armen un escándalo...%T30 Aunque, claro, yo no hice nada.
+7|¡Que es verdad!
+8|El vagón dio una fuerte sacudida y se detuvo.
+9|Por lo visto, justo cuando me cambié de vagón, el tren paró en la siguiente estación.
+10|Y, al abrirse las puertas, entró de golpe un montón de pasajeros.
+11|Ay, q-qué apretujado... Esto es la tortura de los tiempos modernos...
+12|Pero, en medio de todo eso, fui testigo de cierto incidente.
+13|Je, je... Je, je, je...
+14|Haga el favor de parar...
+15|Ahí estaba Futami, forcejeando con un hombre maduro que tenía toda la pinta de ser un acosador.
+16|El tipo le agarraba con fuerza la mano a Futami.
+17|¡D-desgraciado! ¡¡Le voy a dar su merecido!!%K ...pensé yo, pero...
+18|¡¿Qué haces?! ¡¡No me toques!!
+19|¿Eh?%T30 ¡¿Q-qué?!
+20|El combo de codazo y revés que le lanza al hombre le acierta de lleno en el estómago y en la cara.
+21|A-ay, ay...%K F-Futami... ¡qué fuerte es...!
+22|Por lo visto, la victoria fue para Futami, que demostró una superioridad aplastante.
+23|¡Eeeh, Futami!
+24|¿...Eh? Ah, b-buenos días. Eh... este... vamos para allá.
+25|Dicho esto, Futami, medio a la fuerza, me arrastró hasta el vagón del que yo venía.
+26|...Buenos días.
+27|Tras aquel cambio tan brusco, Futami me saluda con toda corrección.
+28|¿Q-qué clase%T30 de chica es esta...?
+29|Bueno, dejemos las averiguaciones. Lo primero es que no la vuelvan a molestar.
+30|Por aquí, por aquí.
+32|El sitio que conseguí es un rinconcito junto a la pared. Si yo cubro el lado que da al pasillo, no habrá problema.
+33|¿Siempre vienes a esta hora?
+35|Ya más tranquila, me contesta con una leve sonrisa.
+36|Vaya, está bastante animada, ¿no?
+37|Bueno, ten cuidado con los acosadores.
+38|...¿Entonces lo vio?
+39|Mmm...%T30 Pues, este...%T30 Eres bastante fuerte, ¿eh, Futami?
+40|...Este... Le ruego que no se lo cuente a los de la clase.
+41|¿A qué vendrá semejante transformación...?%T30 Es un misterio.
+42|Sí, entendido.%T30 Pero creo que esa Futami es más fácil de tratar.
+43|...No necesito que me traten.
+44|Me contesta Futami, con una expresión que parece puesta a la fuerza.
+45|¡Sumisora! ¡El tren efectúa su parada en Sumisora!
+46|Mientras tanto, el revisor anunciaba que habíamos llegado a la estación de la escuela.
+47|Bueno, ¿bajamos?
+48|...Sí... ¿Puedo preguntarle una cosa?
+49|¿Mm? ¿Qué?
+50|La pregunta, tan repentina, me hizo soltar una voz de bobo.
+51|...¿Qué es exactamente un "acosador"?
+53|N-no puede ser%T30 que no sepa ni eso...%T30 Es un milagro que nunca le haya pasado nada...
+54|...Mira, un acosador es alguien que...
+55|Hablando de estas cosas desde tan temprano, el que parece un bobo soy yo.
+56|Entiendo. De modo que actos como los de ese señor constituyen un delito de abuso.
+57|Y eso, ¿por qué sí lo sabe...?
+58|Bueno, no vale la pena darle vueltas.
+59|Y así, seguimos los dos camino a la escuela.
